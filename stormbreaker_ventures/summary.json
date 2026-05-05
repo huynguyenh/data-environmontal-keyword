@@ -1,0 +1,111 @@
+{
+  "company_url": "https://www.stormbreaker.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://stormbreaker.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1594,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "salvage": 1
+  },
+  "pages": [
+    {
+      "url": "https://stormbreaker.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 791,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://stormbreaker.vc/manifesto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 318,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "salvage": 1
+      }
+    },
+    {
+      "url": "https://stormbreaker.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stormbreaker.vc/team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stormbreaker.vc/sb_portfolio_category/stormbreaker",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stormbreaker.vc/sb_portfolio_category/stormbreaker/page/2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stormbreaker.vc/feed",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stormbreaker.vc/comments/feed",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stormbreaker.vc/sb_portfolio_category/stormbreaker/page/3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stormbreaker.vc/sb_portfolio_category/stormbreaker/page/4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stormbreaker.vc/sb_portfolio_category/stormbreaker/page/5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

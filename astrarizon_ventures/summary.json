@@ -1,0 +1,194 @@
+{
+  "company_url": "https://www.astrarizon.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://astrarizon.com/"
+  },
+  "translated": 0,
+  "total_word_count": 36554,
+  "env_word_count": 85,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "natural": 4,
+    "sustainable": 13,
+    "sustainability": 16,
+    "environments": 14,
+    "environment": 17,
+    "air": 2,
+    "climate": 1,
+    "eroding": 1,
+    "preserving": 1,
+    "erodes": 1,
+    "preserves": 3,
+    "emissions": 7,
+    "water": 1,
+    "environmental": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://astrarizon.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astrarizon.com/reflection-portal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astrarizon.com/style-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astrarizon.com/categories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astrarizon.com/blog-categories/defi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astrarizon.com/blog-categories/entertainment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astrarizon.com/blog-categories/infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astrarizon.com/blog-categories/artificial-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astrarizon.com/blog/multiversx-sharding-ai-ready-infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11941,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 1,
+        "sustainable": 4,
+        "sustainability": 2,
+        "environments": 2,
+        "environment": 7
+      }
+    },
+    {
+      "url": "https://astrarizon.com/blog/soul-research-paper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4875,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 3,
+        "sustainable": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://astrarizon.com/blog/building-through-panic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 654,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://astrarizon.com/blog/ush-over-collateralized-stablecoin-on-multiversx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7950,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "eroding": 1,
+        "preserving": 1,
+        "erodes": 1,
+        "sustainable": 3,
+        "preserves": 1,
+        "emissions": 1,
+        "sustainability": 2,
+        "natural": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://astrarizon.com/blog/astrarizon-startup-ideas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 902,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://astrarizon.com/blog/ai-nexus-the-social-layer-built-for-the-masses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4332,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "environment": 5,
+        "natural": 1,
+        "sustainable": 5,
+        "sustainability": 12,
+        "environments": 3,
+        "emissions": 6,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://astrarizon.com/blog/supra-l1-fully-integrated-blockchain-infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5273,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environments": 6,
+        "preserves": 2,
+        "environment": 1,
+        "preserve": 1
+      }
+    }
+  ]
+}

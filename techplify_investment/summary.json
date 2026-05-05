@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.techplify.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://techplify.com/"
+  },
+  "translated": 0,
+  "total_word_count": 918,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://techplify.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://techplify.com/about-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://techplify.com/blank-page-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techplify.com/news-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

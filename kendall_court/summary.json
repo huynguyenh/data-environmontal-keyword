@@ -1,0 +1,71 @@
+{
+  "company_url": "https://www.kendallcourt.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 5226,
+  "env_word_count": 40,
+  "env_orientation_raw": "0.77%",
+  "env_hits_breakdown": {
+    "sustainable": 15,
+    "sustainability": 4,
+    "environmental": 4,
+    "wasteful": 2,
+    "waste": 2,
+    "environmentally": 2,
+    "environment": 3,
+    "natural": 6,
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://kendallcourt.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2046,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "sustainability": 2,
+        "environmental": 2,
+        "wasteful": 1,
+        "waste": 1,
+        "environmentally": 1,
+        "environment": 1,
+        "natural": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kendallcourt.com/kccl.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1134,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kendallcourt.com/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2046,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "sustainability": 2,
+        "environmental": 2,
+        "wasteful": 1,
+        "waste": 1,
+        "environmentally": 1,
+        "environment": 1,
+        "natural": 3,
+        "energy": 1
+      }
+    }
+  ]
+}

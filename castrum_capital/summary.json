@@ -1,0 +1,83 @@
+{
+  "company_url": "https://castrum.capital",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://castrum.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 4262,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "preservation": 1,
+    "natural": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://castrum.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 638,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://castrum.capital/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 380,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://castrum.capital/explicit-consent-statement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://castrum.capital/trademark",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://castrum.capital/compliance-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 548,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://castrum.capital/processing-and-protection-of-personal-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2193,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "natural": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://castrum.capital/post-category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

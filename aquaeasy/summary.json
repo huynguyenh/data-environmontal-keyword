@@ -1,0 +1,54 @@
+{
+  "company_url": "https://www.aquaeasy.life",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aquaeasy.life/"
+  },
+  "translated": 0,
+  "total_word_count": 970,
+  "env_word_count": 15,
+  "env_orientation_raw": "1.55%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environment": 1,
+    "water": 10,
+    "sustainability": 1,
+    "pollution": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://aquaeasy.life/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 970,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1,
+        "water": 10,
+        "sustainability": 1,
+        "pollution": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://aquaeasy.life/vi",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aquaeasy.life/id",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

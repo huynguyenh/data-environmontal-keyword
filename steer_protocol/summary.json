@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.steer.finance",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://steer.finance/"
+  },
+  "translated": 0,
+  "total_word_count": 5264,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.30%",
+  "env_hits_breakdown": {
+    "sustainable": 8,
+    "sustainability": 2,
+    "eco-friendly": 1,
+    "environmental": 1,
+    "emission": 2,
+    "preserve": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://steer.finance/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 758,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://steer.finance/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 356,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "eco-friendly": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://steer.finance/home-pages/home-v1",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://steer.finance/integrations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1087,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "emission": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://steer.finance/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 654,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://steer.finance/job/senior-product-designer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://steer.finance/blog-category/product-spotlight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://steer.finance/integration/aerodrome",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://steer.finance/integration/allora-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://steer.finance/integration/arbitrum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://steer.finance/integration/base",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://steer.finance/integration/bsc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://steer.finance/integration/camelot",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://steer.finance/integration/celo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://steer.finance/integration/coinbase",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

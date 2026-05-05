@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.secondswap.io",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://secondswap.io/"
+  },
+  "translated": 0,
+  "total_word_count": 3097,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "preserve": 1,
+    "environment": 1,
+    "preserving": 2,
+    "emission": 1
+  },
+  "pages": [
+    {
+      "url": "https://secondswap.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 678,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://secondswap.io/blog-secondswap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://secondswap.io/avalanche-season",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://secondswap.io/backups/old-home",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://secondswap.io/solana-season",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://secondswap.io/midnight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://secondswap.io/blog-secondswap?d645dd5d_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://secondswap.io/blog-secondswap?d645dd5d_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://secondswap.io/blog-secondswap?d645dd5d_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://secondswap.io/blog/secondswap-and-tokenops-partner-to-extend-token-lifecycle-into-secondary-liquidity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 809,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserving": 2,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://secondswap.io/blog-category/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://secondswap.io/blog-category/campaigns",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://secondswap.io/blog-category/articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://secondswap.io/blog-category/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://secondswap.io/blog-category/news?980efcad_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

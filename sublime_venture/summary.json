@@ -1,0 +1,60 @@
+{
+  "company_url": "https://www.sublimevc.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sublimevc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 339,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "waters": 1
+  },
+  "pages": [
+    {
+      "url": "https://sublimevc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sublimevc.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://sublimevc.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sublimevc.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sublimevc.com/portfolio?itemId=p3fe87m1vqa4a79du553paqvjsvloy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

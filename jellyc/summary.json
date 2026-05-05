@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.jellyc.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://jellyc.io/"
+  },
+  "translated": 0,
+  "total_word_count": 8640,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "environment": 5,
+    "watermark": 2
+  },
+  "pages": [
+    {
+      "url": "https://jellyc.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 897,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jellyc.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jellyc.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 994,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jellyc.io/values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jellyc.io/about-us-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 504,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jellyc.io/bluebottle-digital-infrastructure-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 634,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "watermark": 2
+      }
+    },
+    {
+      "url": "https://jellyc.io/crypto-bytes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jellyc.io/how-to-invest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jellyc.io/bluebottle-bitcoin-plus-bbp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 778,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jellyc.io/bluebottle-market-neutral-fund-cayman-australia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1048,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jellyc.io/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 982,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jellyc.io/funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jellyc.io/insights-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jellyc.io/library",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jellyc.io/unblockingthechainpodcast",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

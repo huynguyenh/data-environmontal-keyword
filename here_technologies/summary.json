@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.here.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://here.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4350,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "sustainability": 5
+  },
+  "pages": [
+    {
+      "url": "https://here.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://here.com/about/press-releases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://here.com/about/awards-and-recognition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://here.com/here-responsible-ai-charter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 738,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://here.com/about/here-offices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 928,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://here.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://here.com/jp/about/leadership",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://here.com/about/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 728,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://here.com/about/media-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://here.com/about/media-contacts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://here.com/de/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://here.com/de/about/press-releases",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://here.com/jp/about/press-releases",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://here.com/about/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://here.com/about/sustainability/here-technologies-sustainability-case-study-showcase",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 4
+      }
+    }
+  ]
+}

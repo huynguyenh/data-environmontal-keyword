@@ -1,0 +1,127 @@
+{
+  "company_url": "https://www.insitorpartners.com",
+  "crawl_status": "partial",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://insitorpartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4713,
+  "env_word_count": 28,
+  "env_orientation_raw": "0.59%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "sustainability": 2,
+    "water": 7,
+    "energy": 5,
+    "environment": 1,
+    "solar": 2,
+    "purifiers": 1,
+    "carbon": 2,
+    "emissions": 1,
+    "climate": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://insitorpartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insitorpartners.com/our-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "sustainability": 1,
+        "water": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://insitorpartners.com/our-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://insitorpartners.com/our-team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insitorpartners.com/insitor-legal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1116,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://insitorpartners.com/ourwork",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insitorpartners.com/insitor-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insitorpartners.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insitorpartners.com/insitor-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2005,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "solar": 2,
+        "water": 6,
+        "purifiers": 1,
+        "carbon": 2,
+        "emissions": 1,
+        "climate": 1,
+        "waste": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://insitorpartners.com/insitor-opim",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

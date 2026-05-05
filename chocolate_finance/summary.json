@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.chocolatefinance.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.chocolatefinance.com/hk-en",
+    "zh": "https://www.chocolatefinance.com/hk-zh-hans"
+  },
+  "translated": 0,
+  "total_word_count": 35095,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 10,
+    "air": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://chocolatefinance.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3937,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://chocolatefinance.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2013,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chocolatefinance.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3637,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://chocolatefinance.com/blogs/sdic-investment-protection-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chocolatefinance.com/how-it-works",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chocolatefinance.com/press-statement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chocolatefinance.com/visa-card",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2366,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chocolatefinance.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chocolatefinance.com/in-the-media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 928,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chocolatefinance.com/boost-with-usd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2649,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chocolatefinance.com/customer-stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3252,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://chocolatefinance.com/hk-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3658,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://chocolatefinance.com/hk-en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2791,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chocolatefinance.com/hk-zh-hant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1529,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://chocolatefinance.com/hk-zh-hant/about-us",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

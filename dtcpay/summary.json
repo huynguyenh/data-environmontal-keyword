@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.dtcpay.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dtcpay.com",
+    "zh": "https://dtcpay.com"
+  },
+  "translated": 0,
+  "total_word_count": 5493,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "environment": 3
+  },
+  "pages": [
+    {
+      "url": "https://dtcpay.com:443/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 901,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtcpay.com:443/about-us-dtcpay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 628,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dtcpay.com:443/industries/travel-hospitality",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtcpay.com:443/industries/automotive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtcpay.com:443/industries/professional-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtcpay.com:443/industries/healthcare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtcpay.com:443/point-of-sale-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dtcpay.com:443/industries/retail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtcpay.com:443/referral",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtcpay.com:443/online-payments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dtcpay.com:443/dtcpay-card",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtcpay.com:443/pay-by-link",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 434,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtcpay.com:443/risk-warning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtcpay.com:443/global-pay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtcpay.com:443/registration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

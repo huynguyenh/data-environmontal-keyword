@@ -1,0 +1,28 @@
+{
+  "company_url": "https://www.bluelion.co",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bluelion.co/"
+  },
+  "translated": 0,
+  "total_word_count": 129,
+  "env_word_count": 2,
+  "env_orientation_raw": "1.55%",
+  "env_hits_breakdown": {
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://bluelion.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    }
+  ]
+}

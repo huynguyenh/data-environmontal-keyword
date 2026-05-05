@@ -1,0 +1,171 @@
+{
+  "company_url": "https://www.dwfritz.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dwfritz.com/"
+  },
+  "translated": 0,
+  "total_word_count": 15132,
+  "env_word_count": 49,
+  "env_orientation_raw": "0.32%",
+  "env_hits_breakdown": {
+    "energy": 26,
+    "environment": 1,
+    "air": 2,
+    "environments": 16,
+    "waste": 2,
+    "natural": 1,
+    "solar": 1
+  },
+  "pages": [
+    {
+      "url": "https://dwfritz.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1150,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://dwfritz.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1026,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dwfritz.com/about/legacy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1052,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://dwfritz.com/industries/automation-in-automotive-electric-vehicle-manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dwfritz.com/products/amp-3100",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 858,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://dwfritz.com/precision-automation/solutions/custom-sensor-lighting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 942,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://dwfritz.com/industries/automation-in-life-sciences-medical-device-manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 980,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 4,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://dwfritz.com/products/defect-detection-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 884,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "waste": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://dwfritz.com/precision-automation/solutions/software-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 918,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://dwfritz.com/industries/automation-in-aerospace-manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1034,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dwfritz.com/industries/automation-in-energy-storage-and-battery-manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 875,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "energy": 14,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://dwfritz.com/precision-automation/solutions/precision-material-handling",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 921,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://dwfritz.com/support-and-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 808,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dwfritz.com/precision-automation/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2861,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environments": 10
+      }
+    },
+    {
+      "url": "https://dwfritz.com/products",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

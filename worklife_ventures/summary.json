@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.worklife.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 10461,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "energy": 2,
+    "sustainable": 3,
+    "wasting": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://worklife.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 753,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://worklife.vc/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7631,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://worklife.vc/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://worklife.vc/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://worklife.vc/confirm-your-email",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://worklife.vc/future-of-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://worklife.vc/media-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://worklife.vc/newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://worklife.vc/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://worklife.vc/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://worklife.vc/companies/accord",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://worklife.vc/companies/adquick",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://worklife.vc/companies/airgarage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://worklife.vc/companies/almanac",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://worklife.vc/companies/archie",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

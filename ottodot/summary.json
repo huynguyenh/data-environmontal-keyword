@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.ottodot.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.ottodot.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8373,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "energy": 8,
+    "air": 4,
+    "water": 4,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://ottodot.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 735,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ottodot.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://ottodot.com/class-and-billing-policies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ottodot.com/lower-primary-science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 730,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1,
+        "air": 2,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://ottodot.com/00000-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ottodot.com/pricing-plans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ottodot.com/testimonials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 764,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ottodot.com/frequently-asked-questions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ottodot.com/redirecting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ottodot.com/teach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ottodot.com/upper-primary-science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "water": 2,
+        "air": 2,
+        "energy": 5,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ottodot.com/post/free-primary-school-games-sg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1551,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ottodot.com/upper-primary-math",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 611,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ottodot.com/roblox-science-games",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 454,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ottodot.com/post/roblox-parental-controls-a-singapore-parent-s-guide-to-safer-screen-time-ages-6-12",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1544,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "sustainable": 1
+      }
+    }
+  ]
+}

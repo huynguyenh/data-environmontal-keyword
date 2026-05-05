@@ -1,0 +1,214 @@
+{
+  "company_url": "https://www.genprime.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.genprime.com/",
+    "th": "https://www.genprime.com/th",
+    "ms": "https://www.genprime.com/ms",
+    "zh": "https://www.genprime.com/zh-cn",
+    "id": "https://www.genprime.com/id"
+  },
+  "translated": 0,
+  "total_word_count": 11663,
+  "env_word_count": 78,
+  "env_orientation_raw": "0.67%",
+  "env_hits_breakdown": {
+    "preservation": 22,
+    "preserve": 6,
+    "preserving": 11,
+    "environment": 4,
+    "natural": 5,
+    "fertilization": 9,
+    "fertilisation": 13,
+    "fertilized": 4,
+    "fertilizing": 1,
+    "preservasi": 2,
+    "fertilisasi": 1
+  },
+  "pages": [
+    {
+      "url": "https://genprime.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1263,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "preservation": 6,
+        "preserve": 1,
+        "preserving": 4,
+        "environment": 1,
+        "natural": 1,
+        "fertilization": 2,
+        "fertilisation": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 718,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "fertilisation": 1,
+        "preservation": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/th/about-us",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "fertilisation": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/ms/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 737,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "fertilisation": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/zh-cn/about-us",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "fertilisation": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/id/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 710,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "fertilisation": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/services-assisted-conception",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1005,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "fertilisation": 6,
+        "fertilized": 3,
+        "natural": 1,
+        "fertilizing": 1,
+        "fertilization": 1,
+        "preserve": 2,
+        "preservation": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/services-fertility-preservation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 860,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "preservation": 2,
+        "fertilization": 2,
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/services-advanced-fertility-tests",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/services-preimplantation-genetics-testing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "fertilisation": 1,
+        "fertilized": 1,
+        "preserve": 1,
+        "preservation": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/services-3rd-party-reproduction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preservation": 2,
+        "preserve": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1206,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "preservasi": 2,
+        "preservation": 4,
+        "natural": 1,
+        "fertilization": 2,
+        "preserving": 2,
+        "fertilisasi": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/ms",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 891,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "preservation": 4,
+        "natural": 1,
+        "fertilization": 2,
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://genprime.com/locations/legend-fertility-center-thailand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1041,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://genprime.com/locations/genprime-genea-thailand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1793,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    }
+  ]
+}

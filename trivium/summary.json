@@ -1,0 +1,71 @@
+{
+  "company_url": "https://www.triviumcapital.tech",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://triviumcapital.tech/"
+  },
+  "translated": 0,
+  "total_word_count": 3504,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "environments": 2
+  },
+  "pages": [
+    {
+      "url": "https://triviumcapital.tech/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://triviumcapital.tech/posts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://triviumcapital.tech/posts/an-example-post",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://triviumcapital.tech/posts/pitching-sanity-to-your-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 999,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://triviumcapital.tech/posts/convincing-your-clients-why-sanity-wins-over-traditional-cms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1799,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://triviumcapital.tech/posts/supercharge-your-web-development-with-sanity-and-nextjs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

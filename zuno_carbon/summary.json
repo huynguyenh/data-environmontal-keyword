@@ -1,0 +1,282 @@
+{
+  "company_url": "https://www.zunocarbon.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 19261,
+  "env_word_count": 1281,
+  "env_orientation_raw": "6.65%",
+  "env_hits_breakdown": {
+    "carbon": 267,
+    "sustainability": 238,
+    "emissions": 271,
+    "emission": 16,
+    "energy": 46,
+    "climate": 95,
+    "environmental": 69,
+    "air": 22,
+    "pollution": 14,
+    "polluted": 2,
+    "pollutants": 10,
+    "emitted": 18,
+    "waste": 64,
+    "sustainable": 31,
+    "natural": 32,
+    "biogas": 2,
+    "emit": 6,
+    "energy-efficient": 6,
+    "emitters": 2,
+    "recycling": 12,
+    "recycled": 6,
+    "environment": 10,
+    "conservation": 6,
+    "eco-friendly": 2,
+    "erosion": 4,
+    "water": 20,
+    "environmentally": 2,
+    "ecological": 2,
+    "solar": 2,
+    "wastewater": 2,
+    "conserve": 2
+  },
+  "pages": [
+    {
+      "url": "https://zunocarbon.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1106,
+      "env_hits_count": 57,
+      "env_hits_breakdown": {
+        "carbon": 15,
+        "sustainability": 26,
+        "emissions": 5,
+        "emission": 5,
+        "energy": 2,
+        "climate": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/sustainability-glossary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10791,
+      "env_hits_count": 929,
+      "env_hits_breakdown": {
+        "sustainability": 49,
+        "carbon": 181,
+        "air": 22,
+        "pollution": 14,
+        "polluted": 2,
+        "pollutants": 10,
+        "emissions": 244,
+        "emitted": 18,
+        "waste": 64,
+        "sustainable": 30,
+        "natural": 32,
+        "biogas": 2,
+        "emit": 6,
+        "climate": 68,
+        "environmental": 60,
+        "energy-efficient": 6,
+        "emitters": 2,
+        "energy": 44,
+        "recycling": 12,
+        "recycled": 6,
+        "emission": 7,
+        "environment": 8,
+        "conservation": 6,
+        "eco-friendly": 2,
+        "erosion": 4,
+        "water": 20,
+        "environmentally": 2,
+        "ecological": 2,
+        "solar": 2,
+        "wastewater": 2,
+        "conserve": 2
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/resources/managing-sustainability-data-in-australia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "carbon": 2,
+        "emissions": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/content/sustainability-in-action-event-zuno-carbon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 409,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "sustainability": 16,
+        "carbon": 3,
+        "emissions": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/our-solutions/esg-reporting-software",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1031,
+      "env_hits_count": 38,
+      "env_hits_breakdown": {
+        "sustainability": 15,
+        "environment": 2,
+        "carbon": 14,
+        "environmental": 2,
+        "climate": 2,
+        "emission": 1,
+        "sustainable": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/content/digital-transformation-for-corporate-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 447,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "sustainability": 16,
+        "carbon": 8,
+        "emissions": 4,
+        "emission": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/content/sustainability-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 805,
+      "env_hits_count": 45,
+      "env_hits_breakdown": {
+        "sustainability": 29,
+        "carbon": 8,
+        "emissions": 5,
+        "emission": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/content/generative-ai-sustainability-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 446,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "carbon": 5,
+        "sustainability": 7,
+        "emissions": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/content/new-esg-module-showcase",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 442,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "carbon": 4,
+        "sustainability": 4,
+        "emissions": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/content/the-sustainability-leaders-circle-zuno-carbon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 416,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "carbon": 8,
+        "emissions": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/newsroom/ai-powered-sustainability-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 616,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainability": 17,
+        "carbon": 3,
+        "climate": 3,
+        "environmental": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/newsroom/define-and-assign-data-responsibilities-for-esg-ghg-metrics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 701,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "carbon": 4,
+        "environmental": 2,
+        "climate": 3,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/newsroom/esg-data-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "sustainability": 8,
+        "climate": 3,
+        "environmental": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/newsroom/esg-fintech-award-winners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 629,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "carbon": 5,
+        "sustainability": 14,
+        "emissions": 3,
+        "climate": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://zunocarbon.com/newsroom/esg-report-collaboration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 539,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "carbon": 4,
+        "sustainability": 9,
+        "climate": 3,
+        "environmental": 1,
+        "emissions": 1
+      }
+    }
+  ]
+}

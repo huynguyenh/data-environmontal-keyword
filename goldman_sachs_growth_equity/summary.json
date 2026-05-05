@@ -1,0 +1,82 @@
+{
+  "company_url": "https://www.growth.gs.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://growth.gs.com/homepage"
+  },
+  "translated": 0,
+  "total_word_count": 18595,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environmental": 6,
+    "energy": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://growth.gs.com/homepage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3418,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://growth.gs.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2991,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://growth.gs.com/network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3114,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://growth.gs.com/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2963,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://growth.gs.com/advisors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3143,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://growth.gs.com/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2966,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    }
+  ]
+}

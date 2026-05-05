@@ -1,0 +1,60 @@
+{
+  "company_url": "https://www.analog-cap.com",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://analog-cap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3929,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://analog-cap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://analog-cap.com/ourplatform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 845,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://analog-cap.com/disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 415,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://analog-cap.com/whoweare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2385,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://analog-cap.com/404",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

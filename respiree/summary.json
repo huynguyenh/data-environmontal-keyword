@@ -1,0 +1,72 @@
+{
+  "company_url": "https://www.respiree.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://respiree.com/"
+  },
+  "translated": 0,
+  "total_word_count": 223,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://respiree.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://respiree.com/index.html@p=1132.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://respiree.com/index.html@p=249.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://respiree.com/index.html@p=1786.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://respiree.com/index.html@p=280.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://respiree.com/index.html@p=1758.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://respiree.com/index.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

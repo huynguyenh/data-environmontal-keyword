@@ -1,0 +1,53 @@
+{
+  "company_url": "https://www.depin.surf",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://depin.surf/"
+  },
+  "translated": 0,
+  "total_word_count": 5199,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "energy": 7,
+    "environmental": 4,
+    "environment": 1,
+    "sustainability": 3
+  },
+  "pages": [
+    {
+      "url": "https://depin.surf/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1693,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://depin.surf/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://depin.surf/old-home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3224,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "environmental": 2,
+        "environment": 1,
+        "sustainability": 3
+      }
+    }
+  ]
+}

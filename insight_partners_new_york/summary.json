@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.insightpartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://insightpartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13788,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environmental": 2,
+    "sustainable": 1,
+    "environment": 1,
+    "waters": 1,
+    "toxic": 1
+  },
+  "pages": [
+    {
+      "url": "https://insightpartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 829,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insightpartners.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 383,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insightpartners.com/about-us/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insightpartners.com/responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://insightpartners.com/ideas/vmwares-1-5b-airwatch-buy-all-about-mobile-workplace",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insightpartners.com/ideas/brightbytes-raises-33m-to-help-schools-everywhere-gauge-the-impact-of-technology-in-classrooms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insightpartners.com/ideas/insight-impact-beyond-our-four-walls",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1075,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insightpartners.com/ideas/gdprs-impact-on-linkedin-marketing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1220,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insightpartners.com/ideas/pipedrive-raises-50m-series-c-financing-in-mission-to-make-salespeople-unstoppable",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1121,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://insightpartners.com/ideas/reminiscences-of-a-tech-cfo-about-how-to-ipo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1095,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://insightpartners.com/ideas/6-misconceptions-about-growth-stage-ma",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insightpartners.com/ideas/augury-secures-25m-series-c-to-grow-impact-on-machine-health-completes-acquisition-of-alluvium",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 812,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://insightpartners.com/ideas/gdpr-one-year-later-what-have-we-learned-about-b2b-marketing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1033,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insightpartners.com/ideas/2019-pulse-conference-were-excited-about-the-future-of-customer-success",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insightpartners.com/ideas/its-time-for-a-frank-conversation-about-leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1583,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxic": 1
+      }
+    }
+  ]
+}

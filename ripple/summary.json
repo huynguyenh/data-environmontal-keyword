@@ -1,0 +1,191 @@
+{
+  "company_url": "https://www.ripple.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ripple.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11797,
+  "env_word_count": 149,
+  "env_orientation_raw": "1.26%",
+  "env_hits_breakdown": {
+    "sustainability": 26,
+    "sustainable": 18,
+    "climate": 18,
+    "energy": 11,
+    "carbon": 40,
+    "emissions": 12,
+    "water": 16,
+    "natural": 1,
+    "environments": 1,
+    "conservation": 2,
+    "environmental": 2,
+    "emission": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://ripple.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ripple.com/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "sustainable": 5,
+        "climate": 4,
+        "energy": 3,
+        "carbon": 4,
+        "emissions": 3
+      }
+    },
+    {
+      "url": "https://ripple.com/ripple-press/ripple-receives-fca-permissions-to-scale-ripple-payments-in-the-uk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 575,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ripple.com/ripple-press/tech-against-scams-coalition-launches-scamberry-pie-to-spark-holiday-conversations-about-online-safety",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 793,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ripple.com/ripple-press/global-nonprofits-use-ripple-payments-rippleusd-to-move-money-faster-and-drive-real-world-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1197,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "water": 16,
+        "sustainable": 1,
+        "natural": 1,
+        "environments": 1,
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://ripple.com/ripple-press/ripple-leads-sustainability-agenda-to-achieve-carbon-neutrality-by-2030",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 530,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "carbon": 8,
+        "sustainable": 6,
+        "conservation": 2,
+        "emissions": 3,
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://ripple.com/impact/ubri",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environmental": 1,
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ripple.com/impact/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 632,
+      "env_hits_count": 51,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "sustainable": 3,
+        "climate": 9,
+        "carbon": 19,
+        "emissions": 6,
+        "energy": 1,
+        "emission": 1,
+        "environmental": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://ripple.com/impact/impact-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1519,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "carbon": 9,
+        "energy": 1,
+        "sustainable": 2,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://ripple.com/solutions/stablecoin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1450,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ripple.com/use-case/crypto-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ripple.com/solutions/cross-border-payments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1917,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ripple.com/solutions/prime-brokerage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ripple.com/use-case/fintechs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ripple.com/solutions/treasury-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 406,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

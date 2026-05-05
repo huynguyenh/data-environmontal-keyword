@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.greylock.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://greylock.com/"
+  },
+  "translated": 0,
+  "total_word_count": 17165,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "environments": 10,
+    "environment": 4,
+    "wastes": 1,
+    "energy": 1,
+    "waterman": 1
+  },
+  "pages": [
+    {
+      "url": "https://greylock.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greylock.com/greymatter/spiderman-ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greylock.com/reid-hoffman/reid-hoffman-myths-about-failure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2641,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greylock.com/greymatter/frameworks-for-driving-sustainable-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://greylock.com/portfolio-news/instant-collaborative-developer-environments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 907,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environments": 6,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://greylock.com/cybersecurity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2993,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "wastes": 1,
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://greylock.com/edge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greylock.com/portfolio-news/introducing-axiamatic-ai-for-enterprise-transformation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 724,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greylock.com/marketplace-and-commerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1915,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greylock.com/specialists",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1289,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1,
+        "waterman": 1
+      }
+    },
+    {
+      "url": "https://greylock.com/portfolio-news/introducing-altara-ai-for-the-physical-sciences",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 512,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://greylock.com/portfolio-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greylock.com/firm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greylock.com/consumer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1825,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greylock.com/firm-news/welcome-neiman-mathew",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

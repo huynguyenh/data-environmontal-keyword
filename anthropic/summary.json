@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.anthropic.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://anthropic.com/"
+  },
+  "translated": 0,
+  "total_word_count": 23291,
+  "env_word_count": 31,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "environment": 7,
+    "environments": 13,
+    "environmental": 1,
+    "natural": 2,
+    "energy": 2,
+    "climate": 1,
+    "water": 2,
+    "solar": 3
+  },
+  "pages": [
+    {
+      "url": "https://anthropic.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthropic.com/responsible-scaling-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3177,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://anthropic.com/responsible-disclosure-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthropic.com/about-anthropic-interviewer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthropic.com/research/impact-software-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2397,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://anthropic.com/research/labor-market-impacts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4418,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthropic.com/research/values-wild",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1751,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthropic.com/responsible-scaling-policy/updates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://anthropic.com/responsible-scaling-policy/rsp-v3-0",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthropic.com/responsible-scaling-policy/roadmap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4498,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "environments": 11,
+        "environment": 3,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://anthropic.com/product/claude-code",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 880,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://anthropic.com/product/claude-cowork",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthropic.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1010,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthropic.com/features/claude-on-mars",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1408,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "water": 2,
+        "solar": 3
+      }
+    },
+    {
+      "url": "https://anthropic.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

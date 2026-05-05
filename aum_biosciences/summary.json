@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.aumbiosciences.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aumbiosciences.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3064,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "toxicity": 1
+  },
+  "pages": [
+    {
+      "url": "https://aumbiosciences.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/about/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/about/our-vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/about/our-leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/about/our-advisors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/our-science/pipeline-overview/aum001",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/our-science/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/investors/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/our-science/pipeline-overview/aum301",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/our-science/pipeline-overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/press-releases-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/aum601",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 170,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://aumbiosciences.com/aum003",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aumbiosciences.com/our-science/clinical-trials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "company_url": "https://www.arpanetwork.io",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.arpanetwork.io/en-US",
+    "tr": "https://www.arpanetwork.io/tr"
+  },
+  "translated": 0,
+  "total_word_count": 4271,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "emit": 2
+  },
+  "pages": [
+    {
+      "url": "https://arpanetwork.io/en-US",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arpanetwork.io/en-US/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arpanetwork.io/tr/about",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arpanetwork.io/en-US/stake",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arpanetwork.io/en-US/randcast",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 809,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emit": 1
+      }
+    },
+    {
+      "url": "https://arpanetwork.io/en-US/tech/tss",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arpanetwork.io/en-US/tech/verifiable-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arpanetwork.io/tr",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 384,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arpanetwork.io/en-US/tech",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arpanetwork.io/tr/tech",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arpanetwork.io/tr/tech/tss",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arpanetwork.io/tr/tech/verifiable-ai",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arpanetwork.io/tr/randcast",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 999,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emit": 1
+      }
+    },
+    {
+      "url": "https://arpanetwork.io/tr/stake",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

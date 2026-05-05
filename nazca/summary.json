@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.nazca.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nazca.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1935,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "environment": 2,
+    "sustainable": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://nazca.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 154,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nazca.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://nazca.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nazca.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://nazca.vc/portfolio/luuna",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nazca.vc/portfolio/y-uno",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nazca.vc/portfolio/kavak",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nazca.vc/portfolio/galgo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nazca.vc/portfolio/somos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nazca.vc/portfolio/ben-frank",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nazca.vc/portfolio/abaco",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nazca.vc/portfolio/albo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nazca.vc/portfolio/aravita",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nazca.vc/portfolio/axcent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nazca.vc/portfolio/bia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

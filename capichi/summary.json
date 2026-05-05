@@ -1,0 +1,144 @@
+{
+  "company_url": "https://capichi.jp",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://capichi.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 2819,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "sustainable": 4
+  },
+  "pages": [
+    {
+      "url": "https://capichi.jp/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 597,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capichi.jp/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capichi.jp/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capichi.jp/portfolio-category/restaurant",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capichi.jp/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capichi.jp/bitnami/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 170,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capichi.jp/portfolio-category/supermarket",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capichi.jp/portfolio-category/cafe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capichi.jp/blog-2",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capichi.jp/capichi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://capichi.jp/our-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capichi.jp/it-services/web-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://capichi.jp/it-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 489,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capichi.jp/sample-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capichi.jp/the-new-umoma-opens-its-doors-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "company_url": "https://www.greenrebelfoods.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://greenrebelfoods.com/en-sg"
+  },
+  "translated": 0,
+  "total_word_count": 12183,
+  "env_word_count": 43,
+  "env_orientation_raw": "0.35%",
+  "env_hits_breakdown": {
+    "emissions": 2,
+    "energy": 2,
+    "water": 7,
+    "sustainable": 4,
+    "environmental": 2,
+    "preservatives": 1,
+    "sustainability": 1,
+    "climate": 1,
+    "air": 19,
+    "natural": 4
+  },
+  "pages": [
+    {
+      "url": "https://greenrebelfoods.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 871,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "emissions": 2,
+        "energy": 2,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://greenrebelfoods.com/pages/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1232,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environmental": 2,
+        "preservatives": 1,
+        "sustainability": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://greenrebelfoods.com/collections/all-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 788,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greenrebelfoods.com/products/chickn-katsu-family-pack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2496,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greenrebelfoods.com/products/beefless-steak-sby",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 716,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 4
+      }
+    },
+    {
+      "url": "https://greenrebelfoods.com/products/beefless-rendang-sby",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 765,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 4
+      }
+    },
+    {
+      "url": "https://greenrebelfoods.com/products/green-rebel-cheeze",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://greenrebelfoods.com/products/dairy-free-duo-sby",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 2,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://greenrebelfoods.com/products/beefless-rendang-heat-eat-sby",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 635,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://greenrebelfoods.com/products/cheddar-style-cheese-block-sby",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://greenrebelfoods.com/products/crispy-fried-chickn-bali",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 706,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 3
+      }
+    },
+    {
+      "url": "https://greenrebelfoods.com/products/beefless-steak",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 728,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 4
+      }
+    },
+    {
+      "url": "https://greenrebelfoods.com/products/beefless-steak-bali",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 717,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 4
+      }
+    },
+    {
+      "url": "https://greenrebelfoods.com/collections/heat-eat-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 712,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greenrebelfoods.com/pages/food-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

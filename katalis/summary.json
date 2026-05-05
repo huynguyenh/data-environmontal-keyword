@@ -1,0 +1,184 @@
+{
+  "company_url": "https://www.katalis.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://katalis.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 12727,
+  "env_word_count": 33,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "wasted": 4,
+    "sustainable": 12,
+    "wasting": 1,
+    "preservation": 1,
+    "environment": 7,
+    "environments": 3,
+    "sustainability": 1,
+    "erodes": 1,
+    "eroding": 2,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://katalis.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1681,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://katalis.ai/profit-calculator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://katalis.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://katalis.ai/case-study/driving-b2b-growth-for-a-global-toy-brand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://katalis.ai/blog/a-new-health-mindset-is-emerging-across-asia-pacific",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1337,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://katalis.ai/blog/asia-pacific-pilates-and-yoga-studios-market-to-reach-us235-billion-by-2033-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1546,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "environment": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://katalis.ai/blog/why-a-roas-first-marketing-strategy-is-quietly-limiting-your-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1075,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "sustainability": 1,
+        "erodes": 1,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://katalis.ai/case-study/from-stagnant-growth-to-4-monthly-sales",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 547,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "eroding": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://katalis.ai/case-study/from-new-launch-to-top-3-in-one-month",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://katalis.ai/case-study/finding-the-right-audience-for-beauty-treatments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 542,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://katalis.ai/case-study/launching-a-premium-brand-into-the-indonesian-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 548,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "eroding": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://katalis.ai/case-study/breaking-through-in-a-crowded-beauty-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 516,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://katalis.ai/blog/science-backed-beauty-is-redefining-premium-in-asia-pacific",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1153,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environmental": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://katalis.ai/blog/73-of-southeast-asian-shoppers-prefer-ai-to-enhance-not-replace-human-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1143,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://katalis.ai/blog/how-indonesian-msmes-can-scale-shopee-sales-with-digital-strategy-and-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1141,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 1
+      }
+    }
+  ]
+}

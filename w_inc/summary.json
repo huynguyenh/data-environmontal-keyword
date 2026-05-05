@@ -1,0 +1,136 @@
+{
+  "company_url": "https://w-inc.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "ja": "https://w-inc.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 3820,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://w-inc.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/company?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/incubation/w-consumer-bootcamp",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 711,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/blog",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/community",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/team",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/incubation",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/team?lang=en",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/team/naoki-sato",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 204,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/team/amanda-umezono",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/team/akihiro-higashi",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 257,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/blog/3660",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w-inc.vc/blog/3859",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "company_url": "https://www.exelixis.ch",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://exelixis.ch/",
+    "de": "https://exelixis.ch/de/"
+  },
+  "translated": 0,
+  "total_word_count": 6406,
+  "env_word_count": 79,
+  "env_orientation_raw": "1.23%",
+  "env_hits_breakdown": {
+    "sustainability": 21,
+    "sustainable": 22,
+    "environmental": 9,
+    "waste": 8,
+    "emissions": 1,
+    "energy": 3,
+    "recyclable": 5,
+    "recycled": 2,
+    "recycling": 1,
+    "natural": 3,
+    "environmentally": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://exelixis.ch/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://exelixis.ch/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 876,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://exelixis.ch/circular-economy-with-leonardo-dicaprio-we-are-in-good-company-with-our-investments-in-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1248,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "waste": 4,
+        "emissions": 1,
+        "energy": 2,
+        "recyclable": 2,
+        "recycled": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://exelixis.ch/investment-strategy/exponential-technologies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://exelixis.ch/investment-strategy/circular-economy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "recycling": 1,
+        "environmental": 2,
+        "waste": 1,
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://exelixis.ch/investment-strategy/longevity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://exelixis.ch/imprint",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://exelixis.ch/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1866,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "sustainable": 12,
+        "sustainability": 8,
+        "natural": 2,
+        "environmental": 3,
+        "recyclable": 3,
+        "environmentally": 2,
+        "environment": 2,
+        "waste": 2,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://exelixis.ch/publications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://exelixis.ch/de",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://exelixis.ch/investment-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "waste": 1,
+        "sustainable": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://exelixis.ch/making-money-out-of-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://exelixis.ch/de/making-money-out-of-technology",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://exelixis.ch/circular-economy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://exelixis.ch/uptake-revisited",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

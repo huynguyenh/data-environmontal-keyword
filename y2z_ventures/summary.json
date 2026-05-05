@@ -1,0 +1,180 @@
+{
+  "company_url": "https://www.y2z.io",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://y2z.io/"
+  },
+  "translated": 0,
+  "total_word_count": 22383,
+  "env_word_count": 41,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "environment": 10,
+    "sustainability": 2,
+    "environments": 2,
+    "energy": 7,
+    "natural": 5,
+    "ecological": 3,
+    "sustainable": 1,
+    "ecology": 8,
+    "conserved": 1,
+    "air": 1,
+    "preserved": 1
+  },
+  "pages": [
+    {
+      "url": "https://y2z.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://y2z.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://y2z.io/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://y2z.io/insight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 491,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://y2z.io/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 527,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://y2z.io/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://y2z.io/insight/On-chain-AI-Population",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2830,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "environments": 2,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://y2z.io/insight/Catizen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1627,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://y2z.io/insight/Web3-Ongoing_Breakdown-Integrate-and-Rebirth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2779,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "ecological": 3
+      }
+    },
+    {
+      "url": "https://y2z.io/insight/Stablecoin-as-a-Weapon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2202,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://y2z.io/insight/With-the-cycle-shift_is-there-a-future-for-the-pass-through-economy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2493,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://y2z.io/insight/GameFi-and-P2E_What-Makes-a-Game",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1218,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "ecology": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://y2z.io/insight/Metaverse_Exodus-in-the-21st-Century",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2358,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "energy": 1,
+        "conserved": 1,
+        "environment": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://y2z.io/insight/Dunhuang-Mogao-Grottoes_A-Metaverse-of-Grottoes-Spanning-a-Thousand-Years",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3112,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "ecology": 4,
+        "sustainability": 1,
+        "preserved": 1,
+        "environment": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://y2z.io/insight/Tornado-Cash_The-Holy-Grail-of-On-Chain-Privacy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2561,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "ecology": 2
+      }
+    }
+  ]
+}

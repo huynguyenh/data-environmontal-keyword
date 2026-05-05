@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.vida.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "id": "https://vida.id/id"
+  },
+  "translated": 0,
+  "total_word_count": 5811,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environment": 7
+  },
+  "pages": [
+    {
+      "url": "https://vida.id/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vida.id/en/team-mission?hsLang=id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 333,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vida.id/en/aboutus?hsLang=id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 502,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vida.id/id/aboutus-old-2",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vida.id/aboutus/eng",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://vida.id/id/aboutus",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 502,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vida.id/en/team-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://vida.id/id/team-mission",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 333,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vida.id/en/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vida.id/aboutus?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vida.id/en/aboutus?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vida.id/en/team-mission?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://vida.id/en/solutions?hsLang=id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vida.id/en/use-case-operational-efficiency?hsLang=id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vida.id/en/industries-multifinance?hsLang=id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

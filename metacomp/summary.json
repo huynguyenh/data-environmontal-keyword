@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.mce.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.mce.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 6218,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environments": 3,
+    "preserving": 2,
+    "erode": 1,
+    "erodes": 1
+  },
+  "pages": [
+    {
+      "url": "https://mce.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mce.sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mce.sg/camp-solutions/stablex",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mce.sg/visionx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mce.sg/camp-solutions/partner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mce.sg/camp-solutions/wealthx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://mce.sg/stablex-network/visionx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mce.sg/camp-solutions/pay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mce.sg/camp-solutions/stablecoins-issuers",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mce.sg/camp-solutions/payx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mce.sg/camp-solutions/wallet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mce.sg/camp-solutions/wealth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://mce.sg/camp-solutions/stablecoin-issuers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mce.sg/metacomp-calls-for-faster-fairer-settlement-as-new-study-reveals-usd-6-trillion-sme-payment-opportunity-gap-in-cross-border-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 864,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erode": 1,
+        "erodes": 1
+      }
+    },
+    {
+      "url": "https://mce.sg/stablex-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

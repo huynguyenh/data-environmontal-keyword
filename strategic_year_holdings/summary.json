@@ -1,0 +1,194 @@
+{
+  "company_url": "https://www.strategic-year.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "http://strategic-year.com",
+    "zh": "http://strategic-year.com?lang=zh-hans"
+  },
+  "translated": 0,
+  "total_word_count": 4485,
+  "env_word_count": 60,
+  "env_orientation_raw": "1.34%",
+  "env_hits_breakdown": {
+    "energy": 24,
+    "environment": 28,
+    "sustainable": 2,
+    "environmental": 2,
+    "natural": 1,
+    "wastewater": 2,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://strategic-year.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?lang=zh-hans",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=1686",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=28",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=515",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=482",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=2105",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=520",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=644",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=564",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=345",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=209",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=466",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 2,
+        "environmental": 1,
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=1194",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1097,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://strategic-year.com/?page_id=530",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 322,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "environment": 5,
+        "energy": 2,
+        "environmental": 1,
+        "wastewater": 2,
+        "water": 1
+      }
+    }
+  ]
+}

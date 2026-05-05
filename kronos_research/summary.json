@@ -1,0 +1,188 @@
+{
+  "company_url": "https://www.kronosresearch.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 26789,
+  "env_word_count": 40,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "sustainable": 12,
+    "environment": 2,
+    "sustainability": 5,
+    "natural": 1,
+    "preserving": 5,
+    "preserves": 2,
+    "preserve": 2,
+    "environments": 3,
+    "erode": 3,
+    "erodes": 2,
+    "emissions": 1,
+    "preservation": 1,
+    "recycle": 1
+  },
+  "pages": [
+    {
+      "url": "https://kronosresearch.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1933,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://kronosresearch.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kronosresearch.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1757,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://kronosresearch.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kronosresearch.com/news/kronos-ventures-transitions-to-proxima",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 998,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kronosresearch.com/news/incentives-over-intentions-what-crypto-markets-actually-reward",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1579,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environment": 1,
+        "sustainability": 1,
+        "natural": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://kronosresearch.com/news/macro-informed-crypto-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1730,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kronosresearch.com/news/risk-adjusted-returns-in-a-volatile-digital-asset-market-strategies-and-standard-benchmarks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1826,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environment": 1,
+        "preserves": 2,
+        "preserve": 1,
+        "environments": 1,
+        "erode": 1,
+        "preserving": 3
+      }
+    },
+    {
+      "url": "https://kronosresearch.com/news/why-smas-are-winning-in-asia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1644,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://kronosresearch.com/news/macro-crypto-strategy-how-investors-position-btc-eth-for-long-term-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1838,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://kronosresearch.com/news/etf-flows-and-market-ripples-how-allocators-navigate-liquidity-and-volatility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1803,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erode": 1,
+        "erodes": 1
+      }
+    },
+    {
+      "url": "https://kronosresearch.com/news/consolidation-wave-in-crypto-infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2623,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://kronosresearch.com/news/%E2%80%9Cnavigating-supply-shortages-and-opportunity-in-major-coins%E2%80%9D-%E2%80%93-how-scarcity-and-institutional-demand-affect-pricing-and-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1844,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "erode": 1
+      }
+    },
+    {
+      "url": "https://kronosresearch.com/news/building-trust-in-tokenized-markets-the-real-infrastructure-behind-adoption",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2290,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://kronosresearch.com/news/treasury-strategy-matters-how-digital-asset-treasuries-impact-liquidity-volatility-and-investor-returns",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1701,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "preservation": 1,
+        "preserve": 1,
+        "erodes": 1,
+        "recycle": 1,
+        "preserving": 1
+      }
+    }
+  ]
+}

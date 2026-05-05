@@ -1,0 +1,200 @@
+{
+  "company_url": "https://www.motherson.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://motherson.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9724,
+  "env_word_count": 57,
+  "env_orientation_raw": "0.59%",
+  "env_hits_breakdown": {
+    "sustainable": 8,
+    "carbon": 2,
+    "sustainability": 11,
+    "environmentally": 3,
+    "environment": 8,
+    "environments": 2,
+    "environmental": 4,
+    "water": 5,
+    "air": 2,
+    "waste": 3,
+    "recycling": 2,
+    "energy": 5,
+    "ecologically": 1,
+    "wastes": 1
+  },
+  "pages": [
+    {
+      "url": "https://motherson.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 814,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "carbon": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://motherson.com/company/sustainability-and-global-citizenship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://motherson.com/performance/samil-investors/sustainability-and-global-citizenship1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environmentally": 2,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://motherson.com/company/sustainability-people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1118,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "environment": 2,
+        "environments": 2,
+        "environmental": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://motherson.com/company/business-divisions/integrated-assemblies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 442,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://motherson.com/company/business-divisions/logistics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://motherson.com/company/partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://motherson.com/company/business-divisions/technology-industrial-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 540,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://motherson.com/company/history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://motherson.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 722,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://motherson.com/company/business-divisions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 732,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://motherson.com/company/global-presence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://motherson.com/company/business-divisions/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 690,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "recycling": 2,
+        "water": 1,
+        "energy": 1,
+        "ecologically": 1,
+        "sustainable": 1,
+        "environmental": 1,
+        "environmentally": 1,
+        "carbon": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://motherson.com/company/business-divisions/vision-systems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 820,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://motherson.com/company/business-divisions/wiring-harness",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1597,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "energy": 3,
+        "sustainable": 2,
+        "environmental": 2,
+        "waste": 1,
+        "air": 1,
+        "water": 2,
+        "wastes": 1
+      }
+    }
+  ]
+}

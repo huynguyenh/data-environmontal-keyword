@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.hcvc.co",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hcvc.co/"
+  },
+  "translated": 0,
+  "total_word_count": 3010,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "solar": 3,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://hcvc.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 3
+      }
+    },
+    {
+      "url": "https://hcvc.co/pages/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hcvc.co/pages/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hcvc.co/pages/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 409,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://hcvc.co/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hcvc.co/pages/alex@hcvc.co",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hcvc.co/pages/isabel@hcvc.co",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hcvc.co/blog?q%5Btaggings_tag_id_eq%5D=8",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hcvc.co/blog?q%5Btaggings_tag_id_eq%5D=9",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hcvc.co/blog?q%5Btaggings_tag_id_eq%5D=10",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hcvc.co/blog?q%5Btaggings_tag_id_eq%5D=11",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hcvc.co/blog?q%5Btaggings_tag_id_eq%5D=12",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hcvc.co/blog?q%5Btaggings_tag_id_eq%5D=13",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hcvc.co/blog?q%5Btaggings_tag_id_eq%5D=14",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hcvc.co/blog/black-magic-things-that-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

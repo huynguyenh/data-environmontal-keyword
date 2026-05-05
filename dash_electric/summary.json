@@ -1,0 +1,97 @@
+{
+  "company_url": "https://www.dashelectric.co",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.dashelectric.co/",
+    "id": "https://www.dashelectric.co/id"
+  },
+  "translated": 0,
+  "total_word_count": 1348,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.74%",
+  "env_hits_breakdown": {
+    "emissions": 3,
+    "carbon": 1,
+    "sustainable": 1,
+    "recycling": 1,
+    "climate": 2,
+    "waste": 1,
+    "wasteful": 1
+  },
+  "pages": [
+    {
+      "url": "https://dashelectric.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1348,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "emissions": 3,
+        "carbon": 1,
+        "sustainable": 1,
+        "recycling": 1,
+        "climate": 2,
+        "waste": 1,
+        "wasteful": 1
+      }
+    },
+    {
+      "url": "https://dashelectric.co/features/customers",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dashelectric.co/features/request-demo",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dashelectric.co/id",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dashelectric.co/customer/sunpride",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dashelectric.co/landing/fleetless-logistics",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dashelectric.co/sign-up",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dashelectric.co/customer/harvesea",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

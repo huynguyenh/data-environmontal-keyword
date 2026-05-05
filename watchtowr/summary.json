@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.watchtowr.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://watchtowr.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5834,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "environments": 10,
+    "environment": 2,
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://watchtowr.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 851,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://watchtowr.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://watchtowr.com/use-cases/mergers-acquisitions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 384,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://watchtowr.com/platform/attack-surface-visibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 567,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://watchtowr.com/use-cases/incident-response",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://watchtowr.com/use-cases/rapid-reaction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://watchtowr.com/use-cases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://watchtowr.com/platform/watchtowr-intel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 535,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://watchtowr.com/platform/integrations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://watchtowr.com/platform/active-defense",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 453,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://watchtowr.com/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 619,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://watchtowr.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://watchtowr.com/platform/rapid-reaction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://watchtowr.com/platform/continuous-security-testing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 394,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://watchtowr.com/unauthorized-activity-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

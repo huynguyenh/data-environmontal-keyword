@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.ifinityglobal.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ifinityglobal.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10554,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "environments": 11,
+    "sustainable": 1,
+    "environment": 7,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://ifinityglobal.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 890,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ifinityglobal.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ifinityglobal.com/capabilities/managed-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 754,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://ifinityglobal.com/capabilities/support-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 996,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://ifinityglobal.com/capabilities/ifinity-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 453,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ifinityglobal.com/capabilities/integration-and-automation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 553,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://ifinityglobal.com/capabilities/data-and-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ifinityglobal.com/news-and-updates/trends-that-will-shape-digital-bankings-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 913,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ifinityglobal.com/capabilities/cloud",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://ifinityglobal.com/ifinity-privacy-and-cookie-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1728,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ifinityglobal.com/wise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 696,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ifinityglobal.com/capabilities/banking-applications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1134,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://ifinityglobal.com/news-and-updates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ifinityglobal.com/blogs",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ifinityglobal.com/news-and-updates/accelerating-ai-adoption-in-banking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 840,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

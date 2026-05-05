@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.washu.edu",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://washu.edu/"
+  },
+  "translated": 0,
+  "total_word_count": 5905,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "environment": 3,
+    "energy": 2,
+    "sustainable": 1,
+    "environmental": 1,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://washu.edu/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://washu.edu/about-washu/university-policies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 154,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://washu.edu/about-washu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://washu.edu/about-washu/university-leadership/deans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://washu.edu/about-washu/our-mission-and-vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://washu.edu/about-washu/locations-and-maps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://washu.edu/about-washu/audited-financial-statements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://washu.edu/about-washu/university-facts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1390,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 1,
+        "sustainable": 1,
+        "environmental": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://washu.edu/about-washu/university-leadership/university-council",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://washu.edu/about-washu/history-and-traditions/past-chancellors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://washu.edu/about-washu/our-campuses/campus-stores",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://washu.edu/about-washu/our-campuses/danforth-campus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://washu.edu/about-washu/university-leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://washu.edu/about-washu/history-and-traditions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1067,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://washu.edu/about-washu/university-leadership/cabinet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.seaxventures.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://seaxventures.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1801,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.56%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "sustainable": 1,
+    "carbon": 2,
+    "natural": 1,
+    "toxic": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://seaxventures.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaxventures.vc/fellowships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 394,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://seaxventures.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaxventures.vc/team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaxventures.vc/portfolio/lingrove",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "carbon": 2,
+        "natural": 1,
+        "toxic": 1
+      }
+    },
+    {
+      "url": "https://seaxventures.vc/portfolio/apollo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaxventures.vc/portfolio/botmd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaxventures.vc/portfolio/globaleur",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaxventures.vc/portfolio/koywe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaxventures.vc/portfolio/marianalayerlabs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaxventures.vc/portfolio/rarebird",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaxventures.vc/portfolio/empo-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaxventures.vc/portfolio/onibi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaxventures.vc/portfolio/eigen-therapeutics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaxventures.vc/portfolio/type-one-energy-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "climate": 1
+      }
+    }
+  ]
+}

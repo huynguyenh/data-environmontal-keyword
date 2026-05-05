@@ -1,0 +1,119 @@
+{
+  "company_url": "https://www.pi-xcels.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pi-xcels.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1644,
+  "env_word_count": 28,
+  "env_orientation_raw": "1.70%",
+  "env_hits_breakdown": {
+    "sustainable": 6,
+    "waste": 2,
+    "eco-friendly": 2,
+    "carbon": 2,
+    "environment": 4,
+    "environmental": 1,
+    "wastage": 1,
+    "water": 1,
+    "emitted": 1,
+    "energy": 1,
+    "recycled": 2,
+    "contaminates": 1,
+    "recycling": 2,
+    "recycle": 1,
+    "contamination": 1
+  },
+  "pages": [
+    {
+      "url": "https://pi-xcels.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 385,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "waste": 1,
+        "eco-friendly": 1,
+        "carbon": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://pi-xcels.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "eco-friendly": 1,
+        "sustainable": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://pi-xcels.com/post/empowering-singaporean-businesses-in-japan-inside-enterprisesg-s-gotong-royong-scheme",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pi-xcels.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pi-xcels.com/post/pi-xcels-raises-1-7m-to-introduce-nfc-e-receipt-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pi-xcels.com/post/visa-partners-with-seven-startups-to-accelerate-payments-innovation-in-asia-pacific-pi-xcels-among",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pi-xcels.com/post/pi-xcels-takes-2nd-place-at-merchant-payments-ecosystem-mpe-2023-awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pi-xcels.com/kill-the-bill",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "wastage": 1,
+        "environment": 3,
+        "water": 1,
+        "emitted": 1,
+        "energy": 1,
+        "recycled": 2,
+        "contaminates": 1,
+        "recycling": 2,
+        "recycle": 1,
+        "contamination": 1,
+        "carbon": 1
+      }
+    }
+  ]
+}

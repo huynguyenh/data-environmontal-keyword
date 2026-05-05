@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.blumaiden.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://blumaiden.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3733,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.54%",
+  "env_hits_breakdown": {
+    "natural": 18,
+    "preserving": 1,
+    "purification": 1
+  },
+  "pages": [
+    {
+      "url": "https://blumaiden.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 390,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 5
+      }
+    },
+    {
+      "url": "https://blumaiden.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 585,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://blumaiden.com/pipeline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://blumaiden.com/?elementskit_template=header",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blumaiden.com/?elementskit_template=footer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blumaiden.com/team/damien-keogh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "purification": 1
+      }
+    },
+    {
+      "url": "https://blumaiden.com/team/terence-a-kelly",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://blumaiden.com/team/damian-oconnell",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blumaiden.com/team/oleg-moskvin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blumaiden.com/team/dermot-mcgovern",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blumaiden.com/team/nicholas-talley",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blumaiden.com/team/selina-shen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blumaiden.com/team/kevin-lim",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blumaiden.com/team/remi-choong",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blumaiden.com/author/arvind",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 390,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 5
+      }
+    }
+  ]
+}

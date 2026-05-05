@@ -1,0 +1,187 @@
+{
+  "company_url": "https://www.terraoleo.com",
+  "crawl_status": "success",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://terraoleo.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4146,
+  "env_word_count": 115,
+  "env_orientation_raw": "2.77%",
+  "env_hits_breakdown": {
+    "climate": 13,
+    "waste": 14,
+    "sustainable": 24,
+    "toxic": 2,
+    "emissions": 5,
+    "water": 3,
+    "purified": 2,
+    "energy": 45,
+    "sustainability": 1,
+    "solar-reflective": 2,
+    "fertilizer": 1,
+    "air": 1,
+    "environmental": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://terraoleo.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 956,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "waste": 9,
+        "sustainable": 5,
+        "toxic": 1,
+        "emissions": 3,
+        "water": 2,
+        "purified": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://terraoleo.com/terra-oleo-named-on-the-2026-apac-cleantech-25",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1166,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "sustainability": 1,
+        "solar-reflective": 2,
+        "energy": 10,
+        "climate": 4,
+        "fertilizer": 1,
+        "air": 1,
+        "water": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://terraoleo.com/terra-oleo-emerges-from-stealth-with-us3-1m-in-funding-and-breakthrough-energy-fellow-selection-to-reinvent-fats-and-oils",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 812,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "energy": 11,
+        "sustainable": 6,
+        "climate": 3,
+        "waste": 1,
+        "toxic": 1,
+        "natural": 1,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://terraoleo.com/terra-oleo-emerges-from-stealth-with-fermentation-platform-to-make-high-value-fats-with-microbes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 3,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://terraoleo.com/how-bill-gates-fellowship-program-is-adapting-to-global-uncertainty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 3,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://terraoleo.com/terra-oleos-oil-producing-microbes-could-replace-destructive-palm-oil-plantations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 3,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://terraoleo.com/backed-by-bill-gates-singapores-terra-oleo-raises-3-1m-to-turn-waste-into-palm-oil-substitutes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "sustainable": 1,
+        "energy": 3,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://terraoleo.com/terra-oleo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://terraoleo.com/category/featured",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://terraoleo.com/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "sustainable": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://terraoleo.com/author/admin_terraoleo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://terraoleo.com/author/admin_imagint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "sustainable": 1,
+        "waste": 1
+      }
+    }
+  ]
+}

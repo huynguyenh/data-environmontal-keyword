@@ -1,0 +1,243 @@
+{
+  "company_url": "https://www.pernod-ricard.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.pernod-ricard.com/en",
+    "fr": "https://www.pernod-ricard.com/fr"
+  },
+  "translated": 0,
+  "total_word_count": 7601,
+  "env_word_count": 164,
+  "env_orientation_raw": "2.16%",
+  "env_hits_breakdown": {
+    "sustainable": 16,
+    "sustainability": 40,
+    "water": 26,
+    "environment": 3,
+    "emissions": 7,
+    "climate": 15,
+    "environmental": 7,
+    "natural": 7,
+    "preserve": 2,
+    "carbon": 11,
+    "preserving": 1,
+    "fertilisers": 1,
+    "energy": 15,
+    "conservation": 3,
+    "erosion": 1,
+    "environments": 1,
+    "waste": 3,
+    "recycled": 2,
+    "watermelon": 3
+  },
+  "pages": [
+    {
+      "url": "https://pernod-ricard.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 597,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/sustainability-responsibility/valuing-people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/sustainability-responsibility/esg-ratings-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 776,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "emissions": 1,
+        "water": 4,
+        "climate": 3,
+        "environment": 1,
+        "environmental": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/sustainability-responsibility/nurturing-terroir",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 656,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "sustainable": 3,
+        "preserve": 1,
+        "water": 1,
+        "carbon": 2,
+        "emissions": 1,
+        "preserving": 1,
+        "climate": 2,
+        "sustainability": 2,
+        "environmental": 1,
+        "fertilisers": 1,
+        "energy": 1,
+        "conservation": 2,
+        "erosion": 1
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/sustainability-responsibility/responsible-hosting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 504,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/sustainability-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 520,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "sustainable": 3,
+        "environments": 1,
+        "climate": 1,
+        "environment": 1,
+        "natural": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "waste": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/our-commitments/ethics-compliance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 219,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/sustainability-responsibility/circular-making",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 470,
+      "env_hits_count": 39,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "preserve": 1,
+        "natural": 1,
+        "climate": 1,
+        "carbon": 8,
+        "emissions": 4,
+        "energy": 5,
+        "recycled": 2,
+        "water": 9,
+        "sustainable": 3,
+        "conservation": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/fr/rse/reporting-notations-esg",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 998,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/our-group/our-vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/brands/malibu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 583,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "water": 3,
+        "energy": 6,
+        "watermelon": 3,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/brands/havana-club",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/brands/the-glenlivet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 619,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "water": 3,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/media?theme_topic%5B56%5D=56&type%5B12%5D=12&type%5B15%5D=15",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 12,
+        "climate": 3,
+        "water": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pernod-ricard.com/en/media?theme_topic%5BSustainability Responsibility%5D=56",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 12,
+        "climate": 3,
+        "water": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

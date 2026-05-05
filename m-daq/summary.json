@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.m-daq.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://m-daq.com/"
+  },
+  "translated": 0,
+  "total_word_count": 28933,
+  "env_word_count": 29,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "carbon": 2,
+    "emissions": 1,
+    "environment": 8,
+    "sustainability": 2,
+    "sustainable": 6,
+    "erode": 10
+  },
+  "pages": [
+    {
+      "url": "https://m-daq.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m-daq.com/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 1,
+        "environment": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://m-daq.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m-daq.com/press-release/m-daq-takes-the-lead-in-building-a-sustainable-future-with-carbon-net-zero-pledge-by-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://m-daq.com/products/taas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4551,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "erode": 2,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://m-daq.com/products/wallex",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1741,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m-daq.com/zh-hk/about-us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m-daq.com/products/aladdin-e-commerce-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 943,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m-daq.com/products/myfx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 459,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://m-daq.com/products/4xpro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4579,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "erode": 2,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://m-daq.com/products/haas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4734,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "erode": 2,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://m-daq.com/products/asean-payments-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4752,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "erode": 2,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://m-daq.com/products/trc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5447,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "erode": 2,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://m-daq.com/capabilities/spot",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 459,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://m-daq.com/resources-references-forms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

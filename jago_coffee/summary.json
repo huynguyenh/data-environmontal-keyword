@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.jagocoffee.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 9351,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "energy": 21,
+    "pollution-free": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://jagocoffee.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1705,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "pollution-free": 1
+      }
+    },
+    {
+      "url": "https://jagocoffee.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jagocoffee.com/story/japanese-ube-cendol-sentuhan-tradisional-yang-istimewa-dari-jago",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://jagocoffee.com/jagoan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jagocoffee.com/story/kenalan-dengan-mont-blanc-shake-ala-jago",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 407,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://jagocoffee.com/story/kartini-masa-kini-cerita-april-dan-ruang-untuk-bertumbuh",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jagocoffee.com/menu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://jagocoffee.com/blog",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 762,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://jagocoffee.com/how-it-works",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2099,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 8
+      }
+    },
+    {
+      "url": "https://jagocoffee.com/archive/thedrip",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jagocoffee.com/story/semua-bisa-jadi-juara",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 484,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jagocoffee.com/story/milk-chocolate-cookie-manisnya-liburan-dalam-satu-cup",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://jagocoffee.com/story/jago-bubble-tea-bikin-kenangan-manis-balik-lagi",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 436,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jagocoffee.com/story/kibarkan-semangat-besar-dari-gang-kecil-bersama-jago-coffee",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 554,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jagocoffee.com/story/yang-baru-dari-jago-100-arabika-100-kopi-asli",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

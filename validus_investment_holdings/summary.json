@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.validusgrp.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://validusgrp.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6146,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "climate": 1,
+    "sustainable": 2,
+    "conserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://validusgrp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 602,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://validusgrp.com/business-hub/beginners-guide-all-you-need-to-know-about-business-loans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1001,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://validusgrp.com/business-hub/about-news-details.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://validusgrp.com/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://validusgrp.com/news-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 309,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://validusgrp.com/resources/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://validusgrp.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://validusgrp.com/business-hub/invoice-purchase-order-financing-solutions-for-stronger-supply-chain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 950,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://validusgrp.com/business-hub/supply-chain-financing-a-tech-fuelled-solution-for-driving-sme-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1119,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "conserve": 1
+      }
+    },
+    {
+      "url": "https://validusgrp.com/executive-insights/msmes-vn-struggle-capital-solutions-validus-ceo-investor-conference-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 936,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://validusgrp.com/executive-insights/how-the-regulatory-framework-for-crowdfunding-platforms-in-southeast-asia-will-benefit-smes-and-investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://validusgrp.com/product/invoice-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://validusgrp.com/product/purchase-order-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://validusgrp.com/product/working-capital-financing-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://validusgrp.com/job_cat/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "company_url": "https://www.venture-catalysts.com",
+  "crawl_status": "success",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 4703,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "air": 1,
+    "waste": 2,
+    "wasting": 1,
+    "environment": 2,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://venture-catalysts.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 758,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venture-catalysts.com/content/valley-death-are-you-ready",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 655,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://venture-catalysts.com/content/3-ways-talking-about-%E2%80%9Centrepreneurship%E2%80%9D-without-numbers%E2%80%A6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 717,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://venture-catalysts.com/listarticles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venture-catalysts.com/listnews",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venture-catalysts.com/content/abyssal%E2%80%99s-augmented-reality-technology-contributes-improve-execution-and-increase-safety",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venture-catalysts.com/content/ge-and-chevron-select-abyssal-sa-one-top-10-startup-companies-worldwide-oil-gas-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venture-catalysts.com/content/happy-2015-and-bring-it",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 257,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venture-catalysts.com/content/you-can-find-way-or-you-can-find-excuse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 685,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://venture-catalysts.com/content/abyssal-acquired-ocean-infinity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 250,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://venture-catalysts.com/content/immunethep-uma-vacina-que-combate-amea%C3%A7a-das-bact%C3%A9rias-nos-beb%C3%A9s",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venture-catalysts.com/content/abyssal-unveils-its-new-abyssal-operating-system-rovs-and-real-time-operations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venture-catalysts.com/content/immunethep-succefully-closes-first-round-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

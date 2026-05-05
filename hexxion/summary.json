@@ -1,0 +1,159 @@
+{
+  "company_url": "https://hexxion.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hexxion.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5724,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "natural": 2,
+    "preserve": 1,
+    "environment": 4,
+    "sustainability": 2,
+    "energy": 3
+  },
+  "pages": [
+    {
+      "url": "https://hexxion.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hexxion.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 417,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://hexxion.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hexxion.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hexxion.com/discover-the-mysteries-of-bitcoin-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 929,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "environment": 1,
+        "sustainability": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hexxion.com/blockchain-technology-potential-in-various-industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 904,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hexxion.com/unveiling-future-quantum-computing-and-cryptography",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1024,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://hexxion.com/understanding-web-3-0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1123,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hexxion.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hexxion.com/digital-marketing-executive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 366,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://hexxion.com/digital-marketing-executive22",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hexxion.com/venture-capital-firms-in-dubai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hexxion.com/nft-investment-firms-in-dubai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hexxion.com/loadmore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hexxion.com/portfolio/cosplay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

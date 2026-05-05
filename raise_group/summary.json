@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.raise.co",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "fr",
+  "languages_available": {
+    "fr": "https://www.raise.co",
+    "en": "https://en.raise.co"
+  },
+  "translated": 0,
+  "total_word_count": 14885,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "recharge": 2,
+    "energy": 1,
+    "carbon": 2,
+    "recyclage": 1
+  },
+  "pages": [
+    {
+      "url": "https://raise.co/",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 722,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raise.co/esg",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 435,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raise.co/activites/raise-impact",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 1843,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "recharge": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://raise.co/mission",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 642,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raise.co/about",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 901,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raise.co/blog-post/raise-impact-i-nomme-laureat-toutes-categories-fonds-a-impact-de-lannee-aux-private-equity-wire-european-awards-2026",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 574,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raise.co/blog-post/le-groupe-oui-care-ouvre-son-capital-a-la-banque-des-territoires-bnp-paribas-developpement-et-raise-impact-pour-repondre-aux-enjeux-du-vieillissement-et-renforcer-son-ancrage-territorial-en-france-comme-a-linternational",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 1406,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raise.co/entites/raise-impact",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raise.co/activites/raise-seed-for-good",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 1437,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "recyclage": 1
+      }
+    },
+    {
+      "url": "https://raise.co/activites/raise-ventures",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 1444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raise.co/activites/raise-invest",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 2826,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://raise.co/gouvernance",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raise.co/activites/domaine-la-plume",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raise.co/activites/raise-reim",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 2491,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raise.co/activites/raise-immo-impact",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

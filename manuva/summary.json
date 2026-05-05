@@ -1,0 +1,136 @@
+{
+  "company_url": "https://manuva.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://manuva.com/id"
+  },
+  "translated": 0,
+  "total_word_count": 2102,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://manuva.com/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 729,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/id/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/id/products/undefined",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/id/products/accessories",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/id/products?type=ready-made",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/id/custom-product",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/id/products",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/id/products/kemasan-makanan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/id/products/tas-dan-kantong-belanja",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/id/products/bottles-and-tubes",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/id/products/pengiriman-dan-perlengkapan-gudang",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/id/brands/raizen",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manuva.com/id/brands/soff",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

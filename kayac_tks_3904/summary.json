@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.kayac.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://kayac.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5392,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://kayac.com/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/service/e_sports_top",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/service/machino_coin",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/service/event",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kayac.com/company/history",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 928,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/company/institution/mission",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/company/event/mission/recruit",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/company/event/mission/2016/matome",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 828,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/company/event/mission/2015",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/company/event/mission/2015/matome",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 730,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/company/event/mission/2015/recruit",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/company/event/mission/2014",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/company/event/mission/2014/recruit",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/company/event/mission/2013",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayac.com/company/event/mission/2013/report",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 982,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

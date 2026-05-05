@@ -1,0 +1,89 @@
+{
+  "company_url": "https://www.eviacp.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://eviacp.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2481,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environmentally-conscious": 2,
+    "water": 1,
+    "preservation": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://eviacp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmentally-conscious": 1
+      }
+    },
+    {
+      "url": "https://eviacp.com/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eviacp.com/real-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmentally-conscious": 1
+      }
+    },
+    {
+      "url": "https://eviacp.com/private-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 693,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://eviacp.com/external-assets-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 907,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://eviacp.com/sample-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eviacp.com/author/eviacp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

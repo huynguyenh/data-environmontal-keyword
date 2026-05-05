@@ -1,0 +1,256 @@
+{
+  "company_url": "https://www.kiboinvest.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kiboinvest.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7513,
+  "env_word_count": 214,
+  "env_orientation_raw": "2.85%",
+  "env_hits_breakdown": {
+    "climate": 52,
+    "environmental": 5,
+    "carbon": 24,
+    "biofertilizer": 4,
+    "energy": 51,
+    "sustainable": 12,
+    "natural": 6,
+    "water": 3,
+    "recycling": 4,
+    "waste": 4,
+    "recycled": 1,
+    "emissions": 12,
+    "emit": 1,
+    "air": 4,
+    "pollutants": 1,
+    "environment": 3,
+    "emission-free": 2,
+    "emissions-free": 1,
+    "sustainability": 3,
+    "fertilizers": 3,
+    "emitter": 1,
+    "emitting": 2,
+    "waterways": 2,
+    "toxic": 2,
+    "fertilizer": 4,
+    "pollution": 1,
+    "fertilised": 1,
+    "environments": 1,
+    "fertilisation": 1,
+    "ecological": 1,
+    "waters": 1,
+    "conserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://kiboinvest.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kiboinvest.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://kiboinvest.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "biofertilizer": 1,
+        "climate": 1,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://kiboinvest.com/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "climate": 6,
+        "environmental": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kiboinvest.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "climate": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://kiboinvest.com/home-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kiboinvest.com/blog-page",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kiboinvest.com/news/epoch-biodesign-secures-oversubscribed-series-a-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "recycling": 4,
+        "waste": 4,
+        "recycled": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kiboinvest.com/news/ampd-energy-secures-oversubscribed-series-b-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 802,
+      "env_hits_count": 42,
+      "env_hits_breakdown": {
+        "energy": 30,
+        "emissions": 1,
+        "carbon": 1,
+        "emit": 1,
+        "air": 1,
+        "pollutants": 1,
+        "environment": 1,
+        "emission-free": 2,
+        "emissions-free": 1,
+        "sustainable": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://kiboinvest.com/news/equator-announces-final-close-of-55m-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 782,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "climate": 11,
+        "carbon": 3,
+        "emissions": 2,
+        "energy": 6,
+        "environment": 1,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kiboinvest.com/news/supercritical-secures-14-million-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 781,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 7,
+        "sustainable": 5,
+        "emissions": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://kiboinvest.com/news/amogy-raises-56-million-to-bolster-commercialization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 640,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 2,
+        "sustainability": 1,
+        "energy": 1,
+        "climate": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kiboinvest.com/news/nzn-raises-6-6m-for-biofertilizer-solution-delivering-a-green-discount-for-farmers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 925,
+      "env_hits_count": 39,
+      "env_hits_breakdown": {
+        "biofertilizer": 3,
+        "fertilizers": 3,
+        "climate": 8,
+        "carbon": 2,
+        "emitter": 1,
+        "air": 2,
+        "emissions": 6,
+        "emitting": 2,
+        "waterways": 2,
+        "toxic": 2,
+        "fertilizer": 4,
+        "pollution": 1,
+        "sustainable": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://kiboinvest.com/news/equatic-secures-11-6mm-series-a-funding-to-advance-permanent-carbon-removal-and-green-hydrogen-production",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 830,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "carbon": 15,
+        "climate": 14,
+        "energy": 2,
+        "air": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kiboinvest.com/news/biotech-firm-raises-4-5m-for-north-american-expansion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1138,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "water": 1,
+        "fertilised": 1,
+        "environments": 1,
+        "fertilisation": 1,
+        "ecological": 1,
+        "climate": 1,
+        "natural": 5,
+        "sustainability": 1,
+        "environment": 1,
+        "waters": 1,
+        "conserving": 1
+      }
+    }
+  ]
+}

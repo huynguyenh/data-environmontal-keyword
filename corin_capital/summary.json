@@ -1,0 +1,87 @@
+{
+  "company_url": "https://corincapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://corincapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 798,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.88%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "energy": 5
+  },
+  "pages": [
+    {
+      "url": "https://corincapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://corincapital.com/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corincapital.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corincapital.com/news?c=business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corincapital.com/news?c=press-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corincapital.com/portfolio/venture_capital/5/bvarta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corincapital.com/portfolio/venture_capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corincapital.com/portfolio/public_equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 5
+      }
+    }
+  ]
+}

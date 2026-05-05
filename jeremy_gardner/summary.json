@@ -1,0 +1,124 @@
+{
+  "company_url": "https://gonzogardner.com",
+  "crawl_status": "success",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gonzogardner.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7022,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://gonzogardner.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gonzogardner.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gonzogardner.com/copy-of-about-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gonzogardner.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gonzogardner.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gonzogardner.com/videos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 313,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gonzogardner.com/post/a-vision-for-venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 979,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://gonzogardner.com/post/the-case-for-decentralizing-content",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1250,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gonzogardner.com/post/an-introduction-to-cryptoassets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1407,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gonzogardner.com/post/the-sum-of-who-i-am",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1088,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gonzogardner.com/home1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gonzogardner.com/copy-of-home-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gonzogardner.com/copy-of-media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "company_url": "https://www.outliers.fund",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://outliers.fund/"
+  },
+  "translated": 0,
+  "total_word_count": 9254,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "solar": 12
+  },
+  "pages": [
+    {
+      "url": "https://outliers.fund/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1491,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://outliers.fund/funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://outliers.fund/?section=vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1491,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://outliers.fund/?section=people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1491,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://outliers.fund/?section=legacy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1491,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://outliers.fund/?team=sophia-wang&contact=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1491,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://outliers.fund/?team=zac-wang&contact=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1491,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 2
+      }
+    }
+  ]
+}

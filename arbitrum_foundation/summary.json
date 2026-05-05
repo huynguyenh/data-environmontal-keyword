@@ -1,0 +1,57 @@
+{
+  "company_url": "https://www.arbitrum.foundation",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://arbitrum.foundation/"
+  },
+  "translated": 0,
+  "total_word_count": 5529,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://arbitrum.foundation/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://arbitrum.foundation/grants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1287,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://arbitrum.foundation/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arbitrum.foundation/tos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4087,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

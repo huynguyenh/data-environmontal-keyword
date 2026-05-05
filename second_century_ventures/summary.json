@@ -1,0 +1,162 @@
+{
+  "company_url": "https://scv.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://scv.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 11535,
+  "env_word_count": 25,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "environment": 5,
+    "water": 2,
+    "waste": 1,
+    "sustainability": 1,
+    "carbon": 6,
+    "emissions": 6,
+    "air": 2,
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://scv.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 534,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scv.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1345,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scv.vc/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3400,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "water": 2,
+        "waste": 1,
+        "sustainability": 1,
+        "carbon": 3,
+        "emissions": 3,
+        "air": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://scv.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scv.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scv.vc/pitch-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scv.vc/partner-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scv.vc/success-stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scv.vc/invest-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scv.vc/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1345,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scv.vc/success-stories/rental-beast",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scv.vc/success-stories/proof",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scv.vc/success-stories/box-brownie",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scv.vc/dubai-land-department-second-century-ventures-celebrate-start-of-reach-middle-east",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1615,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://scv.vc/second-century-ventures-announces-7-companies-for-2024-reach-commercial-scale-up-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1507,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "emissions": 3,
+        "air": 1,
+        "energy": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

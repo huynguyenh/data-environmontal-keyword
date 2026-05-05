@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.kccs.co.jp",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://kccs.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 6431,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "sustainability": 5,
+    "environment": 7,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://kccs.co.jp/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://kccs.co.jp/sustainability/governance",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kccs.co.jp/sustainability/social/index.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kccs.co.jp/sustainability/sustainability-data",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 2306,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kccs.co.jp/sustainability",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kccs.co.jp/sustainability/index.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kccs.co.jp/sustainability/materiality",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 587,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kccs.co.jp/sustainability/social",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kccs.co.jp/sustainability/environment",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kccs.co.jp/sustainability/environment/index.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kccs.co.jp/sustainability/social/diversity-inclusion",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1044,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kccs.co.jp/sustainability/governance/index.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kccs.co.jp/contents/ict/service/zero-emission-dc",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kccs.co.jp/recruit/about",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kccs.co.jp/recruit/about/business",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1071,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.orbitmarkets.io",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://orbitmarkets.io/"
+  },
+  "translated": 0,
+  "total_word_count": 2671,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://orbitmarkets.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://orbitmarkets.io/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://orbitmarkets.io/otc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://orbitmarkets.io/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://orbitmarkets.io/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1573,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://orbitmarkets.io/liquidity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

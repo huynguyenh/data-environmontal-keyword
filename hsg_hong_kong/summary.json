@@ -1,0 +1,187 @@
+{
+  "company_url": "https://www.hsgcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.hsgcap.com/",
+    "zh": "https://www.hongshan.com/"
+  },
+  "translated": 0,
+  "total_word_count": 23603,
+  "env_word_count": 64,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "sustainable": 8,
+    "energy": 27,
+    "wasting": 2,
+    "wasted": 1,
+    "sustainability": 6,
+    "climate": 4,
+    "environmental": 3,
+    "environment": 5,
+    "water": 1,
+    "preserving": 3,
+    "environments": 2,
+    "carbon": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://hsgcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hsgcap.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hsgcap.com/article/lalamove-from-local-insight-to-global-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2528,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "wasting": 2,
+        "wasted": 1,
+        "sustainability": 3,
+        "sustainable": 1,
+        "energy": 1,
+        "climate": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://hsgcap.com/article/neil-shen-howard-schultz-leadership-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8008,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 4,
+        "water": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://hsgcap.com/article/how-to-write-a-mission-statement-early-stage-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2010,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hsgcap.com/about-hcep",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hsgcap.com/article/founder-spotlight-jasen-wang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hsgcap.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hsgcap.com/insights-and-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 675,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://hsgcap.com/article/founder-spotlight-bruce-wang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1195,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "energy": 23,
+        "climate": 1,
+        "environmental": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://hsgcap.com/article/founder-spotlight-jeffrey-tiong",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1097,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hsgcap.com/article/pop-mart-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1494,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hsgcap.com/article/cross-border-ecommerce-trends-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2441,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 2,
+        "carbon": 1,
+        "waste": 1,
+        "environmental": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hsgcap.com/article/founder-spotlight-marko-bjelonic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1472,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://hsgcap.com/article/hsg-invests-in-golden-goose",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 653,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 2
+      }
+    }
+  ]
+}

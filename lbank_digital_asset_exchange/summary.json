@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.lbank.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.lbank.com/",
+    "tr": "https://www.lturkey.com/tr",
+    "es": "https://www.lbank.com/es",
+    "pt": "https://www.lbank.com/pt",
+    "fr": "https://www.lbank.com/fr",
+    "de": "https://www.lbank.com/de",
+    "pl": "https://www.lbank.com/pl",
+    "id": "https://www.lbank.com/id",
+    "fil": "https://www.lbank.com/fil",
+    "vi": "https://www.lbank.com/vi-VN",
+    "hi": "https://www.lbank.com/hi",
+    "ro": "https://www.lbank.com/ro",
+    "fa": "https://www.lbank.com/fa",
+    "ar": "https://www.lbank.com/ar",
+    "nl": "https://www.lbank.com/nl",
+    "zh": "https://www.lbank.com/zh-TC"
+  },
+  "translated": 0,
+  "total_word_count": 9348,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://lbank.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbank.com/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbank.com/how-to-buy/ripple",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1606,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbank.com/trade/goblin_usdt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbank.com/earn-home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbank.com/copy-trading/lead-trader/LBA2D68700",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbank.com/how-to-buy/usd-coin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1358,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbank.com/trade/dogs_usdt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbank.com/explore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 852,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbank.com/buy-sell-crypto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbank.com/support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbank.com/bitcoin-retirement-calculator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1275,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://lbank.com/questions",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbank.com/how-to-buy/cardano",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1653,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://lbank.com/sitemap/trade/spot-trading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

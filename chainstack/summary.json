@@ -1,0 +1,170 @@
+{
+  "company_url": "https://www.chainstack.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://chainstack.com/",
+    "zh": "https://chainstack.com/zh/",
+    "es": "https://chainstack.com/es/"
+  },
+  "translated": 0,
+  "total_word_count": 19899,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environments": 10,
+    "environment": 6,
+    "preserve": 4,
+    "preserving": 3,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://chainstack.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1568,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://chainstack.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1079,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://chainstack.com/permissioned-blockchains-are-here-to-stay-and-why-ethereum-will-help-it",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1621,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainstack.com/why-we-are-excited-about-hyperledger-fabric-2-0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1806,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://chainstack.com/ethereum-roadmap-2026-node-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3094,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://chainstack.com/download/exploring-the-world-of-permissioned-blockchains",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainstack.com/zh/about?wg-choose-original=false",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1079,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://chainstack.com/es/about?wg-choose-original=false",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1079,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://chainstack.com/service-providers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1018,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://chainstack.com/web3-builders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 886,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainstack.com/build-better-with-ronin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1243,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainstack.com/zh",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainstack.com/build-better-with-monad",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1487,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://chainstack.com/labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 954,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://chainstack.com/ankr-vs-quicknode-end-to-end-comparison",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2416,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "preserving": 2,
+        "environments": 2,
+        "environment": 2
+      }
+    }
+  ]
+}

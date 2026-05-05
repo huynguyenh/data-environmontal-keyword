@@ -1,0 +1,73 @@
+{
+  "company_url": "https://roadrunr-715cf7.webflow.io",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 1458,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "climate": 1,
+    "carbon": 1,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://roadrunr-715cf7.webflow.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://roadrunr-715cf7.webflow.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://roadrunr-715cf7.webflow.io/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://roadrunr-715cf7.webflow.io/litepaper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://roadrunr-715cf7.webflow.io/buy-now",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://roadrunr-715cf7.webflow.io/how-to-earn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

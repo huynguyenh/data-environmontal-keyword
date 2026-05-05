@@ -1,0 +1,193 @@
+{
+  "company_url": "https://wavel.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wavel.ai/",
+    "es": "https://es.wavel.ai/",
+    "pt": "https://pt.wavel.ai/",
+    "fr": "https://fr.wavel.ai/",
+    "ru": "https://ru.wavel.ai/",
+    "zh": "https://zh.wavel.ai/",
+    "it": "https://it.wavel.ai/",
+    "ar": "https://ar.wavel.ai/",
+    "de": "https://de.wavel.ai/",
+    "id": "https://id.wavel.ai/",
+    "vi": "https://vi.wavel.ai/",
+    "pl": "https://pl.wavel.ai/",
+    "nl": "https://nl.wavel.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 33327,
+  "env_word_count": 86,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "natural": 33,
+    "environment": 26,
+    "environments": 5,
+    "preserves": 3,
+    "water": 4,
+    "environmental": 4,
+    "sustainable": 1,
+    "preserving": 4,
+    "preserve": 2,
+    "watermarks": 3,
+    "watermark": 1
+  },
+  "pages": [
+    {
+      "url": "https://wavel.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1537,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 4
+      }
+    },
+    {
+      "url": "https://wavel.ai/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1619,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://wavel.ai/solutions/ai-video-generator/creative-videos/environment-landscape",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2263,
+      "env_hits_count": 48,
+      "env_hits_breakdown": {
+        "environment": 26,
+        "natural": 7,
+        "environments": 3,
+        "preserves": 2,
+        "water": 4,
+        "environmental": 4,
+        "sustainable": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://wavel.ai/use-case/content-localization-videos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1994,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://wavel.ai/solutions/ai-voice-generator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3846,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 4
+      }
+    },
+    {
+      "url": "https://wavel.ai/industry/finance-industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1537,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 4
+      }
+    },
+    {
+      "url": "https://wavel.ai/solutions/ai-video-editor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1760,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wavel.ai/solutions/ai-video-generator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1934,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://wavel.ai/solutions/dubbing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2268,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "natural": 8,
+        "preserves": 1,
+        "preserve": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://wavel.ai/solutions/ai-video-generator/ai-face-swap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1747,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wavel.ai/solutions/video-to-shorts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2464,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wavel.ai/solutions/training-videos/ppt-to-video",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3971,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watermarks": 1
+      }
+    },
+    {
+      "url": "https://wavel.ai/solutions/subtitles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2733,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "watermark": 1,
+        "environments": 2,
+        "preserving": 2,
+        "watermarks": 2
+      }
+    },
+    {
+      "url": "https://wavel.ai/solutions/ai-video-generator/educational-videos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1708,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wavel.ai/solutions/training-videos/corporate-training-videos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1946,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

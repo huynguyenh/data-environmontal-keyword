@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.liquidity.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://liquidity.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5829,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "water": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://liquidity.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1473,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/what-we-do/private-credit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 913,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/what-we-do/capital-formation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 552,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1223,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://liquidity.com/news-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/learning/business-financing-for-technology-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/learning/debt-experts-for-technology-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/learning/debt-finance-to-technology-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/learning/debt-financing-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/learning/debt-financing-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/learning/debt-funding-to-growth-stage-technology-enabled-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/learning/financial-technology-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/learning/financing-for-high-growth-technology-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidity.com/learning/fintech-lending-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

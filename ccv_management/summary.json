@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.ccvcap.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ccvcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 65,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://ccvcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ccvcap.com/Investment.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ccvcap.com/team.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ccvcap.com/consultation.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ccvcap.com/index.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

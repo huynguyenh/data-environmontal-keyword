@@ -1,0 +1,44 @@
+{
+  "company_url": "https://www.wholedistro.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wholedistro.com/"
+  },
+  "translated": 0,
+  "total_word_count": 886,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "wasted": 1
+  },
+  "pages": [
+    {
+      "url": "https://wholedistro.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 359,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wholedistro.com/learn-more",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wholedistro.com/post/the-wholesome-way",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 484,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    }
+  ]
+}

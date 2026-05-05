@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.supabase.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://supabase.com/"
+  },
+  "translated": 0,
+  "total_word_count": 16750,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "environment": 9,
+    "waterfield": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://supabase.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supabase.com/changelog/36814-deno-2-1-preview-hosted-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://supabase.com/solutions/ai-builders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 707,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supabase.com/solutions/developers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1060,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://supabase.com/features",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 852,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supabase.com/solutions/hackathon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 921,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://supabase.com/solutions/innovation-teams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1221,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://supabase.com/solutions/postgres-developers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1147,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://supabase.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterfield": 1
+      }
+    },
+    {
+      "url": "https://supabase.com/solutions/vibe-coders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 960,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://supabase.com/solutions/agencies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1382,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://supabase.com/solutions/enterprise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supabase.com/solutions/no-code",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 933,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supabase.com/solutions/startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1020,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://supabase.com/solutions/beginners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2789,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

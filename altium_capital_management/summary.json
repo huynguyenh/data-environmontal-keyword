@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.altiumcap.com",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://altiumcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1795,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://altiumcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://altiumcap.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 617,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://altiumcap.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://altiumcap.com/open",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://altiumcap.com/clientloginfpo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

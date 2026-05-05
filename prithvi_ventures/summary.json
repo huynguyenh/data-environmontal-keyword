@@ -1,0 +1,28 @@
+{
+  "company_url": "https://www.prithvivc.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://prithvivc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 14,
+  "env_word_count": 1,
+  "env_orientation_raw": "7.14%",
+  "env_hits_breakdown": {
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://prithvivc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    }
+  ]
+}

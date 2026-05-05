@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.amili.asia",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://amili.asia/"
+  },
+  "translated": 0,
+  "total_word_count": 16444,
+  "env_word_count": 35,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "energy": 25,
+    "environment": 8,
+    "environments": 1,
+    "waterway": 1
+  },
+  "pages": [
+    {
+      "url": "https://amili.asia/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1504,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://amili.asia/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amili.asia/products/brain-and-cognitive-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://amili.asia/products/complete-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://amili.asia/products",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amili.asia/products/digestive-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://amili.asia/products/immune-metabolic-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://amili.asia/microbiome-restoration-therapy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2239,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://amili.asia/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://amili.asia/probiotics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2386,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://amili.asia/donor-programs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2063,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amili.asia/amili-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1332,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amili.asia/amili-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 803,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://amili.asia/gut-health-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2292,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://amili.asia/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1053,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterway": 1
+      }
+    }
+  ]
+}

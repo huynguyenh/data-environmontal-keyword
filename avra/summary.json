@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.avracap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://avracap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 47993,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "preserved": 1,
+    "wasting": 2,
+    "environment": 3,
+    "energy": 5,
+    "waste": 1,
+    "preserves": 1,
+    "erode": 1,
+    "natural": 1,
+    "erodes": 1
+  },
+  "pages": [
+    {
+      "url": "https://avracap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avracap.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avracap.com/avra-wiki",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4758,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avracap.com/session-insights/zip-and-clay-on-mission-strategy-and-metrics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10701,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "preserved": 1,
+        "wasting": 1,
+        "environment": 1,
+        "energy": 2,
+        "waste": 1,
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://avracap.com/session-insights/whatnot-and-zip-on-mission-strategy-metrics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3735,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://avracap.com/session-insights/applied-intuition-and-brex-on-mission-strategy-and-metrics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3961,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "erode": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://avracap.com/session-insights/athelas-and-zip-on-mission-strategy-and-metrics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4592,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://avracap.com/session-insights/whatnot-segment-on-mission-strategy-and-metrics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4871,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://avracap.com/avra-wiki/mission-strategy-and-metrics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6554,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erodes": 1
+      }
+    },
+    {
+      "url": "https://avracap.com/session-insights/whatnot-and-zip-on-mission-strategy-metrics?highlight=Defining+Metrics+for+New+Bets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3735,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://avracap.com/favorites",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1727,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avracap.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1039,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avracap.com/alumni-sessions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avracap.com/podcast-member",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avracap.com/avra-directory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1794,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

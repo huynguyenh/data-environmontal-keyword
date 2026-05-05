@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.epistemecap.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://epistemecap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13917,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://epistemecap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 903,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://epistemecap.com/about/philosophy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 930,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://epistemecap.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 930,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://epistemecap.com/about/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1604,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://epistemecap.com/about/culture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 907,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://epistemecap.com/investment-programs/investment-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 931,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://epistemecap.com/investment-programs/risk-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 998,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://epistemecap.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://epistemecap.com/investor-login",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 868,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://epistemecap.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 886,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://epistemecap.com/investment-programs/episteme-systematic-quest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1083,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://epistemecap.com/investment-programs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 936,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://epistemecap.com/news/hfm-european-performance-awards-2021",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1011,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://epistemecap.com/news/hfm-european-quant-hedge-fund-performance-awards-2020",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1024,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://epistemecap.com/news/epistemes-us-office-has-moved",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 906,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

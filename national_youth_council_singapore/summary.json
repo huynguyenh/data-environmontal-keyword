@@ -1,0 +1,195 @@
+{
+  "company_url": "https://www.nyc.gov.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nyc.gov.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 7427,
+  "env_word_count": 112,
+  "env_orientation_raw": "1.51%",
+  "env_hits_breakdown": {
+    "environment": 14,
+    "sustainability": 29,
+    "climate": 5,
+    "sustainable": 29,
+    "air": 1,
+    "carbon": 8,
+    "pollutants": 1,
+    "pollution": 1,
+    "environmental": 14,
+    "water": 1,
+    "environmentalists": 1,
+    "conservation": 3,
+    "energy": 1,
+    "environments": 1,
+    "environmentally": 1,
+    "emissions": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://nyc.gov.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nyc.gov.sg/about-us/nyc-history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 743,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nyc.gov.sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nyc.gov.sg/about-us/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 577,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://nyc.gov.sg/about-us/senior-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nyc.gov.sg/about-us/council-members",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://nyc.gov.sg/about-us/becoming-an-nyc-partner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://nyc.gov.sg/about-us/outdoor-adventure-education-council",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nyc.gov.sg/newsroom/achieving-sustainable-haze-free-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1507,
+      "env_hits_count": 46,
+      "env_hits_breakdown": {
+        "sustainable": 21,
+        "air": 1,
+        "sustainability": 11,
+        "carbon": 7,
+        "pollutants": 1,
+        "climate": 2,
+        "pollution": 1,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://nyc.gov.sg/newsroom/how-stridy-is-making-strides-for-the-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1250,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "environmental": 2,
+        "water": 1,
+        "sustainability": 1,
+        "environmentalists": 1,
+        "sustainable": 2,
+        "conservation": 1,
+        "energy": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://nyc.gov.sg/newsroom/impacts-of-russia-ukraine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1045,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://nyc.gov.sg/programmes-grants/grants/national-youth-fund/about-the-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nyc.gov.sg/research-engagement/youth-insights/youth-actions-to-address-environment-and-sustainability-issues-amidst-their-concerns",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 804,
+      "env_hits_count": 46,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "sustainability": 15,
+        "environmental": 11,
+        "sustainable": 6,
+        "environmentally": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "conservation": 2,
+        "waste": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://nyc.gov.sg/programmes-grants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nyc.gov.sg/obs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

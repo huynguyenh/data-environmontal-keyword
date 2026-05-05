@@ -1,0 +1,144 @@
+{
+  "company_url": "https://betterhr.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.betterhr.com/en-pk",
+    "my": "https://www.betterhr.com/my-mm",
+    "si": "https://www.betterhr.com/si-lk",
+    "km": "https://www.betterhr.com/km-kh",
+    "vi": "https://www.betterhr.com/vi-vn"
+  },
+  "translated": 0,
+  "total_word_count": 4069,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://betterhr.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1437,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://betterhr.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/en-mm/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/my-mm/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/en-lk/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/si-lk/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/en-kh/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/km-kh/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/en-vn/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/vi-vn/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/en-sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/en-th/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/en-ph/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/en-id/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterhr.com/en-pk/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

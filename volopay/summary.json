@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.volopay.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.volopay.com/ca/",
+    "id": "https://www.volopay.com/id-id/"
+  },
+  "translated": 0,
+  "total_word_count": 21774,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "preservation": 1,
+    "natural": 1,
+    "waste": 2,
+    "environments": 1,
+    "wasted": 1
+  },
+  "pages": [
+    {
+      "url": "https://volopay.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1197,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://volopay.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://volopay.com/about/press-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://volopay.com/sg/about/credit-terms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7495,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://volopay.com/responsible-vulnerability-disclosure-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 802,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://volopay.com/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://volopay.com/industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://volopay.com/business-money-transfer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2295,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://volopay.com/uk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1094,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://volopay.com/invoice-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1635,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://volopay.com/accounting-automation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 638,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://volopay.com/employee-reimbursement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://volopay.com/zohobooks-with-volopay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://volopay.com/customer/millennium-hotels",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://volopay.com/virtual-cards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2636,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    }
+  ]
+}

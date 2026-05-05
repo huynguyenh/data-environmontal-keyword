@@ -1,0 +1,205 @@
+{
+  "company_url": "https://www.quantified-energy.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://quantified-energy.com/",
+    "de": "https://quantified-energy.com/de/",
+    "es": "https://quantified-energy.com/es/",
+    "ja": "https://quantified-energy.com/ja/",
+    "zh": null
+  },
+  "translated": 0,
+  "total_word_count": 5735,
+  "env_word_count": 157,
+  "env_orientation_raw": "2.74%",
+  "env_hits_breakdown": {
+    "energy": 65,
+    "solar": 70,
+    "natural": 1,
+    "sustainable": 5,
+    "emissions": 1,
+    "sustainability": 2,
+    "climate": 2,
+    "solarinvestitionen": 4,
+    "solarstandortanalyse": 1,
+    "solaranlagen": 5,
+    "solaranlage": 1
+  },
+  "pages": [
+    {
+      "url": "https://quantified-energy.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "solar": 10
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 947,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "solar": 5,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 399,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "solar": 6
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "energy": 11,
+        "solar": 17,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "solar": 4
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/ja",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/es",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/process",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 535,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "solar": 3
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/quantified-energy-secures-adb-and-beacon-vc-investment-to-de-risk-how-solar-assets-are-financed",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1045,
+      "env_hits_count": 44,
+      "env_hits_breakdown": {
+        "energy": 19,
+        "solar": 18,
+        "emissions": 1,
+        "sustainable": 3,
+        "sustainability": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/imprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "solar": 4,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/de",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 459,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "solarinvestitionen": 2,
+        "solarstandortanalyse": 1,
+        "solaranlagen": 4,
+        "solaranlage": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/de/service",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 454,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "solaranlagen": 1,
+        "solarinvestitionen": 2
+      }
+    },
+    {
+      "url": "https://quantified-energy.com/es/solutions",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.oncoshot.in",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://oncoshot.in/"
+  },
+  "translated": 0,
+  "total_word_count": 11356,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "toxicities": 2,
+    "toxicity": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://oncoshot.in/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/for-patients",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/for-industry-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/for-hospitals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 459,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/cancer-clinical-trials?studyType=immunotherapy&studyType=targeted",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 795,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/cancer-clinical-trials/NCT07007559",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 472,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/cancer-clinical-trials/NCT06982521",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 505,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/cancer-clinical-trials/NCT06555744",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/cancer-clinical-trials/NCT06417814",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/cancer-clinical-trials/NCT06452277",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 836,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/cancer-clinical-trials/NCT05910827",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 451,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/cancer-clinical-trials/NCT05973773",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2228,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "toxicities": 2,
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://oncoshot.in/cancer-clinical-trials/NCT02633514",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 170,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/cancer-clinical-trials/NCT06103864",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1652,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oncoshot.in/cancer-clinical-trials/NCT05920356",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2254,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    }
+  ]
+}

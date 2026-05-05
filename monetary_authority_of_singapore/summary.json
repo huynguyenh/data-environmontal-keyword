@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.mas.gov.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mas.gov.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 387,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://mas.gov.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mas.gov.sg/development/sustainable-finance/taxonomy",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mas.gov.sg/development/sustainable-finance/international-and-regional-collaborations",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mas.gov.sg/development/sustainable-finance/regulatory-and-supervisory-approach",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

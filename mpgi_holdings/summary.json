@@ -1,0 +1,40 @@
+{
+  "company_url": "https://peric.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "de": "https://peric.com/"
+  },
+  "translated": 0,
+  "total_word_count": 48,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://peric.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peric.com/2022/03/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peric.com/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.coinlist.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://coinlist.co/"
+  },
+  "translated": 0,
+  "total_word_count": 7185,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "air": 4
+  },
+  "pages": [
+    {
+      "url": "https://coinlist.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/moca",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 584,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 4
+      }
+    },
+    {
+      "url": "https://coinlist.co/solana",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/doublezero",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 420,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/token-launches",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/intuition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 555,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/walletconnect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/ondo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 414,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/usdai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/flying-tulip",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 583,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/zama",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 593,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/rainbow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/aztec",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 417,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/reya",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinlist.co/immunefi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

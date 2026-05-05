@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.peakxv.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://peakxv.com/"
+  },
+  "translated": 0,
+  "total_word_count": 15777,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "preserving": 1,
+    "water": 1,
+    "environments": 1,
+    "climate": 1,
+    "carbon": 1,
+    "energy": 2,
+    "waste": 1,
+    "environment": 1,
+    "sustainable": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://peakxv.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peakxv.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 415,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://peakxv.com/article/why-mission-meaning-matter-more-than-ever-in-the-post-covid-19-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1201,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://peakxv.com/article/sarvams-mission-to-build-a-upi-for-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peakxv.com/article/what-my-time-at-amazon-taught-me-about-company-culture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1201,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peakxv.com/article/meet-the-mission-driven-founders-of-sequoia-spark-02",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 747,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://peakxv.com/article/southeast-asian-saas-is-about-to-hit-prime-time",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peakxv.com/article/flobiz-small-business-big-ambition-big-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 683,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peakxv.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peakxv.com/video/sequoia-capitals-pat-grady-on-building-enduring-companies-the-sequoia-values-and-ais-next-wave",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peakxv.com/podcast/appier-creating-impact-with-ai-one-business-at-a-time",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6288,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "waste": 1,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://peakxv.com/programs/spark",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peakxv.com/our-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 760,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://peakxv.com/we-believe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peakxv.com/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 955,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

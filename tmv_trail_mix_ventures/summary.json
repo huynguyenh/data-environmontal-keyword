@@ -1,0 +1,150 @@
+{
+  "company_url": "https://tmv.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tmv.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 4063,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "waterways": 1,
+    "energy": 1,
+    "recycling": 2,
+    "watershed": 1
+  },
+  "pages": [
+    {
+      "url": "https://tmv.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tmv.vc/logistics-and-maritime",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 593,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterways": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://tmv.vc/health-and-bio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 452,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tmv.vc/generations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tmv.vc/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 250,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tmv.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://tmv.vc/how-we-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tmv.vc/ai-and-automation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watershed": 1
+      }
+    },
+    {
+      "url": "https://tmv.vc/focus-areas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tmv.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tmv.vc/news?category=insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tmv.vc/news?category=portfolio-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tmv.vc/news?category=press-and-media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://tmv.vc/news/why-topline-pro-is-among-the-most-loved-companies-to-work-for-in-america",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tmv.vc/team/joshua-gold",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

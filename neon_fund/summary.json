@@ -1,0 +1,191 @@
+{
+  "company_url": "https://www.neon.fund",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://neon.fund/"
+  },
+  "translated": 0,
+  "total_word_count": 89509,
+  "env_word_count": 55,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environment": 8,
+    "erode": 1,
+    "wasting": 1,
+    "water": 7,
+    "climate": 5,
+    "wasted": 2,
+    "solar": 5,
+    "pollution": 3,
+    "air": 6,
+    "energy": 4,
+    "waters": 1,
+    "natural": 1,
+    "sustainable": 7,
+    "environmentally": 1,
+    "carbon": 1,
+    "watering": 2
+  },
+  "pages": [
+    {
+      "url": "https://neon.fund/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 930,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neon.fund/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neon.fund/podcasts/global-vcs-honest-opinion-about-indias-startup-ecosystem-explained",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11105,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "erode": 1
+      }
+    },
+    {
+      "url": "https://neon.fund/podcasts/why-is-no-one-talking-about-indias-unorganised-sector-economist-arun-kumar-explains",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17029,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "water": 4,
+        "environment": 1,
+        "climate": 3,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://neon.fund/podcasts/the-story-behind-indias-high-growth-years-with-montek-singh-ahluwalia-former-deputy-chairman-planning-commission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17588,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "wasted": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://neon.fund/podcasts/nvidias-success-chip-race-indias-semiconductor-mission-hardware-vs-software-raja-manickam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12530,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "solar": 5,
+        "pollution": 3,
+        "air": 6,
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://neon.fund/podcasts/7-myths-about-selling-b2b-saas-in-india-ft-unicommerce-founder-kapil-makhija",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15556,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waters": 1,
+        "natural": 1,
+        "sustainable": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://neon.fund/podcasts/anjalli-ravikumar-social-mission-director-unilever",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 527,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neon.fund/podcasts/sushma-kaushik-on-the-exit-thesis-of-aavishkaar-capital-investing-in-socially-responsible-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5292,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmentally": 1,
+        "water": 2,
+        "carbon": 1,
+        "climate": 1,
+        "watering": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://neon.fund/podcasts/mekin-maheshwari-on-impact-of-covid-19-on-small-medium-enterprises-and-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6048,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://neon.fund/perks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neon.fund/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 879,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://neon.fund/podcasts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1100,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://neon.fund/neon-founders-word",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 460,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neon.fund/newsletter-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

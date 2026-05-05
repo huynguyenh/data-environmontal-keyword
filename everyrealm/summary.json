@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.everyrealm.com",
+  "crawl_status": "partial",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://everyrealm.com/"
+  },
+  "translated": 0,
+  "total_word_count": 287,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.35%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://everyrealm.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://everyrealm.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://everyrealm.com/web3",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://everyrealm.com/projects",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

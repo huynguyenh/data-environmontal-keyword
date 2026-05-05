@@ -1,0 +1,100 @@
+{
+  "company_url": "https://www.ncubatecapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ncubatecapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4650,
+  "env_word_count": 54,
+  "env_orientation_raw": "1.16%",
+  "env_hits_breakdown": {
+    "air": 19,
+    "solar": 3,
+    "water": 2,
+    "purifiers": 5,
+    "pollutants": 5,
+    "environment": 3,
+    "pollution": 2,
+    "environments": 1,
+    "purifier": 1,
+    "purification": 1,
+    "energy-efficient": 2,
+    "climate": 2,
+    "sustainable": 1,
+    "carbon": 1,
+    "recycling": 1,
+    "energy": 5
+  },
+  "pages": [
+    {
+      "url": "https://ncubatecapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://ncubatecapital.com/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://ncubatecapital.com/media.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 2,
+        "purifiers": 2
+      }
+    },
+    {
+      "url": "https://ncubatecapital.com/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2499,
+      "env_hits_count": 45,
+      "env_hits_breakdown": {
+        "air": 17,
+        "pollutants": 5,
+        "environment": 2,
+        "pollution": 2,
+        "environments": 1,
+        "purifier": 1,
+        "purifiers": 3,
+        "purification": 1,
+        "energy-efficient": 2,
+        "climate": 2,
+        "sustainable": 1,
+        "carbon": 1,
+        "recycling": 1,
+        "energy": 5,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://ncubatecapital.com/team.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

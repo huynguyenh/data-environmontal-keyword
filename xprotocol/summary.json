@@ -1,0 +1,88 @@
+{
+  "company_url": "https://www.xprotocol.org",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://xprotocol.org/"
+  },
+  "translated": 0,
+  "total_word_count": 45,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://xprotocol.org/",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xprotocol.org/node-sales",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xprotocol.org/faucets",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xprotocol.org/xforge/leaderboard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xprotocol.org/xforge/orders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xprotocol.org/xforge/order/term",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xprotocol.org/xforge/order/policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xprotocol.org/xardian-nodes",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xprotocol.org/chain-benchmarking",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

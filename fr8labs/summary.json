@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.fr8labs.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://fr8labs.co/"
+  },
+  "translated": 0,
+  "total_word_count": 13038,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "air": 17,
+    "natural": 3
+  },
+  "pages": [
+    {
+      "url": "https://fr8labs.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2067,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 3,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://fr8labs.co/company/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fr8labs.co/solutions/ai-companion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 611,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://fr8labs.co/solutions/ecosystem-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://fr8labs.co/solutions/accounting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1343,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://fr8labs.co/solutions/fms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1493,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "air": 8
+      }
+    },
+    {
+      "url": "https://fr8labs.co/solutions/portals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 858,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fr8labs.co/solutions/docusense",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fr8labs.co/solutions/ai-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 642,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://fr8labs.co/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fr8labs.co/solutions/notification-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 828,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fr8labs.co/solutions/ai-playbooks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 927,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fr8labs.co/solutions/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fr8labs.co/solutions/crm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1274,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://fr8labs.co/who-we-serve/operations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

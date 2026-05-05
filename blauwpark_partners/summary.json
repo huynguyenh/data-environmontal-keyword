@@ -1,0 +1,76 @@
+{
+  "company_url": "https://www.blauwparkpartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://blauwparkpartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1119,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://blauwparkpartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blauwparkpartners.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blauwparkpartners.com/about-bpp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blauwparkpartners.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blauwparkpartners.com/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://blauwparkpartners.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blauwparkpartners.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

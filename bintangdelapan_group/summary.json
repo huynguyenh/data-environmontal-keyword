@@ -1,0 +1,136 @@
+{
+  "company_url": "https://www.bintangdelapan.com",
+  "crawl_status": "partial",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bintangdelapan.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4279,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.54%",
+  "env_hits_breakdown": {
+    "sustainable": 9,
+    "sustainability": 4,
+    "environment": 2,
+    "environmentally": 2,
+    "environmental": 2,
+    "natural": 2,
+    "solar": 2
+  },
+  "pages": [
+    {
+      "url": "https://bintangdelapan.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 630,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bintangdelapan.com/www.bintangdelapan.com",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bintangdelapan.com/JelajahSamudraBersama",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmentally": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://bintangdelapan.com/BatuKitaBersama",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 668,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "natural": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://bintangdelapan.com/construction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 759,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bintangdelapan.com/batukitabersama",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 668,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "natural": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://bintangdelapan.com/jelajahsamudrabersama",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmentally": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://bintangdelapan.com/portfolios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bintangdelapan.com/?portfolio=pt-bintang-delapan-resources",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bintangdelapan.com/?portfolio=pt-bintang-delapan-mineral",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bintangdelapan.com/?portfolio=pt-sumber-permata-hitam",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

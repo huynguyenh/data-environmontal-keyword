@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.omnihr.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://omnihr.co/"
+  },
+  "translated": 0,
+  "total_word_count": 17491,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "carbon": 16,
+    "emissions": 1,
+    "climate": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://omnihr.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1666,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://omnihr.co/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 281,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://omnihr.co/customer-stories/unravel-carbon-more-time-for-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 871,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "carbon": 16,
+        "emissions": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://omnihr.co/product/multi-country-payroll",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://omnihr.co/product/performance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1620,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://omnihr.co/product/employee-database",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://omnihr.co/product/expense",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1454,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://omnihr.co/industry/professional-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 874,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://omnihr.co/product/document-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://omnihr.co/product/attendance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://omnihr.co/product/time-off",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1482,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://omnihr.co/product/workflow-automation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1825,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://omnihr.co/product/reports-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1310,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://omnihr.co/product/surveys",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1617,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://omnihr.co/product/payroll",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 446,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

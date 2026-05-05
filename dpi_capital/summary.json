@@ -1,0 +1,40 @@
+{
+  "company_url": "https://www.dpicapital.io",
+  "crawl_status": "partial",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dpicapital.io/"
+  },
+  "translated": 0,
+  "total_word_count": 220,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://dpicapital.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dpicapital.io/venture-capital",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dpicapital.io/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

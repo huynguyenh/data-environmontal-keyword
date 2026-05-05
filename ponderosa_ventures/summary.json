@@ -1,0 +1,28 @@
+{
+  "company_url": "https://www.ponderosavc.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ponderosavc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5,
+  "env_word_count": 1,
+  "env_orientation_raw": "20.00%",
+  "env_hits_breakdown": {
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://ponderosavc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    }
+  ]
+}

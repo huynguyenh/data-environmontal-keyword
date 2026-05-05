@@ -1,0 +1,104 @@
+{
+  "company_url": "https://www.manabie.com",
+  "crawl_status": "partial",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.manabie.com/",
+    "ja": "https://www.manabie.com/ja"
+  },
+  "translated": 0,
+  "total_word_count": 6278,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environmental": 1,
+    "natural": 2,
+    "environment": 3,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://manabie.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manabie.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://manabie.com/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 361,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://manabie.com/term-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4925,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://manabie.com/business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 258,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manabie.com/thank-you",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manabie.com/news-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://manabie.com/backup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 297,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://manabie.com/en/term.",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

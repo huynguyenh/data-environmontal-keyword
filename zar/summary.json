@@ -1,0 +1,135 @@
+{
+  "company_url": "https://www.zar.app",
+  "crawl_status": "success",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://zar.app/"
+  },
+  "translated": 0,
+  "total_word_count": 6426,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "erode": 1
+  },
+  "pages": [
+    {
+      "url": "https://zar.app/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 427,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zar.app/save-spend/remittance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zar.app/save-spend/freelancer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 585,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zar.app/download",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zar.app/ambassadors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zar.app/save-spend",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 448,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zar.app/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zar.app/merchants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 318,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zar.app/atif-giveaway",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 420,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zar.app/atif-in-app-giveaway",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zar.app/get-started",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zar.app/blog/agents-as-teammate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2299,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://zar.app/blog/thinking-before-doing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 452,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zar.app/blog/zar-raises-12-9m-to-bring-rock-solid-dollars-to-the-global-south",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erode": 1
+      }
+    }
+  ]
+}

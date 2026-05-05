@@ -1,0 +1,177 @@
+{
+  "company_url": "https://www.bitpanda.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.bitpanda.com/en-gb",
+    "de": "https://www.bitpanda.com/de",
+    "cs": "https://www.bitpanda.com/cs-cz",
+    "hr": "https://www.bitpanda.com/hr",
+    "ro": "https://www.bitpanda.com/ro",
+    "hu": "https://www.bitpanda.com/hu",
+    "es": "https://www.bitpanda.com/es",
+    "fr": "https://www.bitpanda.com/fr",
+    "it": "https://www.bitpanda.com/it",
+    "pl": "https://www.bitpanda.com/pl",
+    "nl": "https://www.bitpanda.com/nl"
+  },
+  "translated": 0,
+  "total_word_count": 14038,
+  "env_word_count": 41,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "environmental": 7,
+    "environment": 3,
+    "sustainable": 11,
+    "sustainability": 8,
+    "ecological": 1,
+    "water": 2,
+    "climate": 2,
+    "emission": 1,
+    "environmentally": 2,
+    "emittieren": 1,
+    "emission-based": 2,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://bitpanda.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitpanda.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitpanda.com/en/academy/what-you-need-to-know-about-staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1462,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitpanda.com/en/academy/what-is-an-esg-rating-and-why-is-it-important-for-investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1411,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "environmental": 5,
+        "environment": 3,
+        "sustainable": 11,
+        "sustainability": 7,
+        "ecological": 1,
+        "water": 2,
+        "climate": 2,
+        "emission": 1,
+        "environmentally": 2
+      }
+    },
+    {
+      "url": "https://bitpanda.com/en/academy/everything-you-need-to-know-about-merkle-trees",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1092,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitpanda.com/en/enterprise/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitpanda.com/de/academy/was-ist-ein-esg-rating-und-warum-ist-es-wichtig-fur-anleger",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 1439,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitpanda.com/de/enterprise/about",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emittieren": 1
+      }
+    },
+    {
+      "url": "https://bitpanda.com/fr/academy/quest-ce-quune-notation-esg-et-en-quoi-est-elle-importante-pour-les-investisseurs",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 1878,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitpanda.com/en/web3/vision-token",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1429,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "emission-based": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://bitpanda.com/en/web3/vision-chain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitpanda.com/en/prices/vision-vsn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 677,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bitpanda.com/en/academy/web3-technology-how-does-web3-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitpanda.com/en/web3/vision-protocol",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 356,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitpanda.com/en/limits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1218,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

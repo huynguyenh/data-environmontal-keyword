@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.emergevest.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 2312,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.91%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "environmental": 4,
+    "preserve": 1,
+    "erode": 1,
+    "emissions": 3,
+    "energy": 2,
+    "water": 1,
+    "wastewater": 1,
+    "waste": 1,
+    "climate": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://emergevest.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://emergevest.com/esgpolicy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2082,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmental": 4,
+        "preserve": 1,
+        "erode": 1,
+        "emissions": 3,
+        "energy": 2,
+        "water": 1,
+        "wastewater": 1,
+        "waste": 1,
+        "climate": 2,
+        "environment": 2
+      }
+    }
+  ]
+}

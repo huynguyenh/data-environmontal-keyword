@@ -1,0 +1,186 @@
+{
+  "company_url": "https://www.hvcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hvcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 14532,
+  "env_word_count": 190,
+  "env_orientation_raw": "1.31%",
+  "env_hits_breakdown": {
+    "climate": 12,
+    "sustainable": 29,
+    "sustainability": 15,
+    "environmental": 85,
+    "energy": 12,
+    "natural": 5,
+    "emissions": 5,
+    "fertilizers": 4,
+    "air": 8,
+    "environmentally": 7,
+    "carbon": 3,
+    "ecological": 1,
+    "solar": 2,
+    "solar-powered": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://hvcapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hvcapital.com/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 621,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hvcapital.com/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hvcapital.com/companies/sumup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hvcapital.com/sfdr-statement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8962,
+      "env_hits_count": 155,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "environmental": 84,
+        "sustainable": 25,
+        "climate": 2,
+        "energy": 4,
+        "natural": 4,
+        "emissions": 4,
+        "fertilizers": 4,
+        "air": 8,
+        "environmentally": 7
+      }
+    },
+    {
+      "url": "https://hvcapital.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://hvcapital.com/imprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hvcapital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 656,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hvcapital.com/companies/sennder",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hvcapital.com/companies/agreena",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "natural": 1,
+        "climate": 6,
+        "sustainability": 2,
+        "environmental": 1,
+        "sustainable": 2,
+        "emissions": 1,
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://hvcapital.com/companies/enpal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "solar": 2,
+        "solar-powered": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://hvcapital.com/companies/storyblok",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 474,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hvcapital.com/companies/upvest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hvcapital.com/companies/zalando",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 411,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hvcapital.com/companies/delivery-hero",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

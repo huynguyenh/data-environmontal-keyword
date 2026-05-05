@@ -1,0 +1,106 @@
+{
+  "company_url": "https://www.t.capital",
+  "crawl_status": "partial",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://t.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 4372,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "energy": 2,
+    "sustainability": 1,
+    "preserves": 1,
+    "climate": 2,
+    "carbon": 3,
+    "waterland": 1
+  },
+  "pages": [
+    {
+      "url": "https://t.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t.capital/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1794,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://t.capital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1472,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "preserves": 1,
+        "climate": 2,
+        "energy": 1,
+        "carbon": 3,
+        "waterland": 1
+      }
+    },
+    {
+      "url": "https://t.capital/imprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t.capital/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t.capital/investment-strategies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t.capital/sitemap.xml?sitemap=pages&amp;cHash=bce7bdbb870fec9b92c56b8722ac7f72",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t.capital/news/page-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t.capital/news/page-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

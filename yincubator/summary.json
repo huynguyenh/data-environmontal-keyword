@@ -1,0 +1,71 @@
+{
+  "company_url": "https://www.yincubator.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://yincubator.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2310,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://yincubator.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yincubator.com/SEGAprogram",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yincubator.com/investors",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yincubator.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yincubator.com/globalizing-medical-technology-insights-from-sega%E2%80%99s-closed-door-meeting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 923,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://yincubator.com/seo-optimization-for-lead-generation-insights-from-sega%E2%80%99s-community-sharing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 763,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

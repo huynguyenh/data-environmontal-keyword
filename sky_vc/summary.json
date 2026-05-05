@@ -1,0 +1,188 @@
+{
+  "company_url": "https://www.sky-vc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sky-vc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3923,
+  "env_word_count": 47,
+  "env_orientation_raw": "1.20%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "air": 3,
+    "energy": 1,
+    "carbon": 26,
+    "sustainability": 13,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://sky-vc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1348,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "air": 3,
+        "energy": 1,
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sky-vc.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sky-vc.com/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sky-vc.com/portfolio-companies/airco",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sky-vc.com/portfolio-companies/clearjet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 133,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sky-vc.com/portfolio-companies/node",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sky-vc.com/portfolio-companies/aether-fuels",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "emissions": 1,
+        "sustainable": 1,
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sky-vc.com/portfolio-companies/tomorrow-io",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sky-vc.com/portfolio-companies/slice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sky-vc.com/portfolio-companies/turnkey",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sky-vc.com/portfolio-companies/i6-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sky-vc.com/portfolio-companies/blockapps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sky-vc.com/portfolio-companies/30secondstofly",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 154,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sky-vc.com/portfolio-companies/wherobots",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sky-vc.com/portfolio-companies/nlx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainability": 1
+      }
+    }
+  ]
+}

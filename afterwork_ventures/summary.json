@@ -1,0 +1,187 @@
+{
+  "company_url": "https://www.afterwork.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://afterwork.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 25625,
+  "env_word_count": 38,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "carbon": 5,
+    "energy": 9,
+    "climate": 1,
+    "water": 2,
+    "natural": 5,
+    "sustainable": 3,
+    "environments": 2,
+    "environment": 1,
+    "sustainability": 2,
+    "eroded": 3,
+    "preserving": 1,
+    "eco-friendly": 1,
+    "environmentally-conscious": 1,
+    "emissions": 1,
+    "recycled": 1
+  },
+  "pages": [
+    {
+      "url": "https://afterwork.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 945,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://afterwork.vc/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 996,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://afterwork.vc/for-investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 711,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://afterwork.vc/our-process",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1068,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://afterwork.vc/for-founders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1003,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://afterwork.vc/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2501,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://afterwork.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2353,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "climate": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://afterwork.vc/fab",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 661,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://afterwork.vc/articles/spotlight-on-anna-podolsky-founder-of-lyka",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2469,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://afterwork.vc/articles/investment-principles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2311,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://afterwork.vc/articles/investment-notes-samphire",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2343,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://afterwork.vc/articles/investment-notes-lyka",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2042,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1,
+        "sustainability": 1,
+        "sustainable": 1,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://afterwork.vc/articles/the-future-of-direct-to-consumer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2970,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "eroded": 3,
+        "preserving": 1,
+        "natural": 1,
+        "sustainability": 1,
+        "eco-friendly": 1,
+        "environmentally-conscious": 1,
+        "carbon": 2,
+        "emissions": 1,
+        "recycled": 1,
+        "water": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://afterwork.vc/articles/investment-notes-prophero",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1919,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://afterwork.vc/articles/first-close",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1333,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

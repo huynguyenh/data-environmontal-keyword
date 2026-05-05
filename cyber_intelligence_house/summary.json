@@ -1,0 +1,107 @@
+{
+  "company_url": "https://www.cyberintelligencehouse.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cyberintelligencehouse.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9992,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environments": 3,
+    "preserved": 1,
+    "natural": 2,
+    "preserve": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://cyberintelligencehouse.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 728,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://cyberintelligencehouse.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://cyberintelligencehouse.com/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 884,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserved": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://cyberintelligencehouse.com/eula",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6138,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://cyberintelligencehouse.com/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 555,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyberintelligencehouse.com/get-started",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyberintelligencehouse.com/buy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyberintelligencehouse.com/defence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 380,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://cyberintelligencehouse.com/law-enforcement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

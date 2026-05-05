@@ -1,0 +1,123 @@
+{
+  "company_url": "https://www.nestria.ai",
+  "crawl_status": "success",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nestria.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 5632,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "erode": 1,
+    "environment": 4,
+    "environments": 5
+  },
+  "pages": [
+    {
+      "url": "https://nestria.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erode": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://nestria.ai/accessibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nestria.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nestria.ai/post/davos-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nestria.ai/post/security-and-safety-in-the-age-of-ai-lessons-from-the-mixpanel-incident",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1526,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://nestria.ai/post/nestria-ai-selected-for-eusair-ai-regulatory-sandbox-pilot",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://nestria.ai/post/securing-ai-generated-code-through-runtime-verification",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nestria.ai/post/llm-chatbot-prompt-injection-risk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 855,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://nestria.ai/post/cybersg-nestria",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nestria.ai/post/agentic-ai-in-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 504,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://nestria.ai/post/nestria-ai-joins-nvidia-inception",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    }
+  ]
+}

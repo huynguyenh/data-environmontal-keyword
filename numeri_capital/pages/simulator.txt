@@ -1,0 +1,4 @@
+Numeri V2 Select Funds Select fund Venture Fund II Venture Fund I Fund of Funds Web3 fund Staking fund DeFi fund Blockchain Fund investment amount target term 1 2 3 4 5 6 7 8 9 10 Minimum investment amount: ${{ numberFormat(min_amount) }} Management Fee Performance Fee result Total Investment Amount $ {{ numberFormat(investment_amount) }} Total Exit Fee $ {{ numberFormat(exit_fee) }} Profit ({{ roi }}%) +${{ numberFormat(profit) }} (zero) Total $ {{ numberFormat(total) }} Get our latest insights, research and updates. subscribe Subscribe for updates To receive valuable insights, industry leading research and relevant
+                updates in crypto delivered
+                directly
+                to your email inbox, sign up below.

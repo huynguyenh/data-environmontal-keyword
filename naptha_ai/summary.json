@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.naptha.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://naptha.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 3960,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "energy": 7,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://naptha.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://naptha.ai/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naptha.ai/brand-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 461,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naptha.ai/site-map",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naptha.ai/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2049,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naptha.ai/pages/ai-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naptha.ai/pages/ai-service-providers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naptha.ai/pages/ai-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://naptha.ai/?landing=ai-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://naptha.ai/?landing=ai-platform&action=footer&ftext=comprehensive platform for AI development and deployment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://naptha.ai/?landing=ai-service-providers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://naptha.ai/?landing=ai-service-providers&action=footer&ftext=network for connecting with AI service providers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://naptha.ai/?landing=ai-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://naptha.ai/?landing=ai-services&action=footer&ftext=provider of enterprise AI services and solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://naptha.ai/post/launching-the-naptha-stack-v1-beta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

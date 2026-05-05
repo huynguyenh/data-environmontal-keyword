@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.wearecrane.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wearecrane.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6298,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "environment": 3,
+    "sustainability": 1,
+    "water": 5,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://wearecrane.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearecrane.com/pages/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 518,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://wearecrane.com/collections/activities/products/murder-at-the-gatsby-gala",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 587,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://wearecrane.com/collections/activities/products/the-banquet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 297,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearecrane.com/collections/activities/products/art-bar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 560,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://wearecrane.com/collections/activities/products/nom-nom-cinema",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 417,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearecrane.com/collections/activities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearecrane.com/collections/murder-mystery-dinner-series",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearecrane.com/pages/subscription",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearecrane.com/pages/spaces",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearecrane.com/pages/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 361,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearecrane.com/sitemap_products_1.xml?from=7802670055563&amp;to=8150716711051",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearecrane.com/collections/activities/products/the-dog-table",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 638,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 5
+      }
+    },
+    {
+      "url": "https://wearecrane.com/collections/activities/products/the-hero-is-dead",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 650,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://wearecrane.com/collections/activities/products/the-murder-at-cthulhu-manor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

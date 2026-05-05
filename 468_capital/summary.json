@@ -1,0 +1,168 @@
+{
+  "company_url": "https://468cap.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://468cap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5255,
+  "env_word_count": 37,
+  "env_orientation_raw": "0.70%",
+  "env_hits_breakdown": {
+    "energy": 24,
+    "climate": 5,
+    "natural": 2,
+    "solar": 2,
+    "sustainable": 1,
+    "waterproof": 1,
+    "waste": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://468cap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://468cap.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://468cap.com/imprint",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://468cap.com/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://468cap.com/sfdr",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://468cap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://468cap.com/battery-storage-company-terra-one-raises-7-5m-to-power-transition-to-green-energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 675,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "energy": 16,
+        "climate": 2,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://468cap.com/investors-back-askuis-unique-approach-to-process-automation-with-e4-3m-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://468cap.com/astroforge-raises-40m-series-a",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://468cap.com/karri-secures-pre-seed-to-launch-smart-walkie-talkie-for-kids-to-communicate-safely-with-parents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 638,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterproof": 1
+      }
+    },
+    {
+      "url": "https://468cap.com/codesphere-raises-18m-series-a",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://468cap.com/yoneda-labs-raises-4-million-to-build-foundation-model-for-chemists",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://468cap.com/userhub-secures-3-2m-to-help-saas-startups-monetize-and-scale",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://468cap.com/761-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 776,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://468cap.com/razor-group-acquires-us-amazon-aggregator-perch-and-announces-series-d-financing-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 574,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

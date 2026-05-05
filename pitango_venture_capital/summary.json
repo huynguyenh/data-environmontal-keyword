@@ -1,0 +1,179 @@
+{
+  "company_url": "https://www.pitango.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pitango.com/"
+  },
+  "translated": 0,
+  "total_word_count": 15998,
+  "env_word_count": 57,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "waste": 2,
+    "sustainability": 35,
+    "energy": 2,
+    "climate": 2,
+    "environment": 6,
+    "sustainable": 4,
+    "carbon": 2,
+    "environmental": 2,
+    "natural": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://pitango.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://pitango.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 711,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://pitango.com/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2002,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "energy": 2,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://pitango.com/sustainability/sustainability-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "climate": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://pitango.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 800,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "sustainability": 17,
+        "sustainable": 3,
+        "climate": 1,
+        "environment": 3,
+        "carbon": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://pitango.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pitango.com/resources/pitango-march-2026-newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 460,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pitango.com/resources/founder-story-anat-shakedd-nexite",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pitango.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pitango.com/resources/founder-story-orr-inbar-quanthealth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2012,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pitango.com/resources/founder-story-oded-melamed-ceo-at-quantum-source",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2324,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://pitango.com/resources/founder-story-oren-kaniel-appsflyer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1457,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://pitango.com/healthtech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 595,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://pitango.com/first",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://pitango.com/growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

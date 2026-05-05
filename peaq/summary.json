@@ -1,0 +1,183 @@
+{
+  "company_url": "https://www.peaq.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://peaq.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 20631,
+  "env_word_count": 60,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "air": 3,
+    "sustainable": 3,
+    "water": 2,
+    "energy": 14,
+    "purifiers": 1,
+    "pollution": 1,
+    "solar": 1,
+    "environment": 11,
+    "sustainability": 2,
+    "carbon": 2,
+    "natural": 2,
+    "environments": 8,
+    "environmental": 2,
+    "preserve": 2,
+    "preserves": 2,
+    "emissions": 2,
+    "ecology": 1
+  },
+  "pages": [
+    {
+      "url": "https://peaq.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://peaq.xyz/learn/community-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peaq.xyz/test/build-on-peaq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 522,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peaq.xyz/learn/peaqos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 417,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peaq.xyz/test/grant-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peaq.xyz/learn/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peaq.xyz/learn/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1139,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "air": 3,
+        "sustainable": 2,
+        "water": 2,
+        "energy": 2,
+        "purifiers": 1,
+        "pollution": 1,
+        "solar": 1,
+        "environment": 1,
+        "sustainability": 2,
+        "carbon": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://peaq.xyz/learn/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peaq.xyz/test/join-peaq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peaq.xyz/test/robotics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://peaq.xyz/test/developers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 534,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peaq.xyz/launch/machine-markets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peaq.xyz/launch/launch-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peaq.xyz/launch/machine-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://peaq.xyz/purple-paper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15201,
+      "env_hits_count": 39,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 11,
+        "environments": 8,
+        "environment": 9,
+        "environmental": 2,
+        "sustainable": 1,
+        "preserve": 2,
+        "preserves": 2,
+        "emissions": 2,
+        "ecology": 1
+      }
+    }
+  ]
+}

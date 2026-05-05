@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.nansen.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 29658,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "preserving": 3,
+    "environment": 6,
+    "erode": 1,
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://nansen.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1517,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nansen.ai/post/aztec-nansen-permissionless-rewards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1874,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserving": 3
+      }
+    },
+    {
+      "url": "https://nansen.ai/post/are-crypto-transactions-traceable-the-truth-about-blockchain-privacy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2774,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nansen.ai/post/defai-explained-everything-you-need-to-know-about-decentralized-finance-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nansen.ai/post/how-to-stake-solana-on-ledger-complete-guide-for-0-commission-on-sol",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1780,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://nansen.ai/brand",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 512,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nansen.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nansen.ai/affiliates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 674,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nansen.ai/categories/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 719,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erode": 1
+      }
+    },
+    {
+      "url": "https://nansen.ai/post/nansen-points-s03-partner-spotlight-solana-name-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1800,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nansen.ai/post/top-crypto-analytics-platforms-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3548,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nansen.ai/post/top-crypto-research-tools-essential-platforms-for-onchain-analysis-market-insights-2025-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2938,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nansen.ai/post/the-best-crypto-trading-tools-for-2025-onchain-analytics-advanced-platforms-ai-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2587,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nansen.ai/post/top-crypto-analytics-platforms-used-by-vcs-for-strategic-insights-due-diligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2462,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://nansen.ai/post/what-is-stader-labs-liquid-staking-platform-for-bigger-rewards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3844,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    }
+  ]
+}

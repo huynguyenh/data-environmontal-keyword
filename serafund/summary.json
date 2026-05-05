@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.serafund.co",
+  "crawl_status": "success",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://serafund.co/"
+  },
+  "translated": 0,
+  "total_word_count": 16930,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "preserve": 2,
+    "water": 1,
+    "air": 2,
+    "environments": 1,
+    "environment": 2,
+    "waters": 2,
+    "preservation": 1,
+    "toxic": 3,
+    "preserving": 2
+  },
+  "pages": [
+    {
+      "url": "https://serafund.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://serafund.co/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://serafund.co/writings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://serafund.co/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://serafund.co/post/visionaries-in-villette-the-x-summit-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1500,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "preserve": 2,
+        "water": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://serafund.co/post/redefining-blockchain-jiritsu-s-game-changing-approach-to-smart-contracts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1278,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://serafund.co/post/the-inaugural-venture-summit-in-vancouver-not-just-business-as-usual",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 515,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 1,
+        "environment": 1,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://serafund.co/post/building-derivatives-on-starknet-with-zkx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1878,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://serafund.co/post/x-summit-the-event-of-the-year",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 730,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://serafund.co/post/magpie-a-breakthrough-in-blockchain-interoperability-and-liquidity-aggregation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1012,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://serafund.co/post/deepwaters-rethinking-defi-through-the-lense-of-equality",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1861,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "toxic": 3,
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://serafund.co/post/research-to-earn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://serafund.co/post/serafund-defi-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

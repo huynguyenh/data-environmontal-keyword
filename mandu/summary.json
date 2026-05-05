@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.mandu.com.vn",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "vi",
+  "languages_available": {
+    "en": "https://www.mandu.com.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 1641,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://mandu.com.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandu.com.vn/chinhsachvadieukhoan",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 579,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandu.com.vn/nhacungcap",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandu.com.vn/dieukhoandichvu",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 233,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandu.com.vn/vechungtoi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 365,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandu.com.vn/tuyendung",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

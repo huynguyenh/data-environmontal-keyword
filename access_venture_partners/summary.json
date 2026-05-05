@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.accessvp.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://accessvp.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6198,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "sustainable": 1,
+    "waterhouse": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://accessvp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 375,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://accessvp.com/our-approach",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessvp.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 578,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessvp.com/our-focus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 458,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://accessvp.com/work-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessvp.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessvp.com/blog-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 578,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessvp.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1494,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterhouse": 1
+      }
+    },
+    {
+      "url": "https://accessvp.com/expert-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessvp.com/talent-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessvp.com/blog-2/page/2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 597,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://accessvp.com/blog-2/page/3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessvp.com/blog-2/page/7",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessvp.com/conact",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessvp.com/blog-2/page/1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 578,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

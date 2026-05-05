@@ -1,0 +1,74 @@
+{
+  "company_url": "https://www.pomelofashion.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pomelofashion.com/kh/en/",
+    "th": "https://pomelofashion.com/th/th/",
+    "id": "https://pomelofashion.com/id/id/"
+  },
+  "translated": 0,
+  "total_word_count": 835,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://pomelofashion.com/global/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pomelofashion.com/global/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 332,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pomelofashion.com/global/en/ttb-home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pomelofashion.com/global/en/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pomelofashion.com/global/en/info/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pomelofashion.com/global/en/info/returns",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pomelofashion.com/global/en/info/shipping",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

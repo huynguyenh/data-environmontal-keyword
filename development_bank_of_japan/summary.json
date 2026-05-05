@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.dbj.jp",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://dbj.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 72,
+  "env_word_count": 1,
+  "env_orientation_raw": "1.39%",
+  "env_hits_breakdown": {
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://dbj.jp/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://dbj.jp/service/sustainability_rating",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dbj.jp/sustainability/management/humanrights.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dbj.jp/sustainability/effort/foundation",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "company_url": "https://venturesquare.net",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "https://venturesquare.net/"
+  },
+  "translated": 0,
+  "total_word_count": 10760,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "environment": 4,
+    "environments": 1,
+    "sustainable": 2,
+    "energy": 4
+  },
+  "pages": [
+    {
+      "url": "https://venturesquare.net/",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venturesquare.net/1080106",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1155,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://venturesquare.net/1079889",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 875,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venturesquare.net/1080166",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1187,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://venturesquare.net/1079997",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1009,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://venturesquare.net/1080259",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1134,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://venturesquare.net/application/%ec%b0%bd%ec%97%85%ea%b5%90%ec%9c%a1",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venturesquare.net/announcement/1080026",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venturesquare.net/application/%ec%82%ac%ec%97%85%ed%99%94",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venturesquare.net/1080056",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1371,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://venturesquare.net/application/%ec%a0%95%ec%b1%85%ec%9e%90%ea%b8%88",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venturesquare.net/announcement/1080034",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venturesquare.net/announcement/1080027",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venturesquare.net/1079981",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 996,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://venturesquare.net/1078926",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2415,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

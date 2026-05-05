@@ -1,0 +1,202 @@
+{
+  "company_url": "https://www.oak.group",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://oak.group/"
+  },
+  "translated": 0,
+  "total_word_count": 10602,
+  "env_word_count": 83,
+  "env_orientation_raw": "0.78%",
+  "env_hits_breakdown": {
+    "sustainable": 9,
+    "environment": 6,
+    "carbon": 8,
+    "environmental": 3,
+    "sustainability": 38,
+    "emissions": 3,
+    "energy": 4,
+    "climate": 5,
+    "emission": 6,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://oak.group/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oak.group/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1325,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 3,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://oak.group/ESG",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 726,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "environment": 3,
+        "sustainability": 5,
+        "carbon": 7,
+        "emissions": 3,
+        "sustainable": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://oak.group/services/philanthropic-advisory-and-impact-giving",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 790,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://oak.group/services/bespoke-fund-solutions-and-special-projects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 664,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://oak.group/services/listed-fund-advisory-and-administration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 690,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://oak.group/services/private-trust-company-ptc-formation-and-administration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 785,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://oak.group/services/corporate-governance-and-secretarial-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 685,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "emission": 1,
+        "sustainable": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://oak.group/services/global-offshore-incorporations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 678,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "emission": 1,
+        "sustainable": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://oak.group/services/specialised-fund-accounting-and-financial-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 782,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "emission": 1,
+        "sustainable": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://oak.group/services/strategic-trust-structuring-and-stewardship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 794,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://oak.group/services/corporate-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 636,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "emission": 1,
+        "sustainable": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://oak.group/services/escrow-and-independent-security-trustee-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 701,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "emission": 1,
+        "sustainable": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://oak.group/services/corporate-domiciliation-and-leadership-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "emission": 1,
+        "sustainable": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://oak.group/services/global-tax-compliance-and-wealth-reporting",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

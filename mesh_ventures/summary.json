@@ -1,0 +1,112 @@
+{
+  "company_url": "https://www.mesh.vc",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mesh.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 15615,
+  "env_word_count": 54,
+  "env_orientation_raw": "0.35%",
+  "env_hits_breakdown": {
+    "environments": 15,
+    "environmental": 5,
+    "emitters": 1,
+    "preserve": 2,
+    "energy": 3,
+    "environment": 4,
+    "air": 16,
+    "sustainability": 2,
+    "emissions": 3,
+    "preserving": 1,
+    "emission-free": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://mesh.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 725,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mesh.vc/reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mesh.vc/reports/the-importance-of-optoelectronics-for-augmented-reality-glasses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2207,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "environmental": 1,
+        "emitters": 1,
+        "preserve": 2
+      }
+    },
+    {
+      "url": "https://mesh.vc/reports/autonomous-driving-in-2025-state-of-the-industry-and-the-road-ahead",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3574,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://mesh.vc/reports/automating-logistics-freight-and-the-first-middle-miles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4391,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "air": 15,
+        "energy": 2,
+        "sustainability": 1,
+        "environmental": 2,
+        "environments": 8,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://mesh.vc/reports/automating-logistics-last-mile-delivery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1761,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "preserving": 1,
+        "sustainability": 1,
+        "emissions": 1,
+        "emission-free": 1
+      }
+    },
+    {
+      "url": "https://mesh.vc/reports/automating-logistics-robotics-in-the-warehouse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2847,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environments": 2,
+        "environmental": 2,
+        "waste": 1,
+        "air": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "company_url": "https://www.antsinnovate.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://antsinnovate.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2044,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.39%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "energy-efficient": 1,
+    "energy": 2,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://antsinnovate.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy-efficient": 1,
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://antsinnovate.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 459,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://antsinnovate.com/copy-of-the-team-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://antsinnovate.com/ourbrands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://antsinnovate.com/our-brands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://antsinnovate.com/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 652,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

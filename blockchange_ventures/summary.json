@@ -1,0 +1,101 @@
+{
+  "company_url": "https://www.blockchange.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 2126,
+  "env_word_count": 41,
+  "env_orientation_raw": "1.93%",
+  "env_hits_breakdown": {
+    "climate": 2,
+    "natural": 1,
+    "energy": 4,
+    "water": 3,
+    "waterborne": 1,
+    "erosion": 1,
+    "environments": 1,
+    "sustainability": 5,
+    "environment": 2,
+    "environmental": 5,
+    "environmentally-friendly": 1,
+    "waste": 3,
+    "ecological": 1,
+    "sustainable": 7,
+    "wastes": 1,
+    "carbon": 1,
+    "emissions": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://blockchange.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 454,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockchange.vc/cdn-cgi/content?id=UsC3r5eDggH_CyB3FMZxVOL67_yFe3WxJFtLKIsxP2c-1777994267.6050658-1.0.1.1-t3NuKjvjLVjOlio7kiNxG2DxEpI8Q.XljR31pEKRXHM",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 649,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "natural": 1,
+        "energy": 1,
+        "water": 2,
+        "waterborne": 1,
+        "erosion": 1,
+        "environments": 1,
+        "sustainability": 3,
+        "environment": 1,
+        "environmental": 1,
+        "environmentally-friendly": 1,
+        "waste": 1,
+        "ecological": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://blockchange.vc/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockchange.vc/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 454,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockchange.vc/cdn-cgi/content?id=bJiZemR3vym5SqygD8o3oMtgMj833z4zSI3eq7Dud6Y-1777994270.902223-1.0.1.1-uyCXhcy.GvakZKpKiBr3j4u5tnxE7QO2cBWJZRGGvRg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "energy": 3,
+        "wastes": 1,
+        "sustainability": 2,
+        "carbon": 1,
+        "waste": 2,
+        "environmental": 4,
+        "climate": 1,
+        "emissions": 1,
+        "environment": 1,
+        "water": 1,
+        "environmentally": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Developer - eKYC & Fraud - InsightGenie Log in Solutions ‎ ‎ · Finance ‎ ‎ · HR ‎ ‎ · Tailored Solutions Resources‎ ‎ ‎ · Customer Stories Developers‎ ‎ ‎ · Individual ‎ ‎ · Voice ‎ ‎ · eKYC & Fraud ‎ ‎ · SMEs ‎ ‎ · Video Pricing About‎ ‎ ‎ · Who we are ‎ ‎ · Our Team ‎ ‎ · Newsroom Solutions Finance HR Tailored Solutions Resources Resources Customer Stories Developers Individual Voice eKYC & Fraud SME Video Pricing About Who we are Our team Newsroom Login Try demo now Get Score Audio - Fraud This is an API to get the fraud score using the ID of the audio file. Authorization Authorization: Bearer token HTTP: bearerAuth HTTP Authorization Scheme: bearer Base URL The base URL for all API requests is: https://api.bizbaz.tech Copy Endpoints POST /get-score{id} Copy Get score of audio file. Parameters id: The ID of the audio file (String). Response Returns a JSON object with the following properties: Response Description fraud: fraud score. Conscientiousness: conscientiousness score. Integrity: integrity score. Example Request:
+GET /get-score{id}
+
+{
+    "id": "39875g3bh3hid5",
+}
+
+
+Response:
+{
+    "scoreType": "audio",
+    "audioServiceType": "fraud",
+    "scores": { 
+"audioSubScores": { 
+"fraud": 5, 
+"conscientiousness": 1, 
+"integrity": 5 
+}, 
+"score": 610 
+    } 
+} Copy Errors This API uses the following error codes: Error Codes Description 400 Bad Request: The request was malformed or missing required parameters. 401 Unauthorized: The API key provided was invalid or missing. 404 Not Found: The requested resource was not found. 500 Internal Server Error: An unexpected error occurred on the server. Solutions Finance HR Tailored Solutions Resources Customer Stories Individual Voice eKYC & Fraud SME Video Pricing About Who we are Our team Newsroom 13 Kakit Bukit Road 1, #04-06 Singapore 415928 hello@InsightGenie.ai © 2025 InsightGenie. Privacy Terms of Service close bars chevron-circle-down Code Snippet ma-customfonts 3.4.2

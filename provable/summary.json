@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.provable.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://provable.com/"
+  },
+  "translated": 0,
+  "total_word_count": 17558,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "preserves": 2,
+    "emitted": 1,
+    "energy": 1,
+    "natural": 1,
+    "environments": 1,
+    "emission": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://provable.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://provable.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://provable.com/blog/from-leo-to-shield-a-stronger-privacy-wallet-on-aleo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1143,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://provable.com/blog/announcing-also-stack-v4-6-0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2576,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "emitted": 1,
+        "energy": 1,
+        "natural": 1,
+        "preserves": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://provable.com/blog/interfaces-and-dynamic-dispatch-in-leo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://provable.com/blog/introducing-shield",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 709,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://provable.com/blog/announcing-aleo-stack-v4-5-0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1743,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://provable.com/blog/fuzzing-the-Aleo-VM",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1413,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://provable.com/blog/announcing-aleo-stack-v4-4-0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 875,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://provable.com/blog/provable-acquires-leo-wallet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 758,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://provable.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://provable.com/blog/introducing-new-provable-explorer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 399,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://provable.com/blog/announcing-aleo-stack-v4-3-0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2538,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://provable.com/blog/announcing-aleo-stack-v4.2.0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2015,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://provable.com/blog/announcing-snarkOS-v4.1.0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1326,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    }
+  ]
+}

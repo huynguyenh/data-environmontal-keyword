@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.thegentlebros.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thegentlebros.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5849,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "waters": 1
+  },
+  "pages": [
+    {
+      "url": "https://thegentlebros.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegentlebros.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://thegentlebros.com/catquest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegentlebros.com/catquest/presskit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegentlebros.com/support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegentlebros.com/slashyhero/presskit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegentlebros.com/catquest2/presskit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegentlebros.com/physical-release-cat-quest-pawsome-pack-is-out",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegentlebros.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegentlebros.com/slashyhero",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegentlebros.com/making-sequel-postmortem-cat-quest-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1844,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://thegentlebros.com/introducing-the-third-installment-in-the-cat-quest-series-cat-quest-pirates-of-the-purribean",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegentlebros.com/giveaway-terms-and-conditions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegentlebros.com/catquest2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegentlebros.com/the-gentlebros-is-leveling-up",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 524,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

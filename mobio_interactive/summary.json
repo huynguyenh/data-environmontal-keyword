@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.mobiointeractive.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mobiointeractive.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6789,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "ecological": 2
+  },
+  "pages": [
+    {
+      "url": "https://mobiointeractive.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobiointeractive.com/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobiointeractive.com/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobiointeractive.com/full-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobiointeractive.com/population-health-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobiointeractive.com/payors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 487,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobiointeractive.com/amdtx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobiointeractive.com/age-suitability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mobiointeractive.com/precision-psychiatry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 698,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "ecological": 2
+      }
+    },
+    {
+      "url": "https://mobiointeractive.com/science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobiointeractive.com/publications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 948,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mobiointeractive.com/backing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobiointeractive.com/health-systems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 536,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobiointeractive.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobiointeractive.com/pharma",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 415,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.fulgur.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://fulgur.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 1451,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://fulgur.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1088,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://fulgur.ventures/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fulgur.ventures/funding",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fulgur.ventures/lightning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

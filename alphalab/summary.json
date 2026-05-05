@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.alphalab.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://alphalab.org/"
+  },
+  "translated": 0,
+  "total_word_count": 10827,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "sustainable": 1,
+    "environments": 2,
+    "waste": 2,
+    "energy": 5,
+    "solar": 3
+  },
+  "pages": [
+    {
+      "url": "https://alphalab.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 981,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://alphalab.org/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alphalab.org/tracks/gear",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 720,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alphalab.org/tracks/software",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1320,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://alphalab.org/tracks/health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1318,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://alphalab.org/2025-cohort",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 505,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://alphalab.org/accessibility-statement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alphalab.org/tracks-robotics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 801,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alphalab.org/tracks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alphalab.org/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1447,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alphalab.org/2026-cohort",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 565,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "solar": 3
+      }
+    },
+    {
+      "url": "https://alphalab.org/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alphalab.org/news?paged=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alphalab.org/news?paged=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://alphalab.org/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1510,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

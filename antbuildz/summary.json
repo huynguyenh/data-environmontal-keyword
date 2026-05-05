@@ -1,0 +1,179 @@
+{
+  "company_url": "https://www.antbuildz.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://antbuildz.com/"
+  },
+  "translated": 0,
+  "total_word_count": 74180,
+  "env_word_count": 63,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "wasted": 1,
+    "environments": 13,
+    "energy": 6,
+    "environmental": 3,
+    "water": 10,
+    "emissions": 4,
+    "eco-friendly": 1,
+    "environmentally": 2,
+    "air": 20,
+    "emit": 1,
+    "pollutants": 1
+  },
+  "pages": [
+    {
+      "url": "https://antbuildz.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3872,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://antbuildz.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1327,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://antbuildz.com/userguide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1620,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://antbuildz.com/equipments/diesel_articulating_boomlift",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11643,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://antbuildz.com/equipments/test_and_measurement_instrument",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5946,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environmental": 3
+      }
+    },
+    {
+      "url": "https://antbuildz.com/equipments/electric_scissor_lift",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11360,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "water": 4,
+        "emissions": 2,
+        "environments": 5,
+        "eco-friendly": 1,
+        "environmentally": 2
+      }
+    },
+    {
+      "url": "https://antbuildz.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://antbuildz.com/equipments/singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10462,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "air": 11,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://antbuildz.com/equipments/standard_telehandler",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10442,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 3
+      }
+    },
+    {
+      "url": "https://antbuildz.com/blogs/1?category=6743ec90f30027487567af86",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 593,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://antbuildz.com/how_to_buy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 951,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://antbuildz.com/Top 10 Differences Between Antbuildz Marketplace and Web Store",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://antbuildz.com/buy/aluminium_scaffolding_tower",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4786,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "air": 2,
+        "water": 6,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://antbuildz.com/equipments/diesel_forklift",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10975,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "air": 4,
+        "environments": 3,
+        "emissions": 2,
+        "energy": 1,
+        "emit": 1,
+        "pollutants": 1
+      }
+    },
+    {
+      "url": "https://antbuildz.com/ai?ref=%2F",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.misfits.capital",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://misfits.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 2369,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "air": 2,
+    "pollution": 1
+  },
+  "pages": [
+    {
+      "url": "https://misfits.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://misfits.capital/why-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://misfits.capital/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 390,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://misfits.capital/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://misfits.capital/join-misfits",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://misfits.capital/cancellation-refund-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 451,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://misfits.capital/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 576,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://misfits.capital/deals/0dnws",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://misfits.capital/deals/22a5s",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://misfits.capital/deals/2ty84",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://misfits.capital/deals/73dhe",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://misfits.capital/amit-tyagi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://misfits.capital/deals/ayffs",
+      "lang": "et",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://misfits.capital/deals/b74ok",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://misfits.capital/deals/d9pj3",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

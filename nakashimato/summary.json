@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.nakashimato.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://nakashimato.com/"
+  },
+  "translated": 0,
+  "total_word_count": 293,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://nakashimato.com/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nakashimato.com/about/message.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nakashimato.com/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nakashimato.com/about/history.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

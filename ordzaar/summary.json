@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.ordzaar.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ordzaar.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7785,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.24%",
+  "env_hits_breakdown": {
+    "preserve": 4,
+    "sustainability": 1,
+    "water": 7,
+    "natural": 3,
+    "contaminated": 1,
+    "waste": 1,
+    "wasted": 1,
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://ordzaar.com/",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ordzaar.com/applications/new",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ordzaar.com/portfolio?tab=ordinals&subtab=offers_received",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ordzaar.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 674,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ordzaar.com/status",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ordzaar.com/collections",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ordzaar.com/tools",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ordzaar.com/tools/collection-image-meta-gen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ordzaar.com/tools/art-compression",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ordzaar.com/inscribe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ordzaar.com/tools/psbt-decoder",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ordzaar.com/blog/clavicular-looksmaxxing-with-peptides-the-2026-deep-dive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2423,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "water": 7,
+        "natural": 3,
+        "contaminated": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://ordzaar.com/blog/skin-quality-looksmaxxing-peptides-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2582,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://ordzaar.com/blog/in-blockchain-s-labyrinth-a-quest-for-merchandising",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 922,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://ordzaar.com/blog/collecting-rare-sats-on-bitcoin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 875,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "preservation": 1
+      }
+    }
+  ]
+}

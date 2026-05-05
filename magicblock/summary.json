@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.magicblock.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://magicblock.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 6483,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "environments": 3,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://magicblock.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://magicblock.xyz/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magicblock.xyz/use-case-consumer-apps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 392,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magicblock.xyz/magic-incubator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magicblock.xyz/fully-onchain-gaming",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 385,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magicblock.xyz/high-frequency-trading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://magicblock.xyz/brand-asset-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magicblock.xyz/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2191,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://magicblock.xyz/solana-depin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 694,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://magicblock.xyz/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magicblock.xyz/style-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magicblock.xyz/quest-form",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magicblock.xyz/quickstart",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magicblock.xyz/quest-signup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magicblock.xyz/blog/april2026-recap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 592,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

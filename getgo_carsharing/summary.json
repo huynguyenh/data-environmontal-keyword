@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.getgo.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://getgo.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 5336,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "recharge": 2,
+    "waterway": 1
+  },
+  "pages": [
+    {
+      "url": "https://getgo.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 758,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/locations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/home.html?103.7434767608",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/download-the-app",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/home.html?103.9362503432",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/vehicles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/getdeals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/home.html?103.7920579402",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/first-drive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 931,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recharge": 2
+      }
+    },
+    {
+      "url": "https://getgo.sg/rates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/home.html?103.95281606",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/home.html?103.8449361844",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/home.html?103.9475345628",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getgo.sg/getdeals/bettervision-enjoy-20-off-regular-priced-frames-sunglasses-and-regular-priced-lense",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 702,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterway": 1
+      }
+    }
+  ]
+}

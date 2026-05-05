@@ -1,0 +1,66 @@
+{
+  "company_url": "https://skydeck.vc",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://skydeck.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 2105,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.24%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://skydeck.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://skydeck.vc/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://skydeck.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skydeck.vc/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skydeck.vc/associate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 676,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "climate": 1
+      }
+    }
+  ]
+}

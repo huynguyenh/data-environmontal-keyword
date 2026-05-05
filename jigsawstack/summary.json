@@ -1,0 +1,136 @@
+{
+  "company_url": "https://www.jigsawstack.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://jigsawstack.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4440,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://jigsawstack.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 447,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 747,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/updates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/ai-search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 383,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/object-detection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/speech-to-text",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/dashboard",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/docs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/blog",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/ai-web-scraper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/vocr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/classification",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/auth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jigsawstack.com/auth/integration/callback",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

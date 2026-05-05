@@ -1,0 +1,110 @@
+{
+  "company_url": "https://www.bamboobowls.com",
+  "crawl_status": "partial",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bamboobowls.com/"
+  },
+  "translated": 0,
+  "total_word_count": 846,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.24%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://bamboobowls.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bamboobowls.com/about-us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamboobowls.com/events",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamboobowls.com/givings",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamboobowls.com/blog",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamboobowls.com/chefs-and-bowls",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamboobowls.com/chefs",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamboobowls.com/blog/brain-on-sugar",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 655,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamboobowls.com/mobile/home",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamboobowls.com/desktop/slots/pragmatic?PromotionCategory=Jackpot+Play+Games",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamboobowls.com/desktop/arcade",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

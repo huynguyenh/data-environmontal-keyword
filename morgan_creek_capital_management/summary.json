@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.morgancreekcap.com",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://morgancreekcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12123,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "natural": 1,
+    "environments": 3,
+    "energy": 3
+  },
+  "pages": [
+    {
+      "url": "https://morgancreekcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 380,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morgancreekcap.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1662,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://morgancreekcap.com/customized-advisory-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 542,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://morgancreekcap.com/alternative-investment-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 754,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://morgancreekcap.com/morgan-creek-digital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1559,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://morgancreekcap.com/opportunistic-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://morgancreekcap.com/asia-private-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 864,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morgancreekcap.com/market-commentary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://morgancreekcap.com/risk-managed-bitcoin-fund-new",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 634,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://morgancreekcap.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4145,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://morgancreekcap.com/venture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 583,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morgancreekcap.com/hedge-funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morgancreekcap.com/morgan-creek-digital/-%09https://chain.link/%20",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morgancreekcap.com/morgan-creek-digital/-%09https://filecoin.io",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morgancreekcap.com/morgan-creek-digital/-%09https://www.orca.so",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

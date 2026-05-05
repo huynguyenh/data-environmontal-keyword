@@ -1,0 +1,93 @@
+{
+  "company_url": "https://www.starship.vc",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://starship.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 10960,
+  "env_word_count": 62,
+  "env_orientation_raw": "0.57%",
+  "env_hits_breakdown": {
+    "energy": 9,
+    "environment": 2,
+    "waste": 5,
+    "solar": 9,
+    "solar-first": 1,
+    "preservatives": 1,
+    "sustainable": 1,
+    "emissions": 2,
+    "water": 10,
+    "watersheds": 3,
+    "recharged": 1,
+    "natural": 3,
+    "air": 12,
+    "environments": 1,
+    "climate": 1,
+    "recycle": 1
+  },
+  "pages": [
+    {
+      "url": "https://starship.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://starship.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3846,
+      "env_hits_count": 44,
+      "env_hits_breakdown": {
+        "waste": 4,
+        "energy": 3,
+        "solar": 5,
+        "solar-first": 1,
+        "preservatives": 1,
+        "sustainable": 1,
+        "emissions": 2,
+        "water": 10,
+        "watersheds": 3,
+        "recharged": 1,
+        "natural": 2,
+        "air": 8,
+        "environments": 1,
+        "environment": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://starship.vc/ren-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2448,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "solar": 4,
+        "waste": 1,
+        "energy": 4,
+        "air": 4,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://starship.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4373,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recycle": 1,
+        "energy": 1
+      }
+    }
+  ]
+}

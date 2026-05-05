@@ -1,0 +1,150 @@
+{
+  "company_url": "https://haf.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://haf.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 4197,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "climate": 3,
+    "natural": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://haf.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 535,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haf.vc/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://haf.vc/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 397,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haf.vc/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haf.vc/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://haf.vc/pitch-to-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haf.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haf.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haf.vc/team/abhishek-nori",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haf.vc/team/medha-mallela",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haf.vc/team/mahima-rao",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haf.vc/team/rathnakar-samavedam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haf.vc/team/kalyan-sivalenka",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://haf.vc/news/hyderabad-angels-fund-haf-launches-sebi-category-1-fund-to-boost-early-stage-startup-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 750,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haf.vc/news/funding-and-acquisitions-in-indian-startup-this-week",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 834,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    }
+  ]
+}

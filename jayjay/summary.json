@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.jayjay.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://jayjay.co/"
+  },
+  "translated": 0,
+  "total_word_count": 17948,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "sustainable": 4,
+    "water": 1,
+    "environments": 1,
+    "environment": 6,
+    "air": 2,
+    "eco-friendly": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://jayjay.co/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jayjay.co/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jayjay.co/product-manager",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1674,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://jayjay.co/concept-art-games-animation",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1230,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://jayjay.co/courses-management?type=all",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jayjay.co/marketing-manager",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1446,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jayjay.co/hr-manager",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1472,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jayjay.co/3d-animator-di-maya",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jayjay.co/graphic-designer",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1703,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jayjay.co/ilustrasi-buku-anak",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1652,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "air": 2,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://jayjay.co/media",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jayjay.co/creative-director",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1427,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jayjay.co/landscape-designer",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1894,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "eco-friendly": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://jayjay.co/courses-marketing?type=all",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jayjay.co/e-commerce-specialist",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1696,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

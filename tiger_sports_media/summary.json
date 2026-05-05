@@ -1,0 +1,88 @@
+{
+  "company_url": "https://www.tigersportsmedia.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tigersportsmedia.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2833,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environments": 3
+  },
+  "pages": [
+    {
+      "url": "https://tigersportsmedia.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 740,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://tigersportsmedia.com/copy-of-about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 560,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tigersportsmedia.com/about-4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tigersportsmedia.com/copy-of-who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 414,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tigersportsmedia.com/copy-of-contact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tigersportsmedia.com/copy-of-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://tigersportsmedia.com/copy-of-publications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://tigersportsmedia.com/clients",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

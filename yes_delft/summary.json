@@ -1,0 +1,218 @@
+{
+  "company_url": "https://www.yesdelft.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://yesdelft.com/"
+  },
+  "translated": 0,
+  "total_word_count": 16679,
+  "env_word_count": 111,
+  "env_orientation_raw": "0.67%",
+  "env_hits_breakdown": {
+    "recycling": 1,
+    "energy": 8,
+    "sustainability": 5,
+    "environment": 9,
+    "sustainable": 33,
+    "pollution": 6,
+    "waste": 4,
+    "waterways": 5,
+    "environmental": 6,
+    "water": 12,
+    "emitted": 1,
+    "carbon": 3,
+    "preservatives": 1,
+    "emissions": 7,
+    "emission": 4,
+    "environmentally": 1,
+    "water-resistant": 1,
+    "environments": 1,
+    "toxic": 1,
+    "air": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://yesdelft.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 844,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://yesdelft.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 961,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yesdelft.com/about/work-at-yesdelft",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 952,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://yesdelft.com/stories/oasys-now-dealing-with-your-dna-data-ethically",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1450,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yesdelft.com/stories/noria-sustainable-innovators-combatting-plastic-pollution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1348,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "sustainable": 10,
+        "pollution": 5,
+        "waste": 2,
+        "waterways": 5,
+        "environment": 1,
+        "environmental": 1,
+        "water": 8
+      }
+    },
+    {
+      "url": "https://yesdelft.com/stories/natures-principles-driving-sustainable-lactic-acid-production",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1379,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "emitted": 1,
+        "water": 2,
+        "carbon": 1,
+        "preservatives": 1
+      }
+    },
+    {
+      "url": "https://yesdelft.com/stories/effium-the-sustainable-cooking-pan-revolution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1435,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "environment": 2,
+        "energy": 4,
+        "carbon": 2,
+        "sustainability": 1,
+        "water": 1,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://yesdelft.com/stories/we4sea-emission-reduction-for-freight-ships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1220,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "emission": 3,
+        "environmental": 1,
+        "emissions": 3,
+        "sustainable": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://yesdelft.com/stories/renset-sustainable-building-power",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1137,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "environmental": 2,
+        "environmentally": 1,
+        "energy": 3,
+        "water-resistant": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://yesdelft.com/stories/smart-ship-steering-ships-to-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1287,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://yesdelft.com/stories/clevr-virtual-reality-impacting-the-real-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1156,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://yesdelft.com/stories/dawn-aerospace-travel-to-space-sustainably",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1211,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "emissions": 2,
+        "sustainable": 2,
+        "toxic": 1,
+        "environmental": 2,
+        "air": 1,
+        "pollution": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://yesdelft.com/about/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yesdelft.com/about/mentors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 870,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emission": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yesdelft.com/about/online-info-session",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 716,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

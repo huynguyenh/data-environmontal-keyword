@@ -1,0 +1,143 @@
+{
+  "company_url": "https://aguamazza.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aguamazza.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6354,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "waste": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://aguamazza.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aguamazza.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 600,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://aguamazza.com/capital-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aguamazza.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 698,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://aguamazza.com/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aguamazza.com/introducing-mavo-create-web-apps-entirely-by-writing-html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aguamazza.com/five-powerful-tips-and-tricks-for-web-developer-and-designers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aguamazza.com/introducing-jelly-navigation-menu-when-canvas-meets-paperjs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aguamazza.com/how-to-make-responsive-html-email-coding-with-easy-way",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aguamazza.com/an-introduction-to-building-and-sending-html-email-for-web-developers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aguamazza.com/replacing-jquery-with-vue-js-no-build-step-necessary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aguamazza.com/implications-of-thinking-in-blocks-instead-of-blobs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aguamazza.com/building-a-node-js-express-api-to-convert-markdown-to-html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aguamazza.com/building-a-node-js-express-api-to-convert-markdown-to-html-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aguamazza.com/how-to-make-responsive-html-email-coding-with-easy-way-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

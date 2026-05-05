@@ -1,0 +1,92 @@
+{
+  "company_url": "https://caucasus.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://caucasus.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 868,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://caucasus.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://caucasus.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caucasus.vc/portfolio",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caucasus.vc/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caucasus.vc/apply",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caucasus.vc/team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caucasus.vc/investment-criteria",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caucasus.vc/blog/news",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caucasus.vc/faq",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

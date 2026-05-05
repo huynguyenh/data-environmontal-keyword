@@ -1,0 +1,142 @@
+{
+  "company_url": "https://l1d.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 7431,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://l1d.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://l1d.com/regulatory-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1452,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://l1d.com/founders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://l1d.com/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://l1d.com/fadp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2328,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://l1d.com/registration-bern",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://l1d.com/registration-basel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://l1d.com/registration-zurich",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://l1d.com/unsubscribe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://l1d.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://l1d.com/symposium-2025",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 1001,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://l1d.com/symposium-2026",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 1001,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://l1d.com/L1D_cube_instructions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://l1d.com/social-media-guidelines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://l1d.com/summit-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "company_url": "https://www.regask.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://regask.com/",
+    "fr": "https://regask.com/fr/",
+    "ja": "https://regask.com/ja/",
+    "es": "https://regask.com/es/",
+    "zh": "https://regask.com/zh/",
+    "de": "https://regask.com/de/"
+  },
+  "translated": 0,
+  "total_word_count": 6000,
+  "env_word_count": 42,
+  "env_orientation_raw": "0.70%",
+  "env_hits_breakdown": {
+    "sustainability": 2,
+    "environment": 1,
+    "environments": 1,
+    "environmental": 6,
+    "recycling": 5,
+    "recyclable": 3,
+    "recyclability": 1,
+    "recyclage": 4,
+    "recyclables": 1,
+    "recyclabilit": 1,
+    "recyclingstandards": 1,
+    "recyclinggesetze": 1,
+    "recyclingkriterien": 1,
+    "emissions": 2,
+    "carbon": 2,
+    "emission": 3,
+    "sustainable": 2,
+    "emissionsminderungspotenzials": 1,
+    "emissionen": 1,
+    "toxic-free": 1,
+    "toxic": 2
+  },
+  "pages": [
+    {
+      "url": "https://regask.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1200,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://regask.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 536,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://regask.com/california-esg-advertising-bill",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "recycling": 4,
+        "recyclable": 2,
+        "recyclability": 1
+      }
+    },
+    {
+      "url": "https://regask.com/fr/projet-de-loi-californien-sur-la-publicite-esg",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "recyclage": 4,
+        "recyclables": 1,
+        "recyclabilit": 1,
+        "recyclable": 1
+      }
+    },
+    {
+      "url": "https://regask.com/ja/%e3%82%ab%e3%83%aa%e3%83%95%e3%82%a9%e3%83%ab%e3%83%8b%e3%82%a2%e5%b7%9e-esg-%e5%ba%83%e5%91%8a%e6%b3%95%e6%a1%88",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://regask.com/zh/%e5%8a%a0%e5%b7%9e-esg-%e5%b9%bf%e5%91%8a%e6%b3%95%e6%a1%88",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://regask.com/de/kalifornisches-esg-werbegesetz",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "recycling": 1,
+        "recyclingstandards": 1,
+        "recyclinggesetze": 1,
+        "recyclingkriterien": 1
+      }
+    },
+    {
+      "url": "https://regask.com/hkex-net-zero-esg-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 366,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "emissions": 2,
+        "carbon": 2,
+        "emission": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://regask.com/ja/%e9%a6%99%e6%b8%af%e8%a8%bc%e5%88%b8%e5%8f%96%e5%bc%95%e6%89%80-%e3%83%8d%e3%83%83%e3%83%88%e3%82%bc%e3%83%ad-esg-%e3%82%ac%e3%82%a4%e3%83%89",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://regask.com/es/guia-de-esg-de-cero-neto-de-hkex",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 524,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://regask.com/zh/%e9%a6%99%e6%b8%af%e4%ba%a4%e6%98%93%e6%89%80%e5%87%80%e9%9b%b6-esg-%e6%8c%87%e5%8d%97",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://regask.com/de/hkex-net-zero-esg-guide",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "emissionsminderungspotenzials": 1,
+        "emissionen": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://regask.com/toxic-free-food-act-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "toxic-free": 1,
+        "toxic": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://regask.com/fr/impact-de-la-loi-sur-les-aliments-non-toxiques",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 583,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://regask.com/es/impacto-de-la-ley-de-alimentos-libres-de-toxicos",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 576,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    }
+  ]
+}

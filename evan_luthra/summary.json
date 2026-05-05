@@ -1,0 +1,78 @@
+{
+  "company_url": "https://evanluthra.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 4955,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://evanluthra.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1446,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://evanluthra.com/evan-speaking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 771,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://evanluthra.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 663,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://evanluthra.com/work-with-evan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://evanluthra.com/story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://evanluthra.com/work-with-evan.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://evanluthra.com/index",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1446,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

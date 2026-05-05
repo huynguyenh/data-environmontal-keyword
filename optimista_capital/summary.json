@@ -1,0 +1,38 @@
+{
+  "company_url": "https://www.optimista.capital",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 390,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://optimista.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optimista.capital/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optimista.capital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

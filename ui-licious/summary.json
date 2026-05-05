@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.uilicious.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 14917,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "environments": 12,
+    "wasting": 4,
+    "environment": 2,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://uilicious.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1030,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://uilicious.com/tami-studio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 598,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://uilicious.com/browserstack-alternative",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 827,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://uilicious.com/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1055,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://uilicious.com/uilicious-cheatsheet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3406,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uilicious.com/ms-edge-testing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 799,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://uilicious.com/customers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uilicious.com/aboutus.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uilicious.com/playwright-cheatsheet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2044,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uilicious.com/safari-testing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 658,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://uilicious.com/uilicious-test-framework",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1255,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uilicious.com/saucelabs-alternative",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 829,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://uilicious.com/testingbot-alternative",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://uilicious.com/firefox-testing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 822,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://uilicious.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 300,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    }
+  ]
+}

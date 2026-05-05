@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.itiger.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.itiger.com/au/",
+    "zh": "https://www.itiger.com/au/hans/"
+  },
+  "translated": 0,
+  "total_word_count": 17060,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://itiger.com/sg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1993,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/commissions/fees/stocks_etf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/commissions/fees",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/commissions/fees/bond",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/commissions/others_fees/financing_interest_rates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/commissions/fees/fund_mall",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/commissions/fees/futures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2053,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://itiger.com/sg/about/license",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 322,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/commissions/cash_boost",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2069,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/commissions/cash_boost/stocks_etf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2069,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/about/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/commissions/fees/options_cbbcs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1041,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/commissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itiger.com/sg/hans/about",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

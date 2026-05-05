@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.beyondnextventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://beyondnextventures.com/",
+    "ja": "https://beyondnextventures.com/jp/"
+  },
+  "translated": 0,
+  "total_word_count": 5902,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "climate": 3,
+    "environmental": 5,
+    "sustainable": 6,
+    "conservation": 1,
+    "environment": 2,
+    "carbon": 1,
+    "energy": 1,
+    "sustainability": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://beyondnextventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://beyondnextventures.com/esg-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 460,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environmental": 4,
+        "sustainable": 6,
+        "climate": 1,
+        "conservation": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://beyondnextventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 497,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beyondnextventures.com/recruit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beyondnextventures.com/jp",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beyondnextventures.com/jp/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beyondnextventures.com/jp/esg-policy",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beyondnextventures.com/compliance",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beyondnextventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 785,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environment": 1,
+        "carbon": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://beyondnextventures.com/incubation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beyondnextventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1857,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://beyondnextventures.com/investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 353,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://beyondnextventures.com/insight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beyondnextventures.com/startupcareers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beyondnextventures.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

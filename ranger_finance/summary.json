@@ -1,0 +1,32 @@
+{
+  "company_url": "https://www.ranger.finance",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ranger.finance/"
+  },
+  "translated": 0,
+  "total_word_count": 2608,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://ranger.finance/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ranger.finance/build-a-bear-hackathon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2274,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "company_url": "https://oddiyana.ventures",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://oddiyana.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 1358,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "eco-friendly": 1,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://oddiyana.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "eco-friendly": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://oddiyana.ventures/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 333,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oddiyana.ventures/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oddiyana.ventures/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oddiyana.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oddiyana.ventures/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

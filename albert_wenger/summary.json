@@ -1,0 +1,156 @@
+{
+  "company_url": "https://continuations.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://continuations.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10263,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "environments": 4,
+    "environment": 3,
+    "water": 1,
+    "natural": 3,
+    "climate": 3,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://continuations.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://continuations.com/intent-based-collaboration-environments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 4,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://continuations.com/philosophy-mondays-values-part-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 825,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://continuations.com/philosophy-mondays-values-part-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 643,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://continuations.com/philosophy-mondays-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 966,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://continuations.com/more-thoughts-on-values-in-pretraining",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 665,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://continuations.com/inner-alignment-through-values-based-pretraining",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://continuations.com/thinking-about-ai-part-3-existential-risk-terminator-scenario",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1576,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://continuations.com/thinking-about-ai-part-3-existential-risk-loss-of-reality",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 550,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://continuations.com/thinking-about-ai-part-2-structural-risks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 798,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://continuations.com/thinking-about-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1747,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://continuations.com/leadership-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 365,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://continuations.com/facebook-and-speech-its-all-about-power",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 524,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://continuations.com/world-after-capital-taking-responsibility-intro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://continuations.com/learning-about-leaders-from-the-organizations-they-build",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

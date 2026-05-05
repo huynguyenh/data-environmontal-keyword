@@ -1,0 +1,151 @@
+{
+  "company_url": "https://www.thepyxis.co",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thepyxis.co/"
+  },
+  "translated": 0,
+  "total_word_count": 3214,
+  "env_word_count": 59,
+  "env_orientation_raw": "1.84%",
+  "env_hits_breakdown": {
+    "solar-assisted": 7,
+    "energy": 22,
+    "waterways": 1,
+    "sustainability": 2,
+    "emissions": 3,
+    "environments": 4,
+    "sustainable": 2,
+    "water": 7,
+    "natural": 1,
+    "carbon": 1,
+    "environment": 2,
+    "environmental": 1,
+    "waterfront": 1,
+    "solar": 2,
+    "recharge": 1,
+    "waters": 2
+  },
+  "pages": [
+    {
+      "url": "https://thepyxis.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar-assisted": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://thepyxis.co/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "waterways": 1,
+        "sustainability": 1,
+        "emissions": 1,
+        "energy": 4,
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thepyxis.co/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "water": 5,
+        "energy": 3,
+        "natural": 1,
+        "solar-assisted": 1
+      }
+    },
+    {
+      "url": "https://thepyxis.co/energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy": 2,
+        "solar-assisted": 1
+      }
+    },
+    {
+      "url": "https://thepyxis.co/electric-vessels/pyxis-one",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "environment": 1,
+        "emissions": 1,
+        "environmental": 1,
+        "sustainability": 1,
+        "waterfront": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://thepyxis.co/electric-vessels/pyxis-r",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "solar-assisted": 3,
+        "solar": 2,
+        "energy": 3,
+        "environments": 2,
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://thepyxis.co/news-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 1,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://thepyxis.co/news-insights/the-case-for-the-catamaran",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 954,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "emissions": 1,
+        "waters": 1,
+        "water": 2,
+        "energy": 4,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://thepyxis.co/electra",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "solar-assisted": 1
+      }
+    }
+  ]
+}

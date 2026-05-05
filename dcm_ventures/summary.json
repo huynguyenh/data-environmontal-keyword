@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.dcm.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dcm.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2603,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://dcm.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 759,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://dcm.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/locations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/companies?337fe5b7_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/companies?337fe5b7_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/companies?337fe5b7_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/companies?337fe5b7_page=4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/companies?337fe5b7_page=5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/companies?337fe5b7_page=6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/companies?337fe5b7_page=7",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/companies?337fe5b7_page=8",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/companies?337fe5b7_page=9",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcm.com/companies?337fe5b7_page=10",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.ethaum.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ethaum.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7012,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "waste": 2,
+    "wasting": 2,
+    "sustainability": 1,
+    "energy": 3
+  },
+  "pages": [
+    {
+      "url": "https://ethaum.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1780,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "wasting": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ethaum.com/f6s.com",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ethaum.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ethaum.com/ethaum-venture-partners-startup-summary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2467,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://ethaum.com/2014/07/01/standard-blog-post",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ethaum.com/2014/07/02/1914-translation-by-h-rackham-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 431,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ethaum.com/2014/07/03/video-post-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ethaum.com/2014/07/04/1914-translation-by-h-rackham",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ethaum.com/2014/07/04/gallery-post",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ethaum.com/2014/09/15/hello-world-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ethaum.com/2020/07/19/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ethaum.com/404-page",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ethaum.com/category/design",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ethaum.com/category/photography",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 397,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ethaum.com/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

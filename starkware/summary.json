@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.starkware.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://starkware.co/"
+  },
+  "translated": 0,
+  "total_word_count": 15065,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "environment": 5,
+    "watertight": 1,
+    "preserve": 1,
+    "carbon": 1,
+    "air": 2,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://starkware.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://starkware.co/vision-and-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1215,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "watertight": 1
+      }
+    },
+    {
+      "url": "https://starkware.co/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://starkware.co/submission-proposals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://starkware.co/use-cases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://starkware.co/starknet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1732,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://starkware.co/starkware-labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://starkware.co/starkex-ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://starkware.co/starkex",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2201,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://starkware.co/starkware-delegation-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1130,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://starkware.co/media-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://starkware.co/scaling-bitcoin-with-starks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://starkware.co/licenses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 500,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://starkware.co/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5316,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "air": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://starkware.co/resource/starks-starkex-and-starknet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 800,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

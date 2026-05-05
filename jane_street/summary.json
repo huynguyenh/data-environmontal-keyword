@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.janestreet.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    " en": "https://janestreet.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12947,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environments": 4,
+    "environment": 6
+  },
+  "pages": [
+    {
+      "url": "https://janestreet.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 207,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janestreet.com/join-jane-street/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1231,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janestreet.com/culture/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://janestreet.com/what-we-do/global-capital-markets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 201,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janestreet.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1115,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://janestreet.com/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janestreet.com/what-we-do/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 600,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://janestreet.com/what-we-do/client-offering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 934,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://janestreet.com/join-jane-street/interviewing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2179,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://janestreet.com/join-jane-street/machine-learning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 724,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janestreet.com/join-jane-street/programs-and-events?location=all-locations&program-type=all-programs&event-type=all-events&show-programs=false&show-events=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janestreet.com/ad-cookie-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 976,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janestreet.com/join-jane-street/departments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1939,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://janestreet.com/join-jane-street/programs-and-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janestreet.com/join-jane-street/internships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 649,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

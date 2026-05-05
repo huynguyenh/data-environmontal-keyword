@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.palexy.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.palexy.com/",
+    "ja": "https://www.palexy.com/ja"
+  },
+  "translated": 0,
+  "total_word_count": 14711,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "wastes": 4,
+    "waste": 1,
+    "wasted": 2
+  },
+  "pages": [
+    {
+      "url": "https://palexy.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://palexy.com/post/shifting-demographics-in-asia-in-its-impact-on-the-pet-care-industry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 833,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://palexy.com/post/the-tale-of-two-markets-what-vietnam-can-teach-thailand-about-retail-success",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 739,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://palexy.com/resources/the-president-of-crc-sports-and-lifestyle-vietnam-talks-about-palexy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://palexy.com/resources/pnj-accurately-assess-the-impact-of-activation-campaign",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://palexy.com/resources/survey-report-of-the-impact-of-covid-19-on-retailers-in-vn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://palexy.com/resources/sustainable-profit-growth-by-staff-re-scheduling",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://palexy.com/industries/specialty-retail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://palexy.com/industries/convenience-store",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1795,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wastes": 2
+      }
+    },
+    {
+      "url": "https://palexy.com/industries/qsr-fb",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1812,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wastes": 2
+      }
+    },
+    {
+      "url": "https://palexy.com/solutions/fraud-compliance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 851,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://palexy.com/solutions/store-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 735,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://palexy.com/industries/grocery-supermarket",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1965,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://palexy.com/solutions/task-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 644,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://palexy.com/solutions/smart-scheduling",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasted": 2
+      }
+    }
+  ]
+}

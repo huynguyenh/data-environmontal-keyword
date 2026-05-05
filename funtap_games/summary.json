@@ -1,0 +1,174 @@
+{
+  "company_url": "https://corp.funtap.vn",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://corp.funtap.vn/vi",
+    "en": "https://corp.funtap.vn/en"
+  },
+  "translated": 0,
+  "total_word_count": 5842,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "phát triển bền vững": 3,
+    "hệ sinh thái": 1,
+    "năng lượng": 6,
+    "bảo vệ": 6,
+    "tự nhiên": 1,
+    "không khí": 2
+  },
+  "pages": [
+    {
+      "url": "https://corp.funtap.vn/vi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 840,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1,
+        "hệ sinh thái": 1,
+        "năng lượng": 1,
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://corp.funtap.vn/vi/products/genshin-impact-1",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 575,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "năng lượng": 1,
+        "tự nhiên": 1
+      }
+    },
+    {
+      "url": "https://corp.funtap.vn/vi/about-us",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 410,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1
+      }
+    },
+    {
+      "url": "https://corp.funtap.vn/vi/products/eggy-party",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 155,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "năng lượng": 1
+      }
+    },
+    {
+      "url": "https://corp.funtap.vn/vi/products/my-talking-tom",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 203,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "năng lượng": 1
+      }
+    },
+    {
+      "url": "https://corp.funtap.vn/vi/products/summoners-war",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 509,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "năng lượng": 1,
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://corp.funtap.vn/vi/products/vua-tam-quoc",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 414,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://corp.funtap.vn/vi/products/tam-quoc-go-1",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 448,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://corp.funtap.vn/vi/products/top-war",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 304,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "năng lượng": 1
+      }
+    },
+    {
+      "url": "https://corp.funtap.vn/vi/products/soul-land-dau-la-dai-luc",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 446,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://corp.funtap.vn/vi/products/mobile-legends-bang-bang",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 390,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corp.funtap.vn/vi/products/tinh-kiem-3d-1",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 400,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://corp.funtap.vn/vi/news",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 748,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1,
+        "không khí": 2
+      }
+    },
+    {
+      "url": "https://corp.funtap.vn/sitemap/sitemap-products.xml.gz",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corp.funtap.vn/sitemap/sitemap-common.xml.gz",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

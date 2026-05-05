@@ -1,0 +1,40 @@
+{
+  "company_url": "https://www.impossible.finance",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://impossible.finance/"
+  },
+  "translated": 0,
+  "total_word_count": 661,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://impossible.finance/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impossible.finance/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 227,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impossible.finance/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

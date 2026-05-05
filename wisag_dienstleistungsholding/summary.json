@@ -1,0 +1,49 @@
+{
+  "company_url": "https://www.wisag.de",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "de",
+  "languages_available": {
+    "de": "https://www.wisag.de/",
+    "en": "https://www.wisag.de/en/"
+  },
+  "translated": 0,
+  "total_word_count": 1454,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://wisag.de/",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 1454,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wisag.de/leistungen/ground-service/operations",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wisag.de/leistungen/passage-service/ticketing",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wisag.de/leistungen/instandhaltung/revisionsunterstuetzung",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

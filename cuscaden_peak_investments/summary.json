@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.cuscadenpeak.com",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cuscadenpeak.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5225,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "sustainability": 4,
+    "environmental": 1,
+    "waste": 1,
+    "air": 1,
+    "emissions": 1,
+    "pollution": 1
+  },
+  "pages": [
+    {
+      "url": "https://cuscadenpeak.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 365,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cuscadenpeak.com/about-us/core-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cuscadenpeak.com/about-us/company-profile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 144,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cuscadenpeak.com/about-us/senior-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 925,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://cuscadenpeak.com/data-protection-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cuscadenpeak.com/other-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cuscadenpeak.com/webagency",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cuscadenpeak.com/whistleblowing-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1574,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://cuscadenpeak.com/retail-commercial",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cuscadenpeak.com/announcements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 627,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cuscadenpeak.com/supplier-code-of-conduct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 703,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "environmental": 1,
+        "waste": 1,
+        "air": 1,
+        "emissions": 1,
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://cuscadenpeak.com/sitemap.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cuscadenpeak.com/sitemap-misc.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cuscadenpeak.com/page-sitemap.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

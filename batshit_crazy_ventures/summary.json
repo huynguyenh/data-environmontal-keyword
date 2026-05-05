@@ -1,0 +1,178 @@
+{
+  "company_url": "https://batshitcrazy.is",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://batshitcrazy.is/"
+  },
+  "translated": 0,
+  "total_word_count": 15837,
+  "env_word_count": 92,
+  "env_orientation_raw": "0.58%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "natural": 26,
+    "environmental": 2,
+    "sustainable": 4,
+    "water": 16,
+    "energy": 26,
+    "pollution": 2,
+    "climate": 2,
+    "waters": 2,
+    "waste": 2,
+    "ecological": 2,
+    "air": 2,
+    "recycled": 2
+  },
+  "pages": [
+    {
+      "url": "https://batshitcrazy.is/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://batshitcrazy.is/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://batshitcrazy.is/facts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://batshitcrazy.is/new-blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7053,
+      "env_hits_count": 45,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "natural": 13,
+        "environmental": 1,
+        "sustainable": 2,
+        "water": 8,
+        "energy": 13,
+        "pollution": 1,
+        "climate": 1,
+        "waters": 1,
+        "waste": 1,
+        "ecological": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://batshitcrazy.is/portfolio",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://batshitcrazy.is/new-blog/2022/6/22/the-problem-is-the-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7057,
+      "env_hits_count": 45,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "natural": 13,
+        "environmental": 1,
+        "sustainable": 2,
+        "water": 8,
+        "energy": 13,
+        "pollution": 1,
+        "climate": 1,
+        "waters": 1,
+        "waste": 1,
+        "ecological": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://batshitcrazy.is/work",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 1143,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://batshitcrazy.is/new-gallery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://batshitcrazy.is/new-gallery-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://batshitcrazy.is/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://batshitcrazy.is/intro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://batshitcrazy.is/new-page-1",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://batshitcrazy.is/new-page-3",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://batshitcrazy.is/shop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://batshitcrazy.is/shop/the-og-bcv-hoodie",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recycled": 2
+      }
+    }
+  ]
+}

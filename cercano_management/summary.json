@@ -1,0 +1,72 @@
+{
+  "company_url": "https://www.cercanolp.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cercanolp.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1557,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "preservation": 3
+  },
+  "pages": [
+    {
+      "url": "https://cercanolp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://cercanolp.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cercanolp.com/investment-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 536,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://cercanolp.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://cercanolp.com/connect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cercanolp.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

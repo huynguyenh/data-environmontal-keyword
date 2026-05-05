@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.elfie.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.elfie.co",
+    "pt": "https://pt-br.elfie.co",
+    "vi": "https://vi.elfie.co",
+    "tr": "https://tr.elfie.co",
+    "fr": "https://fr.elfie.co",
+    "es": "https://es.elfie.co",
+    "ar": "https://ar.elfie.co",
+    "ja": "https://ja.elfie.co",
+    "ko": "https://ko.elfie.co",
+    "de": "https://de.elfie.co",
+    "zh": "https://zh-tw.elfie.co"
+  },
+  "translated": 0,
+  "total_word_count": 6107,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://elfie.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1071,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://elfie.co/articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/healthcare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/everybody",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/ambassadors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/employers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/care",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 487,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/chronic-diseases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 407,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/pharma",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/knowledge/our-cookie-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 553,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/digital-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 509,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/insurers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 446,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elfie.co/product/medical",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.basecase.vc",
+  "crawl_status": "success",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://basecase.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 36661,
+  "env_word_count": 84,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "environment": 13,
+    "preserve": 1,
+    "environment-specific": 1,
+    "climate": 3,
+    "water": 13,
+    "natural": 5,
+    "water-based": 2,
+    "waters": 2,
+    "air": 4,
+    "energy": 20,
+    "preserving": 2,
+    "environmental": 2,
+    "environments": 8,
+    "wasting": 3,
+    "waste": 2,
+    "sustainable": 2,
+    "preserves": 1
+  },
+  "pages": [
+    {
+      "url": "https://basecase.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basecase.vc/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basecase.vc/blog/streaming-halloween",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2665,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://basecase.vc/ghostbusters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basecase.vc/blog/understanding-untranslatability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1717,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "environment-specific": 1,
+        "environment": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://basecase.vc/lexiconic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22706,
+      "env_hits_count": 70,
+      "env_hits_breakdown": {
+        "water": 13,
+        "natural": 4,
+        "water-based": 2,
+        "waters": 2,
+        "air": 4,
+        "energy": 17,
+        "environment": 8,
+        "preserving": 2,
+        "environmental": 2,
+        "environments": 8,
+        "wasting": 2,
+        "waste": 2,
+        "climate": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://basecase.vc/blog/reading-aloud",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1041,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://basecase.vc/blog/scaling-booklist",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1552,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://basecase.vc/booklist",
+      "lang": "et",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basecase.vc/blog/unpacking-mcp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1390,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://basecase.vc/blog/group-chat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3435,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "preserves": 1,
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://basecase.vc/blog/securing-snake",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1531,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

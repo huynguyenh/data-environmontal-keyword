@@ -1,0 +1,63 @@
+{
+  "company_url": "https://chapterone.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 7912,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "energy": 4,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://chapterone.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 639,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chapterone.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 767,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chapterone.com/reason-to-exist",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 434,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chapterone.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 516,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://chapterone.com/latest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5556,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "sustainable": 2
+      }
+    }
+  ]
+}

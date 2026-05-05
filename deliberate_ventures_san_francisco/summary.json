@@ -1,0 +1,129 @@
+{
+  "company_url": "https://www.deliberateventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://deliberateventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3381,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.35%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "energy": 2,
+    "sustainable": 6,
+    "environmental": 2,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://deliberateventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deliberateventures.com/mandate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 385,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://deliberateventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1072,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 4,
+        "environmental": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://deliberateventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 500,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://deliberateventures.com/story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://deliberateventures.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deliberateventures.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deliberateventures.com/blog/soul-3l9e9",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deliberateventures.com/blog?author=5dbbf95de38fb5383d5c6e93",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deliberateventures.com/blog/summer-retreat-d5dzm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deliberateventures.com/blog/yoga-z8saa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deliberateventures.com/blog/exploring-765hf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

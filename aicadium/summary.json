@@ -1,0 +1,179 @@
+{
+  "company_url": "https://www.aicadium.ai",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aicadium.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 12234,
+  "env_word_count": 38,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "sustainable": 10,
+    "natural": 1,
+    "environments": 11,
+    "environment": 7,
+    "preservation": 1,
+    "waste": 8
+  },
+  "pages": [
+    {
+      "url": "https://aicadium.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 480,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://aicadium.ai/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 810,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://aicadium.ai/about?elementor-preview=25&ver=1759362797",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aicadium.ai/5-critical-questions-about-generative-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1461,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://aicadium.ai/5-things-every-ceo-should-know-about-workplace-safety",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 809,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://aicadium.ai/employee-morale-impacting-your-companys-success",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1430,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://aicadium.ai/the-impact-of-ai-in-visual-inspection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1473,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://aicadium.ai/you-dont-need-high-accuracy-to-get-the-impact-that-matters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 927,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://aicadium.ai/ai-governance-a-framework-for-responsible-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1614,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://aicadium.ai/three-surprising-truths-about-ai-agents-for-c-suite-leaders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1196,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://aicadium.ai/resources/use-cases/a-global-sustainable-resources-group-uses-aicadiums-computer-vision-algorithms-to-detect-tree-health-captured-through-drone-footage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://aicadium.ai/resources/use-cases/a-global-sustainable-resources-group-uses-aicadiums-computer-vision-defect-detection-for-paper-manufacturing-quality-control",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://aicadium.ai/products/ai-for-visual-inspection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://aicadium.ai/resources/use-cases/ai-improves-anomaly-detection-precision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 574,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waste": 5,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://aicadium.ai/products/aicadium-view-for-productivity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "waste": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.electriccapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://electriccapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4059,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "eroding": 1,
+    "energy": 1,
+    "waterfall": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://electriccapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "eroding": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://electriccapital.com/brand-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://electriccapital.com/content",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://electriccapital.com/disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 679,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://electriccapital.com/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 872,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterfall": 1
+      }
+    },
+    {
+      "url": "https://electriccapital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://electriccapital.com/team/5-9",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://electriccapital.com/team/adam-wolff",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://electriccapital.com/team/aditya-koolwal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://electriccapital.com/team/akash-garg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://electriccapital.com/team/ali-smith",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://electriccapital.com/team/avichal-garg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://electriccapital.com/team/curtis-spencer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://electriccapital.com/team/cynthia-bazlamit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://electriccapital.com/team/elad-gil",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.spartan.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 8255,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "waters": 1,
+    "energy": 16,
+    "natural": 1,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://spartan.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spartan.com/en/about/volunteers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1417,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spartan.com/www.spartan.com/en/about/volunteers",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spartan.com/en/pages/service-member-discounts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spartan.com/products/itab",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 911,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spartan.com/en/race/championships/trifecta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1321,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waters": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://spartan.com/collections/customize-shop-all",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spartan.com/pages/nutrition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 890,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 14,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://spartan.com/blogs/unbreakable-training",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spartan.com/collections/obstacle-training",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 717,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spartan.com/en/blog?category=nutrition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spartan.com/en/pages/story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spartan.com/collections/womens-trail-running",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1031,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spartan.com/en/race/stadion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://spartan.com/en/race/find-race?parser-what=new&what=DEKAFITDEKAFITUltra&what=DEKASTRONGMILEATLAS",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 219,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

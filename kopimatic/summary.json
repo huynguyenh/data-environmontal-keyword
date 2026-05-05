@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.hawkermatic.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 4803,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.37%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "water": 15
+  },
+  "pages": [
+    {
+      "url": "https://hawkermatic.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1277,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://hawkermatic.com/enterprisesg.gov.sg",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hawkermatic.com/cert",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hawkermatic.com/cert/product/kopimatic-certification-course-b1-23722",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://hawkermatic.com/cert/product/kopimatic-certification-course-b2-10-9-22",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://hawkermatic.com/cert/product-category/course",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hawkermatic.com/cert/product/kopimatic-certification-course-b1-23722?add-to-cart=40",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 434,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://hawkermatic.com/cert/product/kopimatic-certification-course-b3-8-10-22",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://hawkermatic.com/cert/product/kopimatic-certification-course-b1-23722?add-to-cart=41",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 436,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://hawkermatic.com/cert/product/kopimatic-certification-course-b2-10-9-22?add-to-cart=41",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 435,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://hawkermatic.com/cert/product-category/course?add-to-cart=40",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hawkermatic.com/cert/product-category/course/page/2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hawkermatic.com/cert/product/kopimatic-certification-course-b3-8-10-22?add-to-cart=40",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 434,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://hawkermatic.com/cert/product-category/course/page/2?add-to-cart=41",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hawkermatic.com/cert/product-category/course/page/1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

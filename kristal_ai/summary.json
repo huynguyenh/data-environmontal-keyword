@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.kristal.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kristal.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 22271,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "sustainable": 1,
+    "air": 2,
+    "waters": 3,
+    "energy": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://kristal.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1197,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kristal.ai/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 784,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kristal.ai/post/market-musings-17---21-march-2025---the-price-of-admission-to-the-golden-age-uncertainty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3599,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1,
+        "air": 2,
+        "waters": 3
+      }
+    },
+    {
+      "url": "https://kristal.ai/investment-products-institutional-funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kristal.ai/wealth-tech-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 889,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kristal.ai/private-wealth-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1281,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kristal.ai/private-wealth-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 765,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kristal.ai/post/latest-market-updates-july-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6258,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kristal.ai/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kristal.ai/how-does-kristal-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kristal.ai/kristal-security-center",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 506,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kristal.ai/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1201,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kristal.ai/institutional-client",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 945,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kristal.ai/pre-ipo-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 834,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kristal.ai/old-bank-and-wealth-managers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1315,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

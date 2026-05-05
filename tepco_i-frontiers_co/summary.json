@@ -1,0 +1,140 @@
+{
+  "company_url": "https://tepco-if.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://tepco-if.com/"
+  },
+  "translated": 0,
+  "total_word_count": 980,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "energy": 3
+  },
+  "pages": [
+    {
+      "url": "https://tepco-if.com/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/info/5621",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 520,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://tepco-if.com/info/5685",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/index",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/info/5423",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/hosho",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/info/5279",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/info/5692",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/info/1",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/en-info/31",
+      "lang": "af",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/en-info/63",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/info/41",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/info/66",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tepco-if.com/info/73",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.silencelaboratories.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://silencelaboratories.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5984,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "preserving": 13,
+    "erosion": 1,
+    "environment": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://silencelaboratories.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 578,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserving": 4
+      }
+    },
+    {
+      "url": "https://silencelaboratories.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 309,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://silencelaboratories.com/customer-stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://silencelaboratories.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 967,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://silencelaboratories.com/usecases/anti-fraud",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 711,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "erosion": 1,
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://silencelaboratories.com/usecases/stablecoin-payments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://silencelaboratories.com/silent-shard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 258,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://silencelaboratories.com/usecases/open-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://silencelaboratories.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://silencelaboratories.com/usecases/private-apis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://silencelaboratories.com/research/publications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://silencelaboratories.com/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 256,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://silencelaboratories.com/post-quantum-mpc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://silencelaboratories.com/ccvm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://silencelaboratories.com/pet-assessment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 835,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "preserving": 3,
+        "environment": 2,
+        "environments": 1
+      }
+    }
+  ]
+}

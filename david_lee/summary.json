@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.daslee.me",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://daslee.me/"
+  },
+  "translated": 0,
+  "total_word_count": 6169,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "watershed": 1,
+    "pollute": 2,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://daslee.me/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 668,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://daslee.me/have-you-thought-about-gaming-twitter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 635,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "watershed": 1,
+        "pollute": 2
+      }
+    },
+    {
+      "url": "https://daslee.me/have-you-thought-about-gaming-twitter?share=facebook",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daslee.me/have-you-thought-about-gaming-twitter?share=x",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daslee.me/page/8",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 544,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daslee.me/valuation-vs-ownership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 397,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daslee.me/2014/12",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daslee.me/2018/05",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daslee.me/ten-things-i-think-i-think-2014",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daslee.me/page/2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daslee.me/2013/12",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daslee.me/2012/05",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daslee.me/2013/11",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daslee.me/soulcycle-how-i-built-this-notes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 839,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://daslee.me/2014/04",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

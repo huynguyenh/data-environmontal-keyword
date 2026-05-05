@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.scalarepartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://scalarepartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10015,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "environments": 3,
+    "sustainable": 3,
+    "energy": 6,
+    "emissions": 1,
+    "water": 3,
+    "waste": 1,
+    "sustainability": 1,
+    "environmental": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://scalarepartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://scalarepartners.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1036,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://scalarepartners.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalarepartners.com/investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1068,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalarepartners.com/investor-centre",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1006,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalarepartners.com/thefoundersunion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 708,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalarepartners.com/portfolio-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 769,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalarepartners.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalarepartners.com/services-usa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 622,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalarepartners.com/thank-you",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalarepartners.com/news/acquisition-momentum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://scalarepartners.com/news/scalare-partners-acquires-planet-startup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 661,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://scalarepartners.com/news/scalare-partners-launches-the-founders-union",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 366,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalarepartners.com/news/beyond-iwd-real-female-founder-support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalarepartners.com/news/atc-2025-winners-announced",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1533,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "energy": 6,
+        "emissions": 1,
+        "water": 3,
+        "waste": 1,
+        "sustainable": 1,
+        "sustainability": 1,
+        "environment": 1,
+        "environments": 1,
+        "environmental": 1,
+        "climate": 1
+      }
+    }
+  ]
+}

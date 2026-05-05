@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.mvstmg.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mvstmg.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4465,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://mvstmg.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mvstmg.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 662,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://mvstmg.com/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 201,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mvstmg.com/partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://mvstmg.com/pitch-us-your-startup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mvstmg.com/velar-project",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://mvstmg.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mvstmg.com/bcnt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mvstmg.com/myria-project",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mvstmg.com/our-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 547,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mvstmg.com/sidus-project",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mvstmg.com/amg-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mvstmg.com/home-4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mvstmg.com/splinterlands-project",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mvstmg.com/elixir-project",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

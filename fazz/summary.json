@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.fazz.com",
+  "crawl_status": "partial",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://fazz.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3341,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "sustainability": 6,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://fazz.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 595,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/newsroom/business/financial-planning-for-small-businesses-how-to-plan-for-growth-and-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1253,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://fazz.com/refer-a-business-to-fazz-business-earn-uncapped-commission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/about/attachment/logo_tiger",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/about/attachment/logo_insignia",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/about/attachment/logo_bcap",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/about/attachment/logo_bri",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/about/attachment/logo_mufg",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/about/attachment/logo_ycombinator",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/about/attachment/logo_edbi",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/about/attachment/logo_dst",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/billfazz/billfazz-aggregator/corporate-solution",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/fazza",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 755,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fazz.com/id/newsroom",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

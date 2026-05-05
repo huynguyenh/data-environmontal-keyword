@@ -1,0 +1,92 @@
+{
+  "company_url": "https://www.lifesyncrobotics.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lifesyncrobotics.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3686,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://lifesyncrobotics.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 250,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesyncrobotics.com/autonomous-surgical-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://lifesyncrobotics.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesyncrobotics.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesyncrobotics.com/lifesync-robotics-secures-seed-round-from-pipal-principal-achieves-usd-10-million-valuation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesyncrobotics.com/announcing-lifesync-robotics-pioneering-the-future-of-autonomous-surgical-robotics-in-asia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 548,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesyncrobotics.com/press-release-lifesync-robotics-receives-iso-134852016-medical-devices-quality-management-systems-certification",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesyncrobotics.com/lifesync-robotics-orthopedic-surgical-robot-now-available-to-demo-at-co11ab-novena",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 434,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesyncrobotics.com/lifesync-robotics-joins-singapores-pioneering-medtech-incubator-co11ab-to-accelerate-surgical-robotics-innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 776,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

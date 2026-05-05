@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.primalcapital.io",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://primalcapital.io/"
+  },
+  "translated": 0,
+  "total_word_count": 4966,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://primalcapital.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2091,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primalcapital.io/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1541,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primalcapital.io/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1023,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primalcapital.io/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

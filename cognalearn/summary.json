@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.cognalearn.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cognalearn.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6267,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "recharge": 8,
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://cognalearn.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 688,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://cognalearn.com/about-us?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cognalearn.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cognalearn.com/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cognalearn.com/product?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cognalearn.com/?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 688,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://cognalearn.com/hiring-process?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cognalearn.com/ifat?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://cognalearn.com/ifat-purchase-terms-and-conditions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 917,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://cognalearn.com/types-of-if-at-forms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://cognalearn.com/ifat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://cognalearn.com/hiring-process",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cognalearn.com/if-at-purchase-terms?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 466,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://cognalearn.com/order-if-at-forms?hsLang=en",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cognalearn.com/types-of-if-at-forms?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    }
+  ]
+}

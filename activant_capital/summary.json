@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.activantcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://activantcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 24566,
+  "env_word_count": 50,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "sustainable": 3,
+    "wasted": 1,
+    "waste": 2,
+    "environments": 4,
+    "climate": 1,
+    "natural": 8,
+    "preserving": 1,
+    "energy": 15,
+    "water": 7,
+    "sustainability": 1,
+    "recycled": 1
+  },
+  "pages": [
+    {
+      "url": "https://activantcapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://activantcapital.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://activantcapital.com/research/the-ai-pricing-cliff-no-one-wants-to-talk-about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2581,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://activantcapital.com/research/selling-ai-native-service-now",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5169,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "waste": 2,
+        "environments": 1,
+        "climate": 1,
+        "natural": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://activantcapital.com/companies/owner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://activantcapital.com/research/conversational-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3129,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "natural": 7,
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://activantcapital.com/companies/celonis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://activantcapital.com/research/global-mega-trends-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4229,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "environments": 2,
+        "energy": 14,
+        "water": 7,
+        "sustainability": 1,
+        "sustainable": 1,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://activantcapital.com/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1437,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://activantcapital.com/companies/hybris",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://activantcapital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://activantcapital.com/companies/deliverr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 361,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://activantcapital.com/companies/XOPS",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://activantcapital.com/companies/sardine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://activantcapital.com/research/stablecoins-enabling-direct-flights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5846,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

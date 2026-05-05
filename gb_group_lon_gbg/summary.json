@@ -1,0 +1,171 @@
+{
+  "company_url": "https://www.gbgplc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.gbgplc.com/en/",
+    "zh": "https://www.gbgplc.com/cn/"
+  },
+  "translated": 0,
+  "total_word_count": 3231,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.74%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "sustainability": 8,
+    "environmental": 5,
+    "climate": 1,
+    "emissions": 3,
+    "energy": 1,
+    "watershed": 1,
+    "carbon": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://gbgplc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://gbgplc.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 452,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "climate": 1,
+        "environmental": 4,
+        "emissions": 3,
+        "energy": 1,
+        "watershed": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance/purpose",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance/responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance/ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance/ethics/aim-rule-26",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance/ethics/aim-rule-26/company-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance/ethics/aim-rule-26/key-advisors-to-gbg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance/ethics/aim-rule-26/proposed-move-to-aim",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance/ethics/aim-rule-26/business-description",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbgplc.com/investors/environmental-social-and-governance/ethics/aim-rule-26/admission-document-and-circulars",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

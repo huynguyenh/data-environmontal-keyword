@@ -1,0 +1,176 @@
+{
+  "company_url": "https://www.dibee.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "vi": "https://dibee.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 8590,
+  "env_word_count": 99,
+  "env_orientation_raw": "1.15%",
+  "env_hits_breakdown": {
+    "phát triển bền vững": 5,
+    "phát thải": 1,
+    "lãng phí": 1,
+    "carbon": 12,
+    "sustainability": 22,
+    "emissions": 32,
+    "emission": 8,
+    "environmental": 12,
+    "sustainable": 4,
+    "waste": 1,
+    "wasting": 1
+  },
+  "pages": [
+    {
+      "url": "https://dibee.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 323,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 5,
+        "phát thải": 1,
+        "lãng phí": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://dibee.vn/about?lang=vi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dibee.vn/sustainability-tools?lang=vi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1031,
+      "env_hits_count": 41,
+      "env_hits_breakdown": {
+        "sustainability": 9,
+        "carbon": 5,
+        "emissions": 16,
+        "emission": 4,
+        "environmental": 6,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://dibee.vn/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dibee.vn/sustainability-tools",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1031,
+      "env_hits_count": 41,
+      "env_hits_breakdown": {
+        "sustainability": 9,
+        "carbon": 5,
+        "emissions": 16,
+        "emission": 4,
+        "environmental": 6,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://dibee.vn/blog?lang=vi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dibee.vn/become-our-referrer?lang=vi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 587,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dibee.vn/gps-partners?lang=vi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dibee.vn/?lang=vi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "carbon": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://dibee.vn/fuel-payment-management?lang=vi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1835,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dibee.vn/success-stories?lang=vi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dibee.vn/fuel-partners?lang=vi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://dibee.vn/support?lang=vi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dibee.vn/post/enhance-transparency-digital-transformation-company-ready-for-cashless-payment?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 762,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://dibee.vn/solutions?utm_source=Dibee&utm_medium=blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1835,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.safe.global",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://safe.global/"
+  },
+  "translated": 0,
+  "total_word_count": 7573,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "preserving": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://safe.global/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 933,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://safe.global/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 257,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://safe.global/safeshield",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 327,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://safe.global/mobile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 480,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://safe.global/users",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://safe.global/teams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 937,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://safe.global/networks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 318,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://safe.global/security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://safe.global/imprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://safe.global/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://safe.global/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://safe.global/blog/safe-launches-shield-to-protect-ethereum-s-trilliondollar-economy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 470,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://safe.global/blog/safe-partners-with-hypernative-to-launch-enterprise-security-integration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://safe.global/blog/the-safe-standard-defining-a-standard-for-ecosystem-ready-chains",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1223,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://safe.global/blog/tempo-and-safe-wallet-integration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 842,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "environments": 1
+      }
+    }
+  ]
+}

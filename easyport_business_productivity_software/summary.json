@@ -1,0 +1,92 @@
+{
+  "company_url": "https://easyport.co",
+  "crawl_status": "partial",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://easyport.co/"
+  },
+  "translated": 0,
+  "total_word_count": 1910,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://easyport.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://easyport.co/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://easyport.co/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://easyport.co/easyport-partners-with-atdag-canberra-to-empower-indonesian-exporters-with-ai-driven-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://easyport.co/easyport-enhances-trade-document-security-through-partnership-with-mekari-sign",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://easyport.co/easyport-and-atdag-canberra-announce-the-soft-launch-of-ai-powered-chatbot-for-indonesian-exporters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://easyport.co/easyport-joins-nvidia-inception-program-to-advance-ai-innovation-in-freight-forwarding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 250,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://easyport.co/easyport-secures-125k-pre-seed-funding-from-antler-to-accelerate-cross-border-logistics-innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://easyport.co/category/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.humaniacap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://humaniacap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3588,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environmental": 1,
+    "sustainability": 1,
+    "fertilizer": 1,
+    "energy": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://humaniacap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://humaniacap.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://humaniacap.com/investment-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://humaniacap.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 669,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://humaniacap.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://humaniacap.com/author/humanadmin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://humaniacap.com/team/dr-makarem-s-batterjee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://humaniacap.com/team/akbar-naqi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://humaniacap.com/team/seifallah-zoghbi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "fertilizer": 1
+      }
+    },
+    {
+      "url": "https://humaniacap.com/team/omar-ansari",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://humaniacap.com/team/aamir-rehan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 250,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://humaniacap.com/team/sheraz-tarar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://humaniacap.com/team/eng-sobhi-a-batterjee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://humaniacap.com/team/lenin-joseph",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://humaniacap.com/team/mohamed-ali-khan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

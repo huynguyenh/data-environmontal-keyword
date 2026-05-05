@@ -1,0 +1,176 @@
+{
+  "company_url": "https://education.galaxy.com.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "en": "https://education.galaxy.com.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 9008,
+  "env_word_count": 37,
+  "env_orientation_raw": "0.41%",
+  "env_hits_breakdown": {
+    "phát triển bền vững": 2,
+    "hệ sinh thái": 12,
+    "environment": 2,
+    "nước": 18,
+    "bảo vệ": 1,
+    "môi trường": 1,
+    "bền vững": 1
+  },
+  "pages": [
+    {
+      "url": "https://education.galaxy.com.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 264,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1,
+        "hệ sinh thái": 2
+      }
+    },
+    {
+      "url": "https://education.galaxy.com.vn/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 399,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://education.galaxy.com.vn/tin-tuc",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 126,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://education.galaxy.com.vn/tin-tuc/ceo-galaxy-education-tham-du-le-khai-giang-nam-hoc-2023-2024-cua-vinuniversity",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 266,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://education.galaxy.com.vn/tin-tuc/ceo-galaxy-education-tham-du-tiec-chao-mung-tham-tan-van-hoa-thong-tin-hoa-ky-nhiem-ky-moi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 344,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "nước": 4
+      }
+    },
+    {
+      "url": "https://education.galaxy.com.vn/tin-tuc/cong-ty-co-phan-giai-tri-giao-duc-galaxy-bo-nhiem-chu-tich-hoi-dong-quan-tri-moi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 752,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 2,
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://education.galaxy.com.vn/dieu-khoan-su-dung",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3571,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "bảo vệ": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://education.galaxy.com.vn/ve-chung-toi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 388,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1,
+        "hệ sinh thái": 3,
+        "môi trường": 1
+      }
+    },
+    {
+      "url": "https://education.galaxy.com.vn/tin-tuc/galaxy-education-tham-vong-gi-khi-bat-tay-fahasa-dua-khoa-hoc-online-len-ke-sach",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1170,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "bền vững": 1,
+        "nước": 7
+      }
+    },
+    {
+      "url": "https://education.galaxy.com.vn/thuong-hieu",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 266,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://education.galaxy.com.vn/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://education.galaxy.com.vn/en/news",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://education.galaxy.com.vn/en/our-brands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://education.galaxy.com.vn/tin-tuc/icankid-tu-hao-la-san-pham-dat-top-10-san-pham-so-tiem-nang",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://education.galaxy.com.vn/tin-tuc/galaxy-education-cong-bo-hop-tac-chien-luoc-voi-funix-de-phat-trien-nen-tang-day-hoc-truc-tuyen-tai-viet-nam",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 745,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 2,
+        "nước": 1
+      }
+    }
+  ]
+}

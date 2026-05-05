@@ -1,0 +1,211 @@
+{
+  "company_url": "https://www.supra.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://supra.com/",
+    "zh": "https://supra.com/zh-Hant/",
+    "vi": "https://supra.com/vi/",
+    "es": "https://supra.com/es/",
+    "ru": "https://supra.com/ru/",
+    "ko": "https://supra.com/ko/",
+    "id": "https://supra.com/id/",
+    "tr": "https://supra.com/tr/"
+  },
+  "translated": 0,
+  "total_word_count": 21578,
+  "env_word_count": 218,
+  "env_orientation_raw": "1.01%",
+  "env_hits_breakdown": {
+    "hệ sinh thái": 5,
+    "môi trường": 1,
+    "bảo vệ": 1,
+    "environment": 12,
+    "environmental": 48,
+    "carbon": 36,
+    "emissions": 11,
+    "environmentally": 2,
+    "energy": 49,
+    "solar": 4,
+    "sustainable": 10,
+    "climate": 15,
+    "pollution": 2,
+    "sustainability": 3,
+    "solarcoin": 1,
+    "waste": 2,
+    "recycling": 2,
+    "water": 6,
+    "conservation": 4,
+    "conserve": 2,
+    "energy-efficient": 1,
+    "environmentally-friendly": 1
+  },
+  "pages": [
+    {
+      "url": "https://supra.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 886,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supra.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 609,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supra.com/zh-CN/about",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supra.com/zh-Hant/about",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supra.com/vi/about",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 737,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 5,
+        "môi trường": 1,
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://supra.com/es/about",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 868,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supra.com/ru/about",
+      "lang": "ru",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supra.com/ko/about",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supra.com/id/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 672,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supra.com/tr/about",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 912,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supra.com/academy/are-nfts-bad-for-the-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2666,
+      "env_hits_count": 83,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "environmental": 27,
+        "carbon": 14,
+        "emissions": 4,
+        "environmentally": 1,
+        "energy": 29,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://supra.com/academy/9-blockchain-use-cases-you-should-know-about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3036,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supra.com/academy/what-is-iso-20022-and-how-will-it-impact-the-crypto-industry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3175,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://supra.com/academy/blockchain-esg-and-impact-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4355,
+      "env_hits_count": 79,
+      "env_hits_breakdown": {
+        "environmental": 9,
+        "sustainable": 10,
+        "climate": 12,
+        "pollution": 2,
+        "sustainability": 3,
+        "environment": 2,
+        "energy": 14,
+        "carbon": 9,
+        "solarcoin": 1,
+        "solar": 2,
+        "emissions": 3,
+        "environmentally": 1,
+        "waste": 1,
+        "recycling": 1,
+        "water": 1,
+        "conservation": 4,
+        "conserve": 2,
+        "energy-efficient": 1,
+        "environmentally-friendly": 1
+      }
+    },
+    {
+      "url": "https://supra.com/academy/blockchains-impact-on-the-oil-and-gas-industry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3211,
+      "env_hits_count": 48,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "environmental": 12,
+        "carbon": 13,
+        "water": 5,
+        "environment": 3,
+        "waste": 1,
+        "recycling": 1,
+        "climate": 3,
+        "emissions": 4,
+        "solar": 1
+      }
+    }
+  ]
+}

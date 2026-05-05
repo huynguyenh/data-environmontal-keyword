@@ -1,0 +1,73 @@
+{
+  "company_url": "https://www.anomalybio.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://anomalybio.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2447,
+  "env_word_count": 30,
+  "env_orientation_raw": "1.23%",
+  "env_hits_breakdown": {
+    "environmental": 7,
+    "water": 19,
+    "fertilizer": 1,
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://anomalybio.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 815,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "water": 6
+      }
+    },
+    {
+      "url": "https://anomalybio.com/raise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://anomalybio.com/blog/singapore-s-anomaly-bio-raises-us-2-6m-to-turn-microbes-into-micro-factories-for-resilient-ingredient-supply-chains",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 801,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "fertilizer": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://anomalybio.com/blog/anomaly-bio-wins-2025-mit-water-food-agriculture-innovation-prize",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "water": 13,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://anomalybio.com/blog/anomaly-bio-secures-coveted-25-000-grant-from-nikhil-kamath-s-wtfund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

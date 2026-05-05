@@ -1,0 +1,201 @@
+{
+  "company_url": "https://www.ackcio.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ackcio.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8279,
+  "env_word_count": 88,
+  "env_orientation_raw": "1.06%",
+  "env_hits_breakdown": {
+    "environments": 26,
+    "carbon": 3,
+    "climate": 1,
+    "environment": 8,
+    "environmental": 18,
+    "sustainability": 3,
+    "natural": 1,
+    "emissions": 2,
+    "solar": 1,
+    "air": 1,
+    "preserve": 1,
+    "water": 21,
+    "preservation": 1,
+    "preserved": 1
+  },
+  "pages": [
+    {
+      "url": "https://ackcio.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 556,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ackcio.com/company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "carbon": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://ackcio.com/reliable-data-collection-in-challenging-underground-environments-with-ackcio-beam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 718,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environments": 7,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://ackcio.com/environmental-social-and-governance-benefits-of-automated-monitoring",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1111,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "environmental": 6,
+        "sustainability": 3,
+        "environment": 5,
+        "carbon": 2,
+        "natural": 1,
+        "emissions": 2,
+        "solar": 1,
+        "air": 1,
+        "preserve": 1,
+        "water": 1,
+        "environments": 1,
+        "preservation": 1,
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://ackcio.com/products/nodes/tiltmeter-lora",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://ackcio.com/products/nodes/analogue",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://ackcio.com/industries/construction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1036,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "environmental": 2,
+        "water": 3
+      }
+    },
+    {
+      "url": "https://ackcio.com/products/mesh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://ackcio.com/products/nodes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://ackcio.com/company/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ackcio.com/products/ackcio-accessories/battery-pack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ackcio.com/industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 181,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ackcio.com/products/nodes/digital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environmental": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://ackcio.com/industries/mining",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1768,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "environments": 5,
+        "environment": 1,
+        "environmental": 4,
+        "water": 15
+      }
+    },
+    {
+      "url": "https://ackcio.com/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 640,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "water": 1
+      }
+    }
+  ]
+}

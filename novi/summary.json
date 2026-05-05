@@ -1,0 +1,188 @@
+{
+  "company_url": "https://www.novi-health.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://novi-health.com",
+    "zh": "https://zh.novi-health.com",
+    "id": "https://id.novi-health.com"
+  },
+  "translated": 0,
+  "total_word_count": 19817,
+  "env_word_count": 49,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "sustainable": 19,
+    "energy": 18,
+    "preserve": 2,
+    "natural": 4,
+    "air": 1,
+    "recharge": 1,
+    "toxicity": 1,
+    "water": 2,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://novi-health.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 580,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://novi-health.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 883,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://novi-health.com/library/what-your-body-fat-percentage-reveals-about-your-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2255,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://novi-health.com/library/weight-loss-myths-that-may-be-impacting-your-weight-loss-journey",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1139,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://novi-health.com/library/holiday-stress-management-and-its-impact-on-blood-sugar-levels",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1228,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "air": 1,
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://novi-health.com/library/vitamin-d-and-its-impact-on-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1349,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://novi-health.com/library/plant-sterols-how-do-they-impact-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1203,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://novi-health.com/library/what-you-need-to-know-about-gestational-diabetes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1933,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://novi-health.com/library/what-you-need-to-know-about-pcos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1393,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://novi-health.com/library/everything-you-need-to-know-about-prediabetes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2213,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "water": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://novi-health.com/library/what-does-science-say-about-using-intermittent-fasting-for-weight-loss",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1841,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "sustainability": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://novi-health.com/library/protein-for-sustainable-weight-loss",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1033,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "energy": 2,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://novi-health.com/library/free-weight-loss-planner-how-to-lose-05-kg-per-week-sustainably",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 870,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://novi-health.com/library/getting-diabetes-in-remission-in-9-months",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 747,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://novi-health.com/diabetes-remission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1150,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

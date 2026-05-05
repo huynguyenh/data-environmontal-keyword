@@ -1,0 +1,60 @@
+{
+  "company_url": "https://www.bluelotus.vc",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bluelotus.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1466,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "natural": 2,
+    "energy": 1,
+    "air": 1,
+    "pollution": 1
+  },
+  "pages": [
+    {
+      "url": "https://bluelotus.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluelotus.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://bluelotus.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 684,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 1,
+        "air": 1,
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://bluelotus.vc/author/adminbl",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "company_url": "https://sushivp.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sushivp.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1894,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://sushivp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushivp.com/alumni",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 567,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushivp.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushivp.com/team-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushivp.com/accelerator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "company_url": "https://www.bancor.network",
+  "crawl_status": "partial",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bancor.network/"
+  },
+  "translated": 0,
+  "total_word_count": 4300,
+  "env_word_count": 87,
+  "env_orientation_raw": "2.02%",
+  "env_hits_breakdown": {
+    "carbon": 85,
+    "environment": 1,
+    "recycle": 1
+  },
+  "pages": [
+    {
+      "url": "https://bancor.network/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 670,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 4
+      }
+    },
+    {
+      "url": "https://bancor.network/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 5
+      }
+    },
+    {
+      "url": "https://bancor.network/use-cases/token-projects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://bancor.network/use-cases/market-makers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "recycle": 1,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://bancor.network/use-cases/blockchains",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 3
+      }
+    },
+    {
+      "url": "https://bancor.network/arbfastlane-archive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "carbon": 15
+      }
+    },
+    {
+      "url": "https://bancor.network/brand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 5
+      }
+    },
+    {
+      "url": "https://bancor.network/powered-by-bancor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 5
+      }
+    },
+    {
+      "url": "https://bancor.network/arbfastlane",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1354,
+      "env_hits_count": 44,
+      "env_hits_breakdown": {
+        "carbon": 44
+      }
+    },
+    {
+      "url": "https://bancor.network/whitepaper",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

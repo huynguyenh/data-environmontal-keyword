@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.flexcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://flexcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 14563,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "watermarking": 1,
+    "watermarks": 2,
+    "preserve": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://flexcapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexcapital.com/portfolio-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexcapital.com/journal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1024,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexcapital.com/post/gokul-rajaram-on-building-ad-platforms-ais-impact-and-the-venture-transition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexcapital.com/post/investors-dont-actually-care-about-stock-based-compensation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1008,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexcapital.com/post/data-as-a-service-bible-everything-you-wanted-to-know-about-running-daas-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8141,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "watermarking": 1,
+        "watermarks": 2,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://flexcapital.com/lps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexcapital.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexcapital.com/post/beehiiv-ceo-tyler-denk-on-why-email-still-beats-every-social-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexcapital.com/post/mark-pincus-on-product-frameworks-platform-risk-and-public-market-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexcapital.com/post/trust-technology-and-the-future-of-family-safety-life360-ceo-chris-hulls",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexcapital.com/portfolio-companies?b81aee3f_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexcapital.com/post/openai-cso-jason-kwon-the-real-bottlenecks-in-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexcapital.com/post/announcing-our-new-gp-paul-johnson",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://flexcapital.com/post/from-near-shutdown-to-40m-arr-in-five-months-eric-simons-on-building-bolt-new",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

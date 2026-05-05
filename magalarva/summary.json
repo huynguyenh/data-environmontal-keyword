@@ -1,0 +1,204 @@
+{
+  "company_url": "https://www.magalarva.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://magalarva.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4197,
+  "env_word_count": 131,
+  "env_orientation_raw": "3.12%",
+  "env_hits_breakdown": {
+    "sustainable": 18,
+    "waste": 65,
+    "fertilizer": 8,
+    "environmental": 4,
+    "sustainability": 7,
+    "eco-friendly": 1,
+    "environmentally": 5,
+    "environment": 3,
+    "natural": 15,
+    "preservatives": 5
+  },
+  "pages": [
+    {
+      "url": "https://magalarva.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "waste": 13,
+        "fertilizer": 3,
+        "environmental": 2,
+        "sustainability": 2,
+        "eco-friendly": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://magalarva.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "waste": 10,
+        "fertilizer": 1,
+        "sustainability": 3,
+        "sustainable": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://magalarva.com/food-waste-management-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "waste": 21,
+        "sustainable": 3,
+        "sustainability": 1,
+        "environmentally": 2,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://magalarva.com/products-by-type",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 281,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://magalarva.com/bsf-larvae-products-for-aquaculture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "sustainable": 1,
+        "preservatives": 1
+      }
+    },
+    {
+      "url": "https://magalarva.com/order-bsf-larvae-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "fertilizer": 2
+      }
+    },
+    {
+      "url": "https://magalarva.com/bsf-larvae-products-for-shrimps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magalarva.com/bsf-larvae-products-for-marsupials-rodents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "sustainable": 1,
+        "preservatives": 1
+      }
+    },
+    {
+      "url": "https://magalarva.com/bsf-larvae-products-for-pet-fish",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "sustainable": 1,
+        "preservatives": 1
+      }
+    },
+    {
+      "url": "https://magalarva.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "waste": 21,
+        "sustainable": 3,
+        "sustainability": 1,
+        "environmentally": 2,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://magalarva.com/bsf-larvae-products-for-plants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "fertilizer": 2
+      }
+    },
+    {
+      "url": "https://magalarva.com/bsf-larvae-products-for-reptiles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "sustainable": 1,
+        "preservatives": 1
+      }
+    },
+    {
+      "url": "https://magalarva.com/bsf-larvae-products-for-cattle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magalarva.com/bsf-larvae-products-for-pets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://magalarva.com/bsf-larvae-products-for-chickens",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "sustainable": 1,
+        "preservatives": 1
+      }
+    }
+  ]
+}

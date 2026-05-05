@@ -1,0 +1,224 @@
+{
+  "company_url": "https://www.unravelcarbon.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.unravelcarbon.com/",
+    "ja": "https://www.unravelcarbon.com/ja"
+  },
+  "translated": 0,
+  "total_word_count": 5938,
+  "env_word_count": 268,
+  "env_orientation_raw": "4.51%",
+  "env_hits_breakdown": {
+    "carbon": 58,
+    "sustainability": 64,
+    "emission": 18,
+    "environmental": 1,
+    "emissions": 88,
+    "climate": 27,
+    "sustainable": 4,
+    "energy": 7,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://unravelcarbon.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "carbon": 8,
+        "sustainability": 8,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "carbon": 6,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "carbon": 9,
+        "emissions": 2,
+        "climate": 7,
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/ai-agents/emissions-insights-and-review-agent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 812,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "emissions": 20,
+        "sustainability": 5,
+        "climate": 1,
+        "emission": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/ja/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "carbon": 6,
+        "sustainability": 3,
+        "climate": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/ja/esg",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/ja/ai-agents/emissions-insights-and-review-agent",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "emissions": 9,
+        "sustainability": 5,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/solutions/fashion-consumer-goods",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "carbon": 3,
+        "sustainability": 6,
+        "emissions": 7
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/solutions/manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "carbon": 2,
+        "sustainability": 5,
+        "sustainable": 1,
+        "emissions": 5,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/ai-agents/product-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 900,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "emission": 8,
+        "carbon": 3,
+        "sustainability": 5,
+        "energy": 6,
+        "emissions": 11,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/solutions/financial-institutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "carbon": 2,
+        "sustainability": 4,
+        "sustainable": 1,
+        "emissions": 5
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/product-tour",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/ai-agents/ai-overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1239,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "emissions": 9,
+        "emission": 5,
+        "climate": 2,
+        "carbon": 7,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/solutions/food-and-beverage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "carbon": 2,
+        "sustainability": 7,
+        "sustainable": 2,
+        "emissions": 10,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://unravelcarbon.com/product-carbon-footprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "carbon": 5,
+        "emissions": 8,
+        "sustainability": 1,
+        "emission": 2
+      }
+    }
+  ]
+}

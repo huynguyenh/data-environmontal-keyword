@@ -1,0 +1,187 @@
+{
+  "company_url": "https://www.jll.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.jll.com/en-ae/",
+    "fr": "https://www.jll.com/fr-fr/",
+    "es": "https://www.jll.com/es-es/",
+    "ja": "https://www.jll.com/ja-jp/",
+    "ko": "https://www.jll.com/ko-kr/",
+    "zh": "https://www.jll.com/zh-hk/",
+    "de": "https://www.jll.com/de-de/",
+    "nl": "https://www.jll.com/nl-nl/",
+    "pl": "https://www.jll.com/pl-pl/",
+    "pt": "https://www.jll.com/pt-pt/",
+    "ar": "https://www.jll.com/ar-sa/"
+  },
+  "translated": 0,
+  "total_word_count": 6130,
+  "env_word_count": 75,
+  "env_orientation_raw": "1.22%",
+  "env_hits_breakdown": {
+    "sustainability": 39,
+    "sustainable": 16,
+    "carbon": 3,
+    "recycling": 1,
+    "environmental": 2,
+    "emissions": 3,
+    "climate": 2,
+    "environment": 3,
+    "energy": 5,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://jll.com/en-sea",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1582,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://jll.com/en-sea/responsible-ai-statement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 898,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jll.com/en-sea/about-jll",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://jll.com/en-sea/client-stories/pernod-ricard-prioritises-productivity-and-sustainability-at-new-apac-headquarters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1030,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "sustainable": 3,
+        "carbon": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://jll.com/en-sea/about-jll/company-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 535,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "sustainability": 12,
+        "emissions": 1,
+        "climate": 2,
+        "sustainable": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://jll.com/en-sea/services/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "sustainability": 15,
+        "sustainable": 3,
+        "emissions": 2,
+        "carbon": 2,
+        "energy": 4,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://jll.com/en-sea/about-jll/company-reporting/ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jll.com/zh-tw/newsroom/jll-is-once-again-selected-as-the-most-ethical-company",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jll.com/zh-tw/newsroom/jll-named-worlds-most-ethical-company-for-17th-consecutive-year",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jll.com/zh-tw/newsroom/jll-taiwan-2023esg-forum",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jll.com/zh-tw/newsroom/jll-acquires-envio-systems-to-accelerate-smart-and-sustainable-building-capabilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "sustainability": 3,
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://jll.com/zh-tw/newsroom/jll-named-one-of-the-worlds-most-ethical-companies-for-the-18th-straight-year",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jll.com/zh-tw/client-stories/a-global-insurance-firm-powers-esg-strategy-with-novel-risk-modeling",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jll.com/zh-tw/client-stories/ey-sets-new-standard-for-inclusion-and-sustainability-with-singapore-office",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jll.com/zh-tw/services/sustainability",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

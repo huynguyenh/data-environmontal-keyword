@@ -1,0 +1,177 @@
+{
+  "company_url": "https://www.thoughtfull.world",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thoughtfull.world/"
+  },
+  "translated": 0,
+  "total_word_count": 24534,
+  "env_word_count": 47,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "energy": 13,
+    "environments": 7,
+    "environmental": 7,
+    "sustainable": 12,
+    "environment": 6,
+    "sustainability": 1,
+    "erode": 1
+  },
+  "pages": [
+    {
+      "url": "https://thoughtfull.world/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1714,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://thoughtfull.world/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 689,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thoughtfull.world/product/all-about-parents-emotionally-conscious-and-flexible-parenting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thoughtfull.world/product/better-together-everyday-interactions-lasting-impact-part-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thoughtfull.world/product/effective-communications-mastering-the-art-of-impactful-connection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thoughtfull.world/product/new-digital-environments-decluttering-the-online-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "environmental": 1,
+        "energy": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://thoughtfull.world/product/new-sustainable-living-small-steps-big-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environmental": 3,
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://thoughtfull.world/product/new-the-ripple-effect-how-your-environment-shapes-your-wellbeing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environmental": 3,
+        "environments": 2,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://thoughtfull.world/product/quality-into-action-setting-values-in-motion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thoughtfull.world/solutions/corporate-wellness-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1613,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://thoughtfull.world/solutions/organisational-mental-wellness-assessment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1136,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "erode": 1,
+        "environments": 2,
+        "sustainable": 6,
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://thoughtfull.world/platform/insights-dashboard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1449,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://thoughtfull.world/platform/therapists",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13864,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thoughtfull.world/platform/text-based-coaching-therapy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1725,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://thoughtfull.world/solutions/mhfrw",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 788,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "company_url": "https://www.jisrpartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://jisrpartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1081,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://jisrpartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1081,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 1
+      }
+    }
+  ]
+}

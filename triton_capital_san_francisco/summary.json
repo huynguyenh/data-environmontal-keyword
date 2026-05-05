@@ -1,0 +1,110 @@
+{
+  "company_url": "https://tritoncapital.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tritoncapital.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 2607,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "carbon": 2
+  },
+  "pages": [
+    {
+      "url": "https://tritoncapital.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 715,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tritoncapital.xyz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 715,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tritoncapital.xyz/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tritoncapital.xyz/portfolio-category/defi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 126,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tritoncapital.xyz/news-categories/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tritoncapital.xyz/portfolio-category/infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tritoncapital.xyz/portfolio-category/enabling-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tritoncapital.xyz/news-categories/new-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tritoncapital.xyz/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 458,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://tritoncapital.xyz/portfolio-category/consumer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://tritoncapital.xyz/news-categories/in-the-media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

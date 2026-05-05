@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.p2pcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://p2pcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 530,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://p2pcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 163,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://p2pcap.com/brief",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 163,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://p2pcap.com/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://p2pcap.com/welcome",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://p2pcap.com/team",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "company_url": "https://www.oakslab.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://oakslab.com/"
+  },
+  "translated": 0,
+  "total_word_count": 30848,
+  "env_word_count": 26,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environments": 8,
+    "environment": 9,
+    "preserve": 1,
+    "erodes": 6
+  },
+  "pages": [
+    {
+      "url": "https://oakslab.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oakslab.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1913,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://oakslab.com/story/building-a-strong-company-culture-the-core-values-that-drive-our-success",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1888,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://oakslab.com/story/everything-you-need-to-know-about-managing-your-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1630,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://oakslab.com/story/how-to-keep-company-culture-in-a-hybrid-remote-work-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2003,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 5,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://oakslab.com/story/how-to-set-your-startups-mission-and-vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1508,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oakslab.com/knowledge-hub/pillar-2-roles-responsibilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2702,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "erodes": 1
+      }
+    },
+    {
+      "url": "https://oakslab.com/knowledge-hub-new?sub-category_equal=Roles+%26+Responsibilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1470,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oakslab.com/knowledge-hub/pillar-2-roles-responsibilities?7d027540_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2595,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "erodes": 1
+      }
+    },
+    {
+      "url": "https://oakslab.com/knowledge-hub/pillar-2-roles-responsibilities?7d027540_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2702,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "erodes": 1
+      }
+    },
+    {
+      "url": "https://oakslab.com/knowledge-hub/pillar-2-roles-responsibilities?7d027540_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2576,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "erodes": 1
+      }
+    },
+    {
+      "url": "https://oakslab.com/knowledge-hub/pillar-2-roles-responsibilities?7d027540_page=4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2620,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "erodes": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://oakslab.com/knowledge-hub/pillar-2-roles-responsibilities?7d027540_page=5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2203,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "erodes": 1
+      }
+    },
+    {
+      "url": "https://oakslab.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1845,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oakslab.com/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1845,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.pointnine.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pointnine.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2896,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://pointnine.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 893,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://pointnine.com/love",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1475,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://pointnine.com/imprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pointnine.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pointnine.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pointnine.com/library",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pointnine.com/article/the-state-of-ai-first-services-today",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pointnine.com/article/a-first-landscape-of-ai-first-service-businesses",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pointnine.com/companies?f34b63bd_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pointnine.com/article/the-right-to-switch-under-the-eu-data-act",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pointnine.com/article/ai-killed-my-saas-55646a9a7522",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pointnine.com/article/some-learnings-from-vibe-coding-a-knowledge-hub-in-13-days",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pointnine.com/article/i-like-everyone-else-have-vibe-coded-a-second-brain",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pointnine.com/article/how-chatgpt-became-my-task-manager-and-why-it-might-become-yours-too",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pointnine.com/article/the-best-code-you-never-wrote",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "company_url": "https://www.vmoto.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vmoto.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10839,
+  "env_word_count": 59,
+  "env_orientation_raw": "0.54%",
+  "env_hits_breakdown": {
+    "sustainable": 11,
+    "sustainability": 6,
+    "environmental": 3,
+    "emissions": 2,
+    "air": 3,
+    "environmentally": 1,
+    "environment": 1,
+    "energy": 11,
+    "waterproof": 15,
+    "rechargeable": 1,
+    "preserves": 3,
+    "recharge": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://vmoto.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 748,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://vmoto.com/business-cases/vmoto-delivers-sustainability-to-deliveroos-uk-fleet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 2,
+        "environmental": 3,
+        "emissions": 1,
+        "air": 1,
+        "environmentally": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://vmoto.com/fleet-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 643,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "energy": 6
+      }
+    },
+    {
+      "url": "https://vmoto.com/vmoto-and-jorge-lorenzo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vmoto.com/models/cpx-d",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1211,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1,
+        "waterproof": 3
+      }
+    },
+    {
+      "url": "https://vmoto.com/models/cpx-explorer-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1217,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "waterproof": 3
+      }
+    },
+    {
+      "url": "https://vmoto.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 474,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://vmoto.com/nl",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 407,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://vmoto.com/models/tcmax",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1114,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "rechargeable": 1,
+        "emissions": 1,
+        "preserves": 1,
+        "waterproof": 2
+      }
+    },
+    {
+      "url": "https://vmoto.com/business-cases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://vmoto.com/models/off-r",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 639,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vmoto.com/models/stash",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1266,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 1,
+        "recharge": 1,
+        "preserves": 1,
+        "waterproof": 2
+      }
+    },
+    {
+      "url": "https://vmoto.com/models/ts-street-hunter-s",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1174,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 1,
+        "preserves": 1,
+        "waterproof": 2
+      }
+    },
+    {
+      "url": "https://vmoto.com/models/vs1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1282,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "waterproof": 3
+      }
+    },
+    {
+      "url": "https://vmoto.com/models",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

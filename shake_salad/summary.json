@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.shakesalad.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://shakesalad.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2387,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.59%",
+  "env_hits_breakdown": {
+    "water": 10,
+    "preservative": 1,
+    "natural": 3
+  },
+  "pages": [
+    {
+      "url": "https://shakesalad.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shakesalad.com/products/nommi-si-ji-chun-oolong-tea",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://shakesalad.com/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shakesalad.com/collections/chia-pudding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://shakesalad.com/collections/wraps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shakesalad.com/collections/mini-salads",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shakesalad.com/customer_authentication/redirect?locale=en&region_country=SG",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shakesalad.com/collections/salads",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 573,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shakesalad.com/collections/soy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://shakesalad.com/sitemap_products_1.xml?from=5981352460467&amp;to=9477712347357",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shakesalad.com/products/strawberry-matcha-chia-pudding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 3,
+        "preservative": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://shakesalad.com/products/mango-chia-pudding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 2,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://shakesalad.com/products/caesar-chicken-wrap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shakesalad.com/products/maple-herb-baked-chicken-wrap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shakesalad.com/products/roast-beef-potato-wrap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 126,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

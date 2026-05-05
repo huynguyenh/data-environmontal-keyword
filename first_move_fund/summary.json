@@ -1,0 +1,40 @@
+{
+  "company_url": "https://www.firstmovefund.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://firstmovefund.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1305,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "water": 1,
+    "energy": 2,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://firstmovefund.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 691,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://firstmovefund.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 614,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 2,
+        "environmentally": 1
+      }
+    }
+  ]
+}

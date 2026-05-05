@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.betterversedao.org",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://betterversedao.org/"
+  },
+  "translated": 0,
+  "total_word_count": 300,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://betterversedao.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterversedao.org/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterversedao.org/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 145,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterversedao.org/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betterversedao.org/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

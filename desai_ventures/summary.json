@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.desaiventures.io",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://desaiventures.io/"
+  },
+  "translated": 0,
+  "total_word_count": 477,
+  "env_word_count": 19,
+  "env_orientation_raw": "3.98%",
+  "env_hits_breakdown": {
+    "climate": 7,
+    "emissions": 4,
+    "carbon": 5,
+    "waste": 1,
+    "conservation": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://desaiventures.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://desaiventures.io/climate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "emissions": 4,
+        "carbon": 5,
+        "waste": 1,
+        "conservation": 1,
+        "sustainability": 1
+      }
+    }
+  ]
+}

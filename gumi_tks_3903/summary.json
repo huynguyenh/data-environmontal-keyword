@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.gu3.co.jp",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://gu3.co.jp:443/"
+  },
+  "translated": 0,
+  "total_word_count": 17259,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "preserve": 2
+  },
+  "pages": [
+    {
+      "url": "https://gu3.co.jp:443/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gu3.co.jp:443/sustainability",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gu3.co.jp:443/sustainability/disclosure",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 852,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://gu3.co.jp:443/company",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2048,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gu3.co.jp:443/company/access",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gu3.co.jp:443/company/history",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 573,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gu3.co.jp:443/company/activities",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gu3.co.jp:443/blockchain/portfolio",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gu3.co.jp:443/blockchain",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gu3.co.jp:443/news",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 587,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gu3.co.jp:443/ir",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gu3.co.jp:443/policy",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 10744,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 2
+      }
+    },
+    {
+      "url": "https://gu3.co.jp:443/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gu3.co.jp:443/game",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gu3.co.jp:443/sitepolicy",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 680,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

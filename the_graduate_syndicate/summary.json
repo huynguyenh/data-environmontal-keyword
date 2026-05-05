@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.thegraduatesyndicate.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thegraduatesyndicate.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4011,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.35%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "energy": 3,
+    "waste": 1,
+    "contamination": 3,
+    "water": 3,
+    "emissions": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://thegraduatesyndicate.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/about-hayden",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/portfolio-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 846,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "waste": 1,
+        "contamination": 1,
+        "water": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 413,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/work-hayden",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 301,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/blog-hayden",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/blog-hayden/2014/9/16/inspiration-paris-pcjpn",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/blog-hayden/2014/9/9/mid-century-classics-dxzgz",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/blog-hayden/2014/8/25/ceramics-kmpps",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/blog-hayden/2014/9/16/project-bryant-hill-xmxd9",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/advisors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 573,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "contamination": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/portfolio-backup-jan-5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 828,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "contamination": 1,
+        "water": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://thegraduatesyndicate.com/hire-us-hayden",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

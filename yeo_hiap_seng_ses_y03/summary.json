@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.yeos.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "lang=": "https://yeos.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 8445,
+  "env_word_count": 26,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "sustainability": 20,
+    "natural": 3,
+    "sustainable": 1,
+    "water": 2
+  },
+  "pages": [
+    {
+      "url": "https://yeos.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 610,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/about-us/history-heritage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/about-us/whistle-blowing-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/about-us/pdpa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2425,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/about-us/board-of-directors-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3178,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/about-us/procurement-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/investor-relations/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/investor-relations/quarterly-half-yearly-reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/investor-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/investor-relations/investor-relations-contacts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/investor-relations/annual-reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/investor-relations/financial-highlights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/brands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 480,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yeos.com.sg/investor-relations/agm-updates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "company_url": "https://corporate.saisoncard.co.jp/en",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "mixed",
+  "languages_available": {
+    "ja": "https://corporate.saisoncard.co.jp/en"
+  },
+  "translated": 0,
+  "total_word_count": 5720,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "sustainability": 7,
+    "sustainable": 2,
+    "environment": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://corporate.saisoncard.co.jp/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/en/company/about_cs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/en/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "sustainable": 1,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/sustainability",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/sustainability/diversity",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/sustainability/diversity/health",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 895,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/sustainability/diversity/gender",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/company/about_cs",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/sustainability/diversity/education",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/sustainability/topmessage",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/sustainability/diversity/csr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/sustainability/diversity/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/sustainability/esg2",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/sustainability/esg",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1661,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corporate.saisoncard.co.jp/sustainability/diversity/environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

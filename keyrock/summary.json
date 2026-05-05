@@ -1,0 +1,168 @@
+{
+  "company_url": "https://www.keyrock.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://keyrock.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8199,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "preservation": 8,
+    "environment": 3,
+    "environments": 1,
+    "sustainable": 2,
+    "sustainability": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://keyrock.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://keyrock.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://keyrock.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://keyrock.com/all-about-that-hedge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1248,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://keyrock.com/service/options-desk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 638,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://keyrock.com/service/market-making",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 848,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://keyrock.com/service/asset-wealth-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://keyrock.com/service/nft-liquidity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 474,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://keyrock.com/service/ecosystem-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 628,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 2,
+        "sustainability": 1,
+        "air": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://keyrock.com/service/otc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://keyrock.com/service/treasury-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://keyrock.com/service/otc-trading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://keyrock.com/service/liquidity-pool-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 604,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://keyrock.com/market-update",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://keyrock.com/webinars",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

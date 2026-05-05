@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.substack.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://substack.com/"
+  },
+  "translated": 0,
+  "total_word_count": 15307,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "energy": 1,
+    "climate": 2,
+    "environment": 2,
+    "water": 2
+  },
+  "pages": [
+    {
+      "url": "https://substack.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://substack.com/explore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://substack.com/features",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3688,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://substack.com/about?utm_source=substack&utm_medium=web&utm_content=footer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1305,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://substack.com/leaderboard/technology/paid",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://substack.com/leaderboard/technology/rising",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://substack.com/top/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3019,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://substack.com/growthfeatures?utm_source=menu-dropdown",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://substack.com/leaderboard/technology/paid?utm_source=substack&utm_medium=web&utm_content=footer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://substack.com/features?utm_source=substack&utm_medium=web&utm_content=footer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3688,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://substack.com/leaderboard/culture/paid",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://substack.com/leaderboard/culture/rising",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://substack.com/top/culture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2830,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 2,
+        "climate": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://substack.com/leaderboard/business/paid",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://substack.com/leaderboard/business/rising",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

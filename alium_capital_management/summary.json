@@ -1,0 +1,84 @@
+{
+  "company_url": "https://www.aliumcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aliumcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1627,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://aliumcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aliumcap.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 771,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://aliumcap.com/alium-innovation-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aliumcap.com/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aliumcap.com/alium-alpha-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 145,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aliumcap.com/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aliumcap.com/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aliumcap.com/author/aliumcap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

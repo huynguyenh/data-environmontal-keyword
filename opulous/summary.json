@@ -1,0 +1,60 @@
+{
+  "company_url": "https://www.opulous.org",
+  "crawl_status": "partial",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://opulous.org/"
+  },
+  "translated": 0,
+  "total_word_count": 7023,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "emit": 1,
+    "emitted": 2,
+    "emitter": 2,
+    "emits": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://opulous.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2632,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://opulous.org/hack-report.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1759,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "emit": 1,
+        "emitted": 2,
+        "emitter": 2,
+        "emits": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://opulous.org/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://opulous.org/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2632,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

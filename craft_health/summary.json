@@ -1,0 +1,126 @@
+{
+  "company_url": "https://www.crafthealth.me",
+  "crawl_status": "success",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://crafthealth.me/"
+  },
+  "translated": 0,
+  "total_word_count": 1873,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://crafthealth.me/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://crafthealth.me/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crafthealth.me/our-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crafthealth.me/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crafthealth.me/craftbeads",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crafthealth.me/craftassist",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crafthealth.me/partnering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crafthealth.me/craftdelights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crafthealth.me/support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://crafthealth.me/general-6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crafthealth.me/newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crafthealth.me/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crafthealth.me/craft-health-landing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

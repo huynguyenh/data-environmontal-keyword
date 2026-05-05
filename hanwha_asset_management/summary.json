@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.hanwhafund.co.kr",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "https://hanwhafund.co.kr/"
+  },
+  "translated": 0,
+  "total_word_count": 85,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://hanwhafund.co.kr/",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hanwhafund.co.kr/ko/ethical-management",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hanwhafund.co.kr/ko/company/os/risk-management",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hanwhafund.co.kr/ko/company/recruit/recruitment",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

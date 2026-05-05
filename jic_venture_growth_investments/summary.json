@@ -1,0 +1,171 @@
+{
+  "company_url": "https://www.j-vgi.co.jp/en",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.j-vgi.co.jp/en",
+    "ja": "https://www.j-vgi.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 15653,
+  "env_word_count": 44,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "sustainable": 8,
+    "energy": 17,
+    "waste": 3,
+    "carbon": 1,
+    "sustainability": 1,
+    "environment": 11,
+    "eroding": 1,
+    "natural": 1,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://j-vgi.co.jp/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://j-vgi.co.jp/en/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 435,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://j-vgi.co.jp/en/contents/ils",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2411,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "energy": 7,
+        "waste": 1,
+        "carbon": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://j-vgi.co.jp/en/contents/zeals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2744,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://j-vgi.co.jp/en/contents/kompeito",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2760,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "eroding": 1,
+        "environment": 1,
+        "natural": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://j-vgi.co.jp/en/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://j-vgi.co.jp/en/contents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://j-vgi.co.jp/en/member",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://j-vgi.co.jp/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://j-vgi.co.jp/en/policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://j-vgi.co.jp/en/our-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1693,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 5
+      }
+    },
+    {
+      "url": "https://j-vgi.co.jp/en/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1603,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environment": 6,
+        "energy": 8
+      }
+    },
+    {
+      "url": "https://j-vgi.co.jp/company",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://j-vgi.co.jp/en/news?6c91bc6d_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://j-vgi.co.jp/en/contents/cuorips",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2882,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

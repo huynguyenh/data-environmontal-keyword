@@ -1,0 +1,99 @@
+{
+  "company_url": "https://www.f4se.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://f4se.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2172,
+  "env_word_count": 65,
+  "env_orientation_raw": "2.99%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "energy": 22,
+    "sustainability": 6,
+    "emissions": 4,
+    "carbon": 3,
+    "toxic": 1,
+    "pollution": 1,
+    "natural": 1,
+    "solar": 2,
+    "air": 6,
+    "purification": 2,
+    "conservation": 1,
+    "environments": 1,
+    "emission": 1,
+    "waste": 6,
+    "recycling": 2,
+    "recyclables": 1,
+    "water": 2
+  },
+  "pages": [
+    {
+      "url": "https://f4se.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://f4se.com/mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "sustainable": 2,
+        "sustainability": 4,
+        "emissions": 3,
+        "carbon": 1,
+        "toxic": 1,
+        "pollution": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://f4se.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1031,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "energy": 8,
+        "air": 1,
+        "purification": 1,
+        "conservation": 1,
+        "environments": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://f4se.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 630,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "energy": 7,
+        "emission": 1,
+        "carbon": 2,
+        "solar": 1,
+        "emissions": 1,
+        "air": 5,
+        "purification": 1,
+        "waste": 6,
+        "recycling": 2,
+        "recyclables": 1,
+        "water": 2
+      }
+    }
+  ]
+}

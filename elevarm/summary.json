@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.elevarm.com",
+  "crawl_status": "success",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://elevarm.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10835,
+  "env_word_count": 76,
+  "env_orientation_raw": "0.70%",
+  "env_hits_breakdown": {
+    "fertilizers": 1,
+    "sustainable": 25,
+    "fertilizer": 1,
+    "sustainability": 32,
+    "waste": 2,
+    "environment": 5,
+    "environmental": 3,
+    "water": 6,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://elevarm.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 857,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "fertilizers": 1,
+        "sustainable": 8,
+        "fertilizer": 1,
+        "sustainability": 4,
+        "waste": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://elevarm.com/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1102,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "sustainable": 5,
+        "environment": 1,
+        "environmental": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://elevarm.com/impact-and-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1102,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "sustainable": 5,
+        "environment": 1,
+        "environmental": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://elevarm.com/impacts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1102,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "sustainable": 5,
+        "environment": 1,
+        "environmental": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://elevarm.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 757,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://elevarm.com/blog",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://elevarm.com/term-conditions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elevarm.com/blog?category=all-posts&page=1",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://elevarm.com/blog?category=berita&page=1",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://elevarm.com/blog?category=cerita-petani&page=1",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elevarm.com/blog?category=tips-tani&page=1",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elevarm.com/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    }
+  ]
+}

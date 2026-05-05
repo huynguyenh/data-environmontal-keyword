@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.jamfund.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://jamfund.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2516,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://jamfund.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 887,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://jamfund.com/?s=",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/2018/03/26/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/sample-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/welcome",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 410,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/homepage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/2018/03",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/2018/03/26/hello-world?s=",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/sample-page?s=",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/welcome?s=",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 410,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/homepage?s=",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/2018/03?s=",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/author/admin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jamfund.com/index.php/category/uncategorized?s=",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

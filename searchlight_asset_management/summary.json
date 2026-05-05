@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.searchlightcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://searchlightcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12154,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "waterloo": 2,
+    "energy": 1,
+    "waterfall": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://searchlightcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://searchlightcap.com/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://searchlightcap.com/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://searchlightcap.com/strategy/private-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://searchlightcap.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8765,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waterloo": 2,
+        "energy": 1,
+        "waterfall": 1
+      }
+    },
+    {
+      "url": "https://searchlightcap.com/culture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://searchlightcap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://searchlightcap.com/strategy/opportunistic-credit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://searchlightcap.com/investment-philosophy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://searchlightcap.com/strategies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://searchlightcap.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://searchlightcap.com/portfolio/electric-lightwave",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://searchlightcap.com/portfolio/global-risk-partners-ltd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://searchlightcap.com/portfolio/mm-food-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://searchlightcap.com/news/ocean-group-acquires-mediaco-outdoor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

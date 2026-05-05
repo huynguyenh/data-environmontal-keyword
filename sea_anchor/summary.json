@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.seaanchor.co",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://seaanchor.co/"
+  },
+  "translated": 0,
+  "total_word_count": 946,
+  "env_word_count": 10,
+  "env_orientation_raw": "1.06%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "environment": 4,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://seaanchor.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 946,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "environment": 4,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://seaanchor.co/about-us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaanchor.co/market-access-frameworks",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seaanchor.co/our-team-and-advisors-1",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

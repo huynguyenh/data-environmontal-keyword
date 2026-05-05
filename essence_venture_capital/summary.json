@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.essencevc.fund",
+  "crawl_status": "partial",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://essencevc.fund/"
+  },
+  "translated": 0,
+  "total_word_count": 15548,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "preserve": 1,
+    "environments": 8,
+    "air": 2,
+    "toxicity": 1,
+    "environment": 7,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://essencevc.fund/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 436,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://essencevc.fund/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://essencevc.fund/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7039,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "environments": 4,
+        "air": 2,
+        "toxicity": 1,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://essencevc.fund/podcasts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7362,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environments": 4,
+        "environment": 4,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://essencevc.fund/ossstartuppodcast/episodes/E153-Dead-Simple-Dev-Environments-with-Daytona-e2pv1hg",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://essencevc.fund/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://essencevc.fund/ossstartuppodcast/episodes/E190-Open-Sourcing-AI-Coding-Platform-Devin-to-Create-OpenHands-e3duhrn",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://essencevc.fund/ossstartuppodcast/episodes/E189-Why-Your-Backup-Platform-Should-Be-Open-Source-with-Plakar-e3dn706",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://essencevc.fund/ossstartuppodcast/episodes/E177-RunReveals-Anti-SIEM-SIEM-Platform-With-AI-That-Actually-Works-e359h8k",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://essencevc.fund/ossstartuppodcast/episodes/E173-Feature-Flagging-with-OpenFeature-e31hluk",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://essencevc.fund/ossstartuppodcast/episodes/E167-Taking-on-Network-Security-with-a-Zero-Trust-Approach-with-NetBird-e2vaqb9",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://essencevc.fund/ossstartuppodcast/episodes/E157-Build-Your-Own-Production-Grade-AI-CoPilots-With-Copilotkit-e2rfpce",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://essencevc.fund/ossstartuppodcast/episodes/E156-Code-First-Product-Integrations-with-Ampersand-e2rbsgg",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://essencevc.fund/ossstartuppodcast/episodes/E145-Bootstrapping-an-Open-Source-Monitoring-Platform-e2n7009",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://essencevc.fund/events/voice-ai-builders-meetup-with-modal-phonic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.qapita.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.qapita.com/sg"
+  },
+  "translated": 0,
+  "total_word_count": 11584,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "waterfall": 6
+  },
+  "pages": [
+    {
+      "url": "https://qapita.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2417,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qapita.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 945,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qapita.com/in/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 972,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qapita.com/sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 940,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qapita.com/videos/expense-amortisation-fair-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 699,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterfall": 2
+      }
+    },
+    {
+      "url": "https://qapita.com/in/videos/expense-amortisation-fair-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 727,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterfall": 2
+      }
+    },
+    {
+      "url": "https://qapita.com/sg/videos/expense-amortisation-fair-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 695,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterfall": 2
+      }
+    },
+    {
+      "url": "https://qapita.com/newsletter/covid-19-impact-on-esops-recommendations-for-the-compensation-committee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 512,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qapita.com/in/newsletter/covid-19-impact-on-esops-recommendations-for-the-compensation-committee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 540,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qapita.com/sg/newsletter/covid-19-impact-on-esops-recommendations-for-the-compensation-committee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 508,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qapita.com/newsletter/impact-of-covid-19-volatility-on-esop-fair-value-a-study",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qapita.com/in/newsletter/impact-of-covid-19-volatility-on-esop-fair-value-a-study",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qapita.com/sg/newsletter/impact-of-covid-19-volatility-on-esop-fair-value-a-study",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 509,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qapita.com/newsletter/rbis-new-circular-on-single-master-form-for-foreign-investment-reporting-impact-on-esop-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qapita.com/in/newsletter/rbis-new-circular-on-single-master-form-for-foreign-investment-reporting-impact-on-esop-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 547,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

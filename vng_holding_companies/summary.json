@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.vng.de",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "de",
+  "languages_available": {
+    "de": "http://vng.de/",
+    "en": "http://vng.de/en"
+  },
+  "translated": 0,
+  "total_word_count": 4632,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.45%",
+  "env_hits_breakdown": {
+    "biogas": 9,
+    "energy": 1,
+    "biogaserzeugung": 1,
+    "emissions": 1,
+    "emittieren": 1,
+    "carbon": 1,
+    "biogasanlage": 6,
+    "biogasanlagen": 1
+  },
+  "pages": [
+    {
+      "url": "https://vng.de:443/",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 227,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "biogas": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://vng.de:443/de/kontakt",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.de:443/de/wofuer-wir-stehen/gruenes-gas-und-wasserstoff/projekt-greenroot",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.de:443/de/wer-wir-sind/zusammensetzung-des-aufsichtsrats-der-vng-ag",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.de:443/de/wer-wir-sind/geschaeftsbereiche/geschaeftsbereich-handel-vertrieb",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.de:443/dekarbonisierung",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "biogaserzeugung": 1,
+        "emissions": 1,
+        "emittieren": 1,
+        "biogas": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://vng.de:443/de/newsroom/bilder-videos-logos",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 928,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "biogas": 1,
+        "biogasanlage": 6
+      }
+    },
+    {
+      "url": "https://vng.de:443/zukunftsprojekte",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "biogas": 3,
+        "biogasanlagen": 1
+      }
+    },
+    {
+      "url": "https://vng.de:443/de/energie-bewegt",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "biogas": 1
+      }
+    },
+    {
+      "url": "https://vng.de:443/de/wer-wir-sind/geschaeftsbereiche/geschaeftsbereich-transport",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.de:443/de/wer-wir-sind/compliance/meldung-nach-hinweisgeber-schutzgesetz",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.de:443/termine",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.de:443/digitale-infrastruktur",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.de:443/de/wer-wir-sind/compliance/meldungen-nach-lieferkettengesetz",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 240,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.de:443/karriere",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "company_url": "https://www.fronkatech.com",
+  "crawl_status": "partial",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://fronkatech.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2287,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.39%",
+  "env_hits_breakdown": {
+    "contamination": 3,
+    "energy": 3,
+    "air": 1,
+    "solar": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://fronkatech.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "contamination": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://fronkatech.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fronkatech.com/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://fronkatech.com/products/fr1000-smart-nano-semiconductor-characterization-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contamination": 1
+      }
+    },
+    {
+      "url": "https://fronkatech.com/service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fronkatech.com/products/getters-dispensers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 448,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://fronkatech.com/products/system-products/fr1000-smart-nano-semiconductor-characterization-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contamination": 1
+      }
+    },
+    {
+      "url": "https://fronkatech.com/products/nmr-quantum-computer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://fronkatech.com/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fronkatech.com/products/system-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fronkatech.com/products/component-products",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "company_url": "https://ventures.galaxy.com",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ventures.galaxy.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9505,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "sustainable": 2,
+    "environment": 1,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://ventures.galaxy.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2858,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ventures.galaxy.com/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1791,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.galaxy.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1840,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ventures.galaxy.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2477,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://ventures.galaxy.com/perspectives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 539,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.galaxy.com/Architect_Fi",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.galaxy.com/trmlabs",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.galaxy.com/tenbinlabs",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.bitgo.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.bitgo.com/en-eu/",
+    "es": "https://www.bitgo.com/es-mx/",
+    "pt": "https://www.bitgo.com/pt-br/",
+    "ja": "https://www.bitgo.com/ja-jp/"
+  },
+  "translated": 0,
+  "total_word_count": 5450,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://bitgo.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 552,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitgo.com/company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bitgo.com/uk/company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bitgo.com/en-eu/company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bitgo.com/es-mx/company/about-us",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitgo.com/pt-br/company/about-us",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitgo.com/ja-jp/company/about-us",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitgo.com/products/bitcoin-staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitgo.com/solutions/exchanges",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 447,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitgo.com/company/ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitgo.com/solutions/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 547,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitgo.com/products/collateral-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitgo.com/products/stablecoins",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitgo.com/products/qualified-custody",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://bitgo.com/products/wealth-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

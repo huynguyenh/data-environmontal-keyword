@@ -1,0 +1,146 @@
+{
+  "company_url": "https://allianzx.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://allianzx.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12051,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "environment": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://allianzx.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 853,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://allianzx.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://allianzx.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4594,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://allianzx.com/website-privacy-notice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3058,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://allianzx.com/ourcompanies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 524,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://allianzx.com/ourcompanies/esgbook",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://allianzx.com/imprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://allianzx.com/ourcompanies/uala",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 300,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://allianzx.com/ourcompanies/coalition-inc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://allianzx.com/sitemap.xml?sitemap=pages&amp;cHash=26a2657d1269109a21124858b5630edd",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://allianzx.com/ourcompanies/1qbit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 327,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://allianzx.com/ourcompanies/99co",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://allianzx.com/ourcompanies/alti",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 322,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://allianzx.com/ourcompanies/amwell",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://allianzx.com/ourcompanies/bima",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 297,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

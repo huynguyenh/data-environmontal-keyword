@@ -1,0 +1,173 @@
+{
+  "company_url": "https://www.janchorpartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://janchorpartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4778,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.46%",
+  "env_hits_breakdown": {
+    "sustainable": 10,
+    "sustainability": 2,
+    "environmental": 1,
+    "environment": 1,
+    "recharge": 1,
+    "recycles": 2,
+    "waste": 1,
+    "recycling": 1,
+    "energy": 3
+  },
+  "pages": [
+    {
+      "url": "https://janchorpartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://janchorpartners.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://janchorpartners.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 1,
+        "environmental": 1,
+        "environment": 1,
+        "recharge": 1,
+        "recycles": 1,
+        "waste": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://janchorpartners.com/zh-hans/sustainability",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycles": 1
+      }
+    },
+    {
+      "url": "https://janchorpartners.com/zh-hans/about-us",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janchorpartners.com/ja",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janchorpartners.com/industrialist-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://janchorpartners.com/zh-hans",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janchorpartners.com/stewardship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 822,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://janchorpartners.com/partner-login",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janchorpartners.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 944,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://janchorpartners.com/zh-hans/partner-login",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janchorpartners.com/zh-hant/%e5%af%a6%e6%a5%ad%e5%ae%b6%e6%8a%95%e8%b3%87",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://janchorpartners.com/zh-hant/%e7%ae%a1%e7%90%86",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 822,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://janchorpartners.com/zh-hant/%e9%97%9c%e6%96%bc%e6%88%91%e5%80%91",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

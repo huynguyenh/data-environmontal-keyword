@@ -1,0 +1,192 @@
+{
+  "company_url": "https://www.pulsefund.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pulsefund.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3280,
+  "env_word_count": 111,
+  "env_orientation_raw": "3.38%",
+  "env_hits_breakdown": {
+    "climate": 36,
+    "energy": 35,
+    "sustainable": 10,
+    "environmental": 4,
+    "carbon": 1,
+    "emissions": 17,
+    "wasteful": 1,
+    "waste": 1,
+    "sustainability": 1,
+    "fertilizer": 2,
+    "environment": 3
+  },
+  "pages": [
+    {
+      "url": "https://pulsefund.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 484,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "climate": 8,
+        "energy": 5,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://pulsefund.com/perspectives/california-company-breaks-ground-on-washingtons-first-commercial-sustainable-aviation-fuel-plant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pulsefund.com/perspectives/climate-disclosure-legislation-will-usher-in-a-new-era-of-esg-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://pulsefund.com/perspectives/environmental-justice-and-climate-change-with-tenzin-seldon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://pulsefund.com/perspectives/exclusive-sustainable-aviation-fuel-startup-inks-45m-debt-deal-for-u-s-plant",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 12,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pulsefund.com/perspectives/inventwood-is-about-to-mass-produce-wood-thats-stronger-than-steel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsefund.com/perspectives/microsoft-and-alaska-airlines-are-working-with-this-startup-to-make-clean-jet-fuel-from-carbon-emissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://pulsefund.com/perspectives/sustainable-aviation-fuel-startup-breaks-ground-on-moses-lake-plant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pulsefund.com/perspectives/twelve-lands-645m-to-finish-building-sustainable-aviation-fuel-facility-in-washington-state",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pulsefund.com/perspectives/what-2026-will-reveal-about-climate-techs-real-winners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 890,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "climate": 11,
+        "wasteful": 1,
+        "energy": 4,
+        "waste": 1,
+        "environmental": 1,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pulsefund.com/perspectives/why-impact-investments-in-climate-solutions-risk-falling-short",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://pulsefund.com/overview/pulse-verticals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1070,
+      "env_hits_count": 53,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "emissions": 16,
+        "fertilizer": 2,
+        "environmental": 2,
+        "energy": 26,
+        "environment": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://pulsefund.com/perspectives/tenzin-seldon-named-los-angeles-times-banking-finance-visionary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsefund.com/overview/pulse-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://pulsefund.com/overview/pulse-way",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 639,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "climate": 10,
+        "sustainable": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

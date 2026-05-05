@@ -1,0 +1,242 @@
+{
+  "company_url": "https://www.generali.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.generali.com/",
+    "it": "https://www.generali.com/it/"
+  },
+  "translated": 0,
+  "total_word_count": 11303,
+  "env_word_count": 276,
+  "env_orientation_raw": "2.44%",
+  "env_hits_breakdown": {
+    "sustainability": 68,
+    "energy": 18,
+    "sustainable": 35,
+    "environmental": 20,
+    "environment": 17,
+    "climate": 54,
+    "natural": 6,
+    "emission": 6,
+    "environmentally": 3,
+    "pollution": 1,
+    "emissions": 13,
+    "carbon": 6,
+    "solar": 1,
+    "air": 4,
+    "water": 8,
+    "waste": 13,
+    "recycling": 2,
+    "recycled": 1
+  },
+  "pages": [
+    {
+      "url": "https://generali.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 515,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/sustainable-financial-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "energy": 1,
+        "sustainable": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/responsible-business/charter_sustainability_commitments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "sustainable": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/our-rules/tax-transparency-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 506,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/responsible-employer/occupational-health-and-safety",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2081,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/responsible-insurer/SME-EnterPRIZE",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 772,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "sustainable": 6,
+        "climate": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/responsible-insurer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 818,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "emission": 6,
+        "climate": 11,
+        "environment": 1,
+        "sustainable": 4,
+        "environmentally": 2,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/our-commitment-to-the-environment-and-climate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 762,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "climate": 12,
+        "sustainable": 1,
+        "natural": 1,
+        "pollution": 1,
+        "environmental": 3,
+        "emissions": 7,
+        "sustainability": 2,
+        "carbon": 4
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/responsible-insurer/insurance-solutions-for-climate-change-and-societal-resilience",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 688,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "climate": 14,
+        "environment": 2,
+        "emissions": 2,
+        "sustainable": 2,
+        "environmental": 2,
+        "energy": 5,
+        "solar": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "climate": 6,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/responsible-business/stakeholder-engagement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 480,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/our-rules/code-of-conduct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 930,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "sustainable": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/responsible-investor/sustainability-into-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 649,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainability": 14,
+        "environmental": 3,
+        "sustainable": 6,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/responsible-employer/Our-offices-and-mobility-of-our-personnel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 904,
+      "env_hits_count": 53,
+      "env_hits_breakdown": {
+        "energy": 11,
+        "air": 4,
+        "natural": 4,
+        "environmental": 4,
+        "sustainability": 1,
+        "water": 8,
+        "waste": 13,
+        "recycling": 2,
+        "environment": 2,
+        "recycled": 1,
+        "sustainable": 1,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://generali.com/sustainability/responsible-business/external-commitments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1066,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "environmental": 7,
+        "sustainable": 4,
+        "environment": 3,
+        "environmentally": 1,
+        "climate": 8,
+        "carbon": 2
+      }
+    }
+  ]
+}

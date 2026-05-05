@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.lovebonito.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.lovebonito.com/ph",
+    "zh": "https://www.lovebonito.com/hk",
+    "ms": "https://www.lovebonito.com/my",
+    "id": "https://www.lovebonito.com/id",
+    "tl": "https://www.lovebonito.com/ph"
+  },
+  "translated": 0,
+  "total_word_count": 3175,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://lovebonito.com/intl",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/intl/global/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/intl/shop-all/shop-by-features/breathable?stock.is_in_stock=true&sort=stock_in_date%3Adesc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/intl/shop-all/shop-by-features/bloat-friendly?stock.is_in_stock=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/intl/shop-all/shop-by-features/pockets?stock.is_in_stock=true&sort=stock_in_date%3Adesc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/intl/shop-all/shop-by-features/crease-ease",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/intl/shop-all/highlights/international-bestsellers?stock.is_in_stock=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/hk/shop-all/highlights/vacation-outfits?stock.is_in_stock=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 144,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/hk/global/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/intl/shop-all/tops-bottoms/tops?stock.is_in_stock=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 126,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/intl/shop-all/dresses-one-pieces/jumpsuits-rompers?stock.is_in_stock=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 767,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/intl/shop-all/dresses-one-pieces/dresses?stock.is_in_stock=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/intl/pages/made-for-moments-that-matter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lovebonito.com/intl/shop-all/shop-by-occasion/work?stock.is_in_stock=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 723,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://lovebonito.com/intl/bottoms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

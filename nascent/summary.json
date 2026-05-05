@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.nascent.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 22722,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "waste": 2,
+    "water": 2,
+    "natural": 2,
+    "externalities": 1
+  },
+  "pages": [
+    {
+      "url": "https://nascent.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nascent.xyz/idea/security-budgets-and-the-bounty-flywheel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2568,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nascent.xyz/idea/youre-writing-require-statements-wrong",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2274,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nascent.xyz/idea/why-defi-is-broken-and-how-to-fix-it-pt-1-oracle-free-protocols",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2768,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nascent.xyz/idea/from-defi-to-neofi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2451,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://nascent.xyz/ideas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nascent.xyz/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nascent.xyz/idea/cryptos-airtag-moment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2327,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nascent.xyz/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 803,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nascent.xyz/idea/a-new-chapter-for-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 843,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://nascent.xyz/idea/aquaponic-yield-farming",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2267,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "water": 2,
+        "waste": 1,
+        "natural": 2,
+        "externalities": 1
+      }
+    },
+    {
+      "url": "https://nascent.xyz/idea/deth-of-ethereum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1979,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nascent.xyz/idea/introducing-nascent-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 899,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nascent.xyz/idea/introducing-pyrometer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1229,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nascent.xyz/idea/pyrometer-enters-beta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1968,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "company_url": "https://bamelevate.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bamfunds.com:443/our-strategies"
+  },
+  "translated": 0,
+  "total_word_count": 3081,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://bamfunds.com:443/our-strategies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 455,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 442,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/locations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/leadership/dmitry-balyasny",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/leadership/taylor-o-malley",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/leadership/scott-schroeder",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/leadership/kevin-byrne",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/leadership/dan-deighton",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/leadership/francine-fang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/leadership/steven-goldberg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/leadership/nilsson-kocher",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/leadership/alex-lurye",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 154,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/leadership/gappy-paleologo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bamfunds.com:443/about-us/leadership/kevin-russell",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "company_url": "https://www.kredivocorp.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kredivocorp.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3615,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "air": 1,
+    "natural": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://kredivocorp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kredivocorp.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1191,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://kredivocorp.com/2023/03/kredivo-holdings-the-leading-southeast-asian-digital-financial-services-platform-closes-us270m-series-d-equity-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 679,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kredivocorp.com/press",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kredivocorp.com/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 503,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kredivocorp.com/2025/02/kredivo-acquires-earned-wage-access-platform-gajigesa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 637,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

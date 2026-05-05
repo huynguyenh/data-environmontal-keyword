@@ -1,0 +1,70 @@
+{
+  "company_url": "https://www.theatlascapital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://theatlascapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1128,
+  "env_word_count": 43,
+  "env_orientation_raw": "3.81%",
+  "env_hits_breakdown": {
+    "climate": 24,
+    "water": 1,
+    "environments": 1,
+    "air": 1,
+    "emissions": 2,
+    "energy": 9,
+    "sustainability": 2,
+    "environment": 1,
+    "pollution-cleaning": 1,
+    "recycling": 1
+  },
+  "pages": [
+    {
+      "url": "https://theatlascapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1128,
+      "env_hits_count": 43,
+      "env_hits_breakdown": {
+        "climate": 24,
+        "water": 1,
+        "environments": 1,
+        "air": 1,
+        "emissions": 2,
+        "energy": 9,
+        "sustainability": 2,
+        "environment": 1,
+        "pollution-cleaning": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://theatlascapital.com/the-book",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theatlascapital.com/the-team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theatlascapital.com/the-portfolio",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

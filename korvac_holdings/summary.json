@@ -1,0 +1,32 @@
+{
+  "company_url": "https://korvac.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://liquidgroup.sg:443/"
+  },
+  "translated": 0,
+  "total_word_count": 259,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://liquidgroup.sg:443/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg:443/hs/cta/wi/redirect?encryptedPayload=AVxigLL1%2BDUdO%2FsU7WrPBfqoNuNDJy8IdRnM8omXbxUE6u3TP2xSmipz4rFWsKljrweAq6zNmSxu8JeCe0hdIT4vv4Krcs8NuWPb4zpbgArpWUJ49jYSOGcqSS%2FX5oPjemLumljy3LYTiU8vg%2FU3zRk9VhZw%2B5gX1YLbalmUrnSxQj%2FilKgolRYwn4a2QhMF8A%3D%3D&webInteractiveContentId=210215552499&portalId=441603138&hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

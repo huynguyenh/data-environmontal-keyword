@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.eightroads.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://eightroads.com/en"
+  },
+  "translated": 0,
+  "total_word_count": 4401,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://eightroads.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/en/stories/appsflyer-the-hyper-growth-saas-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 819,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://eightroads.com/en/teams/europe-israel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/cn",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/cn/about",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/en/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/en/teams/india",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 240,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/ja",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/ja/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/en/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/en/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/en/stories/icertis-opportunity-backed-by-conviction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1032,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eightroads.com/en/teams/japan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

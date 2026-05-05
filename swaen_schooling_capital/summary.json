@@ -1,0 +1,111 @@
+{
+  "company_url": "https://www.swaenschooling.com",
+  "crawl_status": "success",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://swaenschooling.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2701,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://swaenschooling.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://swaenschooling.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swaenschooling.com/strategic-jv-partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swaenschooling.com/venture-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swaenschooling.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 333,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://swaenschooling.com/artificial-intelligence-researcher",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 474,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swaenschooling.com/deep-learning-engineer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 474,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swaenschooling.com/submit-your-application",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swaenschooling.com/data-scientist",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 472,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swaenschooling.com/electrical-engineer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swaenschooling.com/thank-you",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "company_url": "https://www.bynuvo.com",
+  "crawl_status": "partial",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bynuvo.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1039,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://bynuvo.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bynuvo.com/subtitling",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bynuvo.com/transcription",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 136,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bynuvo.com/translation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://bynuvo.com/interpretation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bynuvo.com/consultancy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bynuvo.com/gaming",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 144,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bynuvo.com/resources",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bynuvo.com/blog",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bynuvo.com/elementor-hf/header",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bynuvo.com/elementor-hf/footer",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bynuvo.com/author/user",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

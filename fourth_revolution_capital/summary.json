@@ -1,0 +1,40 @@
+{
+  "company_url": "https://www.fourthrevolution.capital",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://fourthrevolution.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 458,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://fourthrevolution.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fourthrevolution.capital/?9bbf8e7b_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fourthrevolution.capital/?9bbf8e7b_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

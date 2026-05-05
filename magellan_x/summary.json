@@ -1,0 +1,28 @@
+{
+  "company_url": "https://www.magellanx.co",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://magellanx.co/"
+  },
+  "translated": 0,
+  "total_word_count": 739,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "air": 2
+  },
+  "pages": [
+    {
+      "url": "https://magellanx.co/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 739,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    }
+  ]
+}

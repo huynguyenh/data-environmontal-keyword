@@ -1,0 +1,152 @@
+{
+  "company_url": "https://twosigmaventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://twosigma.com/ventures"
+  },
+  "translated": 0,
+  "total_word_count": 8775,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "energy": 2,
+    "sustainability": 4,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://twosigma.com/ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twosigma.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1822,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://twosigma.com/projects/environmental-defense-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twosigma.com/topic/markets-economy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twosigma.com/offices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 671,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twosigma.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1312,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://twosigma.com/news-and-culture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 983,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://twosigma.com/topic/data-science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twosigma.com/topic/engineering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://twosigma.com/graduate-students",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 691,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twosigma.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twosigma.com/accessibility-statement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twosigma.com/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twosigma.com/undergraduate-students",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 671,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://twosigma.com/businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

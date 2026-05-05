@@ -1,0 +1,173 @@
+{
+  "company_url": "https://www.modularcapital.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://modularcapital.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 41586,
+  "env_word_count": 28,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "air": 1,
+    "sustainable": 10,
+    "preserves": 1,
+    "environments": 1,
+    "environment": 3,
+    "emissions": 7,
+    "energy": 3,
+    "emission": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://modularcapital.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://modularcapital.xyz/writing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://modularcapital.xyz/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://modularcapital.xyz/venture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://modularcapital.xyz/writing/pendle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5347,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://modularcapital.xyz/writing/maple",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2993,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserves": 1,
+        "environments": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://modularcapital.xyz/writing/dtravel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4657,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://modularcapital.xyz/writing/bob",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1717,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://modularcapital.xyz/writing/mythical",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4013,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://modularcapital.xyz/writing/akash",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3676,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://modularcapital.xyz/writing/stride",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4903,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "emissions": 5,
+        "sustainable": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://modularcapital.xyz/writing/across",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4441,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://modularcapital.xyz/writing/braintrust",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4886,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://modularcapital.xyz/writing/metaplex",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3934,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://modularcapital.xyz/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

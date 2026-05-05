@@ -1,0 +1,200 @@
+{
+  "company_url": "https://www.ideo.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ideo.com/"
+  },
+  "translated": 0,
+  "total_word_count": 17619,
+  "env_word_count": 98,
+  "env_orientation_raw": "0.56%",
+  "env_hits_breakdown": {
+    "waste": 4,
+    "air": 1,
+    "preserve": 3,
+    "climate": 16,
+    "sustainability": 13,
+    "environments": 9,
+    "water": 2,
+    "environment": 5,
+    "energy": 1,
+    "sustainable": 27,
+    "carbon": 2,
+    "environmental": 9,
+    "natural": 5,
+    "environmentally-minded": 1
+  },
+  "pages": [
+    {
+      "url": "https://ideo.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 896,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "air": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://ideo.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1633,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ideo.com/journal/4-ways-to-get-smarter-about-money",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 461,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideo.com/journal/5-things-my-startup-taught-me-about-design",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 727,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideo.com/journal/5-truths-about-the-changing-health-landscape",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1333,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://ideo.com/journal/a-day-in-the-life-of-an-environments-designer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 812,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environments": 7,
+        "water": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://ideo.com/journal/a-legal-and-ethical-framework-for-gen-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1193,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ideo.com/journal/a-new-edition-of-the-little-book-of-design-research-ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 619,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideo.com/journal/a-new-tool-for-testing-your-design-concepts-ethically",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1158,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ideo.com/journal/a-sustainable-future-should-be-an-abundant-one",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1844,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "climate": 9,
+        "water": 1,
+        "carbon": 1,
+        "sustainability": 2,
+        "waste": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://ideo.com/journal/ai-ethics-collaborative-activities-for-designers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideo.com/journal/ai-needs-an-ethical-compass-this-tool-can-help",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 982,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideo.com/journal/designing-a-sustainable-future-for-toys",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1726,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "sustainable": 14,
+        "environmental": 5,
+        "preserve": 1,
+        "sustainability": 5,
+        "environment": 1,
+        "natural": 4,
+        "environments": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://ideo.com/journal/eliminating-hunger-isnt-just-about-food-its-about-people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1647,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainable": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ideo.com/journal/how-play-can-lead-the-way-to-a-sustainable-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2304,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "climate": 5,
+        "environmentally-minded": 1,
+        "environmental": 2,
+        "carbon": 1,
+        "sustainability": 5,
+        "waste": 1,
+        "natural": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "company_url": "https://www.hummingbird.vc",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hummingbird.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 13967,
+  "env_word_count": 41,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "environmental": 2,
+    "sustainability": 11,
+    "climate": 3,
+    "environment-related": 1,
+    "emissions": 1,
+    "water": 1,
+    "waste": 1,
+    "energy-efficient": 4,
+    "energy": 8,
+    "environment": 2,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://hummingbird.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 770,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hummingbird.vc/esg-disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmental": 2,
+        "sustainability": 11,
+        "climate": 1,
+        "environment-related": 1,
+        "emissions": 1,
+        "water": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://hummingbird.vc/philosophy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 657,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hummingbird.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6451,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "energy-efficient": 4,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://hummingbird.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4155,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "natural": 2,
+        "climate": 2,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://hummingbird.vc/fellowship-application/thank-you",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hummingbird.vc/analyst-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

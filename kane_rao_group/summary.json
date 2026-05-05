@@ -1,0 +1,53 @@
+{
+  "company_url": "https://www.kanerao.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 1524,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://kanerao.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kanerao.com/investment-philosophy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kanerao.com/blockchain-philosophy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 665,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kanerao.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

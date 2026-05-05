@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.pulsifi.me",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pulsifi.me/",
+    "es": "https://pulsifi.me/es/",
+    "fr": "https://pulsifi.me/fr/"
+  },
+  "translated": 0,
+  "total_word_count": 12602,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "energy": 2,
+    "wastage": 1,
+    "environments": 2
+  },
+  "pages": [
+    {
+      "url": "https://pulsifi.me/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 991,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsifi.me/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 507,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsifi.me/social-distancing-how-it-is-impacting-your-organization-and-3-approaches-to-tackle-it",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1230,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://pulsifi.me/glossary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 705,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsifi.me/frequently-asked-questions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 874,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsifi.me/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1818,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://pulsifi.me/talent-mapping",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 953,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wastage": 1
+      }
+    },
+    {
+      "url": "https://pulsifi.me/es",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 1379,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsifi.me/predictive-hiring",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 582,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsifi.me/fr",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 1449,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsifi.me/workshops",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 356,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://pulsifi.me/support",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsifi.me/role-fit-and-organizational-fit-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 634,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://pulsifi.me/data-security-and-privacy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsifi.me/online-assessments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 974,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    }
+  ]
+}

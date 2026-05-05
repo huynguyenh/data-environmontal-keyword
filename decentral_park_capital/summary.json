@@ -1,0 +1,179 @@
+{
+  "company_url": "https://www.decentralpark.io",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 40461,
+  "env_word_count": 26,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "preserving": 2,
+    "natural": 5,
+    "eroding": 2,
+    "erode": 2,
+    "environment": 5,
+    "preservation": 1,
+    "air": 1,
+    "preserve": 1,
+    "energy": 1,
+    "environments": 2,
+    "emission": 1,
+    "sustainable": 1,
+    "sustainability": 2
+  },
+  "pages": [
+    {
+      "url": "https://decentralpark.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://decentralpark.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://decentralpark.io/research",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://decentralpark.io/team-decentral-park-capital",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://decentralpark.io/articuloss",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5607,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "natural": 1,
+        "eroding": 1,
+        "erode": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://decentralpark.io/articuloss?e1c8473d_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2539,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://decentralpark.io/articuloss?e1c8473d_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5607,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "natural": 1,
+        "eroding": 1,
+        "erode": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://decentralpark.io/articuloss?e1c8473d_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5831,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 1,
+        "preserve": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://decentralpark.io/articuloss?e1c8473d_page=4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9181,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environments": 2,
+        "emission": 1,
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://decentralpark.io/research/hubble-protocol-investment-thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1326,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://decentralpark.io/research/scaling-ethereum-an-exploration-of-layer-2-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://decentralpark.io/research/exchange-token-valuation-the-pa-ratio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 655,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://decentralpark.io/articuloss?e1c8473d_page=5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5537,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://decentralpark.io/research/near-the-inflection-point",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2225,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://decentralpark.io/research/special-situations-the-next-stage-of-the-great-crypto-bull-run",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1499,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1
+      }
+    }
+  ]
+}

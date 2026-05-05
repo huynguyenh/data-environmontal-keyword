@@ -1,0 +1,116 @@
+{
+  "company_url": "https://www.vpam.com",
+  "crawl_status": "success",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.vpam.com/",
+    "vi": "https://www.vpam.com/vi"
+  },
+  "translated": 0,
+  "total_word_count": 1728,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "sustainable": 1,
+    "sustainability": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://vpam.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 695,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://vpam.com/expertise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://vpam.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vpam.com/my-account",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vpam.com/news/test-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vpam.com/news/news-title-06",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vpam.com/news/news-title-05",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vpam.com/news/news-title-04",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vpam.com/news/news-title-03",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vpam.com/news/news-title-02",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vpam.com/news/news-title-01",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

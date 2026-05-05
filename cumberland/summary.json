@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.cumberland.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 6094,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environmental": 2,
+    "climate": 3,
+    "carbon": 2,
+    "pollution": 1,
+    "energy": 2,
+    "natural": 1,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://cumberland.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 411,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cumberland.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cumberland.io/products-we-trade",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cumberland.io/innovations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "climate": 3,
+        "carbon": 2,
+        "pollution": 1,
+        "energy": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://cumberland.io/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cumberland.io/compliance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cumberland.io/updates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cumberland.io/california-privacy-notice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3020,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cumberland.io/policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cumberland.io/portfolio-company-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cumberland.io/portfolio-company-news/page/1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cumberland.io/portfolio-company-news/bloomberg-bitcoin-swoon-sets-off-cascade-of-liquidations-of-bullish-bets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cumberland.io/portfolio-company-news/coindesk-depin-is-venture-capitalists-latest-crypto-obsession",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cumberland.io/portfolio-company-news/cumberland-labs-launches-hubz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cumberland.io/portfolio-company-news/cumberland-labs-unveils-saas-api-for-public-blockchains-and-defi-protocols",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

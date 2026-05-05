@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.acxventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://acxventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 541,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://acxventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acxventures.com/responsible-cyber",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://acxventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acxventures.com/home-template",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

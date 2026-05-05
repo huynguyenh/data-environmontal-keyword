@@ -1,0 +1,206 @@
+{
+  "company_url": "https://www.fabafood.co",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://fabafood.co/"
+  },
+  "translated": 0,
+  "total_word_count": 11960,
+  "env_word_count": 78,
+  "env_orientation_raw": "0.65%",
+  "env_hits_breakdown": {
+    "recyclable": 10,
+    "recycled": 5,
+    "wastage": 1,
+    "environment": 3,
+    "energy": 18,
+    "water": 16,
+    "natural": 2,
+    "environmental": 4,
+    "sustainability": 5,
+    "carbon": 6,
+    "emissions": 4,
+    "sustainable": 2,
+    "wasteful": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://fabafood.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 847,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "recyclable": 2,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://fabafood.co/pages/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 771,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wastage": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://fabafood.co/products/thai-krapow-noodles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1327,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "energy": 6,
+        "water": 5,
+        "natural": 2,
+        "environmental": 1,
+        "sustainability": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "recyclable": 2,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://fabafood.co/products/lentil-and-chickpea-dal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1288,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "environmental": 1,
+        "sustainability": 1,
+        "carbon": 1,
+        "water": 1,
+        "emissions": 1,
+        "recyclable": 2,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://fabafood.co/products/chickpea-eggplant-tagine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1316,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "water": 5,
+        "energy": 4,
+        "environmental": 1,
+        "sustainability": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "recyclable": 2,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://fabafood.co/products/rigatoni-bolognese-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1296,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "water": 5,
+        "energy": 4,
+        "environmental": 1,
+        "sustainability": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "recyclable": 2,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://fabafood.co/pages/how-it-works",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 894,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabafood.co/collections/build-your-own",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 586,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabafood.co/apps/subscriptions/bb/hWHSu9eH",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabafood.co/pages/faba-nutritional-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 715,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1,
+        "wasteful": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://fabafood.co/pages/faba-vegan-plant-based-blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 491,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://fabafood.co/collections/all",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 616,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabafood.co/pages/frequently-asked-questions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1337,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://fabafood.co/apps/subscriptions/bb/29t1exop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabafood.co/sitemap_products_1.xml?from=6786871623818&amp;to=8807792279690",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

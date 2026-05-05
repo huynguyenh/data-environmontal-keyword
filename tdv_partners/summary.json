@@ -1,0 +1,50 @@
+{
+  "company_url": "https://www.tdv.partners",
+  "crawl_status": "partial",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 3343,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "solar": 3
+  },
+  "pages": [
+    {
+      "url": "https://tdv.partners/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1486,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tdv.partners/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1091,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tdv.partners/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 766,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 3
+      }
+    },
+    {
+      "url": "https://tdv.partners/404",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

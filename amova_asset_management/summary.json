@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.amova-am.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://amova-am.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2592,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://amova-am.com/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/products/etf/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/about/message",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/about/iam",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/about/awards",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 1260,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/about/otherpolicies",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/about/move",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/about/vote",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/about/stewardshipcode",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/about/fiduciary",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://amova-am.com/about/media",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/about/officers",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/about/statement",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/about/talent",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amova-am.com/about/fact",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

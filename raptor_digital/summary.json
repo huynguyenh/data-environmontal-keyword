@@ -1,0 +1,142 @@
+{
+  "company_url": "https://raptordigital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://raptordigital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1153,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://raptordigital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/mysten-labs-raises-300-million-to-onboard-next-billion-users-to-web3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 840,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://raptordigital.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/portfolios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/portfolios/walrus",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/portfolios/stacks",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/portfolios/helium",
+      "lang": "ro",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/portfolios/fxbridge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/portfolios/deepbook",
+      "lang": "af",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/portfolios/sui",
+      "lang": "ro",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/portfolios/kuroro-beasts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/portfolios/chainlink",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://raptordigital.com/portfolios/nirvana-labs",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

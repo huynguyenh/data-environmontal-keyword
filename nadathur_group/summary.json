@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.nadathur.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nadathur.com/"
+  },
+  "translated": 0,
+  "total_word_count": 782,
+  "env_word_count": 9,
+  "env_orientation_raw": "1.15%",
+  "env_hits_breakdown": {
+    "preservation": 3,
+    "energy": 3,
+    "conservation": 3
+  },
+  "pages": [
+    {
+      "url": "https://nadathur.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 261,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "energy": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://nadathur.com/index",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 261,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "energy": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://nadathur.com/bookend",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 260,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "energy": 1,
+        "conservation": 1
+      }
+    }
+  ]
+}

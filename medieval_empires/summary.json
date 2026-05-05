@@ -1,0 +1,98 @@
+{
+  "company_url": "https://www.medievalempires.com",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 3686,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://medievalempires.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 575,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medievalempires.com/token-claiming",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medievalempires.com/core-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medievalempires.com/mee-token",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medievalempires.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 219,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medievalempires.com/code-of-conduct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 624,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://medievalempires.com/marketplace",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medievalempires.com/?login=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 575,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medievalempires.com/tokenomics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medievalempires.com/staking/vip",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "company_url": "https://www.vizzio.ai",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vizzio.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 2330,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "air": 4
+  },
+  "pages": [
+    {
+      "url": "https://vizzio.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1165,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://vizzio.ai/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1165,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    }
+  ]
+}

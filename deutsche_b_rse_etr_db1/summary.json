@@ -1,0 +1,188 @@
+{
+  "company_url": "https://www.deutsche-boerse.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "de",
+  "languages_available": {
+    "de": "https://deutsche-boerse.com/dbg-de",
+    "en": "https://www.deutsche-boerse.com/dbg-en"
+  },
+  "translated": 0,
+  "total_word_count": 9757,
+  "env_word_count": 86,
+  "env_orientation_raw": "0.88%",
+  "env_hits_breakdown": {
+    "climate": 10,
+    "sustainability": 40,
+    "sustainable": 17,
+    "environmental": 7,
+    "environment": 6,
+    "emissions": 2,
+    "ecological": 2,
+    "conservation": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://deutsche-boerse.com/dbg-de",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 703,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-de/ueber-uns/deutsche-boerse-group/values",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-de/ueber-uns/regulierung/regulation-indices-esg",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 1690,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-de/ueber-uns/nachhaltigkeit/esg-governance-2024",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-de/maerkte-services/ims/esg-daten-und-research",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 359,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-de/investor-relations/auf-einen-blick/esg-profil",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 240,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-en/about-us/deutsche-boerse-group/values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-en/about-us/regulation/regulation-indices-esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1606,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "sustainable": 10,
+        "environmental": 4,
+        "climate": 7,
+        "sustainability": 5,
+        "environment": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-en/about-us/sustainability/sustainability-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 385,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "sustainability": 18,
+        "climate": 1,
+        "sustainable": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-en/markets-services/ims/esg-data-and-research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 332,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "environmental": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-en/investor-relations/at-a-glance/esg-profile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 258,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "ecological": 2,
+        "sustainability": 3,
+        "environmental": 2,
+        "conservation": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environment": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-en/about-us/deutsche-boerse-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-en/about-us/deutsche-boerse-group/25db1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1814,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "emissions": 1,
+        "sustainable": 2,
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://deutsche-boerse.com/dbg-en/about-us/deutsche-boerse-group/executive-board",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

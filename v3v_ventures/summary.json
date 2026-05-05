@@ -1,0 +1,72 @@
+{
+  "company_url": "https://v3v.com",
+  "crawl_status": "partial",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://v3v.com/"
+  },
+  "translated": 0,
+  "total_word_count": 833,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://v3v.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://v3v.com/important-disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://v3v.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://v3v.com/endorsements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://v3v.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://v3v.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://v3v.com/brandkit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

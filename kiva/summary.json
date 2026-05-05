@@ -1,0 +1,181 @@
+{
+  "company_url": "https://www.kiva.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kiva.org/"
+  },
+  "translated": 0,
+  "total_word_count": 12096,
+  "env_word_count": 35,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "climate": 7,
+    "environments": 1,
+    "solar": 4,
+    "natural": 2,
+    "eco-friendly": 4,
+    "energy": 3,
+    "environment": 1,
+    "water": 3,
+    "sustainability": 4,
+    "sustainable": 4,
+    "environmentally-friendly": 1,
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://kiva.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://kiva.org/about/press-center",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 872,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://kiva.org/about/how",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1266,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://kiva.org/about/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kiva.org/about/due-diligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 950,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://kiva.org/about/where-kiva-works",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3864,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "eco-friendly": 2,
+        "solar": 2,
+        "energy": 3,
+        "environment": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://kiva.org/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://kiva.org/about/finances",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 953,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://kiva.org/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 548,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://kiva.org/about/partner-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 857,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://kiva.org/ui-login?doneUrl=%2Fabout%2Fpress-center",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kiva.org/ui-login?doneUrl=%2Fabout%2Fhow",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kiva.org/ui-login?doneUrl=%2Fabout%2Fleadership",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kiva.org/ui-login?doneUrl=%2Fabout%2Fdue-diligence",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kiva.org/about/where-kiva-works/partners/201",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1678,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "eco-friendly": 2,
+        "sustainable": 2,
+        "sustainability": 1,
+        "environmentally-friendly": 1,
+        "conservation": 1
+      }
+    }
+  ]
+}

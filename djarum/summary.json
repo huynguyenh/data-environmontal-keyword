@@ -1,0 +1,81 @@
+{
+  "company_url": "https://www.djarum.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://djarum.com/home"
+  },
+  "translated": 0,
+  "total_word_count": 5688,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "air": 3,
+    "natural": 1,
+    "climate": 2
+  },
+  "pages": [
+    {
+      "url": "https://djarum.com/home",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://djarum.com/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1917,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://djarum.com/products-domestic",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://djarum.com/heritageofkretek",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2874,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 3
+      }
+    },
+    {
+      "url": "https://djarum.com/locale/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://djarum.com/locale/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://djarum.com/products-international",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

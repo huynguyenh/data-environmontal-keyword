@@ -1,0 +1,136 @@
+{
+  "company_url": "https://www.toss.im",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "https://toss.im/"
+  },
+  "translated": 0,
+  "total_word_count": 9741,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://toss.im/",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/ethics",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/announcement",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/insurance",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 7827,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/insurance/about-innovative-financial-services",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 446,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 516,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/team",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/safety",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/tossfeed",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/cert",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/tossfeed/article/business-ledger",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/pay",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/commission",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/suspend",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://toss.im/agreement/locationInfo",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

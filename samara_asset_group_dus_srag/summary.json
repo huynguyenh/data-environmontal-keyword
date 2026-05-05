@@ -1,0 +1,167 @@
+{
+  "company_url": "https://samara-ag.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.samara-ag.com/",
+    "de": "https://www.samara-ag.com/de"
+  },
+  "translated": 0,
+  "total_word_count": 32385,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "natural": 3,
+    "environmentally-friendly": 1,
+    "sustainable": 2,
+    "environmental": 1,
+    "environments": 3,
+    "preserves": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://samara-ag.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4049,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1,
+        "environmentally-friendly": 1,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/bitcoin-hits-new-all-time-high-november",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/what-is-cedefi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1896,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/bitcoin-safe-haven-asset",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/botanix-spiderchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2361,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/what-is-plasma-bitcoin-sidechain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1654,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/ai-bitcoin-and-blockchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2634,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/bitcoin-closed-below-67000-in-february",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1768,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://samara-ag.com/investor-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/bitcoin-rallies-past-113000",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1940,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/bitcoin-closes-march-above-66-500-despite-ongoing-conflict-in-the-middle-east-while-u-s-regulators-release-guidance-for-digital-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2015,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/bitcoin-nfts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2878,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/crypto-synthetic-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/bitcoin-zero-knowledge-proofs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2130,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://samara-ag.com/market-insights/value-for-value",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2207,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

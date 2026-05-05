@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.flybridge.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://flybridge.com/"
+  },
+  "translated": 0,
+  "total_word_count": 15830,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environment": 2,
+    "environments": 1,
+    "sustainability": 1,
+    "erode": 1,
+    "preserved": 2,
+    "preserve": 2,
+    "energy-efficient": 1
+  },
+  "pages": [
+    {
+      "url": "https://flybridge.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 798,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flybridge.com/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 915,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://flybridge.com/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flybridge.com/next-wave",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flybridge.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2318,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flybridge.com/founder-resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flybridge.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flybridge.com/ideas/the-bow/why-95-of-startups-get-the-forward-deployed-engineer-role-completely-wrong",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 963,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://flybridge.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1499,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://flybridge.com/ideas/the-bow/the-internet-is-closing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 911,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erode": 1
+      }
+    },
+    {
+      "url": "https://flybridge.com/ai-index",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3520,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "preserved": 2,
+        "preserve": 2,
+        "energy-efficient": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://flybridge.com/ideas/the-bow/why-ai-hasnt-broken-through-in-the-145b-accounting-sector",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 667,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flybridge.com/ideas/the-bow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1038,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flybridge.com/ideas/the-bow/announcing-flybridge-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flybridge.com/ideas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1038,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

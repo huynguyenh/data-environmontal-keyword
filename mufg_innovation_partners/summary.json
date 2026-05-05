@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.ip.mufg.jp",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://ip.mufg.jp/ja"
+  },
+  "translated": 0,
+  "total_word_count": 5103,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "sustainability": 5
+  },
+  "pages": [
+    {
+      "url": "https://ip.mufg.jp/ja",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ip.mufg.jp/ja/about-us/muip-at-a-glance",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ip.mufg.jp/ja/about-us",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ip.mufg.jp/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ip.mufg.jp/en/about-us/muip-at-a-glance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ip.mufg.jp/ja/team",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ip.mufg.jp/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ip.mufg.jp/ja/site",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 973,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ip.mufg.jp/ja/news",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ip.mufg.jp/ja/dei-policy",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ip.mufg.jp/ja/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://ip.mufg.jp/ja/insights",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ip.mufg.jp/ja/recruit",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 359,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ip.mufg.jp/en/dei-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ip.mufg.jp/en/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

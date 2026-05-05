@@ -1,0 +1,143 @@
+{
+  "company_url": "https://glocalink.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://glocalink.com/",
+    "en": "https://glocalink.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 2612,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "solar": 2
+  },
+  "pages": [
+    {
+      "url": "https://glocalink.com/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glocalink.com/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glocalink.com/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glocalink.com/investment",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://glocalink.com/news",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glocalink.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1415,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glocalink.com/2026/04/13/adlab202607",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glocalink.com/2026/03/27/asratec",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glocalink.com/2026/03/27/meti-kanto",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glocalink.com/en/investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://glocalink.com/en/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glocalink.com/2026/03/26/km2026",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glocalink.com/2026/02/18/gsport",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glocalink.com/2026/02/03/storyline",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glocalink.com/2026/01/30/industry-alpha",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

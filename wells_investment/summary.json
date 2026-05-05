@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.investwells.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "https://investwells.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1403,
+  "env_word_count": 21,
+  "env_orientation_raw": "1.50%",
+  "env_hits_breakdown": {
+    "water": 10,
+    "sustainability": 8,
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://investwells.com/",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 117,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://investwells.com/aboutus/philosophy",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investwells.com/aboutus/stewardship",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investwells.com/aboutus/history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investwells.com/aboutus/philosophy_en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "water": 6
+      }
+    },
+    {
+      "url": "https://investwells.com/aboutus/history_en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investwells.com/partners/all?cate_idx=002",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 61,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://investwells.com/partners/all?cate_idx=005",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 61,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://investwells.com/partners/all?cate_idx=003",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 61,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://investwells.com/partners/all",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 61,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://investwells.com/partners/all?cate_idx=006",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 61,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://investwells.com/partners/all?cate_idx=001",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 61,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://investwells.com/partners/all?cate_idx=007",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 61,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://investwells.com/_en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 2,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://investwells.com/partners/all_en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

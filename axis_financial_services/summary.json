@@ -1,0 +1,106 @@
+{
+  "company_url": "https://www.axis.to",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://axis.to/"
+  },
+  "translated": 0,
+  "total_word_count": 6398,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "environment": 6,
+    "natural": 2,
+    "eroding": 1
+  },
+  "pages": [
+    {
+      "url": "https://axis.to/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axis.to/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 390,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://axis.to/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 792,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://axis.to/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axis.to/insights/axis-raises-5-million-in-round-led-by-galaxy-ventures-to-launch-onchain-yield-protocol-for-usd-bitcoin-and-gold",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axis.to/insights/beyond-basis-the-case-for-a-diversified-verifiable-arbitrage-engine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 934,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://axis.to/insights/how-korean-market-shocks-keep-catching-global-traders-off-guard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1522,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "eroding": 1
+      }
+    },
+    {
+      "url": "https://axis.to/insights/the-atomic-settlement-paradox-why-faster-markets-may-mean-less-liquidity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 917,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://axis.to/insights/tokenized-markets-lack-infrastructure-not-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1254,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

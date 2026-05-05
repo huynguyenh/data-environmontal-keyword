@@ -1,0 +1,134 @@
+{
+  "company_url": "https://www.daocin.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "zh-cn",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 763,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://daocin.com/",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/page?cid=2&view=about&limit=10&ctype=0",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/detail?id=246&view=news_detail&cid=12&ctype=0",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/detail?id=262&view=news_detail&cid=12&ctype=0",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/datalist?cid=81&view=case&limit=1000&ctype=0",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/datalist?cid=13&view=newslist&limit=4&ctype=0",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/datalist?cid=7&view=team&limit=1000&ctype=0",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/detail?id=257&view=news_detail&cid=12&ctype=0",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/detail?id=247&view=news_detail&cid=12&ctype=0",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/detail?id=267&view=news_detail&cid=12&ctype=0",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/page?cid=14&view=contact&limit=10&ctype=0",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php?cid=&view=&limit=&ctype=0",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/detail?id=265&view=news_detail&cid=12&ctype=0",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/datalist?cid=85&view=case&limit=100&ctype=0",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daocin.com/index.php/welcome/detail?id=270&view=news_detail&cid=12&ctype=0",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

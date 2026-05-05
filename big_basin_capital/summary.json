@@ -1,0 +1,60 @@
+{
+  "company_url": "https://www.bigbasincapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.bigbasincapital.com/",
+    "ko": "https://www.bigbasincapital.com/ko"
+  },
+  "translated": 0,
+  "total_word_count": 1057,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.38%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "contamination": 1,
+    "water": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://bigbasincapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 475,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "contamination": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://bigbasincapital.com/young-song-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bigbasincapital.com/taekkyung-lee-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bigbasincapital.com/phil-yoon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

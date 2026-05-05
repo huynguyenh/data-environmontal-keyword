@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.kalosventures.co.uk",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kalosventures.co.uk/"
+  },
+  "translated": 0,
+  "total_word_count": 2017,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://kalosventures.co.uk/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kalosventures.co.uk/about-us.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kalosventures.co.uk/advisory.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 219,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kalosventures.co.uk/investment.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 585,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kalosventures.co.uk/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

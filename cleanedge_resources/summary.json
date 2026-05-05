@@ -1,0 +1,313 @@
+{
+  "company_url": "https://www.cleanedgeresources.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cleanedgeresources.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10449,
+  "env_word_count": 518,
+  "env_orientation_raw": "4.96%",
+  "env_hits_breakdown": {
+    "wastewater": 80,
+    "waste-to-energy": 19,
+    "sustainable": 33,
+    "sustainability": 16,
+    "waste": 88,
+    "water": 99,
+    "purification": 3,
+    "recycling": 15,
+    "energy": 49,
+    "biogas": 26,
+    "environmental": 32,
+    "pollution": 7,
+    "environment": 15,
+    "conserving": 3,
+    "solar": 15,
+    "solarisation": 1,
+    "biogas-generating": 1,
+    "climate": 1,
+    "air": 2,
+    "fertilizer": 2,
+    "pollutants": 4,
+    "contamination": 3,
+    "fertilizers": 1,
+    "recycle": 2,
+    "toxic": 1
+  },
+  "pages": [
+    {
+      "url": "https://cleanedgeresources.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 997,
+      "env_hits_count": 54,
+      "env_hits_breakdown": {
+        "wastewater": 9,
+        "waste-to-energy": 4,
+        "sustainable": 4,
+        "sustainability": 2,
+        "waste": 10,
+        "water": 11,
+        "purification": 1,
+        "recycling": 2,
+        "energy": 6,
+        "biogas": 4,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 842,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "water": 3,
+        "sustainable": 2,
+        "waste": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/press-releases/cleanedge-water-acquires-indias-leading-environmental-company---lars-enviro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 602,
+      "env_hits_count": 50,
+      "env_hits_breakdown": {
+        "water": 9,
+        "environmental": 6,
+        "wastewater": 10,
+        "waste-to-energy": 4,
+        "waste": 7,
+        "sustainability": 1,
+        "biogas": 6,
+        "recycling": 1,
+        "sustainable": 4,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4924,
+      "env_hits_count": 185,
+      "env_hits_breakdown": {
+        "waste": 26,
+        "pollution": 5,
+        "sustainable": 16,
+        "wastewater": 24,
+        "waste-to-energy": 6,
+        "sustainability": 9,
+        "environmental": 12,
+        "environment": 15,
+        "conserving": 3,
+        "energy": 22,
+        "solar": 15,
+        "solarisation": 1,
+        "biogas": 3,
+        "biogas-generating": 1,
+        "water": 17,
+        "recycling": 7,
+        "climate": 1,
+        "air": 1,
+        "fertilizer": 1
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/industries-serve/pharmaceuticals-chemicals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "waste-to-energy": 1,
+        "water": 4,
+        "waste": 4,
+        "wastewater": 2,
+        "environmental": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "wastewater": 2,
+        "waste-to-energy": 1,
+        "sustainability": 1,
+        "water": 7,
+        "purification": 1,
+        "recycling": 1,
+        "waste": 5,
+        "energy": 3,
+        "biogas": 1
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/industries-serve/automobiles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "water": 4,
+        "wastewater": 6,
+        "pollutants": 1,
+        "environmental": 3,
+        "contamination": 1,
+        "sustainable": 1,
+        "waste": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/industries-serve/power",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "water": 8,
+        "wastewater": 4,
+        "recycling": 1,
+        "waste": 4,
+        "environmental": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/industries-serve/waste-to-energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "waste-to-energy": 2,
+        "waste": 10,
+        "energy": 3,
+        "fertilizers": 1,
+        "biogas": 3,
+        "purification": 1,
+        "water": 3
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/industries-serve/palm-oil",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "wastewater": 1,
+        "sustainable": 1,
+        "waste": 3,
+        "environmental": 1,
+        "air": 1,
+        "biogas": 5,
+        "pollution": 1,
+        "recycling": 1,
+        "recycle": 1,
+        "water": 3,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/industries-serve/dairy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "water": 6,
+        "waste": 4,
+        "wastewater": 3,
+        "recycling": 1,
+        "environmental": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/industries-serve/refinery-petrochemicals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 260,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "wastewater": 4,
+        "water": 5,
+        "toxic": 1,
+        "waste": 3,
+        "recycling": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/industries-serve/mining-metals-",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "wastewater": 7,
+        "water": 5,
+        "pollutants": 1,
+        "environmental": 3,
+        "contamination": 1,
+        "sustainable": 1,
+        "waste": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/industries-serve/sugar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "waste-to-energy": 1,
+        "wastewater": 5,
+        "water": 7,
+        "waste": 3,
+        "fertilizer": 1,
+        "pollutants": 1,
+        "recycle": 1,
+        "biogas": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cleanedgeresources.com/industries-serve/sewage-treatment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 260,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "water": 7,
+        "energy": 3,
+        "waste": 3,
+        "wastewater": 3,
+        "environmental": 1,
+        "pollution": 1,
+        "contamination": 1,
+        "pollutants": 1,
+        "biogas": 1
+      }
+    }
+  ]
+}

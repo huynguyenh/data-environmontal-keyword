@@ -1,0 +1,140 @@
+{
+  "company_url": "https://8ivc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://8ivc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2330,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "energy": 3
+  },
+  "pages": [
+    {
+      "url": "https://8ivc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 516,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 655,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://8ivc.com/investor-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/teams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/companies/bbetter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/companies/bharatx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/companies/blinq-mobility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/companies/bluetokai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/companies/bobabhai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/companies/cautio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/companies/creditail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/companies/dalvoy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8ivc.com/companies/descrypt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

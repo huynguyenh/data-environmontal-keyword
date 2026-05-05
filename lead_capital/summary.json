@@ -1,0 +1,83 @@
+{
+  "company_url": "https://www.leadcapital.org",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://leadcapital.org/"
+  },
+  "translated": 0,
+  "total_word_count": 1015,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.39%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://leadcapital.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://leadcapital.org/about-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://leadcapital.org/philosophy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://leadcapital.org/location",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://leadcapital.org/portfolio",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://leadcapital.org/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://leadcapital.org/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

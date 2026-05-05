@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.algobash.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.algobash.com/en/",
+    "id": "https://www.algobash.com/id/"
+  },
+  "translated": 0,
+  "total_word_count": 12777,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "natural": 2,
+    "environment": 7,
+    "energy": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://algobash.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 928,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://algobash.com/en/ai-efficiency-business-ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://algobash.com/en/how-do-women-impact-your-tech-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 939,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://algobash.com/en/employee-turnover-introduction-what-are-the-causes-and-impacts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1089,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://algobash.com/en/misconceptions-about-pre-employment-tests",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 997,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://algobash.com/en/coding-test-tips-5-small-things-that-have-a-big-impact-on-your-coding-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1335,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://algobash.com/en/9-things-about-coding-tests-you-may-not-have-known",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 791,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://algobash.com/en/top-misconceptions-about-coding-tests",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 850,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://algobash.com/en/all-about-mbti-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1010,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://algobash.com/en/layoff-impact-on-employees",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 798,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://algobash.com/en/layoff-impact-on-employees-and-recruitment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 827,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://algobash.com/en/layoff-impact-on-employees-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://algobash.com/en/solutions/information-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://algobash.com/en/solutions/public-sector-bumn-hiring",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 660,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://algobash.com/en/products/ai-interview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 643,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

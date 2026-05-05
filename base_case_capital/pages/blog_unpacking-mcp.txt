@@ -1,0 +1,64 @@
+unpacking mcp | basecase [b] back to all posts unpacking mcp April 23, 2025 • 8 min read 0:00 1 x 1.25 x 1.5 x 2 x 0:00 1 x 1.25 x 1.5 x 2 x MCP is having a moment. Some say it's the enabling protocol for agents, others claim it's the
+  future of APIs. Yet despite all of the chatter, I still found it hard to understand what it actually
+  is and how it works. So I built my own MCP server. What I learned is that, while MCP is promising, it's currently a pain to work with. When it works,
+  it's incredible. When it doesn't, it's a nightmare. Below, I'll walk through how I built it and what
+  I learned in the process. What is MCP? MCP is an open protocol that standardizes how
+  applications provide context to large language models. It's like an API layer for agents. An MCP
+  server has three core primitives: Resources: file-like data that can be read by clients (like API responses or file contents) Tools: functions that can be called by the LLM (with user approval) Prompts: pre-written templates that help users accomplish specific tasks Why is it exciting? Agents become more useful when they can do more than chat. MCP gives them ways to take action (e.g.
+  fetch some information, write code, etc.). I've seen a number of interesting applications of MCP over the last month or so. Some of my
+  favorites have been: Supabase's MCP server , which provides your
+    coding environment with access to your database Exa's Twitter MCP server , which allows
+    you to search tweets and user profiles (without needing to use the Twitter API) Stagehand's MCP server , which equips
+    Claude Code with context from Stagehand At the same time, most of the founders I've talked to about MCP have shared their frustrations with
+  the protocol. Now I know why. How I built it To start, I spun up a new Mastra project with npm create mastra@latest . From
+  there, I wrote a Stagehand script to scrape the resources from my personal website and the basecase website . const { content } = await page. extract ({ instruction : `Extract the content in the body of the ${pageName} page.` , schema : z. object ({ content : z. array (
+      z. object ({ content : z. string (),
+      }),
+    ),
+  }),
+}); Next, I wrote a quick function in Braintrust to parse the scraped content
+  into structured JSON. I ended up with all of my data in a format that could easily be accessed by my tools. export const aboutMe = [
+  { title : "currently" , description : [ "founder & managing partner of basecase capital" , "partner to a number of incredible companies, including ashby, astral, baseten, braintrust, browserbase, default, graphite, orb, resend, supabase, vercel, & others" , "builder & maintainer of a few open-source projects, including briefcase, branded, eventbase, docbase, & others" , "wife & partner in crime to ankur goyal" ,
+    ],
+  },
+  { title : "previously" , description : [ "joined samsara as the first new grad product manager" , "worked on data platform, reports infra, alerts & automations, & admin tooling with some very incredible engineers" , "interned at greylock and was lucky enough to help out with their incubation of abnormal security" , "launched the home equity platform at blend" , "shipped the first free trial at appdynamics" , "interned on the research & development team at natera" , "studied computer science at columbia university and made some life long friends" ,
+    ],
+  },
+]; Next, I wrote some tools to fetch data from the resources and a system prompt with access to the
+  tools. With Mastra, you can write your tools as TypeScript functions, wrap them in zod schemas, and
+  give them to your agent. export const getPortfolioCompaniesTool = createTool ({ id : "get-portfolio-companies" , description : "get a list of all companies in the basecase portfolio" , outputSchema : z. object ({ companies : z. array (z. string ()),
+  }), inputSchema : z. object ({}). optional (), execute : async () => { const companies = portfolio. map ( ( company ) => company. title ); return { companies };
+  },
+}); It's also super easy to interact with your tools. When you run npm run dev , you get this chatbot
+  interface that lets you call your tools directly. This was super helpful for debugging and testing
+  the various tools. Ready to go, I ran npm run build:mcp and published my MCP server to npm. What went wrong? For context, everything up to this point took me less than an hour. I scraped my site, wrote a few
+  tools, and published my MCP server relatively easily. I figured I'd just drop it into my MCP config
+  and be good to go. Sadly that wasn't the case. When I added my server to windsurf, the connection immediately failed. Since the server was running
+  on my machine with no issues, the Mastra crew (shout out Shane ) helped me
+  trace it down to a bundling issue (importing from ./tools instead of ./tools/index.js ). I updated the imports, rebuilt with npm run build:mcp , and finally saw the green light next to my
+  server appear in windsurf (s-tier design by Andy and team). I asked a
+  question and the tool call went through. But then came the next issue. After finding this GitHub issue from
+  the Supabase MCP server (shout out Greg ), I discovered that different
+  clients interpret tools that have no input differently: Windsurf sends undefined , while Cursor +
+  Claude send {} . Zod throws an error if you expect {} but get undefined , which was causing the
+  error in Windsurf. I used Windsurf (ironic, I know) to help me find a fix (adding .optional() to the schema). I did that, published version 1.0.9 , and confirmed it worked in Windsurf. I made a
+  demo video, got in bed, and told my husband to try it in Cursor. But it didn't work for him. By fixing Windsurf, I had broken Cursor and Claude Desktop. The next morning, the Mastra team
+  shipped a fix to handle these discrepancies internally by treating no input as {} when no schema
+  is defined. I removed inputSchema altogether, republished, and crossed my fingers. And it finally worked. An hour to build, ~ten hours to debug. Where will it go? MCP is in an interesting spot. On one hand, it took me less than an hour to build a server. The
+  primitives (resources, tools, and prompts) are simple and intuitive, and with frameworks like Mastra , the developer experience is quite good. On the other hand, it took me ten times as long to handle everything else. The bundling, packaging,
+  and debugging across disparate clients was an absolute mess. There's a big gap between where I think MCP could go and where it is today. A few things stood out
+  to me: Complexity : MCP still requires significant technical expertise to set up and maintain. Small
+      mistakes lead to silent failures that are nearly impossible to debug. In the age of "vibe coding",
+      MCP doesn't yet feel accessible or forgiving enough for the next wave of builders. Interoperability : Outside of the protocol itself, there's a lack of unified standards, APIs,
+      and robust tooling. Different implementations and platforms have varying APIs, configurations, and
+      compatibility requirements (e.g. one client sends undefined for tools with no input, another
+      sends {} ). Security : MCP runs locally on the user's machine. For a simple server like mine, this is fine.
+      But if you're building something more interesting, you'll probably need to handle authentication. Release process : Just because your server is working on your machine, doesn't mean it will
+      work when packaged up and run in another client. With MCP, there's no such thing as a preview URL
+      or staging environment. Any change you make may be a breaking change that could take hours (or
+      longer) to debug. What's next? If MCP is going to take off, we need better tools to tackle these challenges. While these issues
+  made my weekend project a little more frustrating than I would have liked, it actually makes me very
+  optimistic. For founders who are looking to build something in an emerging space with a ton of
+  problems and a lot of promise, there's a huge opportunity. If you're building things in this space,
+  I'd love to jam. If you want to install my MCP server, just run npx opentools i alanagoyal or add the following to
+  the MCP config in your preferred client: "alanagoyal" : { "command" : "npx" , "args" : [ "-y" , "@alanagoyal/mcp-server@latest" ] } The code is fully open-source and available on GitHub .

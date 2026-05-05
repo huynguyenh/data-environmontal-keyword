@@ -1,0 +1,103 @@
+{
+  "company_url": "https://www.sazze.vc",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sazze.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1281,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.62%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "carbon": 3,
+    "emission": 2,
+    "environmental": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://sazze.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sazze.vc/network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sazze.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sazze.vc/investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 201,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sazze.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 407,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://sazze.vc/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sazze.vc/post/사제-파트너스와-함께-할-투자심사역을-찾습니다",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sazze.vc/post/sk-c-c-invests-in-us-startup-glassdome",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "emission": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://sazze.vc/post/announcing-the-launch-of-primer-sazze-blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.19pine.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.19pine.ai/",
+    "es": "https://www.19pine.ai/es",
+    "fr": "https://www.19pine.ai/fr",
+    "ja": "https://www.19pine.ai/ja",
+    "zh": "https://www.19pine.ai/zh"
+  },
+  "translated": 0,
+  "total_word_count": 6393,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "wasting": 1,
+    "wastes": 1
+  },
+  "pages": [
+    {
+      "url": "https://19pine.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://19pine.ai/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 493,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://19pine.ai/es/about-us",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://19pine.ai/fr/about-us",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://19pine.ai/ja/about-us",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://19pine.ai/zh/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://19pine.ai/customer-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://19pine.ai/trust-center",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://19pine.ai/zh",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://19pine.ai/dispute-parking-ticket",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1322,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://19pine.ai/bill-calculator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://19pine.ai/cancel-subscription",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 847,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://19pine.ai/why-pine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wastes": 1
+      }
+    },
+    {
+      "url": "https://19pine.ai/compensation-and-refunds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://19pine.ai/send-a-message",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 487,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

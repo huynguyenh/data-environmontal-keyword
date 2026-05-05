@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.8vc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://8vc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13710,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "waste": 5,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://8vc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8vc.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 420,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8vc.com/about-us-split-01",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 503,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8vc.com/resources/8vc-our-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3906,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "waste": 4
+      }
+    },
+    {
+      "url": "https://8vc.com/resources/how-200mph-flying-cars-are-about-to-change-the-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8vc.com/resources/how-covid-19-is-impacting-the-freight-industry-and-what-we-can-do-to-move-supplies-faster",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1081,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8vc.com/resources/on-the-founding-and-mission-of-opengov",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1072,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8vc.com/resources/opengov-a-changing-guard-a-continuing-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2908,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://8vc.com/resources/our-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8vc.com/resources/quantifying-the-impact-of-genai-developer-tools",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1114,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://8vc.com/resources/stephen-harper-rejecting-wokeness-addressing-china-and-defending-western-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8vc.com/resources/how-ai-agents-are-creating-12x-productivity-gains",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8vc.com/companies/saronic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8vc.com/companies/casetext",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://8vc.com/companies/hopscotch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

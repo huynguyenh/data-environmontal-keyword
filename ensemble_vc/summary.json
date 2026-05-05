@@ -1,0 +1,190 @@
+{
+  "company_url": "https://www.ensemble.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ensemble.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 26807,
+  "env_word_count": 38,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "wasting": 1,
+    "eroded": 1,
+    "wastes": 1,
+    "sustainable": 2,
+    "preserve": 2,
+    "environment": 8,
+    "air": 8,
+    "environments": 1,
+    "waste": 12,
+    "eco-friendly": 1,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://ensemble.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 902,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ensemble.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 207,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://ensemble.vc/research/why-ensemble-is-backing-stablecores-mission-to-bring-community-banks-into-the-stablecoin-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2361,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "eroded": 1
+      }
+    },
+    {
+      "url": "https://ensemble.vc/research/mission-statement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1201,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "wastes": 1,
+        "sustainable": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://ensemble.vc/research/why-ensemble-is-backing-loti-ais-mission-to-become-the-safety-infrastructure-for-generative-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2027,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://ensemble.vc/research/why-ensemble-is-backing-manifest-on-its-mission-to-bring-transparency-to-software-supply-chains-in-the-ai-era",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2060,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://ensemble.vc/research/why-ensemble-is-backing-potato-on-their-mission-to-deploy-ai-scientists",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1615,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ensemble.vc/research/why-were-backing-blueprints-mission-to-empower-mental-health-clinicians",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1084,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ensemble.vc/research/why-were-backing-saronic-technologies-and-their-mission-to-redefine-us-maritime-superiority",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1862,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://ensemble.vc/company/manifest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2176,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "environment": 1,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://ensemble.vc/company/stablecore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2257,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "environment": 1,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://ensemble.vc/company/potato",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2183,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "environment": 1,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://ensemble.vc/company/icon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2273,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "eco-friendly": 1,
+        "air": 1,
+        "environment": 1,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://ensemble.vc/company/saronic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2352,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 1,
+        "air": 1,
+        "environment": 1,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://ensemble.vc/company/rain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2247,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "environment": 1,
+        "waste": 2
+      }
+    }
+  ]
+}

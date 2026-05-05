@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.ngssuper.com.au",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ngssuper.com.au/"
+  },
+  "translated": 0,
+  "total_word_count": 27409,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "erode": 2,
+    "sustainable": 2,
+    "preservation": 2,
+    "sustainability": 4,
+    "environments": 3,
+    "environmental": 4,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://ngssuper.com.au/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ngssuper.com.au/super/learn-about-super/fees-and-cost",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ngssuper.com.au/about-us/fund-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ngssuper.com.au/about-us/fund-information/member-outcomes-assessment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1694,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "erode": 2,
+        "sustainable": 2,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://ngssuper.com.au/why-ngs/about-ngs/meet-our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4748,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://ngssuper.com.au/about-us/awards-and-ratings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 602,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ngssuper.com.au/super/learn-about-super",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 983,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://ngssuper.com.au/about-us/fund-information/annual-reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ngssuper.com.au/why-ngs/about-ngs/meet-our-team?tab-tab-content=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4748,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://ngssuper.com.au/super/learn-about-super/teachers-super-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1237,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ngssuper.com.au/why-ngs/about-ngs/meet-our-team?tab-tab-content=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4748,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://ngssuper.com.au/super/learn-about-super/how-your-super-is-taxed",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1297,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ngssuper.com.au/why-ngs/about-ngs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 489,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ngssuper.com.au/why-ngs/about-ngs/fund-information/general-advice-warning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ngssuper.com.au/why-ngs/about-ngs/fund-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

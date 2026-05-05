@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.yokogawa.co.jp",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://www.yokogawa.co.jp/",
+    "en": "https://www.yokogawa.com/ro/",
+    "es": "https://www.yokogawa.com/sa-es/",
+    "th": "https://www.yokogawa.com/th/",
+    "nl": "https://www.yokogawa.com/be-nl/",
+    "fr": "https://www.yokogawa.com/be-fr/",
+    "ru": "https://www.yokogawa.com/cis/",
+    "zh": "https://www.yokogawa.com/tw/",
+    "ko": "https://www.yokogawa.com/kr/",
+    "tr": "https://www.yokogawa.com/tr/",
+    "it": "https://www.yokogawa.com/it/",
+    "de": "https://www.yokogawa.com/ch/",
+    "pl": "https://www.yokogawa.com/pl/",
+    "cs": "https://www.yokogawa.com/cz/",
+    "pt": "https://www.yokogawa.com/br/"
+  },
+  "translated": 0,
+  "total_word_count": 829,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.60%",
+  "env_hits_breakdown": {
+    "environmental": 3,
+    "sustainable": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://yokogawa.co.jp/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yokogawa.co.jp/solutions/products-and-services/lifecycle-services/sustainable-maintenance/diagnosis-improvement",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yokogawa.co.jp/about/operation/shinetsu",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yokogawa.co.jp/solutions/products-and-services/measurement/data-acquisition-products/solutions-for-environmental-monitoring-system",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 3
+      }
+    },
+    {
+      "url": "https://yokogawa.co.jp/about/yokogawa/company-overview/our-brand-and-identity",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yokogawa.co.jp/solutions/products-and-services/lifecycle-services/sustainable-maintenance",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://yokogawa.co.jp/about/operation/tokai",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yokogawa.co.jp/about/ir/koukoku",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yokogawa.co.jp/about/yokogawa/company-overview/yokogawa-supports-plant",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yokogawa.co.jp/about/operation/shikoku",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yokogawa.co.jp/about/operation/agc-weblist",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 126,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yokogawa.co.jp/about/yjp/yjp-recruit",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yokogawa.co.jp/about/operation/tohoku",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yokogawa.co.jp/about/operation",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yokogawa.co.jp/about/ir",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

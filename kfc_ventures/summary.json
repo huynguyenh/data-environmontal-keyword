@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.kfcventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kfcventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3571,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "environmental": 1,
+    "carbon": 5,
+    "climate": 1,
+    "emission": 1
+  },
+  "pages": [
+    {
+      "url": "https://kfcventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kfcventures.com/about-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kfcventures.com/genie-platforms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kfcventures.com/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 366,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://kfcventures.com/security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kfcventures.com/green-my-carbon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "carbon": 5,
+        "climate": 1,
+        "emission": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kfcventures.com/1-finity-consulting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kfcventures.com/ai-ml",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kfcventures.com/editmate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kfcventures.com/trivi-consulting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://kfcventures.com/cardup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kfcventures.com/bfsi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kfcventures.com/hrtech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kfcventures.com/spread",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kfcventures.com/our-leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 668,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

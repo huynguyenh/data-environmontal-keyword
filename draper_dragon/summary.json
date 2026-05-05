@@ -1,0 +1,81 @@
+{
+  "company_url": "https://www.draperdragon.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://draperdragon.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3489,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "environments": 3
+  },
+  "pages": [
+    {
+      "url": "https://draperdragon.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://draperdragon.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 787,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://draperdragon.com/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://draperdragon.com/partners/cyberport",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1628,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://draperdragon.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://draperdragon.com/insights/founder-club",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://draperdragon.com/insights/seoul-office",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

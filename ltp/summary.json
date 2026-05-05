@@ -1,0 +1,141 @@
+{
+  "company_url": "https://www.liquiditytech.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.liquiditytech.com/en",
+    "zh": "https://www.liquiditytech.com/zh"
+  },
+  "translated": 0,
+  "total_word_count": 3585,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://liquiditytech.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/zh/about",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/en/prime-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/en/asset-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/en/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/account",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/en/disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1411,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://liquiditytech.com/en/security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/en/licenses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/zh/prime-services",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/en/assets-status",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/zh",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/zh/asset-management",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquiditytech.com/zh/assets-status",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

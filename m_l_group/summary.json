@@ -1,0 +1,197 @@
+{
+  "company_url": "https://mlgroup.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mlgroup.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 8182,
+  "env_word_count": 53,
+  "env_orientation_raw": "0.65%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "waste": 15,
+    "energy": 17,
+    "sustainability": 6,
+    "fertiliser": 1,
+    "environmental": 1,
+    "preserving": 1,
+    "natural": 4,
+    "emitter": 1,
+    "preserves": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://mlgroup.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "waste": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/about/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1971,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "sustainable": 2,
+        "waste": 6,
+        "fertiliser": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/about/in-the-community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 899,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "waste": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/about/our-people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/corwave-is-set-to-receive-about-e3-million-in-financing-through-frances-worldwide-innovation-challenge-for-its-novapulse-program-a-mini-invasive-solution-for-cardiac-support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/gecko-biomedicals-innovative-adhesive-platform-featured-as-the-cover-of-the-impactful-journal-of-science-translational-medicine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/corwave-awarded-e2-5m-from-the-european-commission-through-the-eic-accelerator-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 170,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/healthcare/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 450,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "waste": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/about/our-people?filter=healthcare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/hospitality/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "preserving": 1,
+        "waste": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/about/our-people?filter=hospitality",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/hospitality",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/healthcare/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2374,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "emitter": 1,
+        "waste": 1,
+        "preserves": 1,
+        "environments": 1,
+        "sustainability": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mlgroup.com.sg/healthcare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

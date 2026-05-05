@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.marketacross.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://marketacross.com/"
+  },
+  "translated": 0,
+  "total_word_count": 80107,
+  "env_word_count": 92,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "energy": 26,
+    "eco-friendly": 1,
+    "sustainable": 12,
+    "environment": 23,
+    "environmental": 4,
+    "solarpunk": 2,
+    "sustainability": 14,
+    "recharge": 2,
+    "waterfront": 6,
+    "waterside": 2
+  },
+  "pages": [
+    {
+      "url": "https://marketacross.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2670,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://marketacross.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marketacross.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 726,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marketacross.com/clients/polygon-formerly-matic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 607,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marketacross.com/clients/simplex",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marketacross.com/clients/avalanche",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 753,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "eco-friendly": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://marketacross.com/media-partner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34521,
+      "env_hits_count": 40,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "environment": 11,
+        "energy": 9,
+        "environmental": 2,
+        "solarpunk": 1,
+        "sustainability": 6,
+        "recharge": 1,
+        "waterfront": 3,
+        "waterside": 1
+      }
+    },
+    {
+      "url": "https://marketacross.com/clients/eos-network-foundation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 891,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marketacross.com/clients/space-and-time",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1000,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marketacross.com/clients/splinterlands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 503,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marketacross.com/podcast",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 447,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marketacross.com/crypto-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35097,
+      "env_hits_count": 45,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "environment": 11,
+        "energy": 12,
+        "environmental": 2,
+        "solarpunk": 1,
+        "sustainability": 8,
+        "recharge": 1,
+        "waterfront": 3,
+        "waterside": 1
+      }
+    },
+    {
+      "url": "https://marketacross.com/clients",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marketacross.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 635,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://marketacross.com/clients/ankr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 760,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

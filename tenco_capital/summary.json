@@ -1,0 +1,135 @@
+{
+  "company_url": "https://tencocapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tencocapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2323,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "air": 1,
+    "climate": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://tencocapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 328,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tencocapital.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tencocapital.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://tencocapital.com/news/industry-experts-back-invested-ph-pre-series-a-round-to-finance-education-for-thousands-of-pandemic-affected-youth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tencocapital.com/news/cocotel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://tencocapital.com/news/%e2%82%b1130-million-of-funding-raised-from-educ4all-alliance-this-2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://tencocapital.com/news/portfolio-spotlight-cocotel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tencocapital.com/news/most-visionary-facilitymanagement-company-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://tencocapital.com/news/tech-startup-pushes-blockchain-based-digital-signatures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tencocapital.com/news/innovative-digital-signature-startup-twala-partners-with-ph-senate-for-process-digitalization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tencocapital.com/news/twala-and-philippine-supreme-court-collaborate-to-establish-legal-framework-for-electronic-notarization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tencocapital.com/news/portfolio-spotlight-ulisse-accelerating-asia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://tencocapital.com/news/kindred-launches-first-hybrid-womens-health-clinic-in-the-philippines-esquiremag-ph",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

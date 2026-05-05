@@ -1,0 +1,186 @@
+{
+  "company_url": "https://www.datakrew.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "http://localhost:3000/home"
+  },
+  "translated": 0,
+  "total_word_count": 10245,
+  "env_word_count": 37,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "sustainable": 12,
+    "environment": 1,
+    "environments": 5,
+    "wasted": 8,
+    "water": 1,
+    "energy": 9,
+    "preserves": 1
+  },
+  "pages": [
+    {
+      "url": "https://datakrew.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 647,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 1,
+        "environments": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://datakrew.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 830,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://datakrew.com/use-case/mixed-fleet-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 790,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "wasted": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://datakrew.com/use-case/predictive-maintenance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 697,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://datakrew.com/use-case/ev-battery-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 732,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://datakrew.com/tech-stack/ai-solution/ask-ox",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 683,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://datakrew.com/use-case/route-optimisation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "wasted": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://datakrew.com/tech-stack/ai-solution/guardian-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 726,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://datakrew.com/use-case/driver-behaviour",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 721,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://datakrew.com/use-case/charging-optimisation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 668,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "wasted": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://datakrew.com/industry/public-transport-schools",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 801,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://datakrew.com/resources/oem-compatibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://datakrew.com/tech-stack/software/oxred-myfleet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 777,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://datakrew.com/tech-stack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 578,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserves": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://datakrew.com/industry/construction-mining",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 753,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 4,
+        "wasted": 1
+      }
+    }
+  ]
+}

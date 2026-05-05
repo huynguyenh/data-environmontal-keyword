@@ -1,0 +1,210 @@
+{
+  "company_url": "https://www.gsfutures.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gsfutures.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 8553,
+  "env_word_count": 106,
+  "env_orientation_raw": "1.24%",
+  "env_hits_breakdown": {
+    "environment": 17,
+    "energy": 45,
+    "sustainable": 2,
+    "sustainability": 3,
+    "environments": 2,
+    "carbon": 18,
+    "climate": 6,
+    "water": 1,
+    "environmental": 2,
+    "natural": 1,
+    "contaminated": 1,
+    "emissions": 7,
+    "energy-efficient": 1
+  },
+  "pages": [
+    {
+      "url": "https://gsfutures.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 505,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "energy": 8,
+        "sustainable": 1,
+        "sustainability": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 712,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "energy": 11,
+        "carbon": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/media-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 202,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/construction-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 487,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/collective-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 281,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 4,
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/post/exploring-technology-in-civil-construction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 987,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "water": 1,
+        "environmental": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/post/gs-futures-joins-ironspring-and-liquid-2-ventures-discussing-the-future-of-construction-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/post/tackling-construction-safety-a-multifaceted-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 694,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/post/a-look-into-commercial-construction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 741,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "contaminated": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/post/decarbonizing-buildings-with-retrofit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 772,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "emissions": 7,
+        "carbon": 10,
+        "sustainable": 1,
+        "environmental": 1,
+        "climate": 2,
+        "energy": 9,
+        "energy-efficient": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/post/observations-from-southeast-asia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 766,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://gsfutures.vc/post/physical-ai-needs-veterans-at-the-helm-machine-teaching-is-how-amesa-gets-them-there",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1470,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy": 2,
+        "sustainability": 1,
+        "carbon": 1
+      }
+    }
+  ]
+}

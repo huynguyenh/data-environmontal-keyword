@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.eme.asia",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://eme.asia/"
+  },
+  "translated": 0,
+  "total_word_count": 22335,
+  "env_word_count": 25,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "sustainable": 12,
+    "energy": 2,
+    "sustainability": 1,
+    "natural": 7,
+    "solar": 3
+  },
+  "pages": [
+    {
+      "url": "https://eme.asia/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eme.asia/about.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://eme.asia/partners.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://eme.asia/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eme.asia/philosophy.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://eme.asia/investors.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://eme.asia/mentoring.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eme.asia/investor-login.html",
+      "lang": "tl",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eme.asia/sitemap.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eme.asia/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eme.asia/claire-lim.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eme.asia/insights.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19805,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 5,
+        "natural": 7,
+        "solar": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://eme.asia/nang-oh-ngwe.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eme.asia/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eme.asia/nikkie.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

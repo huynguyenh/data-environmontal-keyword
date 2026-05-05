@@ -1,0 +1,186 @@
+{
+  "company_url": "https://www.nsw.gov.au",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nsw.gov.au/"
+  },
+  "translated": 0,
+  "total_word_count": 13450,
+  "env_word_count": 68,
+  "env_orientation_raw": "0.51%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "environment": 21,
+    "water": 12,
+    "solar": 1,
+    "waternsw": 2,
+    "sustainability": 1,
+    "erosion": 1,
+    "conservation": 2,
+    "environmental": 6,
+    "waste": 4,
+    "recycling": 2,
+    "natural": 5,
+    "climate": 4,
+    "waterways": 2,
+    "fertiliser": 1,
+    "pollution": 1,
+    "sustainable": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://nsw.gov.au/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1,
+        "water": 2,
+        "solar": 1,
+        "waternsw": 1
+      }
+    },
+    {
+      "url": "https://nsw.gov.au/nsw-government/about-website",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsw.gov.au/nsw-government/about-website/copyright",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsw.gov.au/about-nsw",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 672,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://nsw.gov.au/about-nsw/nsw-protocol/state-flag",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2324,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsw.gov.au/about-nsw/nsw-maps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://nsw.gov.au/about-nsw/school-holidays",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsw.gov.au/nsw-government/about-website/accessibility-statement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsw.gov.au/about-nsw/state-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 714,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsw.gov.au/about-nsw/public-holidays",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1675,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsw.gov.au/environment-land-and-water",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 996,
+      "env_hits_count": 53,
+      "env_hits_breakdown": {
+        "environment": 16,
+        "water": 8,
+        "sustainability": 1,
+        "erosion": 1,
+        "conservation": 2,
+        "environmental": 6,
+        "waste": 4,
+        "recycling": 2,
+        "natural": 3,
+        "climate": 4,
+        "waterways": 2,
+        "fertiliser": 1,
+        "pollution": 1,
+        "waternsw": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://nsw.gov.au/about-nsw/key-facts-about-nsw",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 874,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://nsw.gov.au/about-nsw/nsw-protocol/state-emblems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsw.gov.au/about-nsw/premiers-of-nsw",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsw.gov.au/nsw-government/engage-us/response-to-royal-commission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2388,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    }
+  ]
+}

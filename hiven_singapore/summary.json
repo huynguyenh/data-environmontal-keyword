@@ -1,0 +1,62 @@
+{
+  "company_url": "https://www.hiven.com.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hiven.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 1818,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.39%",
+  "env_hits_breakdown": {
+    "sustainability": 6,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://hiven.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 807,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hiven.com.sg/media-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hiven.com.sg/media-hub/cj-international-asia-and-its-subsidiary-hiven-to-grow-presence-in-singapore-and-drive-investments-in-singapore-based-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 667,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://hiven.com.sg/404",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hiven.com.sg/thank-you",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

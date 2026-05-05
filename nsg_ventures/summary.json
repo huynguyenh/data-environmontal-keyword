@@ -1,0 +1,143 @@
+{
+  "company_url": "https://nsg.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nsg.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 2907,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "toxicities": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://nsg.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsg.ventures/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsg.ventures/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicities": 1
+      }
+    },
+    {
+      "url": "https://nsg.ventures/nsg-ventures-has-been-appointed-as-a-startupsg-entrepass-partner-by-enterprise-singapore-esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsg.ventures/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1747,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://nsg.ventures/lunit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsg.ventures/medra",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsg.ventures/author/john_fam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsg.ventures/open-protein",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsg.ventures/biotix",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsg.ventures/88-rising",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsg.ventures/pairxbio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsg.ventures/black-diamond",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsg.ventures/bota-bio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nsg.ventures/nu-bank",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "company_url": "https://www.atamicapital.co.uk",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 5620,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://atamicapital.co.uk/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://atamicapital.co.uk/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 647,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://atamicapital.co.uk/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atamicapital.co.uk/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3493,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

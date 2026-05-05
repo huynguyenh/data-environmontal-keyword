@@ -1,0 +1,38 @@
+{
+  "company_url": "https://nuard.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nuard.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1517,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.86%",
+  "env_hits_breakdown": {
+    "sustainability": 3,
+    "sustainable": 3,
+    "environment": 1,
+    "environments": 1,
+    "recycle": 1,
+    "climate": 4
+  },
+  "pages": [
+    {
+      "url": "https://nuard.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1517,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "sustainable": 3,
+        "environment": 1,
+        "environments": 1,
+        "recycle": 1,
+        "climate": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.c2ventures.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://c2ventures.co/"
+  },
+  "translated": 0,
+  "total_word_count": 10017,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "waste": 3,
+    "sustainability": 1,
+    "energy": 3,
+    "solar": 3,
+    "carbon": 1,
+    "climate": 2,
+    "sustainable": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://c2ventures.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://c2ventures.co/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://c2ventures.co/meet-the-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 682,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c2ventures.co/portfolio-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2885,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "solar": 1,
+        "carbon": 1,
+        "climate": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://c2ventures.co/the-honest-vc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c2ventures.co/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c2ventures.co/c2v-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1700,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c2ventures.co/angel-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c2ventures.co/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c2ventures.co/operator-bench",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c2ventures.co/post/from-prototype-to-platform-civ-robotics-secures-7-5m-to-power-the-future-of-renewable-construction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy": 2,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://c2ventures.co/post/ai-not-product-its-engine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 839,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://c2ventures.co/post/venture-liquidity-ai-bubbles-and-the-ipo-reality-check",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c2ventures.co/post/the-dangerous-myth-driving-mediocre-venture-returns-valuations-don-t-matter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c2ventures.co/post/exit-markets-reality-vs-surreality",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 406,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

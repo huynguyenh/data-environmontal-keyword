@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.coinsilium.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://coinsilium.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9124,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "energy": 1,
+    "sustainability": 1,
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://coinsilium.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 792,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinsilium.com/about-us/meet-the-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 595,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://coinsilium.com/about-us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinsilium.com/investors/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinsilium.com/investors/investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinsilium.com/user-privacy-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1700,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinsilium.com/investors/aquis-rule-4-14",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1266,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinsilium.com/investors/presentations",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinsilium.com/investors/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinsilium.com/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinsilium.com/acceptable-use-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinsilium.com/investors/web3-reports",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinsilium.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coinsilium.com/bitcoin-treasury-policy-and-strategic-plan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1969,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://coinsilium.com/shareholder-privacy-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

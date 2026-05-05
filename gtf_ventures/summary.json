@@ -1,0 +1,81 @@
+{
+  "company_url": "https://ventures.commercialization.gatech.edu",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ventures.commercialization.gatech.edu/"
+  },
+  "translated": 0,
+  "total_word_count": 2558,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.47%",
+  "env_hits_breakdown": {
+    "energy": 7,
+    "climate": 2,
+    "environments": 1,
+    "environmental": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://ventures.commercialization.gatech.edu/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.commercialization.gatech.edu/pin-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://ventures.commercialization.gatech.edu/rif-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://ventures.commercialization.gatech.edu/investor-portal",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.commercialization.gatech.edu/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ventures.commercialization.gatech.edu/ti-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 837,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    }
+  ]
+}

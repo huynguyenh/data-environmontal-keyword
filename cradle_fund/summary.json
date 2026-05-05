@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.cradle.com.my",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cradle.com.my/"
+  },
+  "translated": 0,
+  "total_word_count": 9980,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "sustainable": 5,
+    "solar": 3,
+    "energy": 3,
+    "sustainability": 1,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://cradle.com.my/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cradle.com.my/tender-submissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cradle.com.my/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cradle.com.my/our-integrity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 438,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cradle.com.my/cip-spark",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 874,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cradle.com.my/angel-tax-incentive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2646,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cradle.com.my/announcements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cradle.com.my/press-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cradle.com.my/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1518,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "solar": 3,
+        "energy": 3,
+        "sustainability": 1,
+        "carbon": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://cradle.com.my/our-leaders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 888,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cradle.com.my/super",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://cradle.com.my/join-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cradle.com.my/cip-sprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 947,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cradle.com.my/mystartup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cradle.com.my/grants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

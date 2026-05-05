@@ -1,0 +1,176 @@
+{
+  "company_url": "https://www.docsumo.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.docsumo.com"
+  },
+  "translated": 0,
+  "total_word_count": 19218,
+  "env_word_count": 42,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "preserving": 4,
+    "natural": 7,
+    "energy": 12,
+    "carbon": 9,
+    "emissions": 1,
+    "emission": 2,
+    "water": 5
+  },
+  "pages": [
+    {
+      "url": "https://docsumo.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1115,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://docsumo.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docsumo.com/solutions/documents/bill-of-lading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 787,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docsumo.com/solutions/document-automation-software",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4871,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "preserving": 2,
+        "natural": 4,
+        "energy": 3,
+        "carbon": 4,
+        "emissions": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://docsumo.com/solutions/documents/bank-checks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 764,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docsumo.com/solutions/use-cases/check-deposit-operations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 717,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docsumo.com/solutions/ocr-software",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3428,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "preserving": 2,
+        "natural": 3,
+        "energy": 4,
+        "emission": 2
+      }
+    },
+    {
+      "url": "https://docsumo.com/platform/features/document-classification",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1035,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://docsumo.com/platform/features/data-validation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 881,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://docsumo.com/solutions/documents/bank-statements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 773,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docsumo.com/platform/capabilities/document-preprocessing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 716,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://docsumo.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 925,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://docsumo.com/solutions/use-cases/insurance-tracking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 908,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docsumo.com/platform/features/touchless-processing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 902,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://docsumo.com/platform/capabilities/document-analysis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 654,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "carbon": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "company_url": "https://www.sucafina.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 13295,
+  "env_word_count": 141,
+  "env_orientation_raw": "1.06%",
+  "env_hits_breakdown": {
+    "sustainable": 12,
+    "sustainability": 15,
+    "environments": 1,
+    "natural": 50,
+    "environmentally": 5,
+    "water": 12,
+    "environmental": 22,
+    "wastewater": 3,
+    "preserve": 3,
+    "environment": 5,
+    "waterways": 2,
+    "preserved": 2,
+    "energy": 2,
+    "solar": 2,
+    "fertilizers": 3,
+    "fertilizer": 1,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://sucafina.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sucafina.com/na/About",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/About/manifesto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/About/Approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 6,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/About/Team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/offerings/bacana-impact-scr-16",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 960,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environmentally": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/offerings/diamond-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 952,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "natural": 2,
+        "environmentally": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/offerings/evertton-xavier-robusta-ny2-3-scr-16-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 949,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "sustainability": 3,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/offerings/fazenda-nunes-natural-scr-16-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1029,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "natural": 6,
+        "environmental": 3,
+        "environmentally": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/offerings/fazenda-salto-natural-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1319,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "natural": 9,
+        "environmental": 7,
+        "wastewater": 1,
+        "preserve": 1,
+        "environment": 2,
+        "waterways": 1,
+        "water": 3,
+        "preserved": 1,
+        "energy": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/offerings/fazenda-salto-yellow-bourbon-natural-ny2-3-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1324,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "natural": 9,
+        "environmental": 7,
+        "wastewater": 1,
+        "preserve": 1,
+        "environment": 2,
+        "waterways": 1,
+        "water": 3,
+        "preserved": 1,
+        "energy": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/offerings/ny-2-3-scr-17-18-ssfc-natural-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 879,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "natural": 5,
+        "environmentally": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/offerings/rio-brilhante-pulped-natural-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1203,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "environmental": 1,
+        "sustainability": 1,
+        "sustainable": 1,
+        "water": 2,
+        "fertilizers": 1
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/offerings/rio-brilhante-natural-impact-rfa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1301,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "natural": 5,
+        "environmental": 1,
+        "water": 3,
+        "fertilizers": 2
+      }
+    },
+    {
+      "url": "https://sucafina.com/na/offerings/santa-hedwirges-natural-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 888,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "sustainable": 3,
+        "preserve": 1,
+        "environment": 1,
+        "environmental": 3,
+        "fertilizer": 1,
+        "preserving": 1,
+        "wastewater": 1,
+        "environmentally": 1
+      }
+    }
+  ]
+}

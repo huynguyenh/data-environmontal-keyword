@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.docquity.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://docquity.com/en-ph/",
+    "id": "https://docquity.com/id/",
+    "th": "https://docquity.com/th/",
+    "vi": "https://docquity.com/vi/",
+    "ja": "https://docquity.com/ja/"
+  },
+  "translated": 0,
+  "total_word_count": 21426,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "waste": 1,
+    "environment": 5,
+    "environmental": 1,
+    "sustainability": 1,
+    "môi trường": 1,
+    "nước": 1
+  },
+  "pages": [
+    {
+      "url": "https://docquity.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2035,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://docquity.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1448,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://docquity.com/about-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1266,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://docquity.com/en-my/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1466,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://docquity.com/en-ph/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1373,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://docquity.com/id/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1332,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docquity.com/th/about",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 705,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docquity.com/vi/about",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1243,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://docquity.com/ja/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 698,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docquity.com/wall-of-love",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2989,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://docquity.com/all-articles",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docquity.com/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1922,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docquity.com/ja",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1065,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docquity.com/en-my",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1942,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docquity.com/en-ph",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1942,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

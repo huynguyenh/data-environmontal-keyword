@@ -1,0 +1,36 @@
+{
+  "company_url": "https://www.consumerx.co",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://consumerx.co/"
+  },
+  "translated": 0,
+  "total_word_count": 427,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.47%",
+  "env_hits_breakdown": {
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://consumerx.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 297,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://consumerx.co/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

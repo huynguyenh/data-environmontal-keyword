@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.jiachengcap.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "zh-cn",
+  "languages_available": {
+    "zh": "https://jiachengcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2628,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "solar": 2,
+    "wast": 1
+  },
+  "pages": [
+    {
+      "url": "https://jiachengcap.com/",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jiachengcap.com/p/about-us",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jiachengcap.com/blogs/news",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 260,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jiachengcap.com/blogs/嘉程创业流水席",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jiachengcap.com/p/cases",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jiachengcap.com/blogs/cylsx",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jiachengcap.com/sitemap_products_1.xml.gz",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jiachengcap.com/sitemap_blogs_1.xml.gz",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jiachengcap.com/blog/20260424",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://jiachengcap.com/blog/20260418_c476",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jiachengcap.com/blog/20260418",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wast": 1
+      }
+    },
+    {
+      "url": "https://jiachengcap.com/blog/20260410",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jiachengcap.com/blog/20260403",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jiachengcap.com/blog/20260401",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jiachengcap.com/blog/20260327",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

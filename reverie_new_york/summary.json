@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.reverie.ooo",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://reverie.ooo/"
+  },
+  "translated": 0,
+  "total_word_count": 21340,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "sustainable": 4,
+    "sustainability": 1,
+    "energy": 3,
+    "eroding": 1,
+    "preserving": 3,
+    "waste": 1,
+    "preserve": 2,
+    "natural": 3,
+    "wasted": 1
+  },
+  "pages": [
+    {
+      "url": "https://reverie.ooo/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reverie.ooo/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reverie.ooo/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reverie.ooo/writing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reverie.ooo/post/approaches-to-mev-ethereum-vs-cosmos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2833,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://reverie.ooo/post/lessons-from-pump-fun",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1033,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reverie.ooo/post/investor-relations-handbook",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1638,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reverie.ooo/post/can-decentralized-ai-really-compete",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1730,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "eroding": 1,
+        "preserving": 1,
+        "waste": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://reverie.ooo/post/socials-missing-piece",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1652,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://reverie.ooo/post/reflections-on-restaking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2203,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://reverie.ooo/post/why-the-winners-won",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1886,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reverie.ooo/post/raas-the-key-ingredient-to-a-rollup-centric-roadmap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2499,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://reverie.ooo/post/reverie-fund-one",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 514,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reverie.ooo/post/protocol-economics-ignore-at-your-own-peril",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2574,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://reverie.ooo/post/fireblocks-a-case-study-on-finding-pmf-with-institutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

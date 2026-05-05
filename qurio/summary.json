@@ -1,0 +1,55 @@
+{
+  "company_url": "https://www.qurio.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://qurio.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 1308,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.46%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "sustainable": 1,
+    "energy": 1,
+    "wastage": 1,
+    "ecologically": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://qurio.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://qurio.com.sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 944,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "wastage": 1,
+        "ecologically": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://qurio.com.sg/brands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

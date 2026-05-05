@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.cryptobanter.com",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cryptobanter.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3331,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://cryptobanter.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1733,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cryptobanter.com/our-ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1144,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cryptobanter.com/no-returns-or-refunds-fulfillment-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cryptobanter.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cryptobanter.com/streaming-library",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

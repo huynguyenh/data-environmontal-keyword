@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.shieldbase.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://shieldbase.ai/en",
+    "ja": "https://shieldbase.ai/jp",
+    "ko": "https://shieldbase.ai/ko",
+    "zh": "https://shieldbase.ai/zh-CN",
+    "ar": "https://shieldbase.ai/ar",
+    "id": "https://shieldbase.ai/id",
+    "ms": "https://shieldbase.ai/my",
+    "th": "https://shieldbase.ai/th",
+    "km": "https://shieldbase.ai/kh",
+    "vi": "https://shieldbase.ai/vn"
+  },
+  "translated": 0,
+  "total_word_count": 9033,
+  "env_word_count": 72,
+  "env_orientation_raw": "0.80%",
+  "env_hits_breakdown": {
+    "environment": 63,
+    "environments": 9
+  },
+  "pages": [
+    {
+      "url": "https://shieldbase.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 384,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shieldbase.ai/en/glossary/data-protection-impact-assessment-(dpia)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 632,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shieldbase.ai/jp/glossary/data-protection-impact-assessment-(dpia)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shieldbase.ai/ko/glossary/data-protection-impact-assessment-(dpia)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shieldbase.ai/zh/glossary/data-protection-impact-assessment-(dpia)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shieldbase.ai/zh-CN/glossary/data-protection-impact-assessment-(dpia)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shieldbase.ai/ar/glossary/data-protection-impact-assessment-(dpia)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shieldbase.ai/id/glossary/data-protection-impact-assessment-(dpia)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 629,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shieldbase.ai/my/glossary/data-protection-impact-assessment-(dpia)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 630,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shieldbase.ai/th/glossary/data-protection-impact-assessment-(dpia)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shieldbase.ai/kh/glossary/data-protection-impact-assessment-(dpia)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shieldbase.ai/vn/glossary/data-protection-impact-assessment-(dpia)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 708,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shieldbase.ai/en/glossary/demo-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 666,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "environment": 21,
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://shieldbase.ai/jp/glossary/demo-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "environment": 21,
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://shieldbase.ai/ko/glossary/demo-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "environment": 21,
+        "environments": 3
+      }
+    }
+  ]
+}

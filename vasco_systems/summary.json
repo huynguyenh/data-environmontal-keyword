@@ -1,0 +1,180 @@
+{
+  "company_url": "https://www.vascosystems.com",
+  "crawl_status": "partial",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vascosystems.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2966,
+  "env_word_count": 69,
+  "env_orientation_raw": "2.33%",
+  "env_hits_breakdown": {
+    "emissions": 41,
+    "carbon": 5,
+    "environments": 1,
+    "environmental": 4,
+    "sustainability": 2,
+    "climate": 12,
+    "waters": 1,
+    "energy": 1,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://vascosystems.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 410,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "emissions": 7,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://vascosystems.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 460,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "emissions": 2,
+        "environments": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://vascosystems.com/software/emissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "emissions": 8,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://vascosystems.com/com",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vascosystems.com/software/operations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 240,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://vascosystems.com/qodef-tab--08887a2",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vascosystems.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "climate": 5,
+        "emissions": 4,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://vascosystems.com/software",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "emissions": 4,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://vascosystems.com/software/finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://vascosystems.com/software/commercial",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://vascosystems.com/qodef-tab--cf60eb7",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vascosystems.com/qodef-tab--ecdb426",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vascosystems.com/software/claims",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://vascosystems.com/climate-action",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "climate": 5,
+        "emissions": 8,
+        "energy": 1,
+        "carbon": 3,
+        "sustainable": 2,
+        "environmental": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://vascosystems.com/qodef-tab--89ebe54",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

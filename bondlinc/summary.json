@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.bondlinc.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bondlinc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9537,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "climate": 4,
+    "environment": 3,
+    "sustainable": 2,
+    "energy": 2,
+    "erosion": 1
+  },
+  "pages": [
+    {
+      "url": "https://bondlinc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondlinc.com/who-we-are-",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://bondlinc.com/compliance-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 500,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondlinc.com/sales-and-trading-terminal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondlinc.com/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondlinc.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3548,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "environment": 2,
+        "sustainable": 2,
+        "energy": 1,
+        "erosion": 1
+      }
+    },
+    {
+      "url": "https://bondlinc.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4020,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://bondlinc.com/your-solutions-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bondlinc.com/special-company-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondlinc.com/special-company-release/2019/5/13/company-release-may-2019",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondlinc.com/regtech-propsectus-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondlinc.com/product-catalogue-service",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondlinc.com/trading-technology",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondlinc.com/special-company-release?author=60ceeb180d607355f17f2d95",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondlinc.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

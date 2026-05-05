@@ -1,0 +1,156 @@
+{
+  "company_url": "https://comma3.co",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://comma3.co/",
+    "zh": "https://comma3.co/zh-cn/"
+  },
+  "translated": 0,
+  "total_word_count": 14865,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "sustainable": 4,
+    "wasteful": 1,
+    "environment": 4,
+    "ecological": 1,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://comma3.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comma3.co/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comma3.co/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1792,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "wasteful": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://comma3.co/comma3-ventures-weekly-market-update-21-8-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1502,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "ecological": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://comma3.co/zh/%e9%a6%96%e9%a0%81",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comma3.co/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comma3.co/comma3-ventures-weekly-market-update-24-7-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1944,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://comma3.co/comma3-ventures-weekly-market-update-7-8-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1378,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://comma3.co/comma3-ventures-weekly-update-aug-14th2023-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2498,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://comma3.co/zh-cn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comma3.co/insight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comma3.co/metaverse-technology-concept-man-holding-vr-goggles-and-have-fun-surround-futuristic-in-metaverse",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comma3.co/bb",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 954,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comma3.co/comma3-ventures-weekly-market-update-4-9-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1827,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comma3.co/comma3-ventures-weekly-update-aug-14th2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1985,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

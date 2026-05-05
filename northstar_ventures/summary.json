@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.northstarventures.co.uk",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://northstarventures.co.uk/"
+  },
+  "translated": 0,
+  "total_word_count": 8955,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "climate": 3,
+    "sustainable": 4,
+    "environmental": 2,
+    "recyclable": 1,
+    "carbon": 2,
+    "environment": 2,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://northstarventures.co.uk/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1106,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "sustainable": 2,
+        "environmental": 2,
+        "recyclable": 1,
+        "carbon": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://northstarventures.co.uk/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 699,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://northstarventures.co.uk/funds/social-investment-fund",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://northstarventures.co.uk/north-east-spinout-inspire-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 674,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://northstarventures.co.uk/funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 592,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://northstarventures.co.uk/venture-sunderland-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 677,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://northstarventures.co.uk/funds/eis-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 649,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://northstarventures.co.uk/eis-growth-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 649,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://northstarventures.co.uk/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 653,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://northstarventures.co.uk/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://northstarventures.co.uk/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 566,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://northstarventures.co.uk/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://northstarventures.co.uk/event/can-we-help-your-business-lift-off-into-the-space-sector",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 785,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://northstarventures.co.uk/event/could-social-investment-help-your-organisation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 671,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://northstarventures.co.uk/event/northstar-ventures-event-on-11th-december-unlocking-female-success-in-venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 646,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.cathayholdings.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "ko",
+  "languages_available": {
+    "zh": "https://cathayholdings.com/holdings"
+  },
+  "translated": 0,
+  "total_word_count": 47,
+  "env_word_count": 1,
+  "env_orientation_raw": "2.13%",
+  "env_hits_breakdown": {
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://cathayholdings.com/holdings",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://cathayholdings.com/holdings/esg/promise/engagement_and_issues",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cathayholdings.com/holdings/esg/operation/customer_services",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cathayholdings.com/holdings/esg/reports/reports_download",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

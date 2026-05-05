@@ -1,0 +1,68 @@
+{
+  "company_url": "https://wagmiventures.pt",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wagmiventures.pt/"
+  },
+  "translated": 0,
+  "total_word_count": 2579,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "natural": 4,
+    "climate": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://wagmiventures.pt/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wagmiventures.pt/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 328,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wagmiventures.pt/onchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://wagmiventures.pt/offchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://wagmiventures.pt/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1364,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

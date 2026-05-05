@@ -1,0 +1,58 @@
+{
+  "company_url": "https://www.equatorialspace.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.equatorialspace.com/",
+    "ja": "https://www.equatorialspace.com/ja",
+    "th": "https://www.equatorialspace.com/th"
+  },
+  "translated": 0,
+  "total_word_count": 577,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.52%",
+  "env_hits_breakdown": {
+    "toxic": 1,
+    "carbon": 1,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://equatorialspace.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "toxic": 1,
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://equatorialspace.com/press-room",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://equatorialspace.com/else",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://equatorialspace.com/flexlaunch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

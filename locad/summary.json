@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.golocad.com",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://golocad.com/ae/",
+    "th": "https://golocad.com/th/",
+    "id": "https://golocad.com/id/"
+  },
+  "translated": 0,
+  "total_word_count": 7163,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "wastage": 1
+  },
+  "pages": [
+    {
+      "url": "https://golocad.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 853,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/ae/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/id/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/th/5-key-misconceptions-about-perfect-order-fulfillment-blog",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/th/about-us",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/5-key-misconceptions-about-perfect-order-fulfillment-blog",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/ae/5-key-misconceptions-about-perfect-order-fulfillment-blog",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/id/5-key-misconceptions-about-perfect-order-fulfillment-blog",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/services/capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 858,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/solutions/growing-brands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 928,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/services/fulfillment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 821,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://golocad.com/services/warehousing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 842,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wastage": 1
+      }
+    },
+    {
+      "url": "https://golocad.com/solutions/sme",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 888,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

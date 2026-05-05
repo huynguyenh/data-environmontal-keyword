@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.bluewheelcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bluewheelcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4245,
+  "env_word_count": 34,
+  "env_orientation_raw": "0.80%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "energy": 15,
+    "eco-friendly": 1,
+    "environmental": 4,
+    "environment": 2,
+    "climate": 1,
+    "sustainability": 3,
+    "solar": 2,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://bluewheelcapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluewheelcapital.com/about-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "energy": 3,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://bluewheelcapital.com/services-5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluewheelcapital.com/privicypolicy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 734,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluewheelcapital.com/copy-of-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluewheelcapital.com/copy-of-media-conferences",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluewheelcapital.com/interestform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluewheelcapital.com/mining-hotels",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "environmental": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://bluewheelcapital.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bluewheelcapital.com/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluewheelcapital.com/post/smart-bitcoin-mining-investment-in-the-usa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 791,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "climate": 1,
+        "energy": 5,
+        "environmental": 2,
+        "sustainability": 3,
+        "solar": 2,
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bluewheelcapital.com/post/understanding-bitcoin-mining-the-digital-equivalent-of-resource-extraction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 922,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environmental": 1
+      }
+    }
+  ]
+}

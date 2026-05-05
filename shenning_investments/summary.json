@@ -1,0 +1,86 @@
+{
+  "company_url": "https://www.shenninginvestments.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://shenninginvestments.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3040,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "preservation": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://shenninginvestments.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 973,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://shenninginvestments.com/portfolio-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shenninginvestments.com/general-4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1782,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shenninginvestments.com/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shenninginvestments.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shenninginvestments.com/portfolio-real-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shenninginvestments.com/portfolio-family-offices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shenninginvestments.com/book-online",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

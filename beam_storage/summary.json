@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.beamspace.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.beamspace.com/my"
+  },
+  "translated": 0,
+  "total_word_count": 20617,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://beamspace.com/sg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4864,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://beamspace.com/sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/my/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2045,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/user/schedule?plan=15sf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/user/schedule?plan=50sf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/sg/sitemap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 864,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/user/schedule",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/sg/personal/decluttering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1572,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/sg/personal/student-storage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1555,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/user/schedule?plan=100sf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/sg/quote",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 859,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/sg/business/office-furniture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1040,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/sg/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3864,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/user/schedule?plan=115sf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beamspace.com/sg/personal/temporary-storage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1566,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

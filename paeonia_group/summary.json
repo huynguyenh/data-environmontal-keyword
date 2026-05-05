@@ -1,0 +1,72 @@
+{
+  "company_url": "https://www.paeonia.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://paeonia.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 792,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.38%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://paeonia.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paeonia.com.sg/our-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://paeonia.com.sg/our-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paeonia.com.sg/our-philanthropy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://paeonia.com.sg/funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paeonia.com.sg/real-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

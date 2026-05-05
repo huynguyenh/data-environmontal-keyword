@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.dta.qa",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dta.qa/"
+  },
+  "translated": 0,
+  "total_word_count": 8273,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "air": 2,
+    "environment": 1,
+    "water": 1,
+    "purification": 1,
+    "natural": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://dta.qa/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://dta.qa/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dta.qa/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dta.qa/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dta.qa/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 690,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://dta.qa/dta-newsletter-series-q1-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dta.qa/dta-newsletter-series-q4-2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dta.qa/dta-newsletter-series-q3-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dta.qa/dta-newsletter-series-q4-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "purification": 1
+      }
+    },
+    {
+      "url": "https://dta.qa/the-rise-of-smart-factories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2291,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://dta.qa/the-rise-of-social-commerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2291,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://dta.qa/dta-newsletter-series-q4-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://dta.qa/dta-newsletter-series-july-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dta.qa/team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dta.qa/portfolio/nova-talent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

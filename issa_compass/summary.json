@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.issacompass.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://issacompass.com/"
+  },
+  "translated": 0,
+  "total_word_count": 23154,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "waste": 2,
+    "wastes": 1,
+    "energy": 1,
+    "wasted": 1
+  },
+  "pages": [
+    {
+      "url": "https://issacompass.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://issacompass.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 498,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://issacompass.com/app",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://issacompass.com/dtv-packages",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://issacompass.com/visas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 546,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://issacompass.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 639,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://issacompass.com/packages",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://issacompass.com/insights/5-best-thailand-visa-services-for-digital-nomads-in-2026-and-how-issa-compass-st",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2073,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wastes": 1
+      }
+    },
+    {
+      "url": "https://issacompass.com/insights/6-best-long-term-visa-options-in-thailand-for-remote-workers-and-freelancers-in-",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://issacompass.com/insights/americans-moving-to-thailand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3291,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://issacompass.com/insights/banking-sim-cards-and-co-working-spaces-the-practical-setup-guide-for-remote-wor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1993,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://issacompass.com/insights/behind-the-approval-guarantee-how-issa-compasss-pre-qualification-process-makes-",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1877,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://issacompass.com/insights/best-retirement-visas-for-thailand-which-option-is-right-for-you",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2099,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://issacompass.com/insights/best-thailand-visa-american",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3868,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://issacompass.com/insights/best-thailand-visa-australian",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3062,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

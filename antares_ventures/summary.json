@@ -1,0 +1,256 @@
+{
+  "company_url": "https://www.antares.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://antares.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 13504,
+  "env_word_count": 283,
+  "env_orientation_raw": "2.10%",
+  "env_hits_breakdown": {
+    "energy": 156,
+    "natural": 5,
+    "sustainable": 15,
+    "water": 9,
+    "waste": 5,
+    "eco-friendly": 2,
+    "recycled": 2,
+    "wastewater": 3,
+    "emissions": 8,
+    "climate": 28,
+    "environment": 1,
+    "environments": 2,
+    "solar": 6,
+    "air": 6,
+    "waters": 1,
+    "sustainability": 10,
+    "carbon": 15,
+    "waste-to-hydrogen": 1,
+    "conservation": 1,
+    "preserve": 1,
+    "emits": 1,
+    "fertilizer": 3,
+    "waste-to-value": 1,
+    "biogas": 1
+  },
+  "pages": [
+    {
+      "url": "https://antares.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 745,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "energy": 15,
+        "natural": 1,
+        "sustainable": 2,
+        "water": 2,
+        "waste": 1,
+        "eco-friendly": 1,
+        "recycled": 1,
+        "wastewater": 1,
+        "emissions": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://antares.ventures/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 528,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 10,
+        "environment": 1,
+        "environments": 1,
+        "natural": 1,
+        "water": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://antares.ventures/thesis-and-view/conviction-in-deep-tech-conversation-with-michael-gryseels-on-the-impact-at-scale-podcast",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6611,
+      "env_hits_count": 61,
+      "env_hits_breakdown": {
+        "energy": 26,
+        "water": 3,
+        "solar": 2,
+        "air": 3,
+        "climate": 7,
+        "sustainable": 7,
+        "waters": 1,
+        "environments": 1,
+        "sustainability": 8,
+        "emissions": 1,
+        "carbon": 1,
+        "wastewater": 1
+      }
+    },
+    {
+      "url": "https://antares.ventures/event/climate-energy-technology-in-apac-the-next-frontier-for-deployment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "climate": 6,
+        "energy": 11
+      }
+    },
+    {
+      "url": "https://antares.ventures/explorations-categories/future-of-energy-and-industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "energy": 14,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://antares.ventures/explorations/hydrogen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "carbon": 5,
+        "emissions": 1,
+        "solar": 1,
+        "waste-to-hydrogen": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://antares.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "energy": 12,
+        "natural": 2,
+        "wastewater": 1,
+        "water": 2,
+        "sustainable": 2,
+        "recycled": 1,
+        "emissions": 1,
+        "waste": 1,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://antares.ventures/thesis-and-view/the-heat-beneath-the-convergence-why-geothermal-is-our-thesis-in-the-age-of-energy-and-compute",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2191,
+      "env_hits_count": 42,
+      "env_hits_breakdown": {
+        "energy": 33,
+        "solar": 3,
+        "climate": 2,
+        "carbon": 2,
+        "conservation": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://antares.ventures/event/reframing-apacs-green-transition-performance-over-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "natural": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://antares.ventures/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 267,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://antares.ventures/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 182,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "climate": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://antares.ventures/explorations/green-ammonia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 332,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "emits": 1,
+        "carbon": 4,
+        "emissions": 1,
+        "fertilizer": 3,
+        "air": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://antares.ventures/explorations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 6,
+        "waste-to-value": 1
+      }
+    },
+    {
+      "url": "https://antares.ventures/investment/antares-ventures-backs-enadyne-in-e7m-seed-round-to-scale-chemical-decarbonisation-into-asias-strategic-industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 835,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "emissions": 3,
+        "energy": 7,
+        "air": 2,
+        "biogas": 1,
+        "waste": 1,
+        "sustainable": 3,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://antares.ventures/event/empower-tomorrow-investment-strategies-for-family-offices-in-climate-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "climate": 8,
+        "sustainability": 2,
+        "energy": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "company_url": "https://www.hpitx.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hpitx.com/"
+  },
+  "translated": 0,
+  "total_word_count": 18366,
+  "env_word_count": 37,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "waters": 4,
+    "energy": 2,
+    "waterford": 1,
+    "environment": 9,
+    "environmental": 1,
+    "environments": 3,
+    "watermark": 5,
+    "waterloo": 1,
+    "sustainable": 7,
+    "environmentally-challenged": 3,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://hpitx.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1279,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://hpitx.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1687,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "waterford": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hpitx.com/leasing-and-management/the-rise-of-amenitized-office-spaces-adapting-to-the-changing-work-environment-in-dallas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 865,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "environmental": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://hpitx.com/services/leasing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2305,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watermark": 1
+      }
+    },
+    {
+      "url": "https://hpitx.com/services/strategic-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hpitx.com/services/tenant-advisory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3024,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waters": 2,
+        "waterloo": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hpitx.com/services/asset-property-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2196,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "watermark": 1,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://hpitx.com/services/commercial-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1361,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environmentally-challenged": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://hpitx.com/services/multifamily-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 987,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmentally-challenged": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://hpitx.com/properties/old-parkland-expansion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 677,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watermark": 1
+      }
+    },
+    {
+      "url": "https://hpitx.com/properties/8343-douglas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 666,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watermark": 1
+      }
+    },
+    {
+      "url": "https://hpitx.com/properties/lone-star-logistics-center",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 556,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hpitx.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hpitx.com/properties/crossroads-logistics-center",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 883,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hpitx.com/properties/3400-carlisle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 701,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "watermark": 1
+      }
+    }
+  ]
+}

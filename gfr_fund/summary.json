@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.gfrfund.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gfrfund.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5740,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environments": 4,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://gfrfund.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 614,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gfrfund.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gfrfund.com/company-highlight-omeda-studios?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gfrfund.com/company-highlight-final-boss-sour?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gfrfund.com/company-highlight-geeiq?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gfrfund.com/company-highlight-alinea?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gfrfund.com/company-highlight-magma?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gfrfund.com/company-highlight-vrchat?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://gfrfund.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 460,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gfrfund.com/hs/cta/wi/redirect?encryptedPayload=AVxigLK%2FwZtYdc0Bpk6FpwLlce21mklSvyxmmNK5RHHlL6VXrQIDiezTVmhLEwuSWuFRzdR29yy%2FAuKsc9oSODxCHQHUVjrkqRIWlpCM%2FKerBzAOmMqv8yrOivfEoETYDpngz8AuTd6tH2SftZxQ1s%2FEiFpKnmYe7aF2HglCH46iRy2wW2mRa0SjvKEni7ZAD9X5rIScTg%3D%3D&webInteractiveContentId=311133829848&portalId=44708209&hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gfrfund.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 629,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://gfrfund.com/?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 614,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gfrfund.com/portfolio?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 629,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://gfrfund.com/company-highlight-geeiq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gfrfund.com/company-highlight-vrchat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    }
+  ]
+}

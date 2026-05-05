@@ -1,0 +1,88 @@
+{
+  "company_url": "https://whitecoat.global/sg",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://whitecoat.global/sg/"
+  },
+  "translated": 0,
+  "total_word_count": 2977,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://whitecoat.global/sg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1144,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whitecoat.global/index.html",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whitecoat.global/newsOct.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whitecoat.global/id",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whitecoat.global/my",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whitecoat.global/",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whitecoat.global/sg/newsOct.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whitecoat.global/id/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whitecoat.global/my/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

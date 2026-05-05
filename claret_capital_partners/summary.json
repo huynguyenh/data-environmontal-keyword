@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.claret-capital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://claret-capital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6061,
+  "env_word_count": 41,
+  "env_orientation_raw": "0.68%",
+  "env_hits_breakdown": {
+    "climate": 5,
+    "environmental": 5,
+    "sustainable": 2,
+    "sustainability": 27,
+    "environments": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://claret-capital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 758,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://claret-capital.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1535,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "environmental": 2,
+        "sustainable": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://claret-capital.com/sustainability-related-disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://claret-capital.com/sustainability-statement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://claret-capital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claret-capital.com/media-type/claret-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claret-capital.com/join-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://claret-capital.com/media-type/investment-announcement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claret-capital.com/public-disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 732,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claret-capital.com/media-type/allclaret-insight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claret-capital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claret-capital.com/articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claret-capital.com/media-type/allportfolio-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claret-capital.com/sfdr-statement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://claret-capital.com/companies/abivax",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

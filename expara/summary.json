@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.expara.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.expara.com/",
+    "zh": "https://www.expara.com/?lang=zh"
+  },
+  "translated": 0,
+  "total_word_count": 4114,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://expara.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://expara.com/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://expara.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://expara.com/eie",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://expara.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://expara.com/copy-of-media-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://expara.com/book-waitlist",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://expara.com/reading-list",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 313,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://expara.com/mentor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 695,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://expara.com/yseed-bootcamp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://expara.com/yseed-bootcamp-cn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://expara.com/youngentrepreneurbootcamp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://expara.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 663,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://expara.com/coming-soon-03",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 811,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://expara.com/mentors-registration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

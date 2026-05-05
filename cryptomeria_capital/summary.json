@@ -1,0 +1,42 @@
+{
+  "company_url": "https://www.cryptomeriacapital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 521,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://cryptomeriacapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cryptomeriacapital.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cryptomeriacapital.com/page28075939.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

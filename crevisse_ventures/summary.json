@@ -1,0 +1,159 @@
+{
+  "company_url": "https://ventures.crevisse.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "mixed",
+  "languages_available": {
+    "ko": "https://ventures.crevisse.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6610,
+  "env_word_count": 70,
+  "env_orientation_raw": "1.06%",
+  "env_hits_breakdown": {
+    "sustainable": 26,
+    "environmental": 12,
+    "preserves": 2,
+    "environment": 12,
+    "energy": 10,
+    "solar": 8
+  },
+  "pages": [
+    {
+      "url": "https://ventures.crevisse.com/",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.crevisse.com/impactx_backup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1101,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "sustainable": 12,
+        "environmental": 10,
+        "preserves": 2,
+        "environment": 6,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://ventures.crevisse.com/impactx_joinus_backup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1784,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "sustainable": 12,
+        "energy": 8,
+        "environment": 4,
+        "solar": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://ventures.crevisse.com/impactx_contactus_backup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.crevisse.com/impactx_portfolios_backup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 692,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 2,
+        "solar": 6
+      }
+    },
+    {
+      "url": "https://ventures.crevisse.com/impactx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.crevisse.com/impactx_portfolios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.crevisse.com/impactx_joinus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.crevisse.com/impactx_contactus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.crevisse.com/logout.cm?back_url=Lw%3D%3D",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.crevisse.com/index",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.crevisse.com/nayoung",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.crevisse.com/jaehyun",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.crevisse.com/wonyoung",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.crevisse.com/youngjun",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

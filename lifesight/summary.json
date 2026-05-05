@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.lifesight.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lifesight.io/"
+  },
+  "translated": 0,
+  "total_word_count": 11498,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "wasted": 3,
+    "environment": 2,
+    "environments": 1,
+    "erodes": 1,
+    "waste": 1,
+    "wasting": 1
+  },
+  "pages": [
+    {
+      "url": "https://lifesight.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesight.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 570,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://lifesight.io/solutions/quantify-omnichannel-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 769,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesight.io/events/forecasting-incremental-revenue-growth-a-marketing-or-finance-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 512,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesight.io/glossary/incremental-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 686,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesight.io/glossary/causal-impact-analysis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 686,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesight.io/solutions/cfo-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 850,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesight.io/product/incrementality-adjusted-attribution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 826,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://lifesight.io/solutions/data-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 705,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://lifesight.io/solutions/forecast-profitable-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 767,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://lifesight.io/solutions/retail-cpg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 904,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://lifesight.io/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1210,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://lifesight.io/product/mia?ref=spotlight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 661,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erodes": 1
+      }
+    },
+    {
+      "url": "https://lifesight.io/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lifesight.io/solutions/maximize-media-efficiency",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 755,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "waste": 1,
+        "wasting": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "company_url": "https://www.alvaauto.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.alvaauto.com/",
+    "id": "https://www.alvaauto.com/id/"
+  },
+  "translated": 0,
+  "total_word_count": 141,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.71%",
+  "env_hits_breakdown": {
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://alvaauto.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://alvaauto.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/product/alva-cervo-series",
+      "lang": "af",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/product/alva-one-series",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/service-center",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/appdownload",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/bookings",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/charging-station",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/compare",
+      "lang": "ro",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/dp-simulation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/experience-center",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/extend-rsa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/kredit-motor-listrik",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alvaauto.com/landing-ads",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.anakin.company",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://anakin.company/"
+  },
+  "translated": 0,
+  "total_word_count": 10444,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "erode": 1,
+    "sustainable": 1,
+    "environments": 1,
+    "erosion": 2,
+    "preserve": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://anakin.company/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anakin.company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anakin.company/blogs/building-a-high-impact-web-data-strategy-for-the-food-delivery-industry-a-2025-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1351,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://anakin.company/glossary/stockout-impact-analysis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 709,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erode": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://anakin.company/food-delivery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 359,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://anakin.company/blogs/invisible-war-real-time-intelligence-market-advantage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1614,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erosion": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://anakin.company/insurance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anakin.company/blogs/a-complete-guide-to-dynamic-pricing-in-ecommerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1563,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "erosion": 1
+      }
+    },
+    {
+      "url": "https://anakin.company/assortment-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anakin.company/ecommerce-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anakin.company/retail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anakin.company/availability-tracking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 256,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anakin.company/demand-planning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anakin.company/blogs/why-growth-teams-are-rethinking-competitive-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1101,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://anakin.company/ride-hailing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

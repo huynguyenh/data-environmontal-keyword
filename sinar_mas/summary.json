@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.sinarmas.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://sinarmas.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6662,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "sustainability": 3,
+    "air": 2
+  },
+  "pages": [
+    {
+      "url": "https://sinarmas.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmas.com/sustainability.html",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sinarmas.com/communication-and-technology.html",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmas.com/financial-services.html",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmas.com/agribusiness-and-food.html",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmas.com/blog?p=4343",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 889,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sinarmas.com/6values",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmas.com/wartapers?p=782",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 847,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmas.com/wartapers/index.php/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmas.com/smilemagazine/index.php/2020/09/10/kampus-sekolah-vokasi-undip-virtual-peresmiannya-nyata-dukungannya",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1170,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://sinarmas.com/smilemagazine/index.php/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://sinarmas.com/energy-and-infrastructure.html",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmas.com/blog?p=4332",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1000,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sinarmas.com/initiativeproject.html",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmas.com/tnc.html",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.metaestate.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://metaestate.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4382,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "ecological": 9,
+    "ecology": 2,
+    "waterdrip": 3,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://metaestate.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://metaestate.com/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://metaestate.com/metafocus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metaestate.com/construction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metaestate.com/assetmanagement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://metaestate.com/commercialestate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metaestate.com/post/metaestate-announced-to-continue-to-purchase-more-sandbox-estates-to-promote-the-implementation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metaestate.com/post/metaestate-has-closed-a-multi-million-dollar-strategic-round-of-funding-led-by-matrixport-and-sevenx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 947,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "ecology": 2,
+        "ecological": 5,
+        "waterdrip": 1
+      }
+    },
+    {
+      "url": "https://metaestate.com/post/metaestate-officially-promulgated-integrated-planning-of-satoshi-island-in-cryptovoxels",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 548,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterdrip": 2
+      }
+    },
+    {
+      "url": "https://metaestate.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metaestate.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metaestate.com/副本-asset-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://metaestate.com/copy-of-home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1248,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://metaestate.com/get-started",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metaestate.com/副本-commercial-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

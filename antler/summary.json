@@ -1,0 +1,213 @@
+{
+  "company_url": "https://www.antler.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.antler.co",
+    "pt": "https://br.antler.co",
+    "ko": "https://ko.antler.co",
+    "ar": "https://ar.antler.co"
+  },
+  "translated": 0,
+  "total_word_count": 27304,
+  "env_word_count": 143,
+  "env_orientation_raw": "0.52%",
+  "env_hits_breakdown": {
+    "sustainability": 82,
+    "sustainable": 18,
+    "environmental": 8,
+    "environment": 7,
+    "climate": 4,
+    "energy": 10,
+    "environments": 4,
+    "recycling": 1,
+    "solar": 2,
+    "environment-first": 1,
+    "water": 1,
+    "conservation": 1,
+    "ecological": 1,
+    "carbon": 1,
+    "emission": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://antler.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 965,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://antler.co/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 629,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "sustainability": 23,
+        "sustainable": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://antler.co/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10411,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "climate": 2,
+        "energy": 4,
+        "environments": 4,
+        "recycling": 1,
+        "solar": 1,
+        "sustainability": 1,
+        "environmental": 3
+      }
+    },
+    {
+      "url": "https://antler.co/esg-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 629,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "sustainability": 23,
+        "sustainable": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://antler.co/esg-impact-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 629,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "sustainability": 23,
+        "sustainable": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://antler.co/blog-category/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://antler.co/academy/mission-and-vision-statements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3189,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1,
+        "environment-first": 1
+      }
+    },
+    {
+      "url": "https://antler.co/press-releases/asahi-group-launches-global-sustainability-initiative-the-challenge-calls-for-startups-and-scaleups-to-drive-net-zero-innovations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 416,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "sustainability": 9,
+        "environment": 3,
+        "environmental": 1,
+        "sustainable": 6,
+        "energy": 1,
+        "water": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://antler.co/press-releases/global-call-for-startups-an-eat-initiative-to-scale-sustainable-food-innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "sustainability": 1,
+        "environment": 1,
+        "ecological": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://antler.co/location/canada",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1794,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://antler.co/location/vietnam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3076,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "carbon": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://antler.co/elevate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1223,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://antler.co/location/singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2648,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "climate": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://antler.co/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 512,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://antler.co/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 539,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

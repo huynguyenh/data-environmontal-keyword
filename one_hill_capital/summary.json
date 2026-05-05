@@ -1,0 +1,41 @@
+{
+  "company_url": "https://www.onehillcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://onehillcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 592,
+  "env_word_count": 8,
+  "env_orientation_raw": "1.35%",
+  "env_hits_breakdown": {
+    "preserve": 4,
+    "preservation": 4
+  },
+  "pages": [
+    {
+      "url": "https://onehillcapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "preservation": 2
+      }
+    },
+    {
+      "url": "https://onehillcapital.com/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "preservation": 2
+      }
+    }
+  ]
+}

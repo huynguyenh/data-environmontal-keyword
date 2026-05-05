@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.amplicity.energy",
+  "crawl_status": "partial",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://amplicity.energy/"
+  },
+  "translated": 0,
+  "total_word_count": 1241,
+  "env_word_count": 31,
+  "env_orientation_raw": "2.50%",
+  "env_hits_breakdown": {
+    "energy": 30,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://amplicity.energy/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 913,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "energy": 30,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://amplicity.energy/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 328,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/cases/northwind",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/cases/aperion",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/cases/lumenly",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/cases/verdant",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/start",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/news/rss",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/news/series-b",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/news/reviewer-benchmark",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/news/auto-qa",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/news/remote-runners",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/news/missions",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/news/desktop-app",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplicity.energy/news/legacy-bench",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

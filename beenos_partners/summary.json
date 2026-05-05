@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.beenos.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://beenos.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9487,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "sustainability": 6
+  },
+  "pages": [
+    {
+      "url": "https://beenos.com/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://beenos.com/corporate-information/sustainability",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 881,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://beenos.com/corporate-information/sustainability/environment",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://beenos.com/corporate-information/sustainability/social",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1113,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://beenos.com/corporate-information/sustainability/governance",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://beenos.com/corporate-information/sustainability/esg_data",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 611,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://beenos.com/corporate-information/company-profile",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1052,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenos.com/corporate-information/vision",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenos.com/company-portfolio/company",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenos.com/news-center/press-release/20251030_bns_pr",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 680,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenos.com/corporate-information",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenos.com/corporate-information/global-innovation",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenos.com/investors/ir-news/archive",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1772,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenos.com/techpolicy",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 943,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenos.com/sitemap",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

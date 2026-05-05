@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.ambercapital.am",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ambercapital.am/"
+  },
+  "translated": 0,
+  "total_word_count": 3735,
+  "env_word_count": 32,
+  "env_orientation_raw": "0.86%",
+  "env_hits_breakdown": {
+    "sustainable": 4,
+    "emissions": 1,
+    "energy": 12,
+    "environmental": 4,
+    "environment": 1,
+    "solar": 5,
+    "natural": 3,
+    "preserves": 1,
+    "recharge": 1
+  },
+  "pages": [
+    {
+      "url": "https://ambercapital.am/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://ambercapital.am/home/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 3,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://ambercapital.am/home/important_info",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambercapital.am/home/fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 714,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ambercapital.am/home/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 753,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 6,
+        "environmental": 1,
+        "solar": 2,
+        "natural": 3,
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://ambercapital.am/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambercapital.am/home/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://ambercapital.am/home/news_details?slug=eu__armenia_sme_fund_portfolio_company_auto_gallery_launches_electric_vehicle_charging_station_network_in_armenia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recharge": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ambercapital.am/home/news_details?slug=amundiacba_asset_managements_coverage_of_its_investment_in_euarmenia_sme_fund_and_its_portfolio_company_vardanants_center_for_innovative_medicine___",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ambercapital.am/home/news_details?slug=euarmenia_sme_fund_invests_usd_55_million_in_alpha_food_service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambercapital.am/home/news_details?slug=euarmenia_sme_fund_portfolio_company_recognised_as_a_responsible_taxpayer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://ambercapital.am/home/news_details?slug=euarmenia_sme_fund_portfolio_company_completes_bond_issuance_in_record_time",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambercapital.am/home/news_details?slug=euarmenia_sme_fund_acquires_significant_minority_stake_in_bacon_holding_to_accelerate_growth_and_strengthen_market_position",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambercapital.am/home/news_details?slug=amber_capital_armenia_helps_channel_pension_fund_assets_into_the_real_sector",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambercapital.am/home/news_details?slug=amber_capital_armenia_presents_on_alternative_investments_in_armenia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

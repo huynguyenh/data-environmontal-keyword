@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.krungsrifinnovate.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.krungsrifinnovate.com/en/home",
+    "th": "https://www.krungsrifinnovate.com/th/home"
+  },
+  "translated": 0,
+  "total_word_count": 6880,
+  "env_word_count": 29,
+  "env_orientation_raw": "0.42%",
+  "env_hits_breakdown": {
+    "sustainable": 10,
+    "sustainability": 12,
+    "environmental": 5,
+    "climate": 2
+  },
+  "pages": [
+    {
+      "url": "https://krungsrifinnovate.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 813,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://krungsrifinnovate.com/en/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 761,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "sustainable": 4,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://krungsrifinnovate.com/en/news-blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://krungsrifinnovate.com/en/investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 728,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://krungsrifinnovate.com/en/accelerator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1064,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://krungsrifinnovate.com/en/news-blogs/krungsri-finnovate-gears-up-for-global-venture-capital,",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 925,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://krungsrifinnovate.com/en/news-blogs/krungsri-finnovate-invests-in-ai-workflow-automation-leader-fileai”",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 925,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://krungsrifinnovate.com/en/strategic-partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 459,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://krungsrifinnovate.com/th/who-we-are/recognitions",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://krungsrifinnovate.com/th/who-we-are",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://krungsrifinnovate.com/th/who-we-are/\\",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://krungsrifinnovate.com/th/404",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://krungsrifinnovate.com/th/accelerator",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://krungsrifinnovate.com/th/alumni-startups",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://krungsrifinnovate.com/th/home",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    }
+  ]
+}

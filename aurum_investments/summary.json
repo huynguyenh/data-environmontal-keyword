@@ -1,0 +1,56 @@
+{
+  "company_url": "https://auruminvestments.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://auruminvestments.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 595,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.84%",
+  "env_hits_breakdown": {
+    "water": 2,
+    "wastewater": 2,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://auruminvestments.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://auruminvestments.sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://auruminvestments.sg/team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://auruminvestments.sg/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 2,
+        "wastewater": 2,
+        "sustainable": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "company_url": "https://thunderbolt.capital",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thunderbolt.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 309,
+  "env_word_count": 11,
+  "env_orientation_raw": "3.56%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "sustainable": 2,
+    "environmental": 1,
+    "sustainability": 1,
+    "carbon": 3,
+    "natural": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://thunderbolt.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 309,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 2,
+        "environmental": 1,
+        "sustainability": 1,
+        "carbon": 3,
+        "natural": 1,
+        "climate": 1
+      }
+    }
+  ]
+}

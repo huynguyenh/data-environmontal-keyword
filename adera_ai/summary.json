@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.aderaglobal.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.aderaglobal.com/en/",
+    "zh": "https://www.aderaglobal.com/zh/"
+  },
+  "translated": 0,
+  "total_word_count": 5349,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "environment": 1,
+    "watermarks": 1
+  },
+  "pages": [
+    {
+      "url": "https://aderaglobal.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1027,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://aderaglobal.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 611,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aderaglobal.com/about-adera-global",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aderaglobal.com/about-adera-global/corporate-profile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aderaglobal.com/about-adera-global/adera-group-of-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aderaglobal.com/about-adera-global/milestones",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aderaglobal.com/solutions/digital-e-commerce-ecosystem/digital-e-commerce-suite",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aderaglobal.com/by-industry/government/digitization-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aderaglobal.com/stories/service-never-sleeps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 356,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aderaglobal.com/solutions/digital-branch-automation/workflow-automation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aderaglobal.com/solutions/digital-id/unified-biometric-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 578,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aderaglobal.com/2021/07/19/adera-and-pcs-indonesia-collaborate-to-provide-ekyc-and-automation-solutions-to-the-indonesian-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aderaglobal.com/productsolutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aderaglobal.com/solutions/digital-id/secured-e-kyc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watermarks": 1
+      }
+    },
+    {
+      "url": "https://aderaglobal.com/solutions/digital-branch-automation/remote-terminal-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 413,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.biosyngen.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "zh": "https://biosyngen.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9100,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "toxicity": 8,
+    "environmental": 2,
+    "toxicities": 2,
+    "toxicology": 2
+  },
+  "pages": [
+    {
+      "url": "https://biosyngen.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 976,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://biosyngen.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 776,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://biosyngen.com/Technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 353,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicities": 1
+      }
+    },
+    {
+      "url": "https://biosyngen.com/index.php/Classification/44.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 736,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biosyngen.com/pipeline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biosyngen.com/index.php/Classification/4.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 676,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biosyngen.com/expanded",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biosyngen.com/index.php/Classification/43.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 885,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicities": 1
+      }
+    },
+    {
+      "url": "https://biosyngen.com/index.php/Classification/42.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 656,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "toxicity": 3
+      }
+    },
+    {
+      "url": "https://biosyngen.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 539,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://biosyngen.com/Classification",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 803,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://biosyngen.com/index.php/Classification/41.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "toxicity": 1,
+        "toxicology": 2
+      }
+    },
+    {
+      "url": "https://biosyngen.com/index.php/Classification/40.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://biosyngen.com/index.php/news.html?p=6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 551,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biosyngen.com/index.php/news.html?p=12",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 560,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

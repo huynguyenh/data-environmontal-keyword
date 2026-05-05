@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.acecap.com",
+  "crawl_status": "success",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://acecap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5483,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.44%",
+  "env_hits_breakdown": {
+    "energy": 10,
+    "climate": 6,
+    "eroded": 1,
+    "air": 1,
+    "water": 1,
+    "sustainability": 3,
+    "carbon": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://acecap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acecap.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acecap.com/about-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://acecap.com/perspectives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://acecap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://acecap.com/perspectives/entry-05-xd72r",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3163,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "energy": 4,
+        "eroded": 1,
+        "air": 1,
+        "water": 1,
+        "sustainability": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://acecap.com/perspectives/entry-05-xd72r-bd7bh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 863,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "sustainability": 2,
+        "environment": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://acecap.com/home-1-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acecap.com/home-1-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acecap.com/perspectives?author=649e31de90f5fb2ba0cd5c7a",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://acecap.com/perspectives/category/Network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acecap.com/perspectives/category/Team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acecap.com/perspectives/category/Editorial",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acecap.com/perspectives/category/Investment+Portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

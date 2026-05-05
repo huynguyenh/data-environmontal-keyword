@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.aiseer.co",
+  "crawl_status": "partial",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aiseer.co/"
+  },
+  "translated": 0,
+  "total_word_count": 2323,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://aiseer.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://aiseer.co/values",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiseer.co/image_placeholder-about-1-jpeg",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiseer.co/image_placeholder-about-jpeg",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiseer.co/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiseer.co/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 804,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiseer.co/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiseer.co/msrd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://aiseer.co/facticity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiseer.co/research-participant-computer-vision-algorithm",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiseer.co/research-participant-computer-vision-algorithm-2",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiseer.co/safety",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiseer.co/demo",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiseer.co/pre-order",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiseer.co/facticityai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

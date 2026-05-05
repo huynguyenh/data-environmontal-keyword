@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.cerracap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cerracap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4453,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "energy": 3,
+    "preserving": 5,
+    "waste": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://cerracap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 333,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cerracap.com/industrialize",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://cerracap.com/innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cerracap.com/news-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cerracap.com/cerracap-ventures-and-impact-venture-capital-combine-to-launch-cerracap-impact-venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 240,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cerracap.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cerracap.com/cerracap-north",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1179,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "preserving": 5,
+        "waste": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://cerracap.com/gemelli-biotechs-trio-smart-3-gas-breath-test-and-ibs-smart-blood-test-featured-across-multiple-research-presentations-at-ddw-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 908,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cerracap.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cerracap.com/saurabh-suri-discusses-innovation-the-korea-conference-on-mission-matters-podcast",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cerracap.com/cerracap-invests-in-nephronomics-to-advance-ai-driven-kidney-disease-discovery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 384,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cerracap.com/news-events/page/2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cerracap.com/news-events/page/3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cerracap.com/news-events/page/4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cerracap.com/news-events/page/9",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

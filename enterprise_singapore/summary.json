@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.enterprisesg.gov.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://enterprisesg.gov.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 9528,
+  "env_word_count": 34,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "sustainability": 12,
+    "air": 2,
+    "environment": 10,
+    "energy": 8,
+    "energy-efficient": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://enterprisesg.gov.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 676,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "air": 2,
+        "environment": 2,
+        "energy": 5,
+        "energy-efficient": 1
+      }
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/about-us/annual-media-briefing-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 551,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/financial-support/productivity-solutions-grant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1712,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/resources/media-centre",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/resources/allevents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/grow-your-business/go-global/myenterprise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/grow-your-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 300,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/grow-your-business/boost-capabilities/growth-and-transformation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/grow-your-business/innovate-with-us/market-access-and-networks/global-innovation-alliance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/grow-your-business/partner-with-singapore/why-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 453,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/grow-your-business/boost-capabilities/talent-attraction-and-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 416,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/tradetools/trade-resources-for-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3495,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 6,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/resources/all-faqs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/grow-your-business/innovate-with-us/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 300,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://enterprisesg.gov.sg/about-us/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.revivobio.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://revivobio.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6124,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "natural": 10,
+    "toxicologists": 1,
+    "sustainability": 2,
+    "environment": 3,
+    "toxicity": 2,
+    "air": 1,
+    "waste": 1,
+    "environments": 1,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://revivobio.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://revivobio.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "toxicologists": 1
+      }
+    },
+    {
+      "url": "https://revivobio.com/post/navigating-changes-revivo-biosystems-at-the-forefront-of-ethical-innovation-at-pchi-shanghai-china",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://revivobio.com/post/how-to-elevate-your-product-claims-for-maximum-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://revivobio.com/post/reach-your-market-faster-more-cost-efficiently-more-ethically",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://revivobio.com/post/mapping-our-impactful-product-journey",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 420,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://revivobio.com/post/curious-about-our-products-and-testing-services-discover-the-top-3-burning-questions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://revivobio.com/other-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://revivobio.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1295,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "air": 1,
+        "toxicity": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://revivobio.com/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://revivobio.com/distributors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://revivobio.com/specialoffers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "environments": 1,
+        "natural": 1,
+        "environment": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://revivobio.com/post/revivo-biosystems-chronological-aging-model-wins-outstanding-innovation-award",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://revivobio.com/expertise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://revivobio.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

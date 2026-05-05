@@ -1,0 +1,191 @@
+{
+  "company_url": "https://www.bumainternational.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "en": "https://bumainternational.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13746,
+  "env_word_count": 73,
+  "env_orientation_raw": "0.53%",
+  "env_hits_breakdown": {
+    "carbon": 9,
+    "water": 3,
+    "energy": 19,
+    "environmental": 4,
+    "environments": 2,
+    "sustainable": 18,
+    "environmentally": 2,
+    "environment": 5,
+    "sustainability": 4,
+    "natural": 1,
+    "climate": 1,
+    "emission": 1,
+    "waste": 1,
+    "preserving": 1,
+    "fertilizers": 1,
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://bumainternational.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 500,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bumainternational.com/aboutus",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2748,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "water": 1,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://bumainternational.com/esg",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 773,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bumainternational.com/lang.php?lang=id&url=/aboutus",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2748,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "water": 1,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://bumainternational.com/lang.php?lang=en&url=/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2857,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "carbon": 2,
+        "environments": 2,
+        "sustainable": 7,
+        "energy": 10,
+        "environmentally": 1,
+        "environment": 2,
+        "sustainability": 1,
+        "natural": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://bumainternational.com/lang.php?lang=id&url=/esg",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 773,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bumainternational.com/lang.php?lang=en&url=/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 780,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "environment": 2,
+        "sustainability": 2,
+        "environmental": 1,
+        "carbon": 3,
+        "climate": 1,
+        "emission": 1,
+        "energy": 1,
+        "waste": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://bumainternational.com/esg-decarbonization",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 385,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bumainternational.com/esg-advanced-mining-technology",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bumainternational.com/esg-education",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 501,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bumainternational.com/esg-livelihood",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 406,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "environment": 1,
+        "environmentally": 1,
+        "sustainability": 1,
+        "fertilizers": 1,
+        "environmental": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://bumainternational.com/esg-gcg",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bumainternational.com/esg-bod-boc-work-guidelines",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bumainternational.com/esg-code-of-conduct",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bumainternational.com/esg-risk-management-system",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

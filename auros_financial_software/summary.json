@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.auros.global",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://auros.global/"
+  },
+  "translated": 0,
+  "total_word_count": 7407,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "preserve": 2,
+    "environments": 1,
+    "sustainable": 2,
+    "preservation": 3,
+    "erode": 1,
+    "erodes": 1
+  },
+  "pages": [
+    {
+      "url": "https://auros.global/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 670,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://auros.global/liquidity-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 520,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://auros.global/otc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 691,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://auros.global/ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://auros.global/brand-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 2
+      }
+    },
+    {
+      "url": "https://auros.global/strategic-market-making",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://auros.global/engineering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://auros.global/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 261,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://auros.global/proprietary-trading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://auros.global/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://auros.global/defi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "preservation": 2
+      }
+    },
+    {
+      "url": "https://auros.global/insights/the-block-x-auros-liquidity-mastery-series",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 553,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erode": 1
+      }
+    },
+    {
+      "url": "https://auros.global/insights/strategic-selection-a-practical-guide-to-choosing-the-right-market-maker",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 646,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://auros.global/insights/algorithmic-otc-trading-why-execution-quality-is-everything",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 988,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erodes": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://auros.global/insights/markets-in-a-breakout-year-auros-2025-milestones-and-the-roadmap-to-resilience",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 502,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.destinationoutpost.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://destinationoutpost.co/"
+  },
+  "translated": 0,
+  "total_word_count": 11504,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "waterfall": 3,
+    "waters": 2,
+    "sustainable": 1,
+    "air": 2,
+    "water": 6,
+    "natural": 1,
+    "environment": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://destinationoutpost.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 662,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://destinationoutpost.co/event/impact-trip-canang-making-class-melukat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://destinationoutpost.co/event/impact-trip-picnic-secret-waterfall-tour",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waterfall": 3,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://destinationoutpost.co/event/skillshare-workshop-insight-to-impact-designing-social-project-with-purpose",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://destinationoutpost.co/company-setup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://destinationoutpost.co/business-operations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://destinationoutpost.co/location/weligama-bay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1459,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waters": 1,
+        "air": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://destinationoutpost.co/the-post",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://destinationoutpost.co/location/ubud",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1262,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "water": 3
+      }
+    },
+    {
+      "url": "https://destinationoutpost.co/colive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 646,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://destinationoutpost.co/the-post/remote-work-challenges-and-tips-to-help-you-and-your-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1768,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://destinationoutpost.co/the-post/selina",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 572,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://destinationoutpost.co/accounting-back-office",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://destinationoutpost.co/perks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 630,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://destinationoutpost.co/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

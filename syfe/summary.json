@@ -1,0 +1,191 @@
+{
+  "company_url": "https://www.syfe.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.syfe.com/au",
+    "zh": "https://www.syfe.com/hk"
+  },
+  "translated": 0,
+  "total_word_count": 11972,
+  "env_word_count": 118,
+  "env_orientation_raw": "0.99%",
+  "env_hits_breakdown": {
+    "energy": 64,
+    "sustainability": 8,
+    "solar": 6,
+    "water": 20,
+    "sustainable": 8,
+    "environmental": 8,
+    "carbon": 1,
+    "emissions": 1,
+    "environment": 1,
+    "conserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://syfe.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 836,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syfe.com/select-themes/esg-and-clean-energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1066,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "energy": 16,
+        "sustainability": 1,
+        "solar": 1,
+        "water": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://syfe.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 837,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syfe.com/hk/theme-detail?type=ESG_AND_CLEAN_ENERGY",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://syfe.com/en-hk/theme-detail?type=ESG_AND_CLEAN_ENERGY",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1354,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "energy": 14,
+        "environmental": 2,
+        "water": 3,
+        "sustainability": 2,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://syfe.com/en-hk/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1636,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://syfe.com/hk/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syfe.com/get-started?type=ESG_AND_CLEAN_ENERGY",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syfe.com/magazine/how-to-start-investing-in-esg-clean-energy-with-syfe-select-themes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1535,
+      "env_hits_count": 42,
+      "env_hits_breakdown": {
+        "environmental": 4,
+        "sustainable": 7,
+        "energy": 13,
+        "water": 9,
+        "sustainability": 2,
+        "carbon": 1,
+        "emissions": 1,
+        "environment": 1,
+        "solar": 3,
+        "conserve": 1
+      }
+    },
+    {
+      "url": "https://syfe.com/hk/select-themes/esg-and-clean-energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://syfe.com/hk/create-account?type=ESG_AND_CLEAN_ENERGY_HK",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syfe.com/en-hk/select-themes/esg-and-clean-energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1354,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "energy": 14,
+        "environmental": 2,
+        "water": 3,
+        "sustainability": 2,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://syfe.com/en-hk/create-account?type=ESG_AND_CLEAN_ENERGY_HK",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://syfe.com/select-themes/disruptive-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1042,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 1,
+        "sustainability": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://syfe.com/brokerage/options",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 752,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

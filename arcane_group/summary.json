@@ -1,0 +1,80 @@
+{
+  "company_url": "https://www.arcanegroup.io",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://arcanegroup.io/"
+  },
+  "translated": 0,
+  "total_word_count": 2211,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://arcanegroup.io/",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arcanegroup.io/cn",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arcanegroup.io/philosophy.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arcanegroup.io/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arcanegroup.io/term.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1313,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arcanegroup.io/index.html",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arcanegroup.io/portal.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arcanegroup.io/ventureBuilding.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

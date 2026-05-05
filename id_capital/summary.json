@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.idcapital.com.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://idcapital.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 2636,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.83%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "water": 2,
+    "waste": 3,
+    "carbon": 8,
+    "emissions": 2,
+    "recycling": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://idcapital.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/volunteer-index-impact",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/donate-index-impact",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/introduction-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/our-programs-impact",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/get-involved-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/mission-index-impact",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/programs-impact",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/search",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/ourportfolio",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/our-ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idcapital.com.sg/investment-thesis-proto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "water": 2,
+        "waste": 3,
+        "carbon": 8,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://idcapital.com.sg/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 813,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "recycling": 1,
+        "sustainable": 3,
+        "sustainability": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "company_url": "https://www.isdb.org",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.isdb.org/home",
+    "ar": "https://www.isdb.org/ar/home",
+    "fr": "https://www.isdb.org/fr/home"
+  },
+  "translated": 0,
+  "total_word_count": 394,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://isdb.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 394,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://isdb.org/who-we-are/integrity/integrity-ethics-and-anti-corruption",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://isdb.org/what-we-do/sustainable-development-goals",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://isdb.org/what-we-do/economic-empowerment",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+Communication APIs cho Voice, Video, SMS, Chat | Stringee BẠN CÓ THỂ THỰC HIỆN TÍNH NĂNG NÀY VỚI STRINGEE API CHỈ TRONG 15 PHÚT Gọi 02471008875 từ điện thoại của bạn và nhấn phím 1234# , cuộc gọi sẽ đổ vào Softphone bên dưới (Đừng lo, chúng tôi không lưu trữ số điện thoại của bạn và sử dụng vào bất cứ mục đích nào khác) PHP Javascript Luồng cuộc gọi $from = $_GET['from'];
+$to = $_GET['to'];
+$postDataFromStringee = file_get_contents('php://input');
+
+if(!$postDataFromStringee){
+	$eventUrl = "https://v1.stringee.com/demo/landingpage_demo/stringee_demo.php?from=$from&to=$to";
+	$sccos = '[{
+	        "action": "talk",
+	        "text": "Cảm ơn bạn đã dùng thử dịch vụ của Stringee, vui lòng nhập 4 chữ số máy lẻ và nhấn phím thăng!",
+	        "voice": "hn_female_thutrang_phrase_48k-hsmm",
+	        "silenceTime": 2000
+	    },
+	    {
+	        "action": "input",
+	        "eventUrl": "' . $eventUrl . '",
+	        "submitOnHash": true,
+	        "timeout": "15"
+	    }
+	]';
+} else {
+	$postDataFromStringee = json_decode($postDataFromStringee, true);
+	$dtmf = $postDataFromStringee['dtmf'];
+
+	$userId = 'demo_' . $dtmf;
+
+	$sccos = '[{
+	        "action": "connect",
+	        "from": {
+				"type": "external",
+				"number": "' . $from . '",
+				"alias": "' . $from. '"
+			},
+			"to": {
+				"type": "internal",
+				"number": "' . $userId . '",
+				"alias": "' . $to . '",
+			},
+	    }
+	]';
+}
+
+echo $sccos; var config = {
+	arrowDisplay: 'none',
+	fromNumbers: [{alias: 'Not available', number: 'Not available'}],
+	askCallTypeWhenMakeCall: false,
+	appendToElement: 'wrap-softphone-demo'
+};
+
+StringeeSoftPhone.on('requestNewToken', function () {
+	StringeeSoftPhone.connect(access_token);
+});
+StringeeSoftPhone.init(config);
+StringeeSoftPhone.connect(access_token); 1. Người dùng gọi vào số: 02471008875
+
+2. StringeeServer (HTTP GET) ==> YourServer, YourServer trả về kết quả:
+	[{
+		"action": "talk",
+		"text": "Cảm ơn bạn đã dùng thử dịch vụ của Stringee, vui lòng nhập 4 chữ số máy lẻ và nhấn phím thăng!",
+		"voice": "hn_female_thutrang_phrase_48k-hsmm",
+		"silenceTime": 2000
+	}, {
+		"action": "input",
+		"eventUrl": "https://v1.stringee.com/demo/landingpage_demo/stringee_demo.php?from=84901701***&to=84865221779",
+		"submitOnHash": true,
+		"timeout": "15"
+	}]
+
+3. Người dùng nhấn phím: 1234#
+
+4. StringeeServer (HTTP POST) ==> YourServer:
+
+	a. Post data
+
+		{
+			"time": "1537198677761",
+			"dtmf": "1234",
+			"call_id": "call-vn-1-214SDLEP4F-1536793871344",
+			"customField": "",
+			"timeout": false,
+			"projectId": 888
+		}
+
+	b. YourServer trả về kết quả:
+
+		[{
+			"action": "connect",
+			"from": {
+				"type": "external",
+				"number": "84901701***",
+				"alias": "84901701***"
+			},
+			"to": {
+				"type": "internal",
+				"number": "demo_1234",
+				"alias": "84865221779",
+			},
+		}] Khách hàng tiêu biểu Stringee Call API API để tích hợp nhanh chóng các tính năng gọi điện: app-to-app, app-to-phone, phone-to-app, phone-to-phone vào app/web của bạn TÌM HIỂU THÊM Stringee Video Conference API (beta) API để tích hợp nhanh chóng các tính năng gọi điện nhóm, hội nghị truyền hình vào app/web của bạn TÌM HIỂU THÊM Stringee SMS API API để gửi và nhận tin nhắn (SMS) tới số điện thoại của người sử dụng TÌM HIỂU THÊM Hàng ngàn bệnh nhân của chúng tôi đang được tư vấn thông qua nền tảng hội nghị truyền hình Stringe. Hệ thống Cloud Contact Center (3C) của chúng tôi sử dụng Stringee API để xây dựng ứng dụng 3C Softphone, cho phép các tư vấn viên thực hiện nhận cuộc gọi đến từ khách hàng cũng như gọi điện cho khách hàng ngay trên di động mà không cần phải ngồi ở văn phòng như mô hình tổng đài truyền thống. Một số lĩnh vực Chăm sóc khách hàng Thời gian giải quyết nhanh hơn Dịch vụ tài chính Cải thiện tỷ lệ hài lòng Giáo dục Nâng cao chất lượng đào tạo, kiểm tra Chăm sóc sức khỏe Mở rộng phạm vi tiếp cận Truyền thông & Giải trí Tăng mức độ tương tác của người dùng Dịch vụ thực địa Giảm chi phí hoạt động Liên hệ với chúng tôi Truyền thông nói về Stringee Email đã được cập nhật × Cảm ơn bạn đã cập nhật thông tin từ chúng tôi! Đóng × Cookies consent We use cookies to enhance your browsing experience, such as providing personalized contents and features. If you continue to use this site, you agree to our use of cookies. Accept

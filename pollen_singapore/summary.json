@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.pollen.tech",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.pollen.tech",
+    "id": "https://id.pollen.tech",
+    "ja": "https://ja.pollen.tech",
+    "th": "https://th.pollen.tech"
+  },
+  "translated": 0,
+  "total_word_count": 4353,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.37%",
+  "env_hits_breakdown": {
+    "waste": 2,
+    "sustainability": 12,
+    "waste-free": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://pollen.tech/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "sustainability": 6
+      }
+    },
+    {
+      "url": "https://pollen.tech/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://pollen.tech/dahlia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 411,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pollen.tech/sage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pollen.tech/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pollen.tech/pollen-slob-index",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pollen.tech/liquidation-management-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://pollen.tech/fern",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste-free": 1
+      }
+    },
+    {
+      "url": "https://pollen.tech/pollen-direct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pollen.tech/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pollen.tech/lily",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pollen.tech/coming-soon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pollen.tech/template-pages/changelog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pollen.tech/template-pages/licenses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pollen.tech/order-confirmation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

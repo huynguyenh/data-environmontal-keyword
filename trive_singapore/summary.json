@@ -1,0 +1,99 @@
+{
+  "company_url": "https://www.trive.vc",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://trive.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 3284,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://trive.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://trive.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 740,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://trive.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 694,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trive.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trive.vc/meeting-link-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trive.vc/new-dropdown",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trive.vc/articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trive.vc/strategies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 571,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://trive.vc/home-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

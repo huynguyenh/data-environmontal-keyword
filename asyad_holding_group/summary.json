@@ -1,0 +1,173 @@
+{
+  "company_url": "https://www.asyadgroup.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://asyadgroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4190,
+  "env_word_count": 32,
+  "env_orientation_raw": "0.76%",
+  "env_hits_breakdown": {
+    "energy": 14,
+    "environment": 4,
+    "sustainable": 4,
+    "sustainability": 4,
+    "environmental": 2,
+    "eco-friendly": 1,
+    "preserves": 1,
+    "wastewater": 1,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://asyadgroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://asyadgroup.com/about-us/our-people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asyadgroup.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 605,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 3,
+        "sustainability": 4,
+        "environmental": 2,
+        "eco-friendly": 1,
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://asyadgroup.com/about-us/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://asyadgroup.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 261,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asyadgroup.com/about-us/our-people/sh-osama-h-alsayed-chairman",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://asyadgroup.com/about-us/our-people/mr-faisal-alsayed",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asyadgroup.com/about-us/our-people/mr-ghassan-al-amoudi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asyadgroup.com/about-us/our-people/javaid-akhtar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asyadgroup.com/about-us/our-people-2/sh-osama-h-alsayed-chairman",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://asyadgroup.com/2025/03/10/asyad-holding-company-hosts-its-annual-ramadan-iftar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://asyadgroup.com/our-business/public-private-partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "wastewater": 1,
+        "water": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://asyadgroup.com/our-business/european-medical-center",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asyadgroup.com/our-business/energy-wafi-shell",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 6
+      }
+    },
+    {
+      "url": "https://asyadgroup.com/aviation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

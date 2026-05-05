@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.subquery.network",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://subquery.network/"
+  },
+  "translated": 0,
+  "total_word_count": 7671,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "natural": 4,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://subquery.network/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 688,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://subquery.network/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1450,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://subquery.network/search-guides/query/scalable-rpc-provider-for-solana-rapid-transaction-submissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://subquery.network/search-guides",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 655,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://subquery.network/doc/subquery_network/consumers/boosting.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 848,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://subquery.network/indexer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 674,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://subquery.network/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 967,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://subquery.network/ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 509,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://subquery.network/networks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://subquery.network/professional",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://subquery.network/roadmap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://subquery.network/search-guides/query/web3-indexing-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://subquery.network/search-guides/query/blockchain-indexing-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://subquery.network/search-guides/query/what-platforms-are-best-for-visualizing-cross-chain-usage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://subquery.network/search-guides/query/on-chain-indexer-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "company_url": "https://www.bluente.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.bluente.com/",
+    "ja": "https://www.bluente.com/ja"
+  },
+  "translated": 0,
+  "total_word_count": 14810,
+  "env_word_count": 173,
+  "env_orientation_raw": "1.17%",
+  "env_hits_breakdown": {
+    "preservation": 23,
+    "preserves": 30,
+    "preserve": 20,
+    "preserving": 20,
+    "preserved": 6,
+    "environments": 4,
+    "wasting": 2,
+    "environment": 1,
+    "environmental": 65,
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://bluente.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://bluente.com/certified-translation/certified-translation-services-for-immigration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 941,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://bluente.com/certified-translation/uscis-certified-translation-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1015,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluente.com/uses/urgent-translation-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1041,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "preserving": 3,
+        "preserve": 1,
+        "preservation": 3,
+        "preserves": 2,
+        "preserved": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://bluente.com/uses/pdf-translation-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 966,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "preserve": 4,
+        "wasting": 2,
+        "preserves": 3,
+        "preservation": 2,
+        "preserving": 1,
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://bluente.com/certified-translation-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluente.com/certified-translation/certified-translation-of-scanned-document",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 942,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "preserves": 2,
+        "preserved": 1,
+        "preserve": 2,
+        "environments": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://bluente.com/certified-translation/certified-arabic-translation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1000,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluente.com/translation-api/lokalise-api-alternative",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 821,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preserving": 2,
+        "environment": 1,
+        "preservation": 1,
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://bluente.com/translation-api/batched-document-translation-api",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1068,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "preserves": 2,
+        "preserving": 2,
+        "environments": 2,
+        "preservation": 5
+      }
+    },
+    {
+      "url": "https://bluente.com/uses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1840,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "preservation": 4,
+        "preserves": 2,
+        "preserving": 4,
+        "preserve": 2,
+        "preserved": 2,
+        "environmental": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bluente.com/uses/bilingual-translation-court-submissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1056,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "preserves": 3,
+        "preservation": 2,
+        "preserving": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://bluente.com/uses/ethics-translation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1014,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "preserves": 4,
+        "preserved": 1,
+        "preservation": 2,
+        "preserving": 1,
+        "preserve": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://bluente.com/uses/environmental-compliance-report-translation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1013,
+      "env_hits_count": 38,
+      "env_hits_breakdown": {
+        "environmental": 27,
+        "preserves": 5,
+        "preserve": 3,
+        "preservation": 1,
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://bluente.com/uses/environmental-law-documentation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 966,
+      "env_hits_count": 45,
+      "env_hits_breakdown": {
+        "environmental": 34,
+        "preserves": 5,
+        "preservation": 1,
+        "preserving": 2,
+        "preserve": 2,
+        "energy": 1
+      }
+    }
+  ]
+}

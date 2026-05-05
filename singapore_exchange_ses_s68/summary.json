@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.sgx.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sgx.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2068,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://sgx.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/sustainable-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sgx.com/securities/ESG",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/sustainable-finance/stock-ratings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/sustainable-finance/fixed-income",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/fixed-income/green-social-sustainability-fixed-income-securities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/sustainable-finance/commodities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/sustainable-finance/equity-derivatives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/sustainable-finance/esgenome",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/sustainable-finance/indices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/regulation/about-sgx-regco",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/regulation/sustainability-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/indices/products/esgle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/sustainable-finance/securities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgx.com/sustainable-finance/sustainability-knowledge-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 142,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.astarcventures.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://astarcventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7314,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "sustainable": 2,
+    "natural": 1,
+    "climate": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://astarcventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1015,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://astarcventures.com/about-us/about-astarc-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 611,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://astarcventures.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 643,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astarcventures.com/about-us/about-astarc-ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 550,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "climate": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://astarcventures.com/bplan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astarcventures.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 442,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astarcventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://astarcventures.com/refer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astarcventures.com/latest-news",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astarcventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1023,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astarcventures.com/refer-a-startup",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astarcventures.com/our-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astarcventures.com/content-talent-acqusition-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astarcventures.com/why-vcs-dont-invest-idea-stage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 689,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astarcventures.com/culture-communication-activity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 507,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

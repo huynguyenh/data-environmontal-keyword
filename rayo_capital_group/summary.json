@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.rayo.capital",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://rayo.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 1223,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://rayo.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rayo.capital/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rayo.capital/innovationlab",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rayo.capital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rayo.capital/buildathon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 842,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

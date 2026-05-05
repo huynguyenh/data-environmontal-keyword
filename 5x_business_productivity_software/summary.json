@@ -1,0 +1,176 @@
+{
+  "company_url": "https://www.5x.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://5x.co/"
+  },
+  "translated": 0,
+  "total_word_count": 24559,
+  "env_word_count": 29,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "natural": 7,
+    "environments": 2,
+    "waste": 8,
+    "recharge": 1,
+    "wasted": 3,
+    "wasting": 1,
+    "sustainable": 1,
+    "eroding": 1,
+    "environment": 5
+  },
+  "pages": [
+    {
+      "url": "https://5x.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1677,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "environments": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://5x.co/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://5x.co/blogs/data-analytics-roi-how-to-measure-the-business-impact-of-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2651,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "wasting": 1,
+        "waste": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://5x.co/blogs/how-data-quality-impacts-your-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2329,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "wasted": 1,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://5x.co/youtube-videos/predictions-about-the-future-of-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 142,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://5x.co/youtube-videos/staying-focused-your-mission-statement-and-north-star",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://5x.co/podcast/mission-matters-business-with-adam-torres",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://5x.co/episode/how-data-powers-oscar-healths-mission-to-transform-healthcare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4598,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://5x.co/blogs/open-source-data-platforms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3115,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "eroding": 1
+      }
+    },
+    {
+      "url": "https://5x.co/blogs/data-platforms-vendor-lock-in",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2329,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://5x.co/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://5x.co/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1270,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "natural": 3,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://5x.co/blogs/scale-ai-in-organization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3791,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "waste": 1,
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://5x.co/data-dialogues/modern-data-stack-a-decline-in-the-making",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://5x.co/customer-stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 2
+      }
+    }
+  ]
+}

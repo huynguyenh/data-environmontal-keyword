@@ -1,0 +1,62 @@
+{
+  "company_url": "https://sprintvc.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 3008,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://sprintvc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1095,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprintvc.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprintvc.com/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 663,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprintvc.com/cancellation-and-refund-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprintvc.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprintvc.com/our-science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 621,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

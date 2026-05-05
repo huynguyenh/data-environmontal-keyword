@@ -1,0 +1,110 @@
+{
+  "company_url": "https://gamegroove.vc",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 3528,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "air": 3,
+    "environmentally": 1,
+    "preserve": 1,
+    "preserving": 1,
+    "sustainability": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://gamegroove.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 927,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 3,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://gamegroove.vc/startupform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gamegroove.vc/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gamegroove.vc/blog/skyrysesecures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gamegroove.vc/blog/spaceperspective",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gamegroove.vc/blog/gunzillagames",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gamegroove.vc/blog/offthegridrelease",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gamegroove.vc/blog/gameinformer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://gamegroove.vc/blog/undavos2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 671,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://gamegroove.vc/blog/gunbygunz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "company_url": "https://www.corpfinance.ca",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 3563,
+  "env_word_count": 36,
+  "env_orientation_raw": "1.01%",
+  "env_hits_breakdown": {
+    "sustainability": 2,
+    "environment": 2,
+    "energy": 13,
+    "natural": 3,
+    "waste": 2,
+    "pollution": 1,
+    "environmental": 1,
+    "recycled": 1,
+    "air": 1,
+    "waste-water": 2,
+    "water": 2,
+    "solar": 2,
+    "wastewater": 2,
+    "sustainable": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://corpfinance.ca/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corpfinance.ca/who-we-are/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 600,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 2,
+        "energy": 2,
+        "natural": 2,
+        "waste": 1,
+        "pollution": 1,
+        "environmental": 1,
+        "recycled": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://corpfinance.ca/who-we-are/senior-officers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 920,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 9
+      }
+    },
+    {
+      "url": "https://corpfinance.ca/who-we-are/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corpfinance.ca/alternative-asset-management/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waste-water": 2,
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://corpfinance.ca/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corpfinance.ca/private-placements/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 586,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://corpfinance.ca/who-we-are/news-releases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "wastewater": 2,
+        "sustainable": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://corpfinance.ca/private-placements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corpfinance.ca/lease-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corpfinance.ca/principal-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "water": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://corpfinance.ca/alternative-asset-management",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corpfinance.ca/who-we-are/news-releases/62-corpfinance-international-limited-places-54-million-of-project-financing-for-n-viro-systems-canada-lp",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corpfinance.ca/sitemap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://corpfinance.ca/thank-you",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

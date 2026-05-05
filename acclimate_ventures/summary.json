@@ -1,0 +1,51 @@
+{
+  "company_url": "https://www.acclimate.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://acclimate.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 1329,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.90%",
+  "env_hits_breakdown": {
+    "climate": 3,
+    "energy": 9
+  },
+  "pages": [
+    {
+      "url": "https://acclimate.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://acclimate.ventures/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 534,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://acclimate.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    }
+  ]
+}

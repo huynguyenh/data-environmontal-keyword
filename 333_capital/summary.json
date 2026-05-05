@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.333capital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://333capital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1296,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://333capital.com/",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/about-us",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/about",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/transactions",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/why-333-capital",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/Transactions",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/senior-team",
+      "lang": "ro",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/linkedin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1249,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://333capital.com/senior-team/alan-murray",
+      "lang": "tl",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/senior-team/bryan-pearson",
+      "lang": "tl",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/senior-team/david-oakman",
+      "lang": "tl",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/senior-team/fergus-calder",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/senior-team/george-talboys",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://333capital.com/senior-team/jason-bignell",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

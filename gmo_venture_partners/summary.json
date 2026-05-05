@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.gmo-vp.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://gmo-vp.com/",
+    "en": "https://gmo-vp.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 5379,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "air": 1,
+    "energy": 1,
+    "waters": 1
+  },
+  "pages": [
+    {
+      "url": "https://gmo-vp.com/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 598,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmo-vp.com/interview/gojo-and-company",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 126,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmo-vp.com/news",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmo-vp.com/interview/2026trend",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://gmo-vp.com/gpf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmo-vp.com/portfolio?country[]=sea",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmo-vp.com/portfolio?country[]=japan",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 269,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmo-vp.com/portfolio?country[]=us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmo-vp.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 646,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmo-vp.com/interview",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmo-vp.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2172,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://gmo-vp.com/interview/hacomono",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 145,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmo-vp.com/interview/layerx",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmo-vp.com/portfolio?country[]=india",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmo-vp.com/en/interview/gojo-and-company",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "company_url": "https://www.demembranes.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://demembranes.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5369,
+  "env_word_count": 137,
+  "env_orientation_raw": "2.55%",
+  "env_hits_breakdown": {
+    "water": 94,
+    "environment": 2,
+    "waste": 22,
+    "air": 1,
+    "energy": 3,
+    "recycling": 1,
+    "environmental": 1,
+    "sustainable": 2,
+    "preserving": 2,
+    "environmentally": 1,
+    "wastewater": 4,
+    "biogas": 4
+  },
+  "pages": [
+    {
+      "url": "https://demembranes.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 667,
+      "env_hits_count": 49,
+      "env_hits_breakdown": {
+        "water": 37,
+        "environment": 1,
+        "waste": 8,
+        "air": 1,
+        "energy": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://demembranes.com/about/mission-vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://demembranes.com/about/our-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environment": 1,
+        "water": 3,
+        "energy": 1,
+        "sustainable": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://demembranes.com/about/group-structure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://demembranes.com/about/management-board",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1135,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "water": 6,
+        "waste": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://demembranes.com/about/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "water": 7,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://demembranes.com/products/de-live-monitoning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://demembranes.com/technology_demem/de-mem-ultrafiltration-membranes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "water": 5,
+        "waste": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://demembranes.com/technology_demem/de-mem-hollow-fibre-forward-osmosis-membrane",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 501,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "water": 7,
+        "waste": 3,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://demembranes.com/products/plc-software",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 3
+      }
+    },
+    {
+      "url": "https://demembranes.com/products/hollow-fibre-nanofiltration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 435,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "water": 5,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://demembranes.com/products/sludge-press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "water": 4,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://demembranes.com/products/ultraviolet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "water": 6
+      }
+    },
+    {
+      "url": "https://demembranes.com/products/anaerobic-treatment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "water": 4,
+        "wastewater": 4,
+        "biogas": 4,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://demembranes.com/products/media-filtration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 3
+      }
+    }
+  ]
+}

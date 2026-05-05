@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.a-star.edu.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://a-star.edu.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 791,
+  "env_word_count": 13,
+  "env_orientation_raw": "1.64%",
+  "env_hits_breakdown": {
+    "sustainability": 3,
+    "sustainable": 3,
+    "energy": 3,
+    "environment": 1,
+    "carbon": 1,
+    "solar": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://a-star.edu.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 791,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "sustainable": 3,
+        "energy": 3,
+        "environment": 1,
+        "carbon": 1,
+        "solar": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://a-star.edu.sg/about/corporate-profile/sustainability",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a-star.edu.sg/Research/research-ethics",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a-star.edu.sg/about/annualreport",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

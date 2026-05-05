@@ -1,0 +1,137 @@
+{
+  "company_url": "https://narfin.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://narfin.co/",
+    "zh": "https://narfin.co/zh"
+  },
+  "translated": 0,
+  "total_word_count": 2402,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://narfin.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/zh/about-us-zn",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/solution-catalog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/product-architecture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/zh",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/zh/product-catalog-zn",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/zh/product-architecture-zn",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/solution-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/zh/solution-guide-zn",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/tm-dashboard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/tm-conversion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/treasury-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/payment-method",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://narfin.co/zh/payment-method-zn",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

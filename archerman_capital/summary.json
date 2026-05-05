@@ -1,0 +1,54 @@
+{
+  "company_url": "https://www.archermancap.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 3796,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "energy-efficient": 1,
+    "environments": 1,
+    "energy": 4
+  },
+  "pages": [
+    {
+      "url": "https://archermancap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3796,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy-efficient": 1,
+        "environments": 1,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://archermancap.com/services",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://archermancap.com/blogs-news/our-internal-process-and-longerm-vision",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://archermancap.com/blogs-news/why-you-have-to-digitalize-in-2021",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

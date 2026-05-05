@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.tbv.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tbv.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 5269,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://tbv.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 309,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://tbv.xyz/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 621,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tbv.xyz/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 410,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tbv.xyz/capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tbv.xyz/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1618,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tbv.xyz/advisory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tbv.xyz/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 309,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://tbv.xyz/event-request",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tbv.xyz/tobi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tbv.xyz/brent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 207,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tbv.xyz/elliana",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tbv.xyz/marcus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tbv.xyz/mackenzie",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tbv.xyz/member-site-homepage-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 575,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tbv.xyz/media-kit",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "company_url": "https://www.astra.co.id",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://astra.co.id/"
+  },
+  "translated": 0,
+  "total_word_count": 1033,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.58%",
+  "env_hits_breakdown": {
+    "sustainability": 3,
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://astra.co.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1033,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://astra.co.id/sustainability",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astra.co.id/about-astra",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astra.co.id/social-contribution/desa-sejahtera-astra-dan-kampung-berseri-astra",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

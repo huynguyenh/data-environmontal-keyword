@@ -1,0 +1,56 @@
+{
+  "company_url": "https://cmt.digital",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cmt.digital/"
+  },
+  "translated": 0,
+  "total_word_count": 1761,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://cmt.digital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmt.digital/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmt.digital/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmt.digital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 874,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmt.digital/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

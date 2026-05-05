@@ -1,0 +1,180 @@
+{
+  "company_url": "https://www.clermont.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 2686,
+  "env_word_count": 47,
+  "env_orientation_raw": "1.75%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "energy": 3,
+    "sustainability": 2,
+    "environment": 1,
+    "carbon": 16,
+    "climate": 8,
+    "pollution": 1,
+    "environmental": 1,
+    "natural": 2,
+    "emission": 1,
+    "waste": 1,
+    "emissions": 5,
+    "conservation": 1,
+    "biogas": 1,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://clermont.com/",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clermont.com/download-our-vision-for-sbfc",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clermont.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 584,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1,
+        "sustainability": 1,
+        "environment": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://clermont.com/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1000,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "pollution": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://clermont.com/culture-and-people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://clermont.com/our-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://clermont.com/better-world",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clermont.com/news-and-media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://clermont.com/offices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clermont.com/carbon-neutral-programme",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 36,
+      "env_hits_breakdown": {
+        "carbon": 11,
+        "environmental": 1,
+        "sustainable": 2,
+        "sustainability": 1,
+        "natural": 2,
+        "climate": 7,
+        "emission": 1,
+        "waste": 1,
+        "emissions": 5,
+        "energy": 2,
+        "conservation": 1,
+        "biogas": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://clermont.com/download-goodness-of-business",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clermont.com/download-the-purpose-driven-corporation",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clermont.com/download-the-quest-for-corporate-immortality",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clermont.com/download-chandler-foundation",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clermont.com/download-answering-the-climate-challenge",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

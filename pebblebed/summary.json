@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.pebblebed.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pebblebed.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3128,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environments": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://pebblebed.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/published-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://pebblebed.com/portfolio/krea",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/team/nicole-levin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/portfolio/orchid",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 144,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/team/tammie-siew",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/portfolio/lemurian-labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/team/keith-adams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/blog/agentist-manifesto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 480,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/portfolio/augment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/team/kevin-liu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/portfolio/logical-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pebblebed.com/portfolio/zeromatter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

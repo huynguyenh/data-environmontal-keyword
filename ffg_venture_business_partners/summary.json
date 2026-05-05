@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.ffg-venture.co.jp",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://ffg-venture.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 175,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://ffg-venture.co.jp/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ffg-venture.co.jp/about.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ffg-venture.co.jp/index.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ffg-venture.co.jp/newsdetail/2026/newsdetail20260316.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

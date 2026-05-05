@@ -1,0 +1,182 @@
+{
+  "company_url": "https://www.vuacua.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://vuacua.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 11074,
+  "env_word_count": 63,
+  "env_orientation_raw": "0.57%",
+  "env_hits_breakdown": {
+    "tự nhiên": 11,
+    "nước": 43,
+    "hệ sinh thái": 2,
+    "thiên nhiên": 2,
+    "năng lượng": 3,
+    "làm sạch": 2
+  },
+  "pages": [
+    {
+      "url": "https://vuacua.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 649,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "tự nhiên": 1,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://vuacua.vn/pages/about-us",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 592,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "tự nhiên": 2,
+        "nước": 4
+      }
+    },
+    {
+      "url": "https://vuacua.vn/products/mien-xao-cua-xot-x-o",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1142,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "thiên nhiên": 1,
+        "nước": 10
+      }
+    },
+    {
+      "url": "https://vuacua.vn/products/com-chien-tom-xot-x-o",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1160,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "năng lượng": 2,
+        "tự nhiên": 1,
+        "nước": 7
+      }
+    },
+    {
+      "url": "https://vuacua.vn/products/com-chien-cua-tay-cam-xot-x-o",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1184,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "tự nhiên": 1
+      }
+    },
+    {
+      "url": "https://vuacua.vn/products/nuoc-lau-them",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 609,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "nước": 11
+      }
+    },
+    {
+      "url": "https://vuacua.vn/products/oc-mong-tay-xao-la-que-stir-fried-razor-clam-with-basil",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 563,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "làm sạch": 1
+      }
+    },
+    {
+      "url": "https://vuacua.vn/products/mien-xao-cua-xot-x-o-stir-fried-vermicelli-with-crab-x-o-sauce",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 647,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "tự nhiên": 2,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://vuacua.vn/products/ngheu-bo-toi-glam-in-gralic-margarine-sauce",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 560,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "tự nhiên": 1,
+        "làm sạch": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://vuacua.vn/products/oc-len-xao-dua-cooked-top-snails-with-coconut-milk",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 548,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://vuacua.vn/products/com-chien-thit-cua-xot-x-o",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1130,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "thiên nhiên": 1,
+        "năng lượng": 1,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://vuacua.vn/products/xot-nuong-hai-san-seafood-grill-sauce",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 622,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "tự nhiên": 1
+      }
+    },
+    {
+      "url": "https://vuacua.vn/products/banh-canh-cua-craboodle",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 597,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "tự nhiên": 2,
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://vuacua.vn/products/lau-rieu-cua-to",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 523,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vuacua.vn/products/rau-lau-them",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 548,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

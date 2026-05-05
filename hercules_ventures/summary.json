@@ -1,0 +1,44 @@
+{
+  "company_url": "https://www.hercules.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hercules.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 511,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://hercules.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hercules.ventures/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hercules.ventures/blog",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

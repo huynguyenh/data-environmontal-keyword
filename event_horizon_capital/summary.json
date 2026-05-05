@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.eh.capital",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://eh.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 13101,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environment": 9,
+    "sustainability": 1,
+    "energy": 1,
+    "sustainable": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://eh.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eh.capital/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eh.capital/post/newsletter-bitcoin-etfs-a-new-era-for-cryptocurrency-investments-and-its-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2422,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://eh.capital/post/unlocking-the-potential-understanding-the-impact-of-ethereum-etfs-on-investor-sentiment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1654,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://eh.capital/post/unveiling-the-power-of-proprietary-technology-in-manager-selection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eh.capital/post/experienced-managers-driving-superior-investment-outcomes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://eh.capital/post/real-time-active-management-navigating-the-dynamic-investment-landscape",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eh.capital/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1237,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eh.capital/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eh.capital/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eh.capital/post/unlocking-the-path-to-exceptional-funds-your-gateway-to-standout-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eh.capital/accredited-investor-quiz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eh.capital/fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 427,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eh.capital/post/the-nebula-fund-unleashing-the-power-of-blockchain-and-web3-with-active-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 365,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eh.capital/post/newsletter-april-the-investor-s-guide-to-zero-knowledge-proofs-and-blockchain-scaling-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4551,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1,
+        "environment": 7,
+        "environments": 1
+      }
+    }
+  ]
+}

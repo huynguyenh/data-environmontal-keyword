@@ -1,0 +1,172 @@
+{
+  "company_url": "https://www.razer.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.razer.com/ap-en",
+    "zh": "https://www.razer.com/tw-zh",
+    "ja": "https://www.razer.com/jp-jp",
+    "de": "https://www.razer.com/de-de",
+    "es": "https://www.razer.com/es-es",
+    "fr": "https://www.razer.com/ca-fr",
+    "it": "https://www.razer.com/it-it",
+    "ko": "https://www.razer.com/kr-kr",
+    "ar": "https://www.razer.com/mena-ar"
+  },
+  "translated": 0,
+  "total_word_count": 13760,
+  "env_word_count": 32,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "sustainable": 4,
+    "environmental": 1,
+    "carbon": 1,
+    "climate": 1,
+    "environment": 1,
+    "ecologo-certified": 1,
+    "sustainability": 3,
+    "natural": 18,
+    "environments": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://razer.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://razer.com/about-razer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4111,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environmental": 1,
+        "carbon": 1,
+        "climate": 1,
+        "environment": 1,
+        "ecologo-certified": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://razer.com/choose-location?from=%2Fabout-razer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://razer.com/productivity/razer-pro-click-v2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 827,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://razer.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://razer.com/productivity/pro-click-line",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://razer.com/productivity/razer-pro-glide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://razer.com/product-registration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://razer.com/productivity/razer-pro-type-ergo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1495,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "natural": 9,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://razer.com/productivity/razer-pro-type-ultra",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 826,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://razer.com/productivity/razer-pro-click-v2-vertical-edition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1245,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "natural": 7
+      }
+    },
+    {
+      "url": "https://razer.com/pc/gaming-keyboards/blackwidow-line",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://razer.com/gaming-headsets/razer-kraken-kitty-v3-x",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 706,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://razer.com/store/gaming-keyboards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 542,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://razer.com/gaming-mice/razer-viper-v4-pro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1372,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

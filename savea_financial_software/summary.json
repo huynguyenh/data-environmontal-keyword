@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.savea.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://savea.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9898,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "climate": 1,
+    "natural": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://savea.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 820,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://savea.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1174,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://savea.com/our-product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 614,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://savea.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 969,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://savea.com/get-started",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://savea.com/price-list",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://savea.com/redemption-gate-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://savea.com/insights/a-brief-introduction-to-german-wine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 592,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://savea.com/insights/a-picture-is-worth-a-thousand-wines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 650,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://savea.com/insights/diversification-in-the-crypto-era-how-tokenized-wine-offers-stability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 663,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://savea.com/insights/elbows-up-the-dos-and-donts-of-wine-portfolio-tasting-for-beginners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 766,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://savea.com/insights/fine-wine-is-showing-early-signs-of-strength-is-this-the-start-of-a-turn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 878,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://savea.com/insights/fine-wines-investment-potential----an-underutilized-asset-class",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://savea.com/insights/from-hodling-to-sipping-why-tokenized-wine-could-be-the-next-big-thing-for-crypto-natives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://savea.com/insights/from-nfts-to-fine-wine-exploring-the-next-frontier-of-tokenized-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 675,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

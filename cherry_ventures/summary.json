@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.cherry.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cherry.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 10572,
+  "env_word_count": 60,
+  "env_orientation_raw": "0.57%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "environment": 4,
+    "sustainability": 16,
+    "environmental": 24,
+    "sustainable": 7,
+    "environmentally": 1,
+    "natural": 1,
+    "emissions": 1,
+    "fertilisers": 1,
+    "air": 2
+  },
+  "pages": [
+    {
+      "url": "https://cherry.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 409,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://cherry.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1666,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cherry.vc/founder-companies/the-exploration-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherry.vc/founder-companies/moss",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherry.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherry.vc/founder-companies/telli",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherry.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 632,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherry.vc/founder-companies/amboss",
+      "lang": "tl",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherry.vc/founders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherry.vc/imprint",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherry.vc/sfdr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3556,
+      "env_hits_count": 53,
+      "env_hits_breakdown": {
+        "sustainability": 15,
+        "environmental": 24,
+        "sustainable": 7,
+        "environmentally": 1,
+        "energy": 1,
+        "natural": 1,
+        "emissions": 1,
+        "fertilisers": 1,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://cherry.vc/founder-companies/proxima",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherry.vc/anti-harassment-discrimination-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 710,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://cherry.vc/building-europes-firsttrillion-dollarcompany",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1709,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherry.vc/v2-building-europes-firsttrillion-dollarcompany",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1684,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

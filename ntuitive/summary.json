@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.ntuitive.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ntuitive.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 2310,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.61%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "environmental": 4,
+    "sustainable": 1,
+    "energy": 1,
+    "air": 1,
+    "water": 1,
+    "waste": 1,
+    "recycling": 1
+  },
+  "pages": [
+    {
+      "url": "https://ntuitive.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntuitive.sg/about-us/our-spaces",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntuitive.sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntuitive.sg/about-us/our-spaces/nic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntuitive.sg/about-us/our-dna",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntuitive.sg/about-us/our-spaces/blk79",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ntuitive.sg/about-us/our-people",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntuitive.sg/about-us/year-in-review",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntuitive.sg/seeker/technology-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://ntuitive.sg/inventor/technology-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://ntuitive.sg/entrepreneur/incubation-support/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ntuitive.sg/seeker/our-national-initiatives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntuitive.sg/whats-going-on/our-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntuitive.sg/inventor/process",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntuitive.sg/our-companies/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1,
+        "air": 1,
+        "water": 1,
+        "waste": 1,
+        "recycling": 1
+      }
+    }
+  ]
+}

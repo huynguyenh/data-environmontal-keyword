@@ -1,0 +1,62 @@
+{
+  "company_url": "https://0x0venture.com",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://0x0venture.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1537,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://0x0venture.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 650,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://0x0venture.com/about.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://0x0venture.com/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 650,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://0x0venture.com/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://0x0venture.com/Portfolio.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

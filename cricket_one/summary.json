@@ -1,0 +1,60 @@
+{
+  "company_url": "https://www.cricketone.asia",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cricketone.asia/"
+  },
+  "translated": 0,
+  "total_word_count": 555,
+  "env_word_count": 11,
+  "env_orientation_raw": "1.98%",
+  "env_hits_breakdown": {
+    "sustainable": 4,
+    "sustainability": 2,
+    "water": 3,
+    "emission": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://cricketone.asia/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 479,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "sustainability": 2,
+        "water": 3,
+        "emission": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cricketone.asia/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cricketone.asia/blank-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cricketone.asia/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

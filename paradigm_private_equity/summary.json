@@ -1,0 +1,178 @@
+{
+  "company_url": "https://www.paradigm.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://paradigm.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 17782,
+  "env_word_count": 65,
+  "env_orientation_raw": "0.37%",
+  "env_hits_breakdown": {
+    "watergate": 1,
+    "erosion": 2,
+    "energy": 45,
+    "climate": 1,
+    "pollution": 1,
+    "emissions": 2,
+    "waste": 3,
+    "carbon": 1,
+    "environment": 2,
+    "natural": 1,
+    "solar": 3,
+    "sustainable": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://paradigm.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paradigm.xyz/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paradigm.xyz/2023/02/ethics-rules-government-use-of-crypto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1176,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watergate": 1
+      }
+    },
+    {
+      "url": "https://paradigm.xyz/2020/05/7-things-to-read-about-bitcoin-for-institutional-investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2416,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erosion": 2
+      }
+    },
+    {
+      "url": "https://paradigm.xyz/2021/04/understanding-automated-market-makers-part-1-price-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1933,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paradigm.xyz/2026/02/clarifying-misconceptions-about-bitcoin-mining",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2070,
+      "env_hits_count": 53,
+      "env_hits_breakdown": {
+        "energy": 41,
+        "climate": 1,
+        "pollution": 1,
+        "emissions": 2,
+        "waste": 3,
+        "carbon": 1,
+        "environment": 1,
+        "natural": 1,
+        "solar": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://paradigm.xyz/2021/01/almost-everything-you-need-to-know-about-optimistic-rollup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3841,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://paradigm.xyz/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://paradigm.xyz/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paradigm.xyz/oss",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://paradigm.xyz/collaborate-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://paradigm.xyz/website-terms-of-use",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2695,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paradigm.xyz/writing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 493,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://paradigm.xyz/2026/04/introducing-the-2026-paradigm-fellowship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://paradigm.xyz/important-disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

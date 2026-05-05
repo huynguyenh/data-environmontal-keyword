@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.infynno.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://infynno.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7062,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "natural": 1,
+    "environment": 3
+  },
+  "pages": [
+    {
+      "url": "https://infynno.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1674,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://infynno.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 934,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://infynno.com/service/react-native-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 447,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infynno.com/service/reactjs-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infynno.com/service/mysql-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infynno.com/service/cloud-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://infynno.com/service/postgresql-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infynno.com/service/open-source",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infynno.com/article/custom-educational-platforms-with-infynno",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 688,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infynno.com/service/javascript-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infynno.com/service/php-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infynno.com/service/aws-s3-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infynno.com/service/vuejs-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infynno.com/service/aws-sns-sqs-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 332,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infynno.com/service/nodejs-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 289,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

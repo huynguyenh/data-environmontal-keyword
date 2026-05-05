@@ -1,0 +1,61 @@
+{
+  "company_url": "https://www.bipi.id",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "id": "https://www.bipi.id/",
+    "en": "https://www.bipi.id/en"
+  },
+  "translated": 0,
+  "total_word_count": 2295,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://bipi.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bipi.id/karir",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bipi.id/tentangkami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bipi.id/syaratdanketentuan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bipi.id/kebijakanprivasi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1994,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

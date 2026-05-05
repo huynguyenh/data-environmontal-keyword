@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.ipid.tech",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ipid.tech/"
+  },
+  "translated": 0,
+  "total_word_count": 11432,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "eroding": 1,
+    "erodes": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://ipid.tech/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1464,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ipid.tech/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 933,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ipid.tech/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 880,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ipid.tech/use-case/corporate-vendor-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ipid.tech/use-case/travel-platform-ota",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 685,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "eroding": 1
+      }
+    },
+    {
+      "url": "https://ipid.tech/use-case/remittance-cross-border",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 814,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ipid.tech/use-case/wallets-neobanks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 821,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ipid.tech/use-case/banks-financial-institutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 835,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erodes": 1
+      }
+    },
+    {
+      "url": "https://ipid.tech/use-case/ecommerce-marketplace",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 764,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ipid.tech/use-case/payouts-disbursements-psp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 882,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ipid.tech/use-case/stablecoins",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 813,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ipid.tech/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ipid.tech/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 407,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ipid.tech/spotlight/us-nacha-2026-risk-rules",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 892,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ipid.tech/demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

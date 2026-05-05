@@ -1,0 +1,136 @@
+{
+  "company_url": "https://www.credibook.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "mixed",
+  "languages_available": {
+    "id": "https://credibook.com/"
+  },
+  "translated": 0,
+  "total_word_count": 959,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://credibook.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 257,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/id/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/blog",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/security-policy",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/credibook",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/account-deletion",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/app-faq",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/app-faq-payfazz-buku",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/app-help",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/crediloan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/credipay-help",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/d",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/package-comparation",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://credibook.com/pay",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

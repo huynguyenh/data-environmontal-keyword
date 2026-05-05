@@ -1,0 +1,137 @@
+{
+  "company_url": "https://www.slice.id",
+  "crawl_status": "partial",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://slice.id",
+    "id": "https://slice.id/id/home"
+  },
+  "translated": 0,
+  "total_word_count": 5452,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://slice.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 385,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/id/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 427,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/en/managed-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/en/analytics",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/en/instagram-engagement-calculator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 877,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/en/tiktok-engagement-calculator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 844,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/blog",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 988,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/en/pricing-annually",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/en/contracts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/en/influencer-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/en/rate-card",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/en/digital-wallet",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/en/creator-discovery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slice.id/en/campaign-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

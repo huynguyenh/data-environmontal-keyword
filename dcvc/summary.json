@@ -1,0 +1,287 @@
+{
+  "company_url": "https://www.dcvc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dcvc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9181,
+  "env_word_count": 226,
+  "env_orientation_raw": "2.46%",
+  "env_hits_breakdown": {
+    "climate": 38,
+    "energy": 16,
+    "water": 53,
+    "environments": 1,
+    "environment": 13,
+    "sustainable": 15,
+    "fertilizer": 14,
+    "pollution": 3,
+    "environmental": 5,
+    "natural": 2,
+    "emissions": 8,
+    "fertilizers": 2,
+    "pollutes": 1,
+    "waterways": 1,
+    "air": 5,
+    "fertilize": 1,
+    "carbon": 13,
+    "solar-powered": 1,
+    "eroded": 1,
+    "environmentally": 2,
+    "polluted": 5,
+    "emitted": 1,
+    "sustainability": 1,
+    "preserve": 1,
+    "water-neutral": 1,
+    "water-efficiency": 1,
+    "conservation": 2,
+    "wasteful": 2,
+    "solar": 2,
+    "waste": 9,
+    "wastewater": 2,
+    "wasted": 1,
+    "polluting": 1,
+    "energy-efficient": 1,
+    "ecological": 1
+  },
+  "pages": [
+    {
+      "url": "https://dcvc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://dcvc.com/reports/dcvc-impact-report-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 5
+      }
+    },
+    {
+      "url": "https://dcvc.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 680,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://dcvc.com/content-topics/foundational-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://dcvc.com/companies/latus-bio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://dcvc.com/news-insights/neutralizing-the-swarm-fortem-cements-its-position-as-the-go-to-for-drone-defense",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 643,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dcvc.com/content-topics/enterprise-enablement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://dcvc.com/content-topics/agriculture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 409,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "environment": 1,
+        "sustainable": 2,
+        "fertilizer": 1,
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://dcvc.com/news-insights/dcvc-dtor-2025-for-the-environment-and-for-our-health-we-must-learn-to-produce-more-food-more-efficiently",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 836,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "climate": 2,
+        "environmental": 1,
+        "fertilizer": 5,
+        "natural": 2,
+        "emissions": 2,
+        "fertilizers": 2,
+        "pollutes": 1,
+        "waterways": 1,
+        "air": 1,
+        "sustainable": 2,
+        "fertilize": 1,
+        "carbon": 2,
+        "solar-powered": 1,
+        "eroded": 1,
+        "environmentally": 1,
+        "water": 4,
+        "polluted": 1
+      }
+    },
+    {
+      "url": "https://dcvc.com/news-insights/the-path-to-sustainable-agriculture-pivot-bio-raises-430m-series-d",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "climate": 2,
+        "fertilizer": 6,
+        "environment": 3,
+        "emitted": 1,
+        "water": 2,
+        "emissions": 2,
+        "environmental": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://dcvc.com/news-insights/hermés-mycoworks-a-match-made-in-sustainable-luxury-heaven",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 782,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "climate": 1,
+        "environment": 2,
+        "sustainability": 1,
+        "preserve": 1,
+        "environmental": 1,
+        "fertilizer": 1
+      }
+    },
+    {
+      "url": "https://dcvc.com/news-insights/deep-tech-opportunity-water-offsets-are-giving-big-water-users-a-responsible-way-to-keep-growing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "water": 25,
+        "climate": 1,
+        "water-neutral": 1,
+        "water-efficiency": 1,
+        "conservation": 2,
+        "wasteful": 1,
+        "carbon": 2,
+        "polluted": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dcvc.com/content-topics/climate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1521,
+      "env_hits_count": 51,
+      "env_hits_breakdown": {
+        "climate": 9,
+        "water": 10,
+        "polluted": 1,
+        "environment": 2,
+        "carbon": 5,
+        "energy": 9,
+        "air": 3,
+        "sustainable": 5,
+        "emissions": 2,
+        "solar": 1,
+        "waste": 1,
+        "wastewater": 1,
+        "fertilizer": 1,
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://dcvc.com/news-insights/dcvc-dtor-25-deep-tech-will-solidify-the-united-states-advantage-as-a-global-manufacturing-powerhouse-while-sparing-the-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1090,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "energy": 1,
+        "waste": 8,
+        "carbon": 2,
+        "wasted": 1,
+        "emissions": 1,
+        "environmental": 1,
+        "water": 5,
+        "wastewater": 1,
+        "wasteful": 1,
+        "polluting": 1,
+        "energy-efficient": 1,
+        "environmentally": 1,
+        "polluted": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dcvc.com/news-insights/alta-debuts-with-5-1m-seed-to-sustainably-separate-critical-minerals-using-advanced-biochemistry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 652,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 2,
+        "water": 6,
+        "solar": 1,
+        "environmental": 1,
+        "emissions": 1,
+        "ecological": 1,
+        "carbon": 2,
+        "pollution": 1,
+        "sustainable": 1,
+        "polluted": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.f2vc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://f2vc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6414,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "waters": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://f2vc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f2vc.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1613,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f2vc.com/our-ethos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://f2vc.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1006,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://f2vc.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f2vc.com/operators",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f2vc.com/events/agm-2025-rsvp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 267,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f2vc.com/events/f2-vc-agm-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f2vc.com/delete-later",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f2vc.com/insights/why-f2-vc-invested-in-lema-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f2vc.com/insights/why-we-invested-in-doti",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f2vc.com/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 817,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f2vc.com/insights/israels-early-stage-investors-on-2024-takeaways-expectations-for-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f2vc.com/insights/kady-srinivasan-on-the-underlying-frameworks-of-successful-marketing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f2vc.com/team/barak-rabinowitz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

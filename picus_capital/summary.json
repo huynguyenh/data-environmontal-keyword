@@ -1,0 +1,188 @@
+{
+  "company_url": "https://www.picuscap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://picuscap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 29479,
+  "env_word_count": 103,
+  "env_orientation_raw": "0.35%",
+  "env_hits_breakdown": {
+    "solar": 7,
+    "sustainable": 15,
+    "sustainability": 23,
+    "environmental": 10,
+    "environmentally": 1,
+    "energy": 27,
+    "natural": 13,
+    "environment": 2,
+    "environments": 1,
+    "carbon": 1,
+    "air": 1,
+    "solarize": 2
+  },
+  "pages": [
+    {
+      "url": "https://picuscap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1195,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://picuscap.com/venture_partner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1309,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://picuscap.com/sfdr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2659,
+      "env_hits_count": 41,
+      "env_hits_breakdown": {
+        "sustainable": 9,
+        "sustainability": 21,
+        "environmental": 10,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://picuscap.com/imprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 547,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://picuscap.com/news_category/portfolio-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 524,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://picuscap.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 530,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://picuscap.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1195,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://picuscap.com/data-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4530,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "natural": 12
+      }
+    },
+    {
+      "url": "https://picuscap.com/recruitment-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2311,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://picuscap.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2242,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://picuscap.com/news_category/picus-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://picuscap.com/picus_frontier_tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6005,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "sustainability": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://picuscap.com/pre-seed-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1956,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 1,
+        "energy": 4,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://picuscap.com/seed-series-a-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 645,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://picuscap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3294,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "solar": 4,
+        "energy": 15,
+        "carbon": 1,
+        "air": 1,
+        "solarize": 2,
+        "sustainability": 1
+      }
+    }
+  ]
+}

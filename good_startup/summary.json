@@ -1,0 +1,170 @@
+{
+  "company_url": "https://www.goodstartup.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://goodstartup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5458,
+  "env_word_count": 28,
+  "env_orientation_raw": "0.51%",
+  "env_hits_breakdown": {
+    "water": 3,
+    "environment": 6,
+    "sustainable": 10,
+    "energy": 1,
+    "ecological": 1,
+    "sustainability": 1,
+    "environmentally": 3,
+    "environmental": 3
+  },
+  "pages": [
+    {
+      "url": "https://goodstartup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodstartup.com/manifesto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 530,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://goodstartup.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://goodstartup.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodstartup.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodstartup.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodstartup.com/good-protein-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://goodstartup.com/404",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodstartup.com/biographies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1295,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodstartup.com/head-of-finance-and-operations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 551,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://goodstartup.com/investment-analyst",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://goodstartup.com/press-22-old",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://goodstartup.com/companies-old",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodstartup.com/press/2021-06-03",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 788,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "ecological": 1,
+        "sustainability": 1,
+        "environmentally": 1,
+        "environment": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://goodstartup.com/press/2022-05-12",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 672,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environmentally": 2,
+        "environmental": 1
+      }
+    }
+  ]
+}

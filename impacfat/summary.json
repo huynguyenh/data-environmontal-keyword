@@ -1,0 +1,139 @@
+{
+  "company_url": "https://www.impacfat.com",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://impacfat.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4968,
+  "env_word_count": 44,
+  "env_orientation_raw": "0.89%",
+  "env_hits_breakdown": {
+    "sustainable": 22,
+    "environmental-friendly": 2,
+    "environment": 6,
+    "emission": 3,
+    "preserve": 1,
+    "energy": 1,
+    "sustainability": 4,
+    "environmentally": 1,
+    "contamination": 1,
+    "climate": 1,
+    "environmental": 1,
+    "pollutants": 1
+  },
+  "pages": [
+    {
+      "url": "https://impacfat.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 399,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental-friendly": 1
+      }
+    },
+    {
+      "url": "https://impacfat.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "sustainable": 2,
+        "emission": 3,
+        "preserve": 1,
+        "energy": 1,
+        "sustainability": 1,
+        "environmentally": 1,
+        "contamination": 1
+      }
+    },
+    {
+      "url": "https://impacfat.com/post/catch-of-jan-feb-2023-sustainable-food-camp-2023-and-being-featured-on-cna-insight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "climate": 1,
+        "environment": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://impacfat.com/post/catch-of-mar-apr-2023-impacfat-s-global-adventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 640,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://impacfat.com/post/catch-of-july-august",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impacfat.com/post/singapore-food-tech-pioneer-impacfat-secures-strategic-investment-from-japanese-giants-to-launch-ome",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1152,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 8,
+        "sustainability": 3,
+        "pollutants": 1
+      }
+    },
+    {
+      "url": "https://impacfat.com/post/catch-of-may-june-impacfat-continues-to-venture-worldwide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impacfat.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://impacfat.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 399,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental-friendly": 1
+      }
+    },
+    {
+      "url": "https://impacfat.com/post/a-recap-on-2022-impacfat-s-journey",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "company_url": "https://www.moom.health",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://moom.health/en-ph",
+    "zh": "https://moom.health/zh-hans-ph"
+  },
+  "translated": 0,
+  "total_word_count": 15654,
+  "env_word_count": 99,
+  "env_orientation_raw": "0.63%",
+  "env_hits_breakdown": {
+    "energy": 28,
+    "natural": 42,
+    "sustainability": 2,
+    "environment": 1,
+    "recyclable": 1,
+    "water": 19,
+    "environmental": 4,
+    "pollution": 1,
+    "recharge": 1
+  },
+  "pages": [
+    {
+      "url": "https://moom.health/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 474,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://moom.health/pages/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 257,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "sustainability": 2,
+        "environment": 1,
+        "recyclable": 1
+      }
+    },
+    {
+      "url": "https://moom.health/products/zinc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1022,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://moom.health/products/synbiotic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 905,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://moom.health/products/glow-guard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1091,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "water": 2,
+        "environmental": 4,
+        "pollution": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://moom.health/products/mellow-mag",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1266,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 3,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://moom.health/products/hormonal-balance-pack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1121,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 6,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://moom.health/products/sleep-well",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1511,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "natural": 5,
+        "recharge": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://moom.health/products/the-peri-meno-pack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1257,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 10,
+        "natural": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://moom.health/products/super-greens",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1008,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "water": 2,
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://moom.health/products/amla-plus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 953,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://moom.health/products/happy-hormones",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1286,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "natural": 10,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://moom.health/products/de-bloat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1281,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "natural": 9,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://moom.health/products/magnesium",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 952,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://moom.health/products/the-beauty-pack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1270,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "water": 2
+      }
+    }
+  ]
+}

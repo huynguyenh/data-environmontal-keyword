@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.lobehold.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lobehold.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6746,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "air": 2,
+    "natural": 6,
+    "water": 4,
+    "waste": 1,
+    "sustainability": 1,
+    "preserved": 1,
+    "waste-not": 1
+  },
+  "pages": [
+    {
+      "url": "https://lobehold.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 460,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lobehold.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 817,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lobehold.com/concepts/odette",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lobehold.com/concepts/the-coconut-club",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lobehold.com/concepts/clink-clink",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lobehold.com/concepts/somma",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lobehold.com/cityguide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3601,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "air": 2,
+        "natural": 4,
+        "water": 4,
+        "waste": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://lobehold.com/concepts/claudine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://lobehold.com/concepts/new-bahru",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lobehold.com/concepts/bar-bon-funk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lobehold.com/concepts/belimbing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lobehold.com/concepts/tanjong-beach-club",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lobehold.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lobehold.com/concepts/fico",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste-not": 1
+      }
+    },
+    {
+      "url": "https://lobehold.com/concepts/le-bon-funk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    }
+  ]
+}

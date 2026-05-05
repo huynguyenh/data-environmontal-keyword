@@ -1,0 +1,42 @@
+{
+  "company_url": "https://www.dragonfly.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dragonfly.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 1644,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.24%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "carbon": 1,
+    "conservation": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://dragonfly.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1067,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dragonfly.xyz/cdn-cgi/content?id=WCGzw4XGfr0OGGGyA3cw9GIErJWUXc4iHGHdjfFBVQ4-1777995062.552226-1.0.1.1-rUzcqzPdK3bRy01sOZTH2Q2UzwFEJNguFYN_Dn2FwpU",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 577,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 1,
+        "conservation": 1,
+        "natural": 1
+      }
+    }
+  ]
+}

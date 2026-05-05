@@ -1,0 +1,242 @@
+{
+  "company_url": "https://www.bigskyvc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bigskyvc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 14461,
+  "env_word_count": 238,
+  "env_orientation_raw": "1.65%",
+  "env_hits_breakdown": {
+    "sustainable": 33,
+    "energy": 41,
+    "climate": 9,
+    "water": 4,
+    "sustainability": 12,
+    "natural": 92,
+    "air": 3,
+    "conservation": 1,
+    "environmental": 6,
+    "carbon": 5,
+    "recycling": 2,
+    "solarcycle": 2,
+    "solar": 6,
+    "waterways": 1,
+    "environment": 4,
+    "environmentally-conscious": 2,
+    "environmentally": 3,
+    "emissions": 1,
+    "waste": 2,
+    "environmentally-friendly": 1,
+    "environments": 7,
+    "watercraft": 1
+  },
+  "pages": [
+    {
+      "url": "https://bigskyvc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "energy": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/about.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 332,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/team.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "climate": 1,
+        "sustainability": 1,
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "energy": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/portfolio.html?filter=partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "climate": 1,
+        "sustainability": 1,
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/news.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5027,
+      "env_hits_count": 116,
+      "env_hits_breakdown": {
+        "natural": 59,
+        "sustainable": 15,
+        "energy": 15,
+        "air": 2,
+        "climate": 4,
+        "conservation": 1,
+        "environmental": 3,
+        "water": 1,
+        "carbon": 3,
+        "recycling": 2,
+        "solarcycle": 2,
+        "sustainability": 1,
+        "solar": 6,
+        "waterways": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/team/michael-schwab.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 633,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environmentally-conscious": 1,
+        "natural": 1,
+        "energy": 3,
+        "sustainability": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/team/brian-spitz.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bigskyvc.com/portfolio/tae-technologies.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 911,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "environmentally": 2,
+        "energy": 16,
+        "sustainable": 4,
+        "environment": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "waste": 2,
+        "natural": 1,
+        "environmentally-friendly": 1
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/portfolio/kelly-slater-wave-company.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1236,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "natural": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/portfolio/figure-ai.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1142,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/portfolio/natural-selection-tour.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1159,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "natural": 26,
+        "environments": 3,
+        "environmental": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/portfolio/meriwether-companies.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1247,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "environments": 2,
+        "sustainable": 2,
+        "environmentally-conscious": 1
+      }
+    },
+    {
+      "url": "https://bigskyvc.com/portfolio/regent.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1026,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 1,
+        "watercraft": 1,
+        "water": 1,
+        "environmentally": 1,
+        "sustainability": 2,
+        "carbon": 1,
+        "air": 1
+      }
+    }
+  ]
+}

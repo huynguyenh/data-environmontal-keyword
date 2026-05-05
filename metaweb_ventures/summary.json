@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.metaweb.vc",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "zh": "https://metaweb.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1340,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://metaweb.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metaweb.vc/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metaweb.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metaweb.vc/case-studies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

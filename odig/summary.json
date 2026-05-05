@@ -1,0 +1,124 @@
+{
+  "company_url": "https://www.odig.co",
+  "crawl_status": "success",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://odig.co/"
+  },
+  "translated": 0,
+  "total_word_count": 3984,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://odig.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://odig.co/infrastructure-service-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://odig.co/download",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://odig.co/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 741,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://odig.co/reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://odig.co/work-with-us-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://odig.co/f/the-meme-sector-in-this-cycle-and-long-term-narratives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://odig.co/f/the-institutional-adoption-and-web3-hedge-funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://odig.co/f/weekly-brief-gamefi-dual-token-tokenomics-11132024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://odig.co/f/weekly-briefwhat-will-be-next-for-ton-mini-games%EF%BC%9F11132024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://odig.co/f/weekly-brief-berachain-and-its-flywheel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://odig.co/f/the-on-chain-market-reportaug2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://odig.co/f/test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

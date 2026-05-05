@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.gaiaimpact.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "fr",
+  "languages_available": {
+    "fr": "https://gaiaimpact.com/",
+    "en": "https://gaiaimpact.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 6925,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.35%",
+  "env_hits_breakdown": {
+    "energy": 9,
+    "solar": 6,
+    "sustainable": 3,
+    "climate": 2,
+    "sustainability": 1,
+    "solaris": 3
+  },
+  "pages": [
+    {
+      "url": "https://gaiaimpact.com/",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gaiaimpact.com/nos-engagements",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 2002,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://gaiaimpact.com/nous-rejoindre",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gaiaimpact.com/actualites",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 258,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://gaiaimpact.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 397,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "sustainable": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://gaiaimpact.com/notre-ecosysteme",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 781,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://gaiaimpact.com/credits",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gaiaimpact.com/mentions-legales",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 570,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gaiaimpact.com/gaia-impact",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 1338,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://gaiaimpact.com/gaia-impact-fund-a-conference-annuelle-de-levpa",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gaiaimpact.com/gaia-impact-fund-participe-a-la-conference-annuelle-gogla",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gaiaimpact.com/gaia-impact-fund-investit-chez-solaris-tanzanie",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solaris": 3
+      }
+    },
+    {
+      "url": "https://gaiaimpact.com/gaia-soutien-le-developpement-upowa",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://gaiaimpact.com/gaia-impact-fund-present-au-forum-convergences",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gaiaimpact.com/retour-de-mission-aux-philippines-projet-hybride-solutions",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "company_url": "https://www.kenetic.capital",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 4267,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://kenetic.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/our-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 427,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kenetic.capital/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/old-home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/getting-started",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/post/everything-you-should-know-about-design-systems",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 408,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/post/what-is-the-product-configurator-and-who-should-invest-in-it",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/template/change-log",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/template/licensing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/template/style-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/home-copy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 361,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/project/alchemy-is-secretly-fixing-blockchains-node-nightmare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 640,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/project-category/creativity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenetic.capital/project-category/film",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

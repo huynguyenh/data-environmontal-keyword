@@ -1,0 +1,32 @@
+{
+  "company_url": "https://www.11-11dg.partners",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://11-11dg.partners/"
+  },
+  "translated": 0,
+  "total_word_count": 106,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://11-11dg.partners/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://11-11dg.partners/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

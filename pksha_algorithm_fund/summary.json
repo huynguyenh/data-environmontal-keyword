@@ -1,0 +1,147 @@
+{
+  "company_url": "https://pkshacapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pkshacapital.com/en/",
+    "ja": "https://pkshacapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2977,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "water": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://pkshacapital.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pkshacapital.com/en/taxonomy-business/platform-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pkshacapital.com/en/taxonomy-business/contents-production-en-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pkshacapital.com/en/taxonomy-business/data-sales-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pkshacapital.com/en/taxonomy-area/china-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://pkshacapital.com/en/taxonomy-area/japan-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 587,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://pkshacapital.com/dei_policy",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pkshacapital.com/en/team-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 860,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://pkshacapital.com/en/taxonomy-business/media-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pkshacapital.com/en/taxonomy-business/agency-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pkshacapital.com/en/taxonomy-business/marketplace-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pkshacapital.com/en/taxonomy-area/southeast-asia-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pkshacapital.com/en/taxonomy-business/education-reskilling-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pkshacapital.com/en/taxonomy-business/human-resources-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pkshacapital.com/en/taxonomy-area/korea-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

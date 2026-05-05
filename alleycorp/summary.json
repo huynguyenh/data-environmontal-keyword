@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.alleycorp.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://alleycorp.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5929,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "natural": 4,
+    "air": 2,
+    "energy": 6,
+    "recycling": 2,
+    "solar": 2
+  },
+  "pages": [
+    {
+      "url": "https://alleycorp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alleycorp.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alleycorp.com/project-type/social-impact-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alleycorp.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alleycorp.com/newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alleycorp.com/engineering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alleycorp.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1804,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "air": 1,
+        "energy": 3,
+        "recycling": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://alleycorp.com/focus-areas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alleycorp.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1804,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "air": 1,
+        "energy": 3,
+        "recycling": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://alleycorp.com/verticals/diversified-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alleycorp.com/project-type/diversified-technology-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alleycorp.com/alleycorp-nord",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alleycorp.com/alleycorp-sur",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alleycorp.com/our-edge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alleycorp.com/our-edge/nonprofit-engine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 714,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

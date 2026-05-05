@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.nomd.sa",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nomd.sa/",
+    "ar": "https://nomd.sa/ar/home-2-2/"
+  },
+  "translated": 0,
+  "total_word_count": 947,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.42%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "sustainability": 2
+  },
+  "pages": [
+    {
+      "url": "https://nomd.sa/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://nomd.sa/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/ar/home-2-2",
+      "lang": "ar",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/shop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/product-category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/my-account",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/ar/%d8%a5%d9%86%d8%b6%d9%85-%d9%84%d9%86%d8%a7",
+      "lang": "ar",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/ar/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d8%a7%d9%84%d8%ad%d8%a7%d9%84%d8%a7%d8%aa",
+      "lang": "ar",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/hello-world?replytocom=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/2025/02",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/my-account/lost-password",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/case-studies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nomd.sa/category/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

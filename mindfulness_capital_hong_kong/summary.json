@@ -1,0 +1,40 @@
+{
+  "company_url": "https://www.mindfulnesscap.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mindfulnesscap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1152,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://mindfulnesscap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfulnesscap.com/copy-of-private-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfulnesscap.com/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 741,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

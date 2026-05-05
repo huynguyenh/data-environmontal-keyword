@@ -1,0 +1,30 @@
+{
+  "company_url": "https://www.banyanimpact.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://banyanimpact.com/"
+  },
+  "translated": 0,
+  "total_word_count": 175,
+  "env_word_count": 3,
+  "env_orientation_raw": "1.71%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://banyanimpact.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environmental": 1
+      }
+    }
+  ]
+}

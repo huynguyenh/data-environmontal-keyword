@@ -1,0 +1,36 @@
+{
+  "company_url": "https://www.folius.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://folius.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 1220,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "emission": 1
+  },
+  "pages": [
+    {
+      "url": "https://folius.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://folius.ventures/writing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1049,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    }
+  ]
+}

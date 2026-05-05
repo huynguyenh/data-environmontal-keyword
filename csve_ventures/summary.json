@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.csveventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://csveventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2074,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.24%",
+  "env_hits_breakdown": {
+    "sustainable": 5
+  },
+  "pages": [
+    {
+      "url": "https://csveventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 536,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://csveventures.com/2021/05/23/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://csveventures.com/2021/05/25/test-1",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://csveventures.com/sample-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://csveventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://csveventures.com/portfolio-cat/consumer-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://csveventures.com/test",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://csveventures.com/fsdfds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://csveventures.com/2021/05/23/hello-world?replytocom=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://csveventures.com/portfolio-cat/active",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://csveventures.com/portfolio-cat/africa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://csveventures.com/portfolio-cat/china",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://csveventures.com/portfolio-cat/cybersecurity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://csveventures.com/portfolio-cat/europe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://csveventures.com/portfolio-cat/exited",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "company_url": "https://www.wamicapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wamicapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2335,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.56%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "preserve": 6,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://wamicapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://wamicapital.com/landing-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 685,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://wamicapital.com/home-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://wamicapital.com/elementor-hf/footer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://wamicapital.com/elementor-hf/header",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://wamicapital.com/elementor-hf/header-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://wamicapital.com/elementor-hf/footer-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserve": 1
+      }
+    }
+  ]
+}

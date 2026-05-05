@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.yellowdog.kr",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "https://www.yellowdog.kr",
+    "en": "https://www.yellowdog.kr/en/"
+  },
+  "translated": 0,
+  "total_word_count": 863,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.58%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "air": 2
+  },
+  "pages": [
+    {
+      "url": "https://yellowdog.kr/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yellowdog.kr/financials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yellowdog.kr/portfolios",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://yellowdog.kr/investment-theme",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yellowdog.kr/teams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yellowdog.kr/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yellowdog.kr/blog-2-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://yellowdog.kr/philosophy",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yellowdog.kr/financials?mode=list&order_by=fn_pid&order_type=asc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yellowdog.kr/financials?mode=list&order_by=fn_title&order_type=asc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yellowdog.kr/financials?mode=list&order_by=fn_user_name&order_type=asc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yellowdog.kr/financials?mode=list&order_by=fn_reg_date&order_type=asc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yellowdog.kr/financials?mode=list&order_by=fn_hit&order_type=asc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yellowdog.kr/financials?vid=118",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yellowdog.kr/financials?vid=117",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.harvesea.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "en": "https://harvesea.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3614,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "waste": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://harvesea.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 413,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://harvesea.com/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 257,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://harvesea.com/products",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 711,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://harvesea.com/supplier-platform",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://harvesea.com/produk-mbg",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://harvesea.com/product/dori-fillet-1kg-copy",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://harvesea.com/product/windu-utuh-1kg",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://harvesea.com/product/vaname-utuh",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://harvesea.com/product/cumi-tube-iqf-1kg",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 182,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://harvesea.com/product/tuna-steak-500gr",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://harvesea.com/product/salmon-sushi-grade",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://harvesea.com/product/salmon-fillet-2kg-sushi-grade",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://harvesea.com/product/cumi-bangka-utuh",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://harvesea.com/product/kakap-merah-fillet",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 144,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://harvesea.com/product-category/cumi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

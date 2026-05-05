@@ -1,0 +1,25 @@
+{
+  "company_url": "https://www.bitmain.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "tl",
+  "languages_available": {
+    "en": "https://www.bitmain.com/",
+    "zh": "https://www.bitmain.com/zh"
+  },
+  "translated": 0,
+  "total_word_count": 2,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://bitmain.com/",
+      "lang": "tl",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

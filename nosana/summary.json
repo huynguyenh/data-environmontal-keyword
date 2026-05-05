@@ -1,0 +1,158 @@
+{
+  "company_url": "https://nosana.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nosana.com/"
+  },
+  "translated": 0,
+  "total_word_count": 14015,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "sustainable": 7,
+    "emissions": 1,
+    "solar-powered": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://nosana.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1406,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://nosana.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 507,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nosana.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 770,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nosana.com/nosana-token",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 516,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://nosana.com/gpu-providers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 950,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar-powered": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://nosana.com/brand-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nosana.com/testimonials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1291,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar-powered": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://nosana.com/support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nosana.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2056,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://nosana.com/gpu-workloads",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 736,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nosana.com/grants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1018,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nosana.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nosana.com/case-studies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 797,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nosana.com/blog/nosana-monthly-april-edition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2944,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://nosana.com/discord",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

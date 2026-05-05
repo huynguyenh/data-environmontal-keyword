@@ -1,0 +1,186 @@
+{
+  "company_url": "https://www.ouereit.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 4363,
+  "env_word_count": 52,
+  "env_orientation_raw": "1.19%",
+  "env_hits_breakdown": {
+    "sustainability": 20,
+    "climate": 3,
+    "environment": 6,
+    "sustainable": 8,
+    "preservation": 1,
+    "natural": 2,
+    "environmental": 5,
+    "energy": 3,
+    "water": 2,
+    "pollution": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://ouereit.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ouereit.com/sustainability.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "climate": 1,
+        "environment": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://ouereit.com/stewarding-the-environment.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainability": 2,
+        "preservation": 1,
+        "natural": 1,
+        "climate": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://ouereit.com/sustainability-governance-structure.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 6
+      }
+    },
+    {
+      "url": "https://ouereit.com/portfolio-overview.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ouereit.com/salesforce-tower.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environmental": 1,
+        "environment": 1,
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://ouereit.com/strategy.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ouereit.com/green-financing-framework.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environmental": 1,
+        "energy": 2,
+        "pollution": 1,
+        "sustainable": 3,
+        "water": 1,
+        "environmentally": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ouereit.com/empowering-communities.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 639,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://ouereit.com/crowne-plaza-changi-airport.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ouereit.com/building-trust.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 573,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ouereit.com/hilton-singapore-orchard.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ouereit.com/profile.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ouereit.com/sponsor.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ouereit.com/one-raffles-place.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

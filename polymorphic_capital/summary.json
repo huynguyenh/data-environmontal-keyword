@@ -1,0 +1,131 @@
+{
+  "company_url": "https://polymorphic.capital",
+  "crawl_status": "success",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://polymorphic.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 9965,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "preserving": 5
+  },
+  "pages": [
+    {
+      "url": "https://polymorphic.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1476,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymorphic.capital/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://polymorphic.capital/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 536,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymorphic.capital/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymorphic.capital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 723,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymorphic.capital/latest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 498,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymorphic.capital/technical",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymorphic.capital/test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 642,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://polymorphic.capital/untitled",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymorphic.capital/blog-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1541,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://polymorphic.capital/blog/a-soft-introduction-to-fully-homomorphic-encryption",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1474,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://polymorphic.capital/blog/fully-homomorphic-encryption-looking-forward",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1468,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymorphic.capital/blog/the-hidden-holes-in-standard-safes-three-real-cases-and-how-to-fix-them",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 841,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

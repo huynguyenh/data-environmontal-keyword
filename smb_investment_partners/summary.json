@@ -1,0 +1,72 @@
+{
+  "company_url": "https://www.smbinvest.co.kr",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "https://smbinvest.co.kr/"
+  },
+  "translated": 0,
+  "total_word_count": 239,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://smbinvest.co.kr/",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbinvest.co.kr/forum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbinvest.co.kr/investment",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbinvest.co.kr/management-marketing-consulting",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbinvest.co.kr/m-a-counseling",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbinvest.co.kr/why-choose-us",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbinvest.co.kr/business-network",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

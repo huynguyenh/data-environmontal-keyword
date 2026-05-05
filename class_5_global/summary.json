@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.class5global.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://class5global.com/"
+  },
+  "translated": 0,
+  "total_word_count": 544,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://class5global.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://class5global.com/letter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://class5global.com/team",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://class5global.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "company_url": "https://www.kargo.tech",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://www.kargo.tech/",
+    "en": "https://www.kargo.tech/en-my",
+    "ms": "https://www.kargo.tech/ms"
+  },
+  "translated": 0,
+  "total_word_count": 6600,
+  "env_word_count": 34,
+  "env_orientation_raw": "0.52%",
+  "env_hits_breakdown": {
+    "emission": 4,
+    "carbon": 15,
+    "environmentally": 3,
+    "sustainable": 4,
+    "environmental": 4,
+    "sustainability": 1,
+    "air": 1,
+    "emissions": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://kargo.tech/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emission": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://kargo.tech/post/carbon-emission",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kargo.tech/about-kargo-tech-malaysia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmentally": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kargo.tech/carbon-emission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "carbon": 8,
+        "emission": 1,
+        "environmental": 4,
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://kargo.tech/en-my/about-kargo-tech-malaysia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmentally": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kargo.tech/en-my/my-about-kargo-tech-malaysia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmentally": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kargo.tech/malaysia-home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 698,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kargo.tech/en-my/my-about-kargo-tech-Malaysia",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kargo.tech/tms-nexus",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://kargo.tech/logistik",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://kargo.tech/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 536,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emissions": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://kargo.tech/anti-bribery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kargo.tech/tentang",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kargo.tech/solusi-ev-sewa-truk-listrik",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "emission": 2,
+        "carbon": 4
+      }
+    },
+    {
+      "url": "https://kargo.tech/karier",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 689,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

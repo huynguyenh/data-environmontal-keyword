@@ -1,0 +1,58 @@
+{
+  "company_url": "https://to.vc",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://to.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 3370,
+  "env_word_count": 65,
+  "env_orientation_raw": "1.93%",
+  "env_hits_breakdown": {
+    "carbon": 20,
+    "waste": 5,
+    "emissions": 4,
+    "energy": 15,
+    "natural": 3,
+    "sustainable": 4,
+    "environmental": 3,
+    "air": 1,
+    "environments": 1,
+    "wastewater": 2,
+    "water": 2,
+    "recycled": 1,
+    "environment": 1,
+    "externalities": 1,
+    "climate": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://to.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3370,
+      "env_hits_count": 65,
+      "env_hits_breakdown": {
+        "carbon": 20,
+        "waste": 5,
+        "emissions": 4,
+        "energy": 15,
+        "natural": 3,
+        "sustainable": 4,
+        "environmental": 3,
+        "air": 1,
+        "environments": 1,
+        "wastewater": 2,
+        "water": 2,
+        "recycled": 1,
+        "environment": 1,
+        "externalities": 1,
+        "climate": 1,
+        "sustainability": 1
+      }
+    }
+  ]
+}

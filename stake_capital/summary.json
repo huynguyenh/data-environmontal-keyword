@@ -1,0 +1,86 @@
+{
+  "company_url": "https://www.stake.capital",
+  "crawl_status": "partial",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://stake.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 3469,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://stake.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2629,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stake.capital/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stake.capital/fof",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stake.capital/assets/investments.txt",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stake.capital/dtf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://stake.capital/validators",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stake.capital/quant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stake.capital/studio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

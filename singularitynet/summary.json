@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.singularitynet.io",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://singularitynet.io/"
+  },
+  "translated": 0,
+  "total_word_count": 12060,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "environment": 2,
+    "climate": 1,
+    "natural": 2,
+    "preserving": 1,
+    "environments": 2
+  },
+  "pages": [
+    {
+      "url": "https://singularitynet.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 506,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://singularitynet.io/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://singularitynet.io/debunking-the-most-common-myths-about-artificial-general-intelligence-agi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1557,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://singularitynet.io/accelerationists-vs-decels-doomers-vs-utopians-the-tribalization-of-agi-ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1678,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://singularitynet.io/does-gpt-4-have-a-sense-of-morality-insights-from-the-ethics-dataset-evaluation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://singularitynet.io/products",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://singularitynet.io/updates/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 250,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://singularitynet.io/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://singularitynet.io/research-initiatives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 503,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://singularitynet.io/updates/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://singularitynet.io/hyperon-progress-from-prototypes-to-scalable-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2053,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "environments": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://singularitynet.io/singularitynet-appoints-joe-honan-as-singularity-compute-ceo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 793,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://singularitynet.io/hyperclaw-a-cognitive-orchestration-layer-for-the-road-to-agi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1666,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://singularitynet.io/search-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://singularitynet.io/updates/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 489,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

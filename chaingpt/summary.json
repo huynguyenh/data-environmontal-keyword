@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.chaingpt.org",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.chaingpt.org/",
+    "ko": "https://www.chaingpt.org/ko"
+  },
+  "translated": 0,
+  "total_word_count": 30239,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "carbon": 1,
+    "environments": 3,
+    "natural": 5,
+    "sustainable": 1,
+    "climate": 1,
+    "preserving": 1,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://chaingpt.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7647,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "environments": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://chaingpt.org/o/isSMm3D18DgdZJzYQLAF/s/02IMVe3hN17zPTDRhn1f",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chaingpt.org/ai-crypto-alerts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1365,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://chaingpt.org/partners-projects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 740,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chaingpt.org/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chaingpt.org/crypto-compliance-assistant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1593,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://chaingpt.org/ai-trading-assistant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1255,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chaingpt.org/ai-agents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1003,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://chaingpt.org/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 839,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chaingpt.org/tos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7812,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chaingpt.org/smart-contract-auditor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1763,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "emissions": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://chaingpt.org/smart-contract-generator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1548,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://chaingpt.org/brand-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chaingpt.org/videos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 754,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chaingpt.org/eligibility-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3553,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

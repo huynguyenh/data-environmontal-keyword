@@ -1,0 +1,107 @@
+{
+  "company_url": "https://upscalex.ai",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://upscalex.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 8227,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "natural": 7,
+    "environment": 3,
+    "environments": 3,
+    "erosion": 1,
+    "erode": 1,
+    "eco-friendly": 1
+  },
+  "pages": [
+    {
+      "url": "https://upscalex.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://upscalex.ai/content",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://upscalex.ai/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 359,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://upscalex.ai/program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://upscalex.ai/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://upscalex.ai/content/agentic-ai-openclaw-conversational-interfaces",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1395,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://upscalex.ai/content/personalized-learning-ai-era",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1674,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://upscalex.ai/content/reimagining-global-supply-chains-agentic-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1645,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://upscalex.ai/content/agentic-commerce-evolution-retail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1993,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "erosion": 1,
+        "erode": 1,
+        "eco-friendly": 1,
+        "environment": 2,
+        "environments": 1
+      }
+    }
+  ]
+}

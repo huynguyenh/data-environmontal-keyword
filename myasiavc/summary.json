@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.myasiavc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://myasiavc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7448,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "sustainable": 10,
+    "natural": 2,
+    "wasting": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://myasiavc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://myasiavc.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myasiavc.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 300,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myasiavc.com/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myasiavc.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1433,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://myasiavc.com/startup-jobs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myasiavc.com/vehicles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myasiavc.com/articles/statiq-and-bmw-group-india-partner-to-electrify-indias-highways-with-high-power-charging-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://myasiavc.com/articles/pro-analysis-spacex-stock-debut-is-the-big-market-event-of-2026-why-musks-venture-could-be-biggest-ipo-ever",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://myasiavc.com/articles/truefoundry-launches-ai-gateway-on-product-hunt-unified-control-plane-for-agentic-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://myasiavc.com/articles/omneky-unveils-interactive-ai-video-suite-to-turn-products-into-data-driven-ads",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://myasiavc.com/articles/anthropic-raises-13b-series-f-at-183b-post-money-valuation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 799,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://myasiavc.com/articles/why-paradigm-built-a-spreadsheet-with-an-ai-agent-in-every-cell",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 886,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://myasiavc.com/articles/ai-startup-perplexity-valued-at-18-billion-with-new-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 361,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://myasiavc.com/articles/tech-coreweave-stock-pops-after-company-announces-6-billion-ai-data-center-in-pennsylvania",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 504,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

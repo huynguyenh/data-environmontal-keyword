@@ -1,0 +1,159 @@
+{
+  "company_url": "https://kayafounders.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kayafounders.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12591,
+  "env_word_count": 32,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "solar": 16,
+    "environment": 5,
+    "sustainable": 3,
+    "solar-as-a-service": 1,
+    "energy": 6,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://kayafounders.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayafounders.com/programs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayafounders.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 985,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://kayafounders.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayafounders.com/kaya-article/2025-investment-themes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 942,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://kayafounders.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2740,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://kayafounders.com/founder-spotlight/ecora",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 678,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayafounders.com/founder-spotlight/invesko",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 841,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayafounders.com/founder-spotlight/goeden",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 916,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kayafounders.com/kaya-article/the-new-filipino-consumer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayafounders.com/kaya-article/our-2024-investment-themes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1556,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayafounders.com/startup-spotlight/behind-our-investment-in-baskit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 906,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kayafounders.com/startup-spotlight/turning-bills-into-savings-behind-our-investment-in-sunfund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 786,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "solar": 15,
+        "solar-as-a-service": 1,
+        "sustainable": 1,
+        "energy": 6,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://kayafounders.com/startup-spotlight/the-future-of-philippines-credit-infrastucture-behind-our-investment-in-lenderlink",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 662,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kayafounders.com/startup-spotlight/protect-your-device-behind-our-investment-in-protech-devices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 820,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

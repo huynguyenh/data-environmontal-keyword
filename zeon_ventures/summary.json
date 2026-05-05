@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.zeon.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://zeon.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 1447,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.55%",
+  "env_hits_breakdown": {
+    "sustainable": 6,
+    "energy": 1,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://zeon.ventures/",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zeon.ventures/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 4
+      }
+    },
+    {
+      "url": "https://zeon.ventures/about/yukiko-yoda",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zeon.ventures/about/taku-matsumura",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zeon.ventures/about/kyosuke-inoue",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zeon.ventures/about/gloria-chyr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zeon.ventures/about/dennis-clark",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zeon.ventures/about/kazuhiro-takahashi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zeon.ventures/portfolio",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zeon.ventures/collaborations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "energy": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://zeon.ventures/collaborations/am-batteries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zeon.ventures/collaborations/visolis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zeon.ventures/collaborations/inkbit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zeon.ventures/collaborations/coming-soon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zeon.ventures/collaborations/syzygy-plasmonics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

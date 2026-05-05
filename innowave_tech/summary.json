@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.innowave.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://innowave.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 8075,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "waste": 1,
+    "environment": 2,
+    "eroding": 2,
+    "erosion": 2,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://innowave.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://innowave.com.sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://innowave.com.sg/innowave-use-case",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "eroding": 1,
+        "erosion": 1
+      }
+    },
+    {
+      "url": "https://innowave.com.sg/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://innowave.com.sg/ai-enabledhardware",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://innowave.com.sg/event",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 436,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://innowave.com.sg/iwave",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://innowave.com.sg/copy-of-privacy-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4631,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://innowave.com.sg/services-8",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 300,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://innowave.com.sg/inquiry-services-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://innowave.com.sg/general-6-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://innowave.com.sg/general-6-4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erosion": 1,
+        "eroding": 1
+      }
+    },
+    {
+      "url": "https://innowave.com.sg/general-6-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 170,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://innowave.com.sg/general-6-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://innowave.com.sg/copy-of-ai-enabled-hardware",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

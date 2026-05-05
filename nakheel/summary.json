@@ -1,0 +1,178 @@
+{
+  "company_url": "https://www.nakheel.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nakheel.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4793,
+  "env_word_count": 39,
+  "env_orientation_raw": "0.81%",
+  "env_hits_breakdown": {
+    "waterfront": 22,
+    "environment": 4,
+    "environmental": 2,
+    "recycling": 2,
+    "waterside": 1,
+    "natural": 1,
+    "waters": 3,
+    "water": 1,
+    "landscaping": 3
+  },
+  "pages": [
+    {
+      "url": "https://nakheel.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 491,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waterfront": 5,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://nakheel.com/en/world-of-nakheel/csrsustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://nakheel.com/en/e-services/quick-pay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nakheel.com/world-of-nakheel/csrsustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://nakheel.com/en/world-of-nakheel/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterfront": 2
+      }
+    },
+    {
+      "url": "https://nakheel.com/en/e-services/online-services",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nakheel.com/en/e-services/meydan-online-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nakheel.com/en/developments/nakheel-projects/internationalcity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://nakheel.com/en/developments/nakheel-projects/club-vista-mare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waterfront": 2,
+        "waterside": 1
+      }
+    },
+    {
+      "url": "https://nakheel.com/en/developments/nakheel-projects/jumeirahvillagecircle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://nakheel.com/en/construction-progress/bay-villas-dubai-islands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "waterfront": 1
+      }
+    },
+    {
+      "url": "https://nakheel.com/en/developments/nakheel-projects/jumeirah-heights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://nakheel.com/en/developments/nakheel-collections/dubaiislands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 660,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "waterfront": 10,
+        "environment": 1,
+        "waters": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://nakheel.com/en/under-construction/jebel-ali-village",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "landscaping": 3
+      }
+    },
+    {
+      "url": "https://nakheel.com/en/developments/nakheel-collections/theworld",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waterfront": 2,
+        "waters": 1
+      }
+    }
+  ]
+}

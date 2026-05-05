@@ -1,0 +1,216 @@
+{
+  "company_url": "https://www.draper.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://draper.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 36973,
+  "env_word_count": 114,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "energy": 32,
+    "sustainable": 11,
+    "conservation": 6,
+    "water": 14,
+    "environment": 8,
+    "emissions": 2,
+    "air": 3,
+    "environments": 3,
+    "ecological": 1,
+    "climate": 2,
+    "preservation": 1,
+    "natural": 6,
+    "contamination": 2,
+    "solar": 3,
+    "preserve": 2,
+    "preserving": 1,
+    "wasted": 1,
+    "carbon": 3,
+    "environmental": 5,
+    "sustainability": 2,
+    "waterborne": 1,
+    "recharge": 1,
+    "waste": 3,
+    "eco-friendly": 1
+  },
+  "pages": [
+    {
+      "url": "https://draper.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 937,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "sustainable": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://draper.vc/industries/healthcare-biotech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2877,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://draper.vc/industries/aerospace-space",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2331,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environment": 1,
+        "emissions": 1,
+        "air": 1,
+        "energy": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://draper.vc/industries/unconventional-ideas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3981,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "conservation": 1,
+        "water": 2,
+        "environment": 2,
+        "ecological": 1,
+        "climate": 2,
+        "preservation": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://draper.vc/industries/ai-robotics-automation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2991,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environment": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://draper.vc/industries/crypto-blockchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2961,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environment": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://draper.vc/brand-guidelines/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://draper.vc/brand-guidelines/core-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://draper.vc/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://draper.vc/history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 548,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://draper.vc/brand-guidelines/corporate-logo-lps-and-investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://draper.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15231,
+      "env_hits_count": 78,
+      "env_hits_breakdown": {
+        "contamination": 2,
+        "energy": 21,
+        "solar": 3,
+        "natural": 4,
+        "sustainable": 10,
+        "preserve": 2,
+        "preserving": 1,
+        "environments": 2,
+        "wasted": 1,
+        "air": 2,
+        "environment": 2,
+        "carbon": 3,
+        "environmental": 5,
+        "emissions": 1,
+        "sustainability": 2,
+        "waterborne": 1,
+        "water": 7,
+        "conservation": 4,
+        "recharge": 1,
+        "waste": 3,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://draper.vc/tools/ai-pitch-coach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://draper.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3332,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://draper.vc/investment-philosophy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

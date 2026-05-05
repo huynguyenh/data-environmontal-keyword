@@ -1,0 +1,238 @@
+{
+  "company_url": "https://www.audacypartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://audacypartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6751,
+  "env_word_count": 224,
+  "env_orientation_raw": "3.32%",
+  "env_hits_breakdown": {
+    "climate": 18,
+    "air": 5,
+    "energy": 84,
+    "sustainable": 49,
+    "carbon": 13,
+    "sustainability": 11,
+    "environmental": 4,
+    "emissions": 22,
+    "polluting": 1,
+    "recycling": 1,
+    "waste": 6,
+    "solar": 1,
+    "waste-to-fuel": 1,
+    "emission-intensive": 1,
+    "energy-efficient": 1,
+    "environmentally": 1,
+    "recycled": 1,
+    "environment": 2,
+    "water": 1,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://audacypartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "climate": 6,
+        "air": 2,
+        "energy": 8,
+        "sustainable": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://audacypartners.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "sustainable": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://audacypartners.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "energy": 3,
+        "emissions": 3,
+        "polluting": 1
+      }
+    },
+    {
+      "url": "https://audacypartners.com/post/arena-backs-jet-zero-for-sustainable-aviation-fuel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "energy": 5,
+        "carbon": 4,
+        "emissions": 3
+      }
+    },
+    {
+      "url": "https://audacypartners.com/post/wager-delivers-australia-s-first-dedicated-sustainable-aviation-fuel-blending-terminal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainable": 12,
+        "energy": 1,
+        "recycling": 1,
+        "waste": 2,
+        "carbon": 1,
+        "emissions": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://audacypartners.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://audacypartners.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 250,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "energy": 11,
+        "solar": 1,
+        "sustainable": 6,
+        "waste-to-fuel": 1,
+        "emission-intensive": 1,
+        "carbon": 2,
+        "energy-efficient": 1
+      }
+    },
+    {
+      "url": "https://audacypartners.com/post/conry-tech-secures-aud-3-million-seed-round-to-build-world-s-best-air-conditioner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 530,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "air": 1,
+        "emissions": 3,
+        "climate": 1,
+        "energy": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://audacypartners.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 656,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "air": 2,
+        "emissions": 2,
+        "climate": 3,
+        "sustainable": 4,
+        "energy": 10
+      }
+    },
+    {
+      "url": "https://audacypartners.com/post/german-federal-ministry-approves-funding-for-cpt-s-innovative-membrane-co2-capture-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "climate": 3,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://audacypartners.com/post/c-w-services-and-h3-dynamics-partner-to-enhance-building-safety",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://audacypartners.com/post/moment-energy-begins-full-scale-production-of-second-life-battery-systems-in-metro-vancouver-b-c",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 436,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 7
+      }
+    },
+    {
+      "url": "https://audacypartners.com/post/moment-energy-becomes-the-first-company-in-north-america-to-achieve-the-standard-for-evaluation-of-r",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 562,
+      "env_hits_count": 40,
+      "env_hits_breakdown": {
+        "energy": 29,
+        "sustainable": 7,
+        "sustainability": 2,
+        "environmental": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://audacypartners.com/post/xfuel-secures-7-7-million-eu-funding-to-boost-biofuel-production",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "waste": 4,
+        "carbon": 2,
+        "emissions": 1,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://audacypartners.com/post/lanzajet-jet-zero-australia-sign-licence-engineering-agreement-to-advance-australia-s-first-etha",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 941,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "sustainable": 11,
+        "emissions": 7,
+        "climate": 2,
+        "energy": 7,
+        "environment": 2,
+        "water": 1,
+        "environmental": 1,
+        "preserving": 1,
+        "sustainability": 1,
+        "carbon": 1
+      }
+    }
+  ]
+}

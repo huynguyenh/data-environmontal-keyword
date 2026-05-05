@@ -1,0 +1,122 @@
+{
+  "company_url": "https://www.dragonflyventures.ca",
+  "crawl_status": "partial",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dragonflyventures.ca/"
+  },
+  "translated": 0,
+  "total_word_count": 3164,
+  "env_word_count": 45,
+  "env_orientation_raw": "1.42%",
+  "env_hits_breakdown": {
+    "toxic": 14,
+    "polluting": 2,
+    "water": 2,
+    "air": 2,
+    "climate": 3,
+    "conservation": 3,
+    "sustainable": 3,
+    "environmental": 3,
+    "natural": 2,
+    "toxics": 6,
+    "environment": 2,
+    "preservation": 1,
+    "toxic-free": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://dragonflyventures.ca/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "toxic": 2,
+        "polluting": 1,
+        "water": 1,
+        "air": 1,
+        "climate": 1,
+        "conservation": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://dragonflyventures.ca/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1125,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "natural": 1,
+        "toxics": 2
+      }
+    },
+    {
+      "url": "https://dragonflyventures.ca/portfolio-projects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "toxic": 5,
+        "toxics": 4,
+        "environmental": 1,
+        "environment": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://dragonflyventures.ca/home",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dragonflyventures.ca/philanthropy-and-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 783,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "toxic": 5,
+        "environmental": 1,
+        "toxic-free": 1,
+        "environments": 1,
+        "climate": 1,
+        "sustainable": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://dragonflyventures.ca/404",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dragonflyventures.ca/homepage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "toxic": 2,
+        "polluting": 1,
+        "water": 1,
+        "air": 1,
+        "climate": 1,
+        "conservation": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

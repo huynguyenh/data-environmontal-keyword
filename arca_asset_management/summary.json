@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.ar.ca",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ar.ca/"
+  },
+  "translated": 0,
+  "total_word_count": 14772,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environmental": 4,
+    "sustainable": 3,
+    "energy": 2,
+    "environment": 4,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://ar.ca/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 763,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ar.ca/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 788,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "sustainable": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://ar.ca/about-arca",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ar.ca/learn-about-product-suite",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 479,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ar.ca/how-the-2024-elections-will-impact-digital-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 614,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://ar.ca/how-the-2024-elections-will-impact-digital-assets-panel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1217,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ar.ca/dafii-2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ar.ca/decentralized-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 828,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ar.ca/tokenization-talks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1770,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ar.ca/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ar.ca/nft",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1008,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://ar.ca/depin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 522,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ar.ca/invest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 769,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ar.ca/btf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ar.ca/tokenization-talks?hsLang=en-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1770,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

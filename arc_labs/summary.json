@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.arclabs.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://arclabs.co/"
+  },
+  "translated": 0,
+  "total_word_count": 4262,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://arclabs.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 546,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 546,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 145,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://arclabs.co/search",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/team-members",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 620,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/team-members/gustavo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/team-members/travis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/team-members/pabloricaud",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/team-members/valentina",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/team-members/francis-frank-shih",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/team-members/james-sagan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 142,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/team-members/jeff-lo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arclabs.co/blog-posts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

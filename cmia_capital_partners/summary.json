@@ -1,0 +1,151 @@
+{
+  "company_url": "https://cmia.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cmia.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3679,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "environmental": 1,
+    "sustainability": 1,
+    "sustainable": 3,
+    "waterfront": 1
+  },
+  "pages": [
+    {
+      "url": "https://cmia.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmia.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cmia.com/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmia.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmia.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cmia.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmia.com/investment/the1916company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmia.com/the-1916-company-launches-a-new-era-for-watch-enthusiasts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmia.com/cmia-portfolio-company-watchbox-achieving-strong-revenue-and-profits-growth-despite-covid-19",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmia.com/cmia-portfolio-company-oneberry-technologies-provides-advanced-digital-solution-to-smes-in-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmia.com/investment/bitsmedia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmia.com/investment/tessaract",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmia.com/investment/ho-chi-minh-city-eco-tech-township",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cmia.com/investment/oneberry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterfront": 1
+      }
+    },
+    {
+      "url": "https://cmia.com/investment/well-bright-international",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "company_url": "https://www.august.one",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.august.one/",
+    "fi": "https://www.august.one/fi",
+    "fr": "https://www.august.one/fr",
+    "pt": "https://www.august.one/pt"
+  },
+  "translated": 0,
+  "total_word_count": 4805,
+  "env_word_count": 50,
+  "env_orientation_raw": "1.04%",
+  "env_hits_breakdown": {
+    "sustainable": 11,
+    "environment": 3,
+    "energy": 6,
+    "preserve": 1,
+    "sustainability": 5,
+    "natural": 7,
+    "environmental": 3,
+    "emissions": 2,
+    "pollution": 2,
+    "water": 4,
+    "environments": 1,
+    "waste": 1,
+    "emission-free": 1,
+    "preservatives": 1,
+    "eco-friendly": 1,
+    "wastage": 1
+  },
+  "pages": [
+    {
+      "url": "https://august.one/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 678,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "environment": 2,
+        "energy": 2,
+        "preserve": 1,
+        "sustainability": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://august.one/post/can-micro-algae-be-the-pathway-to-sustainable-and-affordable-protein",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environmental": 2,
+        "energy": 1,
+        "emissions": 2,
+        "natural": 1,
+        "pollution": 2,
+        "water": 2,
+        "sustainability": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://august.one/blank",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://august.one/post/building-for-good-our-winter-reading-list-for-a-reflective-new-year",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 478,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://august.one/general-5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 484,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://august.one/our-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 576,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "emission-free": 1,
+        "energy": 3,
+        "water": 2,
+        "natural": 4,
+        "sustainable": 3,
+        "environmental": 1,
+        "preservatives": 1,
+        "eco-friendly": 1,
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://august.one/product-page/i-m-a-product-9",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://august.one/product-page/i-m-a-product-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://august.one/product-page/fieldwork-robotics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wastage": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://august.one/product-page/i-m-a-product-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://august.one/product-page/i-m-a-product-4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://august.one/product-page/i-m-a-product-7",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://august.one/product-page/i-m-a-product-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://august.one/product-page/i-m-a-product-8",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://august.one/product-page/i-m-a-product-5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

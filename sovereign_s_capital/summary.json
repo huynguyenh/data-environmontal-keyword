@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.sovereignscapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sovereignscapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6919,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "preserving": 1,
+    "waters": 1,
+    "environment": 1,
+    "environmental": 1,
+    "preserve": 2,
+    "sustainable": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://sovereignscapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 619,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sovereignscapital.com/markets/business-consulting-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1145,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "waters": 1,
+        "environment": 1,
+        "environmental": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://sovereignscapital.com/private-resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sovereignscapital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 682,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sovereignscapital.com/markets/private-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 766,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sovereignscapital.com/markets/real-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 847,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://sovereignscapital.com/markets/venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1309,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sovereignscapital.com/markets/public-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 407,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sovereignscapital.com/markets/fund-of-funds-and-co-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 855,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sovereignscapital.com/markets/business-consulting-group/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sovereignscapital.com/markets/private-equity/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sovereignscapital.com/markets/public-equity/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sovereignscapital.com/markets/real-estate/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sovereignscapital.com/markets/venture-capital/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sovereignscapital.com/markets/fund-of-funds-and-co-investing/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

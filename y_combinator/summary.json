@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.ycombinator.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ycombinator.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3726,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "waterloo": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://ycombinator.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1488,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterloo": 1
+      }
+    },
+    {
+      "url": "https://ycombinator.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1323,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ycombinator.com/ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ycombinator.com/library?categories=Social%20Missions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ycombinator.com/library/Kb-the-truth-about-building-ai-startups-today-lightcone-podcast-ep-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ycombinator.com/library/5O-building-a-startup-is-about-solving-a-problem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ycombinator.com/library/IU-dalton-michael-the-truth-about-y-combinator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ycombinator.com/library/8L-what-s-different-about-unicorns",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ycombinator.com/library/Ib-dalton-michael-what-basic-game-theory-teaches-us-about-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ycombinator.com/library/N1-what-everyone-is-getting-wrong-about-ai-and-jobs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ycombinator.com/library/6p-all-about-pivoting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ycombinator.com/library/MK-why-every-founder-should-care-about-design",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ycombinator.com/verify",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ycombinator.com/library/Lp-how-to-build-the-future-sam-altman",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ycombinator.com/demoday",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

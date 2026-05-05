@@ -1,0 +1,136 @@
+{
+  "company_url": "https://www.id.life",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "zh-cn",
+  "languages_available": {
+    "en": "https://id.life/"
+  },
+  "translated": 0,
+  "total_word_count": 2378,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://id.life/",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/podcast?c=lt",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 281,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/podcast",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 540,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/presence",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/spectrum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/spectrum/disease-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/spectrum/influence-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/digitaltwin",
+      "lang": "af",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/connect",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/podcast/54",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/podcast/55",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://id.life/podcast/56",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

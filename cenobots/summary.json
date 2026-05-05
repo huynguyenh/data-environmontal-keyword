@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.cenobots.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cenobots.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2778,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.79%",
+  "env_hits_breakdown": {
+    "environments": 3,
+    "water": 13,
+    "environment": 2,
+    "waste": 2,
+    "recharge": 2
+  },
+  "pages": [
+    {
+      "url": "https://cenobots.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cenobots.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cenobots.com/products/l3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "water": 12
+      }
+    },
+    {
+      "url": "https://cenobots.com/products/d7",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://cenobots.com/products/d5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cenobots.com/products/l4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cenobots.com/products/l50",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cenobots.com/products/s5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 384,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "environment": 1,
+        "environments": 1,
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://cenobots.com/products/sp50",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cenobots.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cenobots.com/robots.txt",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cenobots.com/sitemap.xml",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cenobots.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cenobots.com/campaign-lp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cenobots.com/campaign-lp/l50",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    }
+  ]
+}

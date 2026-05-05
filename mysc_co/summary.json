@@ -1,0 +1,46 @@
+{
+  "company_url": "https://www.mysc.co.kr",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "vi",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 457,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://mysc.co.kr/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 457,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mysc.co.kr/b15ea4b6-911d-4967-bfd1-a52be713bbbc",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mysc.co.kr/1c4a9af8-7c76-8033-8b99-dadd13dc521b",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mysc.co.kr/e4242b48-3abf-4922-868d-dc162cf8ab1b",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.vitadao.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vitadao.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8275,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environment": 1,
+    "preserving": 1,
+    "toxicity": 4,
+    "natural": 2,
+    "recycle": 1
+  },
+  "pages": [
+    {
+      "url": "https://vitadao.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vitadao.com/store",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vitadao.com/vita-token",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 297,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://vitadao.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vitadao.com/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1813,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vitadao.com/vita-labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 571,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://vitadao.com/why-longevity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 633,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://vitadao.com/terminal",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vitadao.com/projects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vitadao.com/projects/gero-physics-and-ai-technology-platform-for-aging-and-age-related-disease",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 647,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vitadao.com/projects/rubedo-life",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 790,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vitadao.com/projects/vitastem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://vitadao.com/projects/artan-bio-mutation-specific-codon-suppression-for-aging-and-longevity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 760,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://vitadao.com/projects/korolchuk-lab",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 719,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recycle": 1,
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://vitadao.com/projects/matrix-bio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    }
+  ]
+}

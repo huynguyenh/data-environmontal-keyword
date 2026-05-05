@@ -1,0 +1,36 @@
+{
+  "company_url": "https://www.sapient.inc",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sapient.inc/"
+  },
+  "translated": 0,
+  "total_word_count": 2101,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://sapient.inc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2040,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sapient.inc/sudoku-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

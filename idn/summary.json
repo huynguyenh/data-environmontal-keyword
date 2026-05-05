@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.idn.media",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://idn.media/"
+  },
+  "translated": 0,
+  "total_word_count": 7873,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "recharge": 2
+  },
+  "pages": [
+    {
+      "url": "https://idn.media/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 719,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/product/popbela",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/product/idn-app",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/product/idn-times",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/product/popmama",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/product/ggwp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/news",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1650,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/life-at-idn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2086,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "recharge": 2
+      }
+    },
+    {
+      "url": "https://idn.media/product/srimulat-hil-yang-mustahil",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/product/yummy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/product/qorin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/product/balada-si-roy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idn.media/product/sleep-call",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 281,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

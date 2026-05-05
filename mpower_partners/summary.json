@@ -1,0 +1,186 @@
+{
+  "company_url": "https://www.mpower-partners.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mpower-partners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 21279,
+  "env_word_count": 92,
+  "env_orientation_raw": "0.43%",
+  "env_hits_breakdown": {
+    "energy-efficient": 9,
+    "sustainability": 17,
+    "sustainable": 7,
+    "environmental": 8,
+    "climate": 20,
+    "recycling": 2,
+    "air": 2,
+    "pollution": 2,
+    "waste": 2,
+    "energy": 14,
+    "environment": 4,
+    "emissions": 3,
+    "carbon": 1,
+    "erosion": 1
+  },
+  "pages": [
+    {
+      "url": "https://mpower-partners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1783,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "energy-efficient": 4,
+        "sustainability": 7
+      }
+    },
+    {
+      "url": "https://mpower-partners.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://mpower-partners.com/jp/about",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mpower-partners.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 692,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mpower-partners.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 809,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy-efficient": 3
+      }
+    },
+    {
+      "url": "https://mpower-partners.com/jp/home",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1391,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mpower-partners.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1023,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "environmental": 3
+      }
+    },
+    {
+      "url": "https://mpower-partners.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1752,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "climate": 11,
+        "recycling": 2,
+        "air": 2,
+        "pollution": 2,
+        "waste": 2,
+        "sustainability": 2,
+        "sustainable": 2,
+        "energy": 8,
+        "energy-efficient": 2
+      }
+    },
+    {
+      "url": "https://mpower-partners.com/wpower",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mpower-partners.com/policies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4389,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "environmental": 3,
+        "sustainable": 2,
+        "emissions": 2,
+        "carbon": 1,
+        "erosion": 1
+      }
+    },
+    {
+      "url": "https://mpower-partners.com/jp/blog",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 893,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mpower-partners.com/jp/news",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 770,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mpower-partners.com/jp/portfolio",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1667,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "climate": 9,
+        "energy": 6
+      }
+    },
+    {
+      "url": "https://mpower-partners.com/jp/team",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mpower-partners.com/jp/policies",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 3221,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "emissions": 1
+      }
+    }
+  ]
+}

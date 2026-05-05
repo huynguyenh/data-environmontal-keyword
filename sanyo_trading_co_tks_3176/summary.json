@@ -1,0 +1,199 @@
+{
+  "company_url": "https://www.sanyo-trading.co.jp",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://sanyo-trading.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 4386,
+  "env_word_count": 143,
+  "env_orientation_raw": "3.26%",
+  "env_hits_breakdown": {
+    "sustainability": 50,
+    "environment": 3,
+    "sustainable": 13,
+    "environmental": 37,
+    "climate": 10,
+    "energy": 7,
+    "environment-friendly": 2,
+    "conservation": 3,
+    "pollution": 1,
+    "environmentally": 4,
+    "waste": 2,
+    "recycling": 3,
+    "emissions": 2,
+    "carbon": 2,
+    "natural": 1,
+    "recycling-oriented": 2,
+    "recycled": 1
+  },
+  "pages": [
+    {
+      "url": "https://sanyo-trading.co.jp/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 142,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/company/values",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/company/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/sustainability/sanyo_sustainability",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/sustainability",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/sustainability/activities",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/sustainability/governance",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/sustainability/environment",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/sanyo_sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 759,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "sustainability": 18,
+        "sustainable": 5,
+        "environmental": 4,
+        "climate": 2,
+        "energy": 1,
+        "environment-friendly": 1
+      }
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/environment",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/eng/company/values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/eng/company/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 924,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/eng/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "environmental": 4,
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/eng/sustainability/sanyo_sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 759,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "sustainability": 18,
+        "sustainable": 5,
+        "environmental": 4,
+        "climate": 2,
+        "energy": 1,
+        "environment-friendly": 1
+      }
+    },
+    {
+      "url": "https://sanyo-trading.co.jp/eng/sustainability/environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 833,
+      "env_hits_count": 61,
+      "env_hits_breakdown": {
+        "environmental": 25,
+        "sustainability": 4,
+        "climate": 5,
+        "environment": 2,
+        "conservation": 3,
+        "sustainable": 1,
+        "pollution": 1,
+        "environmentally": 4,
+        "waste": 2,
+        "recycling": 3,
+        "energy": 3,
+        "emissions": 2,
+        "carbon": 2,
+        "natural": 1,
+        "recycling-oriented": 2,
+        "recycled": 1
+      }
+    }
+  ]
+}

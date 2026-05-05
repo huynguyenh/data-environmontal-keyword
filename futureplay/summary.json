@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.futureplay.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://futureplay.co/"
+  },
+  "translated": 0,
+  "total_word_count": 2813,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "toxicity": 1
+  },
+  "pages": [
+    {
+      "url": "https://futureplay.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://futureplay.co/news",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://futureplay.co/why-futureplay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1273,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://futureplay.co/our-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://futureplay.co/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://futureplay.co/notices",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://futureplay.co/our-companies/204",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://futureplay.co/our-companies/182",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://futureplay.co/our-companies/190",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://futureplay.co/our-companies/240",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://futureplay.co/our-companies/253",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://futureplay.co/our-companies/222",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://futureplay.co/our-companies/2075",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://futureplay.co/our-companies/2073",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://futureplay.co/our-companies/2076",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

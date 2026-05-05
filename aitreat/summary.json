@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.aitreat.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aitreat.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3974,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "conserve": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://aitreat.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/about-emma",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/post/your-title-what-s-your-blog-about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/copy-of-about-emma-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/copy-of-about-emma",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/copy-of-about-us",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/copy-of-home-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/sports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 361,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "conserve": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://aitreat.com/our-advisor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/wellness",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/treatment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/premium",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aitreat.com/clinical-evidence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.trueventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://trueventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8498,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "natural": 3,
+    "environments": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://trueventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trueventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trueventures.com/true-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trueventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trueventures.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trueventures.com/org",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://trueventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trueventures.com/true-teams-commitment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://trueventures.com/blog/evolving-writing-workflow-with-lex-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 480,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trueventures.com/blog/quantum-is-early-its-also-closer-than-most-people-think",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 819,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trueventures.com/blog/true-north-newsletter-your-agent-stack-is-an-attack-surface",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trueventures.com/blog/modern-animals-whats-next-with-chewy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 642,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://trueventures.com/blog/the-human-connection-why-our-founder-community-matters-more-than-ever",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1159,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://trueventures.com/blog/what-weve-learned-since-2012-biology-as-a-technology-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1088,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://trueventures.com/blog/loops-and-swarms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2313,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

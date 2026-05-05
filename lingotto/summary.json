@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.lingotto.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 10470,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "preserve": 1,
+    "energy": 2,
+    "sustainability": 2
+  },
+  "pages": [
+    {
+      "url": "https://lingotto.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 666,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotto.com/innovation-aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotto.com/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 607,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://lingotto.com/innovation/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 779,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotto.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 493,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotto.com/art-collection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 582,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://lingotto.com/innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotto.com/managing-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1435,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotto.com/innovation/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 366,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotto.com/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 792,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotto.com/innovation/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1094,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotto.com/innovation/news-and-press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 837,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://lingotto.com/our-strategies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 470,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotto.com/regulatory-disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotto.com/art-collection/tree-of-knowledge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 906,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

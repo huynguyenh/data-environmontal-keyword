@@ -1,0 +1,293 @@
+{
+  "company_url": "https://startups.microsoft.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://microsoft.com/en/startups"
+  },
+  "translated": 0,
+  "total_word_count": 16152,
+  "env_word_count": 802,
+  "env_orientation_raw": "4.97%",
+  "env_hits_breakdown": {
+    "sustainability": 377,
+    "recycling": 16,
+    "sustainable": 42,
+    "emissions": 81,
+    "environmental": 75,
+    "carbon": 54,
+    "environment": 3,
+    "energy": 52,
+    "water": 32,
+    "phát triển bền vững": 1,
+    "môi trường": 1,
+    "bền vững": 2,
+    "climate": 12,
+    "waste": 27,
+    "energy-efficient": 2,
+    "natural": 3,
+    "recycled": 19,
+    "air": 1,
+    "preserve": 1,
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://microsoft.com/en/startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1089,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1386,
+      "env_hits_count": 93,
+      "env_hits_breakdown": {
+        "sustainability": 47,
+        "sustainable": 5,
+        "emissions": 11,
+        "environmental": 9,
+        "carbon": 7,
+        "environment": 1,
+        "energy": 11,
+        "water": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/about",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 536,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1,
+        "môi trường": 1,
+        "bền vững": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/sustainability/cloud",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1539,
+      "env_hits_count": 82,
+      "env_hits_breakdown": {
+        "sustainability": 40,
+        "emissions": 5,
+        "environmental": 12,
+        "climate": 1,
+        "sustainable": 5,
+        "carbon": 4,
+        "water": 1,
+        "waste": 1,
+        "energy": 10,
+        "energy-efficient": 1,
+        "environment": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/sustainability/microsoft-sustainability-manager",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1339,
+      "env_hits_count": 89,
+      "env_hits_breakdown": {
+        "sustainability": 45,
+        "emissions": 10,
+        "environmental": 9,
+        "natural": 1,
+        "water": 5,
+        "waste": 5,
+        "carbon": 7,
+        "sustainable": 2,
+        "climate": 2,
+        "energy": 1,
+        "energy-efficient": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/sustainability/sustainability-data-solutions-fabric",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1346,
+      "env_hits_count": 64,
+      "env_hits_breakdown": {
+        "sustainability": 36,
+        "emissions": 6,
+        "environmental": 9,
+        "natural": 1,
+        "carbon": 4,
+        "energy": 1,
+        "water": 3,
+        "waste": 3,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/sustainability/emissions-impact-dashboard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 837,
+      "env_hits_count": 55,
+      "env_hits_breakdown": {
+        "emissions": 26,
+        "sustainability": 18,
+        "environmental": 1,
+        "carbon": 8,
+        "sustainable": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/sustainability/environmental-credit-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "environmental": 11,
+        "sustainability": 16,
+        "emissions": 1,
+        "carbon": 1,
+        "environment": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/sustainability/surface",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1274,
+      "env_hits_count": 66,
+      "env_hits_breakdown": {
+        "sustainability": 18,
+        "emissions": 8,
+        "environmental": 5,
+        "recycled": 19,
+        "carbon": 8,
+        "waste": 1,
+        "energy": 3,
+        "recycling": 3,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/sustainability/sustainability-thought-leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1801,
+      "env_hits_count": 70,
+      "env_hits_breakdown": {
+        "sustainability": 43,
+        "emissions": 1,
+        "environmental": 3,
+        "recycling": 2,
+        "water": 2,
+        "energy": 4,
+        "sustainable": 10,
+        "climate": 2,
+        "waste": 1,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/sustainability/learning-center",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 969,
+      "env_hits_count": 77,
+      "env_hits_breakdown": {
+        "sustainability": 49,
+        "emissions": 6,
+        "environmental": 5,
+        "sustainable": 8,
+        "energy": 3,
+        "carbon": 1,
+        "waste": 1,
+        "water": 2,
+        "climate": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/sustainability/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 611,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "energy": 4,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/corporate-responsibility/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 948,
+      "env_hits_count": 57,
+      "env_hits_breakdown": {
+        "sustainability": 16,
+        "energy": 6,
+        "environmental": 1,
+        "sustainable": 6,
+        "carbon": 5,
+        "water": 7,
+        "waste": 8,
+        "emissions": 1,
+        "preserve": 1,
+        "climate": 5,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/corporate-responsibility/sustainability/progress",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 40,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "waste": 4,
+        "sustainable": 5,
+        "carbon": 2,
+        "energy": 8,
+        "water": 8,
+        "conservation": 1,
+        "environmental": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://microsoft.com/en-us/sustainability/sustainability-data-manager-fabric",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1346,
+      "env_hits_count": 64,
+      "env_hits_breakdown": {
+        "sustainability": 36,
+        "emissions": 6,
+        "environmental": 9,
+        "natural": 1,
+        "carbon": 4,
+        "energy": 1,
+        "water": 3,
+        "waste": 3,
+        "recycling": 1
+      }
+    }
+  ]
+}

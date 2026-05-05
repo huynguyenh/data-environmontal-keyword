@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.levelonefund.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://levelonefund.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5633,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "climate": 2,
+    "recycling": 1,
+    "natural": 1,
+    "environment": 1,
+    "water": 1,
+    "carbon": 1,
+    "emissions": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://levelonefund.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 512,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://levelonefund.com/our-philosophy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://levelonefund.com/portfolio?sectors=fintech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levelonefund.com/perspectives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 415,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://levelonefund.com/portfolio?sectors=consumer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levelonefund.com/portfolio?sectors=foodtech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levelonefund.com/get-in-touch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levelonefund.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levelonefund.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levelonefund.com/navigating-the-highs-and-lows-of-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 643,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levelonefund.com/to-give-or-not-to-give-how-much-equity-should-i-offer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levelonefund.com/shaking-up-food-tech-with-endless-west",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1225,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1,
+        "water": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://levelonefund.com/investing-in-greenbits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levelonefund.com/science-corp-raises-230m-as-it-races-to-bring-its-brain-implant-to-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levelonefund.com/portfolio/endless-west",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

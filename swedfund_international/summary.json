@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.swedfund.se",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "sv",
+  "languages_available": {
+    "sv": "https://swedfund.se/sv"
+  },
+  "translated": 0,
+  "total_word_count": 9537,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "carbon": 1,
+    "sustainability": 1,
+    "environmental": 4,
+    "sustainable": 4,
+    "climate": 4,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://swedfund.se/sv",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swedfund.se/sv/om-swedfund/nyheter/swedfunds-aarsredovisning-2025-investeringar-staerker-jobb-och-tillvaext-i-en-mer-osaeker-omvaerld",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 415,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swedfund.se/sv/swedfunds-klagomaalsfunktioner",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 583,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swedfund.se/sv/om-swedfund",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 682,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swedfund.se/sv/om-swedfund/nyheter",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 814,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swedfund.se/sv/om-swedfund/nyheter/swedfund-investerar-15-miljoner-euro-i-naturbaserade-klimatprojekt-i-afrika-latinamerika-och-sydostasien",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://swedfund.se/sv/investeringar-och-projekt",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swedfund.se/sv/om-swedfund/nyheter/webbinarium-lansering-av-swedfund-business-accelerator",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 201,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://swedfund.se/sv/aars-och-haallbarhetsredovisning-2025",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 2388,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swedfund.se/sv/information-om-dataskyddsfoerordningengdpr",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 144,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swedfund.se/sv/hur-vi-arbetar",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 1650,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://swedfund.se/sv/impact-och-haallbarhet/impact",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 435,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://swedfund.se/sv/impact-och-haallbarhet/haallbarhet",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 480,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "climate": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://swedfund.se/sv/impact-och-haallbarhet/business-integrity",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swedfund.se/sv/impact-och-haallbarhet/teknisk-assistans",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 653,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "climate": 2,
+        "environment": 1
+      }
+    }
+  ]
+}

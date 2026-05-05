@@ -1,0 +1,166 @@
+{
+  "company_url": "https://interactive.galaxy.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://interactive.galaxy.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7588,
+  "env_word_count": 29,
+  "env_orientation_raw": "0.38%",
+  "env_hits_breakdown": {
+    "energy": 13,
+    "erosion": 1,
+    "toxicity": 1,
+    "sustainability": 5,
+    "natural": 2,
+    "energy-efficient": 1,
+    "environmental": 2,
+    "carbon": 1,
+    "environment": 1,
+    "environments": 2
+  },
+  "pages": [
+    {
+      "url": "https://interactive.galaxy.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://interactive.galaxy.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 913,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "erosion": 1,
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://interactive.galaxy.com/warnings-about-financial-scams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 863,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://interactive.galaxy.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://interactive.galaxy.com/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://interactive.galaxy.com/team?member=benjamin-wald",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://interactive.galaxy.com/team?member=santiago-diaz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://interactive.galaxy.com/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://interactive.galaxy.com/team?member=sam-englebardt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://interactive.galaxy.com/article/ecosystem-spotlight-the-future-investment-initiative",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2291,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "natural": 2,
+        "energy": 2,
+        "energy-efficient": 1,
+        "environmental": 2,
+        "carbon": 1,
+        "environment": 1,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://interactive.galaxy.com/team?member=mustafa-kamal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://interactive.galaxy.com/article/in-focus-with-benjamin-wald-welcome-post",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://interactive.galaxy.com/article/galaxy-interactive-2024-annual-general-meeting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 752,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://interactive.galaxy.com/article/in-focus-with-jeff-brown",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://interactive.galaxy.com/article/the-implications-of-ai-in-media-and-content",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

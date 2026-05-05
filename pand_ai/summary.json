@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.pand.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.pand.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 3532,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "natural": 4,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://pand.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://pand.ai/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 540,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pand.ai/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pand.ai/our-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pand.ai/news-updates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://pand.ai/gina-sg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 201,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pand.ai/post/how-one-state-agent-used-technology-to-overcome-operational-challenges-improve-business-productivity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://pand.ai/post/bangkok-bank-worked-with-pand-ai-to-develop-a-conversational-ai-engine-to-better-service-customers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://pand.ai/news-updates/tags/customer-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://pand.ai/news-updates/tags/customer-service/page/2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pand.ai/post/e27-4-made-in-singapore-chatbots-that-can-raise-your-company-s-productivity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pand.ai/newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pand.ai/post/on-the-talent-hunt-ai-chatbots-for-staff-built-by-my-startup-help-us-work-smarter-and-attract-new-s",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pand.ai/post/singlife-with-aviva-unveils-startup-assistance-programme",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pand.ai/post/开发懂华语的聊天机器人-不仅提供咨询服务也懂争取客户",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

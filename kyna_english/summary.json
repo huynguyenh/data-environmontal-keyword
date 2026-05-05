@@ -1,0 +1,151 @@
+{
+  "company_url": "https://www.kynaenglish.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kynaenglish.com"
+  },
+  "translated": 0,
+  "total_word_count": 7798,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "natural": 8,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://kynaenglish.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kynaenglish.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 267,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kynaenglish.com/kyna-english-teachers/profile/gge-fs-eryan-tjxc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kynaenglish.com/tieng-anh-nguoi-lon/tieng-anh-doi-song",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 746,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://kynaenglish.com/aitutor-v2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1480,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kynaenglish.com/recruitment-teachers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kynaenglish.com/tieng-anh-k12/tieng-anh-cambridge-thieu-nien",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 859,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kynaenglish.com/luyen-thi-ielts/ielts-listening-reading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 753,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kynaenglish.com/tieng-anh-nguoi-lon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 703,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://kynaenglish.com/kyna-english-teachers/profile/mp-laura",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kynaenglish.com/luyen-thi-ielts/ielts-speaking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kynaenglish.com/kyna-english-teachers/profile/mp-quin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kynaenglish.com/referral-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kynaenglish.com/tieng-anh-k12",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 746,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://kynaenglish.com/tieng-anh-nguoi-lon/luyen-thi-toeic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 751,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

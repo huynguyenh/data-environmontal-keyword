@@ -1,0 +1,137 @@
+{
+  "company_url": "https://www.chromaway.com",
+  "crawl_status": "success",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://chromaway.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2978,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "sustainability": 5,
+    "air": 2,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://chromaway.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 487,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chromaway.com/professional-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chromaway.com/development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chromaway.com/history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chromaway.com/innovation-partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chromaway.com/chromia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://chromaway.com/consulting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://chromaway.com/ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chromaway.com/chromia-advantage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://chromaway.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://chromaway.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chromaway.com/verifiable-ai-pipelines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chromaway.com/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

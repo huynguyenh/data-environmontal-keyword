@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.naluri.life",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.naluri.life",
+    "id": "https://www.naluri.life/id/",
+    "th": "https://www.naluri.life/th/"
+  },
+  "translated": 0,
+  "total_word_count": 1790,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "environments": 4,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://naluri.life/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 577,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naluri.life/about-us/the-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 154,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naluri.life/about-us/the-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naluri.life/community/videos/talking-to-your-provider-about-copd-treatment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naluri.life/community/workouts/low-impact-cardio-workout",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naluri.life/community/videos/speaking-to-loved-ones-about-my-addiction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naluri.life/th/about-us/the-company",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naluri.life/th/about-us/the-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naluri.life/id/about-us/the-company",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naluri.life/id/about-us/the-team",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naluri.life/community/videos/talking-about-anxiety",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naluri.life/community/webinars/leading-teams-in-high-stress-environments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 4
+      }
+    },
+    {
+      "url": "https://naluri.life/community/webinars/all-about-therapy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://naluri.life/community/webinars/mind-over-mattress-the-impact-of-sleep-on-health-and-wellbeing-naluri",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://naluri.life/community/workouts/low-impact-workout",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

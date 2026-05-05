@@ -1,0 +1,54 @@
+Impact report 2021 Online Reader share // viewer start
+ $('#documentViewer').FlowPaperViewer(
+ { config : {
+ "PDFFile"                 : "../app/themes/aqua-spark/inc/pdf/impact-report-2021-Final/docs/impact-report-2021-Final.pdf?reload=1649849232801",
+ "IMGFiles"                : "../app/themes/aqua-spark/inc/pdf/impact-report-2021-Final/docs/impact-report-2021-Final.pdf_{page}.jpg?reload=1649849232801",
+ "HighResIMGFiles"         : "",
+ "JSONFile"                : "../app/themes/aqua-spark/inc/pdf/impact-report-2021-Final/docs/impact-report-2021-Final.pdf_{page}.bin?reload=1649849232801",
+ "JSONDataType"            : "lz",
+ "ThumbIMGFiles"           : "../app/themes/aqua-spark/inc/pdf/impact-report-2021-Final/docs/impact-report-2021-Final.pdf_{page}_thumb.jpg?reload=1649849232801",
+ "SWFFile"                 : "",
+ "FontsToLoad"             : ["g_font_1","g_font_2","g_font_3","g_font_4","g_font_5","g_font_6","g_font_7","g_font_8","g_font_9","g_font_10","g_font_11","g_font_12","g_font_13","g_font_14","g_font_15","g_font_16","g_font_17","g_font_18","g_font_19","g_font_20","g_font_21","g_font_22","g_font_23","g_font_24","g_font_25"],
+ "Scale"                   : 0.1,
+ "ZoomTransition"          : "easeOut",
+ "ZoomTime"                : 0.4,
+ "ZoomInterval"            : 0.1,
+ "FitPageOnLoad"           : true,
+ "FitWidthOnLoad"          : false,
+ "AutoAdjustPrintSize"     : true,
+ "PrintPaperAsBitmap"      : false,
+ "AutoDetectLinks"         : true,
+ "ImprovedAccessibility"   : false,
+ "FullScreenAsMaxWindow"   : false,
+ "EnableCornerDragging"    : true,
+ "ProgressiveLoading"      : false,
+ "MinZoomSize"             : 0.1,
+ "MaxZoomSize"             : 10,
+ "SearchMatchAll"          : true,
+ "InitViewMode"            : "Zine",
+ "RTLMode"                 : false,
+ "RenderingOrder"          : "html,html",
+ "StartAtPage"             : 1,
+ "EnableWebGL"             : true,
+ "PreviewMode"             : "",
+ "PublicationTitle"        : "",
+ "LinkTarget"              : "New window",
+ "MixedMode"               : true,
+ "UIConfig"                : "../app/themes/aqua-spark/inc/pdf/impact-report-2021-Final/UI_Zine.xml?reload=1649849232801",
+ "BrandingLogo"            : "",
+ "BrandingUrl"             : "",
+ "WMode"                   : "transparent",
+ "key"                     : "$a14c5594ac0e3216b19",
+ "TrackingNumber"          : "",
+ "localeDirectory"         : "locale/",
+ "localeChain"             : "en_US"
+ }}
+ );
+ // viewer end
+ var url = window.location.href.toString();
+ if(location.length==0){
+ url = document.URL.toString();
+ }
+ if(url.indexOf("file:")>=0){
+ jQuery('#documentViewer').html(" You are trying to use FlowPaper from a local directory. Use the 'View in browser' button in the Desktop Publisher publish & preview dialog window to preview your publication or copy the contents of your publication directory to a web server and access this html file through a http:// url. ");
+ } Download the full Impact Report 2021

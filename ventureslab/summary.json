@@ -1,0 +1,101 @@
+{
+  "company_url": "https://www.ventureslab.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "zh": "https://www.ventureslab.com/",
+    "en": "https://www.ventureslab.com/?lang=en"
+  },
+  "translated": 0,
+  "total_word_count": 7761,
+  "env_word_count": 60,
+  "env_orientation_raw": "0.77%",
+  "env_hits_breakdown": {
+    "environmental": 6,
+    "recycling": 22,
+    "waste": 8,
+    "ecological": 2,
+    "environmentally": 2,
+    "natural": 2,
+    "sustainable": 4,
+    "environmentally-friendly": 2,
+    "energy": 8,
+    "emission": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://ventureslab.com/",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventureslab.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventureslab.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3109,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "recycling": 11,
+        "waste": 4,
+        "ecological": 1,
+        "environmentally": 1,
+        "natural": 1,
+        "sustainable": 2,
+        "environmentally-friendly": 1,
+        "energy": 4,
+        "emission": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ventureslab.com/?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 501,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventureslab.com/portfolio?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3109,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "recycling": 11,
+        "waste": 4,
+        "ecological": 1,
+        "environmentally": 1,
+        "natural": 1,
+        "sustainable": 2,
+        "environmentally-friendly": 1,
+        "energy": 4,
+        "emission": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ventureslab.com/team?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "company_url": "https://themoongroup.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://themoongroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 637,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://themoongroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 637,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

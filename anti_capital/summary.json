@@ -1,0 +1,97 @@
+{
+  "company_url": "https://www.anticapital.ai",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://anticapital.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 5866,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "environment": 3
+  },
+  "pages": [
+    {
+      "url": "https://anticapital.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anticapital.ai/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anticapital.ai/official-verification",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anticapital.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anticapital.ai/blog/network-buffers-in-rust",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1604,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anticapital.ai/blog/questdb-partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 577,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://anticapital.ai/blog/zero-cost-ring-buffers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1680,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://anticapital.ai/blog/bitget-partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 847,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://anticapital.ai/blog/comprehensive-approach-to-cypersecurity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 670,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

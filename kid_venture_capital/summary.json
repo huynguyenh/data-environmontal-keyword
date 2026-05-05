@@ -1,0 +1,136 @@
+{
+  "company_url": "https://www.kidventurecapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kidventurecapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3779,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "energy": 8,
+    "conservation": 1,
+    "environment": 1,
+    "natural": 1,
+    "waste": 2
+  },
+  "pages": [
+    {
+      "url": "https://kidventurecapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kidventurecapital.com/who-we-are-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 926,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "conservation": 1,
+        "environment": 1,
+        "natural": 1,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://kidventurecapital.com/wereinvestedin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kidventurecapital.com/get-started",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kidventurecapital.com/what-we-believe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kidventurecapital.com/peopleleddesignfed",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kidventurecapital.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kidventurecapital.com/greatvc-diversethinking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kidventurecapital.com/great-vc-cutting-edge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 163,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kidventurecapital.com/great-vc-fair",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kidventurecapital.com/great-vc-human-centered",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kidventurecapital.com/diversity-in-vc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

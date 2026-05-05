@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.capitalfactory.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://capitalfactory.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6256,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "environment": 1,
+    "energy": 2,
+    "solar": 1,
+    "waters": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://capitalfactory.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 857,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://capitalfactory.com/company-overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalfactory.com/event/tech-tequila-meetup-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalfactory.com/partnerships",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalfactory.com/event/ai-automation-and-marketing-meetup-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalfactory.com/fellowship-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalfactory.com/all-access-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalfactory.com/ask",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalfactory.com/in-person",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 807,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://capitalfactory.com/event/out-in-tech-austin-meetup-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalfactory.com/funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalfactory.com/mentors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1583,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "energy": 1,
+        "waters": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://capitalfactory.com/event/swan-q1-2026-pitch-event",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalfactory.com/event/byte-club-meetup-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalfactory.com/?page_id=72",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

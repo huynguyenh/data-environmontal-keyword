@@ -1,0 +1,208 @@
+{
+  "company_url": "https://www.traveloka.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "en": "https://www.traveloka.com/en-ph",
+    "id": "https://www.traveloka.com/id-id",
+    "ms": "https://www.traveloka.com/ms-my",
+    "th": "https://www.traveloka.com/th-th",
+    "vi": "https://www.traveloka.com/vi-vn",
+    "ja": "https://www.traveloka.com/ja-jp",
+    "ko": "https://www.traveloka.com/ko-kr",
+    "zh": "https://www.traveloka.com/zh-my"
+  },
+  "translated": 0,
+  "total_word_count": 20675,
+  "env_word_count": 121,
+  "env_orientation_raw": "0.59%",
+  "env_hits_breakdown": {
+    "nước": 1,
+    "waterbus": 59,
+    "air": 2,
+    "natural": 1,
+    "sustainability": 1,
+    "water": 15,
+    "waterways": 2,
+    "watergo": 3,
+    "waterway": 1,
+    "water-filled": 1,
+    "waterpark": 17,
+    "recharge": 14,
+    "waterparktm": 1,
+    "environment": 2,
+    "waterfront": 1
+  },
+  "pages": [
+    {
+      "url": "https://traveloka.com/en-vn",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 891,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://traveloka.com/en-vn/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://traveloka.com/en-vn/activities/vietnam/product/vincom-center-landmark-81-skyview-observation-deck-tickets-2000639648830",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2573,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "waterbus": 1,
+        "air": 1,
+        "natural": 1,
+        "sustainability": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://traveloka.com/en-vn/activities/vietnam/product/saigon-waterbus-tickets-exclusive-on-traveloka-2000038451947",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2655,
+      "env_hits_count": 72,
+      "env_hits_breakdown": {
+        "waterbus": 58,
+        "waterways": 2,
+        "water": 7,
+        "watergo": 3,
+        "waterway": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://traveloka.com/en-vn/cruise/product/3235896863877?funnel_source=Merchandising.mainAppHomePage.mainAppHomePage-V2-SSR-web-VN-LandingPage&funnel_id=C_3_a83774eaef93efe5dd5f9bb99803743650620e05_3_e89a4e6041046c880eb2b989ab5409ac03610791&internal_source=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 326,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://traveloka.com/en-vn/activities/malaysia/product/legoland-malaysia-tickets-3357986559305",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1326,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "water": 5,
+        "water-filled": 1,
+        "waterpark": 1
+      }
+    },
+    {
+      "url": "https://traveloka.com/en-vn/activities/malaysia/product/camp5-admission-tickets-at-paradigm-mall-johor-bahru-2000393748279",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 936,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "recharge": 2,
+        "waterpark": 2
+      }
+    },
+    {
+      "url": "https://traveloka.com/id-id/activities/malaysia/product/camp5-admission-tickets-at-paradigm-mall-johor-bahru-2000393748279",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2213,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterpark": 2
+      }
+    },
+    {
+      "url": "https://traveloka.com/en-id/activities/malaysia/product/camp5-admission-tickets-at-paradigm-mall-johor-bahru-2000393748279",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1133,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "recharge": 2,
+        "waterpark": 2,
+        "waterparktm": 1
+      }
+    },
+    {
+      "url": "https://traveloka.com/en-en/activities/malaysia/product/camp5-admission-tickets-at-paradigm-mall-johor-bahru-2000393748279",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 896,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "recharge": 2,
+        "waterpark": 2
+      }
+    },
+    {
+      "url": "https://traveloka.com/en-my/activities/malaysia/product/camp5-admission-tickets-at-paradigm-mall-johor-bahru-2000393748279",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2257,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "recharge": 2,
+        "environment": 2,
+        "water": 1,
+        "waterpark": 1
+      }
+    },
+    {
+      "url": "https://traveloka.com/ms-my/activities/malaysia/product/camp5-admission-tickets-at-paradigm-mall-johor-bahru-2000393748279",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 935,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterpark": 1
+      }
+    },
+    {
+      "url": "https://traveloka.com/en-ph/activities/malaysia/product/camp5-admission-tickets-at-paradigm-mall-johor-bahru-2000393748279",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 898,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "recharge": 2,
+        "waterpark": 2
+      }
+    },
+    {
+      "url": "https://traveloka.com/en-sg/activities/malaysia/product/camp5-admission-tickets-at-paradigm-mall-johor-bahru-2000393748279",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2251,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "recharge": 2,
+        "waterpark": 2,
+        "water": 1,
+        "waterfront": 1
+      }
+    },
+    {
+      "url": "https://traveloka.com/en-th/activities/malaysia/product/camp5-admission-tickets-at-paradigm-mall-johor-bahru-2000393748279",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 895,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "recharge": 2,
+        "waterpark": 2
+      }
+    }
+  ]
+}

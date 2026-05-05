@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.everstake.one",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://everstake.one/"
+  },
+  "translated": 0,
+  "total_word_count": 9635,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environments": 7,
+    "preserving": 2
+  },
+  "pages": [
+    {
+      "url": "https://everstake.one/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 777,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://everstake.one/company/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://everstake.one/products/swqos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://everstake.one/products/yield",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1082,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://everstake.one/solutions/exchanges",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://everstake.one/company/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://everstake.one/solutions/custodians",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 585,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://everstake.one/solutions/asset-managers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://everstake.one/products/institutional-staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 876,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://everstake.one/products/institutional-staking/vaas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 955,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://everstake.one/company/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 730,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://everstake.one/products/shredstream",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 621,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://everstake.one/resources/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1096,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://everstake.one/report-vulnerability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://everstake.one/staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 467,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

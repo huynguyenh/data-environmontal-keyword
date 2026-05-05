@@ -1,0 +1,183 @@
+{
+  "company_url": "https://dsgcp.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 5669,
+  "env_word_count": 105,
+  "env_orientation_raw": "1.85%",
+  "env_hits_breakdown": {
+    "sustainability": 15,
+    "natural": 7,
+    "sustainable": 49,
+    "climate": 3,
+    "carbon": 1,
+    "environment": 5,
+    "environmental": 1,
+    "preservative-heavy": 1,
+    "eco-friendly": 1,
+    "energy": 3,
+    "solar": 2,
+    "emission": 2,
+    "recyclable": 7,
+    "recycled": 6,
+    "water": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://dsgcp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 737,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://dsgcp.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3923,
+      "env_hits_count": 92,
+      "env_hits_breakdown": {
+        "sustainability": 9,
+        "sustainable": 49,
+        "climate": 3,
+        "carbon": 1,
+        "natural": 6,
+        "environment": 5,
+        "environmental": 1,
+        "preservative-heavy": 1,
+        "eco-friendly": 1,
+        "energy": 3,
+        "solar": 2,
+        "emission": 1,
+        "recyclable": 5,
+        "recycled": 3,
+        "water": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://dsgcp.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 721,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://dsgcp.com/esg-case-studies/anveshan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsgcp.com/esg-case-studies/blood",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recyclable": 1
+      }
+    },
+    {
+      "url": "https://dsgcp.com/esg-case-studies/coolmate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recycled": 2
+      }
+    },
+    {
+      "url": "https://dsgcp.com/esg-case-studies/every-half",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsgcp.com/esg-case-studies/farmley",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsgcp.com/esg-case-studies/go-desi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsgcp.com/esg-case-studies/knya",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recyclable": 1
+      }
+    },
+    {
+      "url": "https://dsgcp.com/esg-case-studies/leverage-edu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsgcp.com/esg-case-studies/moom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://dsgcp.com/esg-case-studies/mswipe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsgcp.com/esg-case-studies/pip-nut",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsgcp.com/esg-case-studies/saladstop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    }
+  ]
+}

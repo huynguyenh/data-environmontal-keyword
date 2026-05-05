@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.addlly.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://addlly.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 26441,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "environments": 2,
+    "wasting": 1,
+    "sustainable": 1,
+    "natural": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://addlly.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2416,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://addlly.ai/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1317,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://addlly.ai/use-cases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 595,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://addlly.ai/generative-ai-development-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1050,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://addlly.ai/product-detail-page-pdp-ai-agent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2486,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://addlly.ai/ai-search-visibility-checker-tool",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1977,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://addlly.ai/social-media-ai-agent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1659,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://addlly.ai/psg-digital-marketing-grant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2261,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://addlly.ai/ai-blog-writer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1728,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://addlly.ai/geo-audit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2094,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://addlly.ai/seo-ai-agent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2431,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://addlly.ai/social-listening-ai-agent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1780,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://addlly.ai/ai-schema-markup-generator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1731,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://addlly.ai/free-demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 640,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://addlly.ai/ai-writer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2276,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

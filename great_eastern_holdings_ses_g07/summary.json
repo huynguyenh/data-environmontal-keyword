@@ -1,0 +1,187 @@
+{
+  "company_url": "https://www.greateasternlife.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.greateasternlife.com/my/en/personal-insurance.html",
+    "id": "https://www.greateasternlife.com/id/in/index.html"
+  },
+  "translated": 0,
+  "total_word_count": 13562,
+  "env_word_count": 58,
+  "env_orientation_raw": "0.43%",
+  "env_hits_breakdown": {
+    "preservation": 2,
+    "environment": 8,
+    "sustainability": 24,
+    "sustainable": 5,
+    "environmental": 3,
+    "recyclables": 1,
+    "waste": 7,
+    "climate": 2,
+    "conservation": 3,
+    "energy": 1,
+    "natural": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://greateasternlife.com/sg/en/personal-insurance.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 406,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1014,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/company-profile.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 656,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/sustainability.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/brand.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/company-profile/our-leaders.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/investor-relations/overview.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/investor-relations.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/company-profile/engaging-the-community.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1299,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environmental": 1,
+        "recyclables": 1,
+        "waste": 1,
+        "preservation": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/media-centre/media-releases.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2155,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "waste": 3,
+        "environment": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/company-profile/awards-and-accolades.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2124,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/media-centre.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2155,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "waste": 3,
+        "environment": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/company-profile/great-eastern-properties.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1130,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "conservation": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/company-profile/our-great-milestones.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 647,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://greateasternlife.com/sg/en/about-us/sustainability/our-approach-to-sustainability/sustainability-strategy.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "sustainability": 14,
+        "environmental": 2,
+        "climate": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

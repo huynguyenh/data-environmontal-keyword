@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.near.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://near.org/"
+  },
+  "translated": 0,
+  "total_word_count": 5380,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "energy": 1,
+    "preserving": 1,
+    "environments": 5,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://near.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.org/roadmap-history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.org/founder-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 556,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://near.org/blockchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1047,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://near.org/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.org/developer-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://near.org/chain-abstraction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 748,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://near.org/ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 804,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://near.org/intents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.org/funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 493,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://near.org/collection/Blockchain%20for%20AI",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.org/collection/Blockchain for AI",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.org/blog/nightshade-2-launches-on-near-mainnet-introducing-stateless-validation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.org/blog/introducing-the-mindshare-index-ai-agent-autonomous-trading-powered-by-shade-agents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.org/blog/unpacking-near-intents-a-deep-dive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

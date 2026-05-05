@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.edupia.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://edupia.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 26295,
+  "env_word_count": 27,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "hệ sinh thái": 2,
+    "nước": 10,
+    "độc hại": 1,
+    "bảo vệ": 4,
+    "môi trường": 9,
+    "tự nhiên": 1
+  },
+  "pages": [
+    {
+      "url": "https://edupia.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 948,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://edupia.vn/about-us",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1231,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://edupia.vn/quy-che-hoat-dong",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3381,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "độc hại": 1,
+        "bảo vệ": 2,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://edupia.vn/khoa-hoc",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 823,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edupia.vn/khoa-hoc/tieng-anh-lop-3/1",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3434,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edupia.vn/vao-hoc",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 347,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edupia.vn/san-pham/edupia-pro",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1763,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "môi trường": 2,
+        "tự nhiên": 1
+      }
+    },
+    {
+      "url": "https://edupia.vn/chinh-sach-hoan-huy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 798,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://edupia.vn/chinh-sach-bao-mat",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1065,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://edupia.vn/news",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1151,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "môi trường": 4,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://edupia.vn/san-pham/edupia-self-learning",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1975,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "môi trường": 3
+      }
+    },
+    {
+      "url": "https://edupia.vn/khoa-hoc/tieng-anh-lop-4/2",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3635,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edupia.vn/khoa-hoc/tieng-anh-lop-5/3",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3986,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edupia.vn/cam-nang",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 810,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edupia.vn/home",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 948,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "nước": 3
+      }
+    }
+  ]
+}

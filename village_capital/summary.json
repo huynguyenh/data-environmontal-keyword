@@ -1,0 +1,249 @@
+{
+  "company_url": "https://www.vilcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vilcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11573,
+  "env_word_count": 190,
+  "env_orientation_raw": "1.64%",
+  "env_hits_breakdown": {
+    "climate": 47,
+    "waste": 10,
+    "sustainable": 46,
+    "sustainability": 21,
+    "carbon": 7,
+    "environmental": 19,
+    "energy": 16,
+    "water": 4,
+    "pollution": 2,
+    "air": 1,
+    "emissions": 7,
+    "waterlogging": 1,
+    "landscaping": 1,
+    "recycled": 1,
+    "conservation": 1,
+    "solar": 1,
+    "environment": 2,
+    "natural": 1,
+    "eco-friendly": 1,
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://vilcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "waste": 3,
+        "sustainable": 1,
+        "sustainability": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/about-us/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/support-our-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/impactinvesting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 681,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "waste": 3,
+        "sustainable": 1,
+        "sustainability": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/about-us/story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 939,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/impact-report-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/programs/sage-impact-entrepreneurship-europe-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1365,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "environmental": 7,
+        "sustainability": 3,
+        "climate": 7,
+        "pollution": 2,
+        "air": 1,
+        "sustainable": 4,
+        "emissions": 1,
+        "energy": 2,
+        "waterlogging": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/programs/sage-impact-entrepreneurship-united-states-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1345,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "environmental": 6,
+        "sustainability": 2,
+        "climate": 6,
+        "sustainable": 4,
+        "emissions": 1,
+        "waste": 2,
+        "landscaping": 1,
+        "carbon": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/programs/sage-impact-entrepreneurship-united-states",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1110,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "climate": 9,
+        "sustainable": 3,
+        "emissions": 2,
+        "carbon": 1,
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/programs/sage-impact-entrepreneurship-europe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1063,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "climate": 8,
+        "sustainable": 4,
+        "emissions": 1,
+        "recycled": 1,
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/programs/empowering-sustainable-entrepreneurship-africa-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 807,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "sustainable": 10,
+        "climate": 3,
+        "sustainability": 1,
+        "energy": 4,
+        "conservation": 1,
+        "carbon": 1,
+        "water": 1,
+        "solar": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/programs/sustainability-subscribed-europe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 791,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "sustainable": 5,
+        "water": 2,
+        "energy": 4,
+        "climate": 5,
+        "waste": 2,
+        "natural": 1,
+        "eco-friendly": 1,
+        "preservation": 1,
+        "emissions": 2,
+        "carbon": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://vilcap.com/programs/empowering-sustainable-entrepreneurship-africa-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 996,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "sustainable": 12,
+        "energy": 2,
+        "climate": 3,
+        "environment": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://vilcap.com/programs/rural-impacting-ecosystem-africa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 318,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

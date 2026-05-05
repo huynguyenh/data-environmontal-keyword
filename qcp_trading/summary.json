@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.qcpgroup.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://qcpgroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10806,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://qcpgroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qcpgroup.com/about-us-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qcpgroup.com/structured-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qcpgroup.com/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 136,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qcpgroup.com/topic/media-features",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://qcpgroup.com/feedback-and-concerns",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qcpgroup.com/topic/market-updates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 450,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qcpgroup.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3092,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://qcpgroup.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qcpgroup.com/security-warning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 536,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qcpgroup.com/derivatives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qcpgroup.com/cybertrust76338",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qcpgroup.com/trade",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 433,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qcpgroup.com/spot",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qcpgroup.com/disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4249,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

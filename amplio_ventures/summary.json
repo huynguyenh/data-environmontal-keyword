@@ -1,0 +1,30 @@
+{
+  "company_url": "https://www.amplioventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://amplioventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1368,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://amplioventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1368,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 1
+      }
+    }
+  ]
+}

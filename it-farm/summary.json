@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.it-farm.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.it-farm.com/en/",
+    "ja": "https://www.it-farm.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3702,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://it-farm.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://it-farm.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://it-farm.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://it-farm.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://it-farm.com/team",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://it-farm.com/en/news-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://it-farm.com/en/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://it-farm.com/en/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://it-farm.com/en/news-en/qsimulate-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 365,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://it-farm.com/en/news-en/luup-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://it-farm.com/en/news-en/address-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://it-farm.com/en/news-en/ubitus-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://it-farm.com/en/news-en/bonehealth-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://it-farm.com/en/news-en/bitbiome-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://it-farm.com/en/news-en/cytovale-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

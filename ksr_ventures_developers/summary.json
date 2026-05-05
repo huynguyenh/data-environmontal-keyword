@@ -1,0 +1,64 @@
+{
+  "company_url": "https://ksrdevelopers.com",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ksrdevelopers.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1373,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "environment": 3
+  },
+  "pages": [
+    {
+      "url": "https://ksrdevelopers.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ksrdevelopers.com/about.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ksrdevelopers.com/index.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ksrdevelopers.com/projects.php",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ksrdevelopers.com/gallery.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

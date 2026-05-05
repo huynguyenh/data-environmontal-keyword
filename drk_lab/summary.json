@@ -1,0 +1,36 @@
+{
+  "company_url": "https://www.drklab.net",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "zh": "https://drklab.net/"
+  },
+  "translated": 0,
+  "total_word_count": 353,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://drklab.net/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://drklab.net/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "company_url": "https://www.crane.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://crane.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 12056,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "environments": 10,
+    "waste": 2,
+    "recycling": 1,
+    "sustainability": 1,
+    "carbon": 2,
+    "energy": 1,
+    "climate": 2,
+    "emissions": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://crane.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 219,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://crane.vc/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 920,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crane.vc/updates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 552,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crane.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3104,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "environments": 4,
+        "waste": 2,
+        "recycling": 1,
+        "sustainability": 1,
+        "carbon": 2,
+        "energy": 1,
+        "natural": 1,
+        "climate": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://crane.vc/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1932,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crane.vc/crane-leads-gables-series-a-not-just-a-product-a-movement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crane.vc/fill-in-the-blank-2025-enterprise-technology-survey-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://crane.vc/enterprise-technology-survey-report-download",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crane.vc/enterprise-technology-survey-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crane.vc/the-future-of-data-infrastructure-and-our-investment-in-kurrent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 598,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crane.vc/identity-is-everything-welcoming-icite-to-the-crane-herd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 524,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://crane.vc/announcing-confighub-solving-infrastructures-configuration-crisis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 384,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://crane.vc/welcoming-pyannoteai-speaker-intelligence-the-next-frontier-in-voice-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 895,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://crane.vc/meet-ardent-your-data-engineering-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 966,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crane.vc/sre-ai-automating-the-devops-layer-for-enterprise-operating-systems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1001,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 3
+      }
+    }
+  ]
+}

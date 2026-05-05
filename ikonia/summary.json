@@ -1,0 +1,36 @@
+{
+  "company_url": "https://www.ikonia.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ikonia.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1112,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "eco-friendly": 1
+  },
+  "pages": [
+    {
+      "url": "https://ikonia.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://ikonia.com/loyalty/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.bit.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.bit.com/",
+    "zh": "https://www.bit.com/zh-tw"
+  },
+  "translated": 0,
+  "total_word_count": 5623,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environmental": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://bit.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/about-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/us-stocks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/liquidity-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/custody",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/press-room",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 542,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/security/verification",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 553,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/insight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 675,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/aml",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 836,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/who-we-serve",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/rwa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/trust-center",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 730,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://bit.com/whitepaper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bit.com/asset-wealth-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

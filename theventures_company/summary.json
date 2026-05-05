@@ -1,0 +1,97 @@
+{
+  "company_url": "https://theventures.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://theventures.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 2535,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "waste": 1,
+    "energy": 1,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://theventures.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 737,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://theventures.vc/harvest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://theventures.vc/how-we-invest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventures.vc/rfs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 752,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventures.vc/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventures.vc/internal",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventures.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventures.vc/anti-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventures.vc/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

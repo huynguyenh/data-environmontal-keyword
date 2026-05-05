@@ -1,0 +1,165 @@
+{
+  "company_url": "https://gozem.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gozem.co/en/",
+    "fr": "https://gozem.co/fr/"
+  },
+  "translated": 0,
+  "total_word_count": 9579,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "rechargez": 2,
+    "sustainable": 4,
+    "recharger": 4,
+    "environment": 3,
+    "natural": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://gozem.co/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 661,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "rechargez": 1
+      }
+    },
+    {
+      "url": "https://gozem.co/en/gozem-raises-30-million-in-series-b-funding-to-accelerate-its-expansion-and-revolutionize-digital-services-in-french-speaking-africa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 675,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gozem.co/bj",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 576,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gozem.co/tg",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 781,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "rechargez": 1,
+        "recharger": 2
+      }
+    },
+    {
+      "url": "https://gozem.co/cg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gozem.co/en/gozem-is-revolutionizing-everyday-life-with-30-minute-gas-delivery-to-homes-and-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 527,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gozem.co/ga",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 542,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gozem.co/fr",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 781,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recharger": 2
+      }
+    },
+    {
+      "url": "https://gozem.co/en/gozem-money-to-launch-in-togo-soon-in-partnership-with-nsia-bank",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 720,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://gozem.co/en/gozem-launches-the-4th-cohort-of-its-graduate-training-program-a-unique-opportunity-for-the-talents-of-tomorrow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 597,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gozem.co/cm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gozem.co/bj/en/gozem-raises-30-million-in-series-b-funding-to-accelerate-its-expansion-and-revolutionize-digital-services-in-french-speaking-africa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 676,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gozem.co/tg/fr/gozem-realise-un-series-b-de-30-millions-de-dollars-pour-accelerer-son-expansion-et-revolutionner-les-services-numeriques-en-afrique-francophone",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 779,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gozem.co/cg/en/gozem-raises-30-million-in-series-b-funding-to-accelerate-its-expansion-and-revolutionize-digital-services-in-french-speaking-africa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 677,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gozem.co/ga/en/gozem-raises-30-million-in-series-b-funding-to-accelerate-its-expansion-and-revolutionize-digital-services-in-french-speaking-africa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 676,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

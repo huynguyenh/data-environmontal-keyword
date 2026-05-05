@@ -1,0 +1,76 @@
+{
+  "company_url": "https://www.gmxcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "pt",
+  "languages_available": {
+    "pt": "https://gmxcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4989,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "preserva": 1
+  },
+  "pages": [
+    {
+      "url": "https://gmxcapital.com/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 394,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmxcapital.com/comunidade",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmxcapital.com/areas-de-atuacao",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1372,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmxcapital.com/carreira",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 566,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmxcapital.com/contato",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmxcapital.com/research",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 535,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gmxcapital.com/institucional",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1248,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserva": 1
+      }
+    }
+  ]
+}

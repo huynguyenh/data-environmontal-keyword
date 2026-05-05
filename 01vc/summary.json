@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.01vc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "zh-cn",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 7590,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "waste": 2,
+    "recycling": 1,
+    "energy": 5,
+    "environments": 5,
+    "environment": 1,
+    "air": 2,
+    "waterhouse": 1
+  },
+  "pages": [
+    {
+      "url": "https://01vc.com/",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://01vc.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1720,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "recycling": 1,
+        "energy": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://01vc.com/team",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://01vc.com/index.html",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://01vc.com/portfolio",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://01vc.com/en/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4239,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "environments": 4,
+        "environment": 1,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://01vc.com/en/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 710,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterhouse": 1
+      }
+    },
+    {
+      "url": "https://01vc.com/en/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://01vc.com/en/insight/tech-products-going-global.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://01vc.com/en/insight/china-venture-capital-landscape.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://01vc.com/en/insight/chinas-exports-to-us-drop-asean-overtakes-as-top-market.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://01vc.com/en/insight/opportunities-and-challenges-in-the-globalization-path-of-made-in-china-innovated-in-china-companies.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://01vc.com/en/insight/accelerating-embodied-intelligence-with-multimodal-data.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://01vc.com/en/insight/rethinking-the-trade-war-how-the-best-cross-border-companies-are-turning-headwinds-into-tailwinds.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://01vc.com/en/insight/the-case-for-venture-capital-in-china.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

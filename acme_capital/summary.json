@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.acme.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://acme.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 10950,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "emissions": 3,
+    "sustainability": 12,
+    "environments": 6,
+    "erodes": 1
+  },
+  "pages": [
+    {
+      "url": "https://acme.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acme.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1105,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://acme.vc/highlighted-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2862,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "emissions": 3,
+        "sustainability": 6
+      }
+    },
+    {
+      "url": "https://acme.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 447,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acme.vc/404",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acme.vc/full-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acme.vc/investment-focus",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acme.vc/investment-focus/aerospace-defense",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acme.vc/investment-focus/next-gen-compute",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 313,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acme.vc/investment-focus/industrial-systems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acme.vc/investment-focus/physical-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 892,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://acme.vc/investment-focus/enterprise-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 883,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://acme.vc/investment-focus/frontier-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 661,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://acme.vc/investment-focus/:UAS96Jg1i",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acme.vc/news/the-vc-vintage-effect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1882,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erodes": 1
+      }
+    }
+  ]
+}

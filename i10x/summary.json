@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.i10x.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://i10x.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 6902,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "wasting": 1,
+    "watermark": 4
+  },
+  "pages": [
+    {
+      "url": "https://i10x.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 809,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://i10x.ai/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i10x.ai/agent/ai-mission-statement-generator-clarify",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 327,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i10x.ai/agent/ai-vision-and-values-statement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i10x.ai/agent/ai-high-impact-cold-email",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i10x.ai/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 598,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "watermark": 4
+      }
+    },
+    {
+      "url": "https://i10x.ai/security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i10x.ai/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i10x.ai/futureready",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i10x.ai/affiliate-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i10x.ai/subscriber-terms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i10x.ai/discover",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i10x.ai/usage-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 917,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i10x.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 624,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i10x.ai/workflows",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

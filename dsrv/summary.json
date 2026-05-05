@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.dsrv.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dsrv.com/en/",
+    "ko": "https://dsrv.com"
+  },
+  "translated": 0,
+  "total_word_count": 6668,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://dsrv.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 879,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsrv.com/en/product/waas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 664,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://dsrv.com/en/product/validator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 390,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dsrv.com/en/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 834,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsrv.com/en/product/staking-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 595,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsrv.com/en/product/custody",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dsrv.com/en/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsrv.com/en/product/allthatnode",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsrv.com/en/protocol",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsrv.com/en/story/report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsrv.com/en/culture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsrv.com/en/story/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsrv.com/en/story/notice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsrv.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 834,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dsrv.com/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

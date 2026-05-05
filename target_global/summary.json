@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.targetglobal.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "de",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 9802,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "sustainability": 8,
+    "eco-friendly": 1,
+    "energy": 2,
+    "emissions": 1,
+    "air": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://targetglobal.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://targetglobal.vc/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://targetglobal.vc/imprint",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 1507,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 7
+      }
+    },
+    {
+      "url": "https://targetglobal.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5556,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "eco-friendly": 1,
+        "energy": 2,
+        "emissions": 1,
+        "sustainability": 1,
+        "air": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://targetglobal.vc/team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://targetglobal.vc/media",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://targetglobal.vc/portfolio/rapyd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 406,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://targetglobal.vc/portfolio/delivery-hero",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 415,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://targetglobal.vc/portfolio/flink",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://targetglobal.vc/portfolio/copper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://targetglobal.vc/portfolio/reef",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://targetglobal.vc/portfolio/1mrobotics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://targetglobal.vc/portfolio/3commas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://targetglobal.vc/portfolio/ablefy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://targetglobal.vc/portfolio/agnoris",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "company_url": "https://www.angelonenetwork.ca",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://angelonenetwork.ca/"
+  },
+  "translated": 0,
+  "total_word_count": 8116,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "climate": 9,
+    "sustainable": 6,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://angelonenetwork.ca/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelonenetwork.ca/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 431,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelonenetwork.ca/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelonenetwork.ca/entrepreneurs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 789,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelonenetwork.ca/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 607,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://angelonenetwork.ca/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://angelonenetwork.ca/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelonenetwork.ca/apply-for-membership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelonenetwork.ca/attend-an-event",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelonenetwork.ca/blog?offset=1769443050890",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 638,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelonenetwork.ca/blog?offset=1767287400408&reversePaginate=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 607,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://angelonenetwork.ca/blog?offset=1529746436344",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelonenetwork.ca/blog?offset=1524667211402&reversePaginate=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 607,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://angelonenetwork.ca/blog?offset=1497626376331",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelonenetwork.ca/blog?offset=1777318316166&reversePaginate=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

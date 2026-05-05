@@ -1,0 +1,70 @@
+{
+  "company_url": "https://www.philialabs.com.au",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://philialabs.com.au/"
+  },
+  "translated": 0,
+  "total_word_count": 2172,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "water": 2,
+    "waterproof": 1
+  },
+  "pages": [
+    {
+      "url": "https://philialabs.com.au/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://philialabs.com.au/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://philialabs.com.au/our-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://philialabs.com.au/slide-anything-popup-preview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://philialabs.com.au/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1468,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "waterproof": 1
+      }
+    },
+    {
+      "url": "https://philialabs.com.au/author/philialabs_admin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

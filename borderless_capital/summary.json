@@ -1,0 +1,170 @@
+{
+  "company_url": "https://www.borderlesscapital.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://borderlesscapital.io/"
+  },
+  "translated": 0,
+  "total_word_count": 19125,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "preserving": 2,
+    "environment": 2,
+    "sustainable": 3,
+    "externalities": 1,
+    "energy": 2,
+    "pollution": 2,
+    "carbon": 3,
+    "environmental": 2,
+    "air": 5,
+    "emissions": 1,
+    "recycling": 1
+  },
+  "pages": [
+    {
+      "url": "https://borderlesscapital.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 837,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://borderlesscapital.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://borderlesscapital.io/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://borderlesscapital.io/brand-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://borderlesscapital.io/fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://borderlesscapital.io/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1262,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://borderlesscapital.io/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://borderlesscapital.io/blog/the-critical-layer-how-dual-use-blockchain-infrastructure-became-a-national-security-imperative",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2878,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserving": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://borderlesscapital.io/blog/move-anywhere-our-investment-in-movement-labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 795,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://borderlesscapital.io/blog/whats-new",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://borderlesscapital.io/blog/styling-elements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1458,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://borderlesscapital.io/blog/importing-content",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1508,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "externalities": 1
+      }
+    },
+    {
+      "url": "https://borderlesscapital.io/blog/best-practices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4241,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "pollution": 2,
+        "carbon": 2,
+        "environmental": 2,
+        "air": 5
+      }
+    },
+    {
+      "url": "https://borderlesscapital.io/blog/getting-started",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2574,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emissions": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://borderlesscapital.io/blog/test-one",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 596,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "energy": 1
+      }
+    }
+  ]
+}

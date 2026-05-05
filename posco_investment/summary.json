@@ -1,0 +1,140 @@
+{
+  "company_url": "https://poscoinvestment.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "https://poscoinvestment.com/"
+  },
+  "translated": 0,
+  "total_word_count": 322,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://poscoinvestment.com/",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/about/greetings.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/about/shareholder.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/about/history.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/about/companyVision.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/esg/socialContribution.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/about/organization.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/esg/esgPolicy.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://poscoinvestment.com/esg/ethicalManagement.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/about/directions.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/esg/fairTrade.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/report/unethical_info.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/about/groupVision.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/report/unethical_info_02.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://poscoinvestment.com/report/unethical_info_03.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,420 @@
+观点 - Foresight News Haotian | CryptoInsight 04-30 12:56 上周就耳闻 @okx 要继agentic wallet之后再来个大的,原来是发布了APP(Agent Payments Protocol)协议。接下来综合一些AP2、x402、ERC8183、MPP等相关协议来谈谈看法:
+
+1)老实说,我第一反应并没有多炸裂,因为Agentic Economy现在正是树立各种协议级别基础设施标准的时候,OKX一直在Agent基建层面推进动作,它进场做并不意外。
+
+从最早Google推出的AP2到ACP再到前阵子 @virtuals_io  和以太坊dAI团队推出的ERC-8183,但不同之处这次是交易所牵头发起的协议。
+
+OKX有真实用户、拥有品牌背书的资产托管能力,拥有多链流动性以及可以全行业覆盖的开发者生态,虽然支付协议标准的大旗不是最早扛起的,但极可能是最快速落地并推进的;
+
+2)为什么?再看各个协议各自在解决什么,差距就更清楚了。
+
+AP2是谷歌推的授权层,核心解决用户怎么安全委托 Agent代付,强在互联网第一巨头背书,弱在离crypto-native太远;x402被Coinbase和Base寄予厚望,支付管道的方向是对的,但热闹了这么久,市场普遍觉得推进速度不及预期;ERC-8183设计干净,Virtuals和以太坊dAI 团队给出了一个漂亮的链上Job结算原语,但标准有了,谁来把应用生态快速填满,还是个问题。
+
+3)仔细看了下OKX这次支付协议标准白皮书,就会明显感觉,后来者的累加组合优势,x402做了支付通道介入加密资产的框架,ERC8183定义了Agent之间互相协作发job的执行商业标准,Stripe后来发起的MPP则在传统支付渠道商的拓展层面有优势,感觉下来,每个协议似乎只解决了商业闭环的某一段。
+
+OKX携APP协议来了之后,则直接把Agent之间报价、谈判、雇佣、托管、按量计费、纠纷仲裁等全部打包了,其实就一个原则他们有的功能都有,顺带把他们之间交互存在的协议gap也给消除一下,交易所的惯用思路,注重产品和效率第一位;
+
+4)看落地打法上就有明显感受,OKX是组合了Agentic Wallet、SDK、Protocol+Broker,有点开箱即用的Agent Commerce基础设施感觉了。
+
+Protocol 定义 Agent 之间怎么沟通、报价、支付;SDK 让开发者几行代码就能接入;Agentic Wallet 层则负责安全签名和资金;Broker负责协调;整体形成了“钱包(执行层)+ SDK(集成层)+ 协议(标准层)+ Broker(协调层)”的四层设计。
+
+以上。
+
+所以,整体看下来,OKX推出支付协议标准,最大的亮点我认为就两个:1、主体是在Crypto领域有业务执行推进能力的交易所;2、协议集百家之长,更容易在后续生态落地上有不错表现。当然,Escrow 和纠纷解决还挂着 coming soon,这些后续的商业场景落地才是决定标准之后,生态会怎样的关键。 来源链接 Emperor Osmo 🐂 🎯 04-29 21:57 The rsETH dust is settling.
+
+And the liquidity tells an interesting story.
+
+Over the past week, capital didn't just run; it rotated. Here's where it went:
+
+Lending is quietly ripping
+
+While Aave bled -14% TVL under the weight of bad debt exposure, the rest of lending surged:
+
+- @sparkdotfi +17% → $5.2B TVL
+- @Dolomite_io +35%
+- @maplefinance +22% → $1.7B TVL
+
+No one's talking about risk curators winning.
+
+- @SentoraHQ+33% → $1.55B TVL
+- @Rockaway_X+23%
+- @kpk_io +246%
+
+Liquid staking is catching the flight to safety bid
+
+Liquid restaking is bleeding, while traditional LSTs aren't. The spread between them will widen as the rsETH saga drags through governance.
+
+$stETH is the cleanest expression of this trade. $LDO is the levered version.
+
+Some trade thesis:
+Long $LDO as a flight-to-safety LST narrative.
+Long $SPK with Sparklend eating Aave's displaced TVL.
+Long $MPL private credit attracting derisking capital.
+
+Also watching $ENA, as TVL is down 28% in 7 days, and USDe supply is contracting. AI 翻译 来源链接 Ignas | DeFi 04-29 21:39 DeFi needs new high-yield, high-risk products onchain.
+
+Everyone knows DeFi yields are too low for the risks we take, so while we reduce exploit risks on one side, we need new financial primitives for high yield.
+
+The demand for these products already exists.
+
+Despite the risks the demand for high yield products is high:
+
+• High yield corporate: ~7-9%
+• Private credit: ~8-12%, some strategies up to 15%
+• Private equity: ~12-18% (7-10 year lockups)
+
+In contrast, stablecoins yield between 3% to 5% and that's because rsETH hack temporarily increased yield.
+
+Seriously, DeFi risk profile looks good when you compare to private credit: illiquidity, years of lockups, unclear valuations and now withdrawal limits.
+
+But private credit still attracted $1.5T anyway because 8-12% on USD is hard to find elsewhere.
+
+That could be our target group currently underserved onchain.
+
+----
+
+We had amazing yields but the old yield model was reflexive.
+
+Bull markets push leverage demand up, which pushes yield up.
+
+Bear markets run the loop in reverse: TVL leaves, leverage demand collapses, yields compress.
+
+Emissions and points were really fun but temporary. The yield is gone when emissions stop, and mercenary capital leaves after TGE.
+
+We need to leave this circular economy.
+
+One innovation is undercollateralized lending but it's hard without identity.
+
+Maple tried this in 2021 and got rekt with ~$36M in bad debt from 3AC, Alameda etc. They stopped it now.
+
+Centrifuge loans also get rekt often but that's a risk lenders should be willing to take.
+
+Anyway, seems that the current innovation is still at importing TradFi yield instead of building crypto yield.
+
+Ethena's USDe with perps funding rates is truly unique. But even they are relying more on TradFi yields recently.
+
+Another recent 'innovation' is RWAs wrapping emerging market stables paying 10% local rates (with USD delta-neutral strategies). E.g. Brix on MegaETH.
+
+Tokenized stocks potential is also underdeveloped but will help:
+Borrow against tokenized SPX500 without selling which brings crypto native borrower demand but with real world collateral.
+
+Still early.
+
+What's actually missing is crypto native yield primitives.
+
+Something like:
+
+• Uniswap LP pools were the OG (and ETHlend). Yield from swap fees, paid by people actually trading. Still relies on crypto cycles but should reduce if payments increase (due to multiple stablecoin swaps required)
+
+• Fluid turns debt into LP positions. The borrowed liquidity also earns trading fees.
+
+• Liquity's BOLD pays yield from stability pool deposits and liquidation discounts.
+
+• Pendle splits yield-bearing assets into principal and yield tokens. Created a yield-trading market that didn't exist before.
+
+• Perp DEX LP vaults like Hyperliquid HLP. LPs earn from trader losses and funding rates.
+
+• Jito style MEV captured at the staking layer.
+
+The risk profile of these products is higher than wrapped T-bills.
+
+But they should give much higher yields.
+
+Private credit teaches that institutions are good at selling degen yield to their customers. DeFi could do the same.
+
+Hope we can find 10%+ yields from onchain mechanics soon.
+
+This will attract a new group of people, pump TVL and our bags as a result. 来源链接 CM 04-29 20:12 Saturn不到一个月吸纳了1亿美金,ethena曾靠捕获资金费率催生出百亿规模,DBS这个赛道也有机会,而basis trade的问题是会受限于规模增长后的市场容量瓶颈,STRC的收益不会随着规模扩大而被压缩。
+
+其实ethena这套逻辑不算被证伪,它只是无法单纯依靠basis trade来做出一个主流稳定币,
+
+这个策略需要在一定的容量下运行,同时需要随市场环境来调整策略。
+
+而基于STRC的策略理论上没有这个限制,反而随着规模增长,微策略能融得更多资金,增持BTC越多,市场信心增强STRC作为信用工具的风险感知越低。
+
+只要微策略这个飞轮还在转,这套逻辑就能存在。
+
+运营模式是,Galaxy负责在场外购买STRC,Clear Street负责托管和清算,Securitize负责合规代币化。在defi市场中,PT-USDat 8%收益,PT-sUSDat 12%收益,但在链上安全性备受考验的时期,市场情绪太差了,如果在链上流动性活跃阶段,应该不止现在这个增长速度。 来源链接 Justin Bons 04-28 23:30 HYPE has devils hiding in the details:
+
+Co-located low node count, off-chain ordering & it is closed source!
+
+Yet, dismissing it as "centralized" is foolish, as its core design is decentralized!
+
+HYPE is decentralizing more, racing SOL to win. Pay attention or get left behind: 🧵
+
+The reason why HYPE has been so successful, leading the charts in fees, is that their product is superior to everyone else's, including SOL's!
+
+SOL's leadership is well aware of this & its future upgrades, Alpenglow & MCP, are meant to close that gap
+
+In the meantime, HYPE has been running unopposed within its particular niche, which includes Perp trading & RWA's!
+
+The Latency Race:
+
+HYPE currently only has 24 validators, most of which are located in the same data center in Tokyo. This is an extreme degree of centralization! Despite the validators themselves still being permissionless
+
+This happened because of the high demand for low latency. We will not defend this design; however, we do still have to recognize the market demand for lower latency
+
+It gets exciting when we realize that both SOL & HYPE want to achieve such low latency within a fully decentralized design environment. It then becomes a question of who gets there first!
+
+Fake It Till You Make It:
+
+The truth behind HYPE is that people are not trading on-chain at all. Their orders are getting matched in the mem-pool & are only included on-chain later
+
+Most people cannot tell the difference; that is how HYPE managed to offer a superior product. They took shortcuts others were unwilling to make. Which, honestly, can also be said for SOL during the early days
+
+However, contrary to my own expectations. As I was a SOL critic at that time. SOL fixed all of its issues & managed to take the lead in usage. Convincing me in the end to pivot & support the project
+
+HYPE is also saying & doing all of the right things, giving us a clear path towards full decentralization in its future
+
+The Prize:
+
+Make no mistake, whoever wins this race wins the entire crypto game!
+
+The use cases these chains cover collect the vast majority of fees. Which is what ultimately pays for decentralization, security & scarcity
+
+That means, from an evolutionary perspective, whoever comes out on top of this competition. Becomes "Bitcoin 3.0"; the most decentralized & performant chain
+
+The blockchain trilemma was effectively solved years ago. The trade-off space now entirely revolves around latency instead
+
+Trillion Dollar Questions:
+
+Will SOL close the gap before HYPE fixes all of its problems? Or will HYPE decentralize before SOL catches up? These are the trillion-dollar questions
+
+HYPE is committing to open-sourcing the codebase & moving trading fully on-chain. While increasing & better distributing their validators globally
+
+Do we bet on the more decentralized chain, which is catching up in performance? Or do we bet on the more performant chain, which is catching up on decentralization?
+
+Or maybe it comes down to which team we trust more to get us across the finish line first. Or what technical challenges are harder or easier to overcome? It is a combination of all of these factors that will determine the ultimate winner
+
+Conclusion
+
+All that matters in the end is that we, the people, get a fully permissionless, decentralized & performant chain at scale. How we get there matters far less in the grand scheme of things
+
+The crypto revolution is inevitable exactly because of the type of utility SOL & HYPE offer the world. Building competitive products for mass adoption is the only way we can make a real impact
+
+That is why this should all matter more to the cypherpunk movement, as only highly performant & decentralized chains can liberate the world. By making financial sovereignty & privacy available to all! 🔥 来源链接 Robbie Petersen 04-29 01:12 The biggest opportunity in fintech today is using stablecoin virtual accounts + cards to run the Ramp playbook globally
+
+Ramp is valued at 32B and their entire business is US-based – a market where (1) dollars are the local currency and (2) most businesses already have some expense management software
+
+Outside of the US, there is a massive delta between demand and penetration of dollar business banking wrapped in software (expense management, AP/AR, ERP)
+
+It will be obvious in 5+ years that the killer use case for stablecoins was closing this delta at a speed and scale that wasn't possible before
+
+Most importantly, these platforms make for exceptional businesses
+
+Owning spend at the card layer is by far the most valuable layer of the stack as you clip interchange on every dollar spent. And once you're embedded into finance workflows, switching costs are incredibly high AI 翻译 来源链接 JackYi 04-28 21:19 一级市场决定性因素是团队,而赌团队正确和清真大概率会失败,BTC中本聪花费接近0,ETH融资小几百万美金,泰达印象里早期融资不多(B网债转不算),币安融资几千万美金。而现在天王级项目动不动几亿美金甚至几十亿美金融资,而且讲究的一线机构背书,但是成功的没有几个。投资者需要对这些虚无的名头去魅了,真正去了解团队和创始人,才是一级投资的核心价值。遇到错误的项目和人,要及时止损,把时间和精力投入正确的事情。 来源链接 Stacy Muur 04-28 23:53 RWAs used to be pretty straightforward.
+
+Take a real-world asset, wrap it in a legal structure, then issue a token.
+
+After that, you would mostly spend your time proving the asset actually exists through audits.
+
+Don’t get me wrong, I think that’s still the ethos but the market has moved past simple exposure.
+
+The more interesting part is whether that exposure turns into something useful inside of DeFi, like collateral, yield, liquidity, or trading infrastructure.
+
+For reference, @DefiLlama shows around $27B in total onchain RWA market cap, while DeFi Active TVL sits at only around $1.95B.
+
+What that means is that there’s already a decent amount of real-world asset value onchain, but DeFi has only absorbed a small part of it so far.
+
+If a larger share of that supply starts getting used inside DeFi, it will likely bring deeper TVL, higher lending activity, and more real-asset-backed strategies.
+
+So I think the next phase is more about existing TradFi assets getting upgraded with onchain settlement and DeFi-style utility.
+
+Some of the strongest RWA sectors today are:
+
+→ Tokenized funds: $13.5B, biggest category
+→ Commodities: $5.9B, mostly tokenized gold
+→ Private credit: $4.6B, where the yield story gets interesting
+→ Tokenized stocks: grew from $200M to $1.2B
+→ Real estate: $300M, still small because standardization is hard
+
+To me, this shows where crypto is heading and it's closer to real assets being traded and settled through onchain payment rails.
+
+Now I think the most interesting part is what happens after those assets make it onchain. AI 翻译 来源链接 蓝狐 04-28 11:26 昨天简单提下AI与Crypto在技术和社会底层的深度联系,今天换个角度,说个最简单粗暴、却可能是支撑BTC/ETH价值最有力的现实逻辑。
+
+如果AI继续加剧全球收入不平等,全球最富有的人(尤其是科技/AI受益者),大概率会把资产的1%-5%配置到加密资产(主要是BTC,也会有部分外溢到ETH)。
+
+他们目的很简单:获得真正的资产自主权(self-sovereignty)——像黄金一样保值,但比黄金更容易存储、转移、跨境流动,且无单一机构可没收。
+
+现实案例已经发生:2026年4月10日,OpenAI的Sam Altman旧金山豪宅遭燃烧瓶袭击;两天后又遭袭。两次袭击均与反AI情绪直接相关。目前硅谷大佬们的安保支出明显上升。极端不平等引发的社会风险,已让科技富豪们感受到“体系脆弱性”。
+
+这部分超级富翁是AI时代最大赢家,通过AI芯片、云计算、大模型等实现财富爆炸式增长,同时也担心伴随而来的政策、税收和社会动荡,因此急需“自保”资产。BTC的去中心化、不可没收、自托管特性,正好完美契合。
+
+下面我们来简单看看可能给BTC带来的购买消耗量(为简化计算,这里暂不计算外溢到ETH部分,仅以BTC为例估算)
+
+仅全球亿万富翁(Forbes 2026世界亿万富翁榜,3月1日数据)来计算:
+
+•  人数:3,428位(创纪录,比2025年增加400位)
+
+•  总净资产:20.1万亿美元(创纪录,较上年增加4万亿美元)
+
+•  其中美国989人,中国610人(含香港)。
+
+假设配置1%-5%,并按平均买入价10万美元/BTC计算(流通供应量约2002万枚):
+
+•  1%配置:20.1万亿 × 1% = 2010亿美元 → 消耗BTC ≈ 201万枚 → 占流通量 ≈ 10%
+
+•  5%配置:20.1万亿 × 5% = 1.005万亿美元 → 消耗BTC ≈ 1005万枚 → 占流通量 ≈ 50%
+
+如果扩展到全部超高净值人群(UHNWIs,净资产3000万美元以上,Knight Frank 2026 Wealth Report最新数据:全球713,626人,总财富约60万亿美元。注意:这已包含全部亿万富翁)
+
+•  1%配置:60万亿 × 1% = 6000亿美元 → 消耗BTC ≈ 600万枚 → 占流通量 ≈ 30%
+
+•  5%配置:60万亿 × 5% = 3万亿美元 → 消耗BTC ≈ 3000万枚(已远超当前流通量)
+ → 理论占流通量 ≈ 150%+(即便买入均价为30万美元,也可占据流通量的50%,产生1000万枚的消耗需求)
+
+ETH外溢情况:即使这些顶级富豪主要配置BTC(因其“数字黄金”属性最匹配自主权需求),也会有约15-20%左右的外溢到ETH(智能合约、机构级应用等)。
+
+按20%估算,在5%总配置场景下,ETH可能额外吸纳数千亿美元资金,但相比BTC仍是次要补充。这也会给ETH带来源源不断的支撑。
+
+即便把所有人平均买入价拉高到30万美元,BTC的潜在消耗量依然巨大。这还没算上普通百万富翁的跟进效应。
+
+总言之,
+
+在AI财富集中时代,这种AI和Crypto的“另类联系”越来越现实:少数人财富暴增,他们有迫切感,有很大概率把一小部分资产“脱离”传统金融体系。BTC(以及少量ETH)正好提供黄金般的保值性+现代便利性。
+
+假设1%-5%的配置真的发生,大概可产生200万至2000万枚BTC的潜在需求(具体数据根据买入均价和分批执行而定),将是加密市场有史以来最重磅的个人/机构买盘之一。
+
+它不依赖任何叙事,而是来自最理性、最有资源的人对“安全与自主权”的真实需求。 来源链接 Route 2 FI 04-27 22:06 The @KelpDAO incident response is a relevant example of how DeFi protocols are handling these situations. 
+
+Contracts were paused within 45 min of the initial event, likely preventing an additional $95M in losses, with early coordination alongside groups like SEAL-911 as the broader DeFi United recovery effort took shape.
+
+What stands out from a balance sheet perspective is Kelp’s decision to commit 2,000 ETH (~$4.6M) to the recovery fund. Based on their last ~$10M funding round, this represents a significant share of their capital base. 
+
+In comparison, some larger ecosystem participants, including LayerZero, have not yet publicly detailed capital commitments or their role in the recovery process.
+
+Kelp also kept rsETH paused until there was alignment on a recovery approach covering both mainnet and L2 users, rather than reopening earlier. At the same time, questions remain around root cause and infrastructure responsibility, with limited detail so far on the LayerZero side.
+
+Still developing, but gives some signal into how coordination, capital allocation, and responsibility are being approached in practice rn. AI 翻译 来源链接 Lorenzo Valente I @Consensus May 4-8 04-28 02:47 We've been thinking about the blockchain trilemma wrong for years.
+
+The "Security" corner was never really about hacks, it was about conensus mechanism security (PoW/PoS attacks). But in practice, billions have been lost not to 51% attacks, but to smart contract exploits, bridge hacks, and protocol vulnerabilities.
+
+The real trilemma institutions care about isn't theoretical consensus theory. It's:
+→ Can my assets get drained by a buggy contract? 
+→ What are my actual risk exposures and how are they mitigated? 
+→ Is my counterparty's identity verifiable?
+
+We've been optimizing for the wrong definition of security while the actual attack surface kept expanding.
+
+The next generation of chains won't win by solving Nakamoto's trilemma. They'll win by solving the one that actually costs people money. AI 翻译 来源链接 Paul Frambot 🦋 04-27 14:58 Spent the last week calling the largest institutions to get their read on the DeFi situation.
+
+Key takeaways:
+1- Institutional interest isn't going away, for a simple reason: distributors aren't going away. Massive AUM, payments, and loans are coming onchain. Every fintech wants to move fully onchain. As an institution, you don't have a choice.
+
+2- That said, they've completely lost trust in pool/hub models. Institutions and distributors want control: over the code, over the risk, over the compliance. With the flexibility to isolate what they want, while plugging into the global network of liquidity that's compatible with them.
+
+The promise of an open financial system is too big to fail: not because of ideology, but because it's going to create an immense amount of value for everybody involved. AI 翻译 来源链接 雨中狂睡SleepintheRain 04-24 10:59 接之前的话题。
+
+我个人觉得 Binance 选择扶持 Predict 也是出于与 Hyperliquid Hip-4 的竞争。Polymarket 不是 Binance 的竞争对手,Hyperliquid 才是。这个操作也是对 Binance 和 BSC 生态的补足,它需要将资产的定价权牢牢控制在自己手里。
+
+在交易所这个生态位 Binance 已是进无可进,所以它才会在链上搞这么多东西,一是补足 BSC 生态,以应对其他平台的竞争,二是持续为交易所制造资产进行输血。比如 Alpha+Aster+合约的组合——这是对二线交易所的降维打击。Aster 虽然在捕获粘性用户方面还略有不足,但也给了狗庄操盘的舞台,正在努力找到独属于自己区别于 Hyperliquid 的生态位。最近上线 $ASTEROID 就是一个很好的尝试。
+
+而 Four 和中文 meme 则是对 Solana 的吸血鬼攻击。
+
+从中文 meme & Four 到 Alpha、Aster 和合约/现货这条路已经走通了。我觉得接下来就是逐步培养用户在生态中的粘性,通过各种活动把用户留在 Binance Wallet(还可以应对 OKX Wallet 的竞争),而不只是 PVP。这是一个一站式解决方案。所以才会有 Four 和 Predict 的联动。
+
+用户只需要通过同一钱包地址在 Four 和 Predict 两个平台各完成 100USDT 交易量(Four 的交易量要求在 Bonding Curve 阶段完成),即可获得 100 USDT 抽奖券,总共15000刀总奖池,150个中奖名额。
+
+类似这样的活动,未来肯定还会有。这种通过设定规则(同一地址活动、Binance Wallet 补贴 Predict Gas)的方式,能够有效地将用户留在自己的产品生态当中,以应对其他平台的竞争。
+
+目前来看,这样的策略是有效且成功的。链上生态将会成为未来各平台主要的竞争点,Hyperliquid 也在逐步推进此类进展(Vault 上链),但目前其 EVM 生态仍处于初期阶段。 来源链接 BITWU.ETH 🔆 04-24 11:30 从结果看,Spark @sparkdotfi 几乎是这次 Aave 事件里最大的赢家:
+
+🔸Aave TVL 从 400 多亿美元一路跌到 280 多亿美元,几天内流出 150 亿美元级别资金;
+
+🔸Spark 同期 TVL 从 70 多亿美元冲到 94.26 亿美元,净存款涨到 52.58 亿美元,费用也从 8.26 万美元提升到 14.64 万美元。
+
+🔸与此同时,Upbit 上线 $SPK ,48小时币价翻倍。
+
+这是一次很典型的难民交易,Spark 稳稳接住了!
+
+很神奇的是,分水岭其实早在 1 月 29 日就已经埋下了,几乎就是两套治理逻辑的分叉点。
+
+同一天,Aave 和 Spark 对 rsETH 做了完全相反的选择:
+
+1⃣Aave 选择上线 rsETH E-Mode,LTV 拉到 93%,目标很明确:把 WETH 利用率做上去,吸引更多资金回来。
+
+2⃣Spark 则认为 rsETH 使用率低、用户集中度高、单一钱包主导,选择停止 rsETH 新供应并清退市场。
+
+三个月,从主动放弃一块肥肉,到如今最佳的避险资金安全港,市场重新理解了 Spark,开始认可 Spark,带来流量的同时,TVL、费用、巨鲸迁移、代币重估,都是这个结果的自然延伸。
+
+我觉得这可以直接印证一个事实:
+
+风控能力,同时也是一种增长能力。
+
+而这一切的核心,都在 Sam @hexonaut 这篇风控哲学中得到了完整体现! 来源链接 Ignas | DeFi 04-24 02:51 Lido proposes 2,500 stETH to the rsETH relief fund.
+
+Total hole is 112,204 rsETH unbacked (~$258M at current ETH price).
+
+So we have:
+
+- Arbitrum froze 30,766 ETH from the exploiter (~$71M)
+
+- Lido 2,500 stETH (~$5.75M)
+
+- Aave has $181M treasury: $62M ETH correlated, $52M stablecoins, $54M in AAVE (probably won't use it as it dumps price). So ~$114M realistically deployable?
+
+No number committed yet.
+
+Even if Aave puts up the full $114M, you're at $191M covered. Gap still ~$67M.
+
+Not great not terrible.
+
+Kelp and LayerZero caused this (whatever has more fault) but Aave suffers the most. Lido, too.
+
+Kelp and L0 are yet to publicly committed $$$ but Kelp keeps posting some vague posts saying nothing at all. ugh.
+
+And Lido only deploys if the fund is fully raised! There's still a gap.
+
+If it isn't, their stETH isn't used and EarnETH ends up exposed to 9k ETH in losses.
+
+@justinsuntron got some $67M USD to spare? AI 翻译 来源链接 蓝狐 04-23 17:34 Messari 这篇报告有个很有意思的概念叫“资本生产力”。
+
+核心意思就是:存入 DEX/Perp 里的钱不再闲置躺平,而是可以同时产生收益。
+
+GRVT 作为典型例子,在普通 DEX(如 Uniswap、GMX)里,保证金大部分时间是闲置的钱;但在 GRVT 里,同一笔钱可以一边交易开仓、一边自动赚利息(最高 11% APY)。
+
+它的核心创新之一是 Yield Layer(收益层)+ 统一保证金(One Balance):存入 USDT 后,闲置部分自动被再抵押到 Aave 等 DeFi 协议赚真实收益,让交易保证金真正“活”起来,一边押注方向、一边躺着收钱。
+
+这种设计有效推高了资金留存:TVL 从年初 5880 万涨到 8040 万美元(YTD +36.8%);OI 从约 2.94 亿涨到 4.51 亿美元(YTD +53.4%),最高到过 5.6 亿;2026 年日成交量稳定在 6.5 亿~26 亿美元,在今年第一季度市场淡季有逆向增长的趋势。 来源链接 Haotian | CryptoInsight 04-23 16:39 跟朋友聊到了当下的行情,有一个很反直觉的感受,宏观面一堆利空,美伊战争悬而未决,沃什听证会发言又暗藏凶险,布伦特原油也在悄悄抬头,但似乎二级市场变得活跃起来了。为什么?逼空迫在眉睫,因为,眼下的Crypto就是彻彻底底一个“大空头”市场:
+
+1)技术叙事被证伪后,只专注PVP投机的互割市场根本就没了增量岂不是空头市场?
+
+2)散户以做Holder为耻辱,不愿意持有任何山寨币的市场,没了价值的外衣只剩虚无诈骗的内核,可不就是空头市场?
+
+3)交易所新上架代币大凡拉盘就被认定为做市商作妖收割的市场,散户都头铁跟野庄玩跑得快游戏了,还不算是空头市场?
+
+4)一次以往很普遍的黑客攻击事件,互相甩锅,瞎鸡拔膏,竟被发酵成一次DeFi史上最大的信仰危机了,连DeFi都不Cool了,这不就是空头市场?
+
+5)一个个币圈优秀人才渐次退出,只留下尔虞我诈蝇营狗苟,老韭菜、理想主义者提及Crypto眼神里再也无光的市场难道还不是空头市场?
+
+Note:话说回来,无论好的坏的,当市场形成空前一致性“共识”的时候,恰恰是新一轮洗牌机遇的开始? 来源链接 JackYi 04-23 09:41 过去加密VC和项目消亡潮,其中有个核心原因,就是融资资金基本消耗在:养团队开发毫无用处的web3产品,其中最大的误区就是对标web2产品,本质上web3是一个金融行业,不需要去重复开发web2产品,过去加密行业最成功的企业都是金融产品,从稳定币,交易所到支付等成功企业兼是。现在AI时代到来,一是不需要大融资招团队,二是AI➕金融处于新的机会,我们相信优秀的创始人带几个精英就可以成就顶级的公司,这是目前一级投资最大机会。 来源链接 土澳大狮兄BroLeon | 🔶BNB | 04-23 12:45 我是早上看到王纯这个帖子才加仓 $SPK 的。
+
+这波 @aave 的危机正好从另外一个角度印称了 @sparkdotfi 团队在风控上的先知先觉,资金的大规模流出AAVE去Spark也证明了基本面上大家在用脚🦶🏻投票。
+
+而 $SPK 被韩所上,我不觉得是自己交了钱,更像是热度和市场倒逼韩所主动发掘了这个之前被低估的Defi老炮。
+
+在上了韩所后OI也没有异常堆积,只能说明这波上涨📈是近期少有的,不由主动MM驱动的散户共识达成的。
+
+现在 $AAVE 的FDV还有15亿, $SPK 只有5亿,其中Mcap只有1.33亿,如果Aave的事情继续没有进展,那我觉得市值双向奔赴可能还会继续。
+
+其实大部分不关心Defi的散户并不知道发生了什么,或许还会有滞后效应,先继续拿一阵子看看。 来源链接 Stacy Muur 04-23 14:40 What’s happening right now does feel like crypto going through a brutal correction.
+
+Think about it:
+
+→ Max euphoria
+→ Shortcuts get exposed
+→ The ecosystem gets a reality check
+→ People go back to fundamentals
+
+What happens after?
+
+Well, if history tells us anything, people called these dead too:
+
+- DeFi TVL: $55B (2022) → $270B (2025)
+- Stablecoin market cap: ~$120B (2023) → record $251.7B (2025)
+- Tokenized Treasuries: $1.3B (2024) → $13.8B (2026)
+- DEX market share: 6.0% (2021) → 21.2% (2025)
+
+I know we're hurting rn, but I think this is where the teams with real products start to stand out.
+
+IMO, this is just the beginning. AI 翻译 来源链接 日历 5 月 5 日 查看更多 暂无重要事件 首页 快讯 专题 专栏 Event Wiki 发现 工具 日历 Foresight Loong Solana 一键已读 系统通知 copyright © 2022 - 2026 Foresight News

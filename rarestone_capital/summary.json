@@ -1,0 +1,116 @@
+{
+  "company_url": "https://www.rarestone.ventures",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://rarestone.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 1152,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://rarestone.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rarestone.ventures/capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 145,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rarestone.ventures/articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rarestone.ventures/labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://rarestone.ventures/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 652,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rarestone.ventures/category/capital",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rarestone.ventures/category/features",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rarestone.ventures/category/labs",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rarestone.ventures/articles/rarestone-announces-incubation-of-innovative-launch-tools-platform-zap",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rarestone.ventures/articles/rarestone-announces-investment-and-partnership-in-galaxis",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rarestone.ventures/articles/rarestone-announces-investment-and-partnership-with-defispot",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rarestone.ventures/articles/rarestone-announces-investment-and-strategic-partnership-with-ringfence",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

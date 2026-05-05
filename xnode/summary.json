@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.thexnode.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thexnode.com/",
+    "zh": "https://thexnode.com/cn/home/"
+  },
+  "translated": 0,
+  "total_word_count": 9633,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "sustainable": 6,
+    "energy": 5,
+    "sustainability": 4
+  },
+  "pages": [
+    {
+      "url": "https://thexnode.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 959,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thexnode.com/our-services/values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thexnode.com/cn/our-services/values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thexnode.com/our-services/venture-building-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 691,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://thexnode.com/our-services/inbound",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1278,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://thexnode.com/our-services/outbound",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 822,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://thexnode.com/our-services/venture-building",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 707,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://thexnode.com/our-services/city-innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 700,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://thexnode.com/our-services/corporate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1091,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://thexnode.com/mentors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 466,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thexnode.com/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thexnode.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 366,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thexnode.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thexnode.com/cn/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 554,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thexnode.com/affiliates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "company_url": "https://www.merahputih.co.id",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 2193,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://merahputih.co.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://merahputih.co.id/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://merahputih.co.id/news",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://merahputih.co.id/news?page=1",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://merahputih.co.id/news?page=2",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://merahputih.co.id/news?page=3",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://merahputih.co.id/news?page=4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

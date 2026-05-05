@@ -1,0 +1,46 @@
+{
+  "company_url": "https://www.phablo.ai",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://phablo.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 1422,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "environments": 4
+  },
+  "pages": [
+    {
+      "url": "https://phablo.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 475,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://phablo.ai/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 397,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://phablo.ai/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 550,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "company_url": "https://www.lightstonevc.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lightstonevc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13746,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "waters": 2,
+    "preserve": 1,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://lightstonevc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8600,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://lightstonevc.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5146,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waters": 1,
+        "preserve": 1,
+        "natural": 2
+      }
+    }
+  ]
+}

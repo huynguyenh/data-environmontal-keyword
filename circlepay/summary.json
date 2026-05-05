@@ -1,0 +1,40 @@
+{
+  "company_url": "https://www.circlepay.me",
+  "crawl_status": "partial",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "zxx": "https://circlepay.me/"
+  },
+  "translated": 0,
+  "total_word_count": 754,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://circlepay.me/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://circlepay.me/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://circlepay.me/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

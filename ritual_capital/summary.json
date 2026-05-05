@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.ritualcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ritualcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 20900,
+  "env_word_count": 29,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "wasting": 2,
+    "sustainable": 7,
+    "wasted": 3,
+    "energy": 1,
+    "environments": 2,
+    "natural": 6,
+    "waste": 2,
+    "environment": 5,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://ritualcapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 617,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ritualcapital.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16271,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "sustainable": 5,
+        "wasted": 3,
+        "energy": 1,
+        "environments": 2,
+        "natural": 4,
+        "waste": 2,
+        "environment": 5,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ritualcapital.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ritualcapital.com/how-we-help",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ritualcapital.com/marketing-toolkit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ritualcapital.com/companies/caladanbio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 397,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://ritualcapital.com/companies/outset",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ritualcapital.com/companies/agentive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://ritualcapital.com/companies/automorphic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ritualcapital.com/companies/drymerge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ritualcapital.com/companies/granzabio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 479,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ritualcapital.com/companies/magicstory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ritualcapital.com/companies/metalware",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ritualcapital.com/companies/parcelbio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ritualcapital.com/companies/piramidal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

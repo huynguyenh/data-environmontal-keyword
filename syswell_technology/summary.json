@@ -1,0 +1,108 @@
+{
+  "company_url": "https://www.syswelltech.com",
+  "crawl_status": "partial",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.syswelltech.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2089,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environmental": 2
+  },
+  "pages": [
+    {
+      "url": "https://syswelltech.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syswelltech.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 547,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://syswelltech.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syswelltech.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syswelltech.com/syswell-technology-secures-seed-investment-from-and-forms-strategic-partnership-with-kajima-corporation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syswelltech.com/education",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 539,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syswelltech.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syswelltech.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syswelltech.com/shop",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syswelltech.com/category/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syswelltech.com/author/syswelltech_admin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

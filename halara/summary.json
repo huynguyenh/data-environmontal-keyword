@@ -1,0 +1,96 @@
+{
+  "company_url": "https://www.halara.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thehalara.au/?_switch_domain=VN_USD_au",
+    "es": "https://thehalara.com.mx/?_switch_domain=VN_USD_au",
+    "de": "https://thehalara.de/?_switch_domain=VN_USD_au",
+    "fr": "https://thehalara.fr/?_switch_domain=VN_USD_au",
+    "nl": "https://eur.halara.com/?locale=nl&_switch_domain=VN_USD_au",
+    "fi": "https://eur.halara.com/?locale=fi&_switch_domain=VN_USD_au",
+    "nb": "https://eur.halara.com/?locale=nb&_switch_domain=VN_USD_au",
+    "sv": "https://eur.halara.com/?locale=sv&_switch_domain=VN_USD_au",
+    "da": "https://eur.halara.com/?locale=da&_switch_domain=VN_USD_au",
+    "it": "https://eur.halara.com/?locale=it&_switch_domain=VN_USD_au",
+    "is": "https://eur.halara.com/?locale=is&_switch_domain=VN_USD_au",
+    "hr": "https://eur.halara.com/?locale=hr&_switch_domain=VN_USD_au",
+    "sl": "https://eur.halara.com/?locale=sl&_switch_domain=VN_USD_au",
+    "sk": "https://eur.halara.com/?locale=sk&_switch_domain=VN_USD_au",
+    "el": "https://eur.halara.com/?locale=el&_switch_domain=VN_USD_au",
+    "lt": "https://eur.halara.com/?locale=lt&_switch_domain=VN_USD_au",
+    "pt": "https://eur.halara.com/?locale=pt&_switch_domain=VN_USD_au",
+    "et": "https://eur.halara.com/?locale=et&_switch_domain=VN_USD_au",
+    "bg": "https://eur.halara.com/?locale=bg&_switch_domain=VN_USD_au",
+    "lv": "https://eur.halara.com/?locale=lv&_switch_domain=VN_USD_au",
+    "cs": "https://eur.halara.com/?locale=cs&_switch_domain=VN_USD_au",
+    "hu": "https://eur.halara.com/?locale=hu&_switch_domain=VN_USD_au",
+    "ro": "https://eur.halara.com/?locale=ro&_switch_domain=VN_USD_au",
+    "pl": "https://eur.halara.com/?locale=pl&_switch_domain=VN_USD_au",
+    "tr": "https://eur.halara.com/?locale=tr&_switch_domain=VN_USD_au",
+    "ja": "https://thehalara.jp/?_switch_domain=VN_USD_au",
+    "ko": "https://thehalara.co.kr/?_switch_domain=VN_USD_au"
+  },
+  "translated": 0,
+  "total_word_count": 673,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.89%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "waste": 4
+  },
+  "pages": [
+    {
+      "url": "https://thehalara.au/?switchSite=M_To_AU&_switch_domain=VN_USD_au",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thehalara.au/pages/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 644,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "waste": 4
+      }
+    },
+    {
+      "url": "https://thehalara.au/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thehalara.au/activity/halara-flex-pant",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thehalara.au/activity/halara-flex-denim",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thehalara.au/pages/fabrics2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

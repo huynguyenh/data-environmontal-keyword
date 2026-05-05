@@ -1,0 +1,102 @@
+{
+  "company_url": "https://www.ambush.capital",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 2943,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "carbon": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://ambush.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambush.capital/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambush.capital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1375,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "carbon": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ambush.capital/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambush.capital/news?6a6a5cd1_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambush.capital/news?6a6a5cd1_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambush.capital/news?6a6a5cd1_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambush.capital/news?6a6a5cd1_page=4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambush.capital/news?6a6a5cd1_page=5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambush.capital/news?6a6a5cd1_page=6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

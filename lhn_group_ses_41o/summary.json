@@ -1,0 +1,184 @@
+{
+  "company_url": "https://www.lhngroup.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.lhngroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7523,
+  "env_word_count": 81,
+  "env_orientation_raw": "1.08%",
+  "env_hits_breakdown": {
+    "energy": 14,
+    "sustainability": 33,
+    "solar": 2,
+    "environment": 4,
+    "sustainable": 4,
+    "environments": 5,
+    "recycling": 4,
+    "waste": 8,
+    "environmental": 4,
+    "carbon": 1,
+    "waterloo": 1,
+    "landscaping": 1
+  },
+  "pages": [
+    {
+      "url": "https://lhngroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "sustainability": 1,
+        "solar": 2,
+        "environment": 1,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://lhngroup.com/about-us/corporate-structure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "energy": 7
+      }
+    },
+    {
+      "url": "https://lhngroup.com/about-us/corporate-structure/facilities-management/energy-subsidiary",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lhngroup.com/sustainability-csr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2079,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "sustainability": 21,
+        "recycling": 4,
+        "waste": 8
+      }
+    },
+    {
+      "url": "https://lhngroup.com/about-us/history/milestones",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 733,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lhngroup.com/about-us/history/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://lhngroup.com/about-us/our-people/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1491,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "environmental": 1,
+        "energy": 1,
+        "carbon": 1,
+        "waterloo": 1
+      }
+    },
+    {
+      "url": "https://lhngroup.com/about-us/corporate-structure/facilities-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "landscaping": 1
+      }
+    },
+    {
+      "url": "https://lhngroup.com/about-us/vision-mission-core-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://lhngroup.com/about-us/our-people/senior-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 911,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "environmental": 3
+      }
+    },
+    {
+      "url": "https://lhngroup.com/about-us/our-people/employees/life-at-lhn-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://lhngroup.com/about-us/corporate-structure/space-optimisation-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://lhngroup.com/transforming-space-building-sustainable-value",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lhngroup.com/about-us/our-people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lhngroup.com/about-us/our-people/employees",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.endiya.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://endiya.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6138,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "sustainable": 6,
+    "climate": 1,
+    "sustainability": 4,
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://endiya.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1854,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://endiya.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 667,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://endiya.com/video/deep-tech-and-sustainability-tie-sustainability-summit-2021",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://endiya.com/video/what-leading-investors-think-about-startup-investments-this-year",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endiya.com/news-articles-external/heart-brain-endiya-pumping-impact-left-right-centre",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endiya.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 126,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endiya.com/media?category=AquaTech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endiya.com/esms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endiya.com/gameon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endiya.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 700,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://endiya.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endiya.com/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endiya.com/media?category=Enterprise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endiya.com/demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 767,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://endiya.com/video/npc-2016-framework-for-early-stage-product-startups-to-get-to-escape-velocity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

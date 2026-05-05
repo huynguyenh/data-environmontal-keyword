@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.cht.com.tw",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "ko",
+  "languages_available": {
+    "zh": "https://cht.com.tw/home/consumer"
+  },
+  "translated": 0,
+  "total_word_count": 46,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://cht.com.tw/home/consumer",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cht.com.tw/zh-tw/home/cht/about-cht/introduction/about-cht",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cht.com.tw/zh-tw/home/cht/esg/sustainable-governance/sustainable-development-vision",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cht.com.tw/home/international/about/service/index.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.c-p.pl",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "pl",
+  "languages_available": {
+    "pl": "https://c-p.pl/",
+    "en": "https://c-p.pl/en/"
+  },
+  "translated": 0,
+  "total_word_count": 4845,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "emitent": 5,
+    "emitenta": 3
+  },
+  "pages": [
+    {
+      "url": "https://c-p.pl/",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c-p.pl/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c-p.pl/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c-p.pl/wazny-komunikat",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 240,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c-p.pl/polityka-prywatnosci",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 1634,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c-p.pl/o-nas",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c-p.pl/relacje-inwestorskie",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c-p.pl/kontakt",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c-p.pl/informacje-uzyskane-w-trybie-art-160-ust-1-ustawy-o-obrocie-instrumentami-finansowymi-2",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c-p.pl/lista-akcjonariuszy-posiadajacych-co-najmniej-5-glosow-na-zwyczajnym-walnym-zgromadzeniu-capital-partners-sa-w-dniu-26-czerwca-2014r",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://c-p.pl/tresc-uchwal-podjetych-przez-zwyczajne-walne-zgromadzenie-capital-partners-sa-w-dniu-26-czerwca-2014r",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emitent": 1
+      }
+    },
+    {
+      "url": "https://c-p.pl/powolanie-osob-zarzadzajacych-na-kolejna-kadencje",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 721,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "emitenta": 2,
+        "emitent": 1
+      }
+    },
+    {
+      "url": "https://c-p.pl/wybor-podmiotu-uprawnionego-do-przegladu-i-badania-sprawozdan-finansowych-za-2014-rok",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emitenta": 1,
+        "emitent": 1
+      }
+    },
+    {
+      "url": "https://c-p.pl/projekty-uchwal-zwyczajnego-walnego-zgromadzenia-capital-partners-s-a-zwolanego-na-dzien-26-czerwca-2014r",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emitent": 1
+      }
+    },
+    {
+      "url": "https://c-p.pl/ogloszenie-o-zwolaniu-zwyczajnego-walnego-zgromadzenia-capital-partners-s-a-na-dzien-26-czerwca-2014r",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emitent": 1
+      }
+    }
+  ]
+}

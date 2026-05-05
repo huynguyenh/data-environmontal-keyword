@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.ctbcholding.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "da",
+  "languages_available": {
+    "zh": "https://ctbcholding.com/content/twhoo/zh_tw/index.html"
+  },
+  "translated": 0,
+  "total_word_count": 98,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://ctbcholding.com/content/twhoo/zh_tw/index.html",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ctbcholding.com/content/twhoo/zh_tw/about-intro/about-group.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ctbcholding.com/content/twhoo/zh_tw/about-intro/about-intro.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ctbcholding.com/content/twhoo/zh_tw/about-intro/about-org.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

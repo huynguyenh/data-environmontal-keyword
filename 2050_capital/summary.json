@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.2050cap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://2050cap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8798,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "environment": 5,
+    "waste": 2,
+    "sustainable": 1,
+    "waters": 3,
+    "wasted": 1,
+    "eroding": 1
+  },
+  "pages": [
+    {
+      "url": "https://2050cap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2050cap.com/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 552,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://2050cap.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://2050cap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2050cap.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1233,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://2050cap.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 575,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2050cap.com/blogs/learnings-unsuccessful-dds-deal-economics-matter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2050cap.com/blogs/deal-opportunities-stormy-weather",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1592,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "waters": 3,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://2050cap.com/blogs/a-note-founder-discipline-character",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://2050cap.com/blogs/learnings-unsuccessful-dds-stick-fundamentals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2050cap.com/blogs/learnings-unsuccessful-dds-deal-timing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 417,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2050cap.com/blogs/learnings-unsuccessful-dds-true-expert-advice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2050cap.com/blogs/cherchez-la-tech-how-spot-google-today",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1906,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "eroding": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://2050cap.com/blogs/thoughts-future-mobility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://2050cap.com/portfolio/2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

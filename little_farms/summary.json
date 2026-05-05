@@ -1,0 +1,178 @@
+{
+  "company_url": "https://www.littlefarms.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://littlefarms.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12250,
+  "env_word_count": 38,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "natural": 24,
+    "water": 3,
+    "preservatives": 1,
+    "energy": 3,
+    "preservative": 2,
+    "air": 2,
+    "contamination": 1,
+    "environment": 1,
+    "watermelon": 1
+  },
+  "pages": [
+    {
+      "url": "https://littlefarms.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2269,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://littlefarms.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 884,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservatives": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://littlefarms.com/little-bellies-roundabouts-corn-12g-604770",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 394,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://littlefarms.com/mt-bogong-walkabout-75g-601740",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 635,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "energy": 1,
+        "preservative": 1
+      }
+    },
+    {
+      "url": "https://littlefarms.com/nightcap-range-walkabout-75g-601741",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 580,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 1,
+        "preservative": 1
+      }
+    },
+    {
+      "url": "https://littlefarms.com/brands/chateau-la-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2734,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "natural": 5,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://littlefarms.com/shop-groceries/pet-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 950,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "air": 2,
+        "natural": 7
+      }
+    },
+    {
+      "url": "https://littlefarms.com/product-substitutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://littlefarms.com/our-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "contamination": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://littlefarms.com/groceries/household/cleaning-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 665,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://littlefarms.com/groceries/household/cleaning-products/house",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 356,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://littlefarms.com/groceries/pantry/granola-cereals/granola-muesli",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 954,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://littlefarms.com/groceries/fruit-vegetables/fruit/melons",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watermelon": 1
+      }
+    },
+    {
+      "url": "https://littlefarms.com/indian-ice-cream-mango-7099",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://littlefarms.com/groceries/dairy-eggs/butter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 646,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

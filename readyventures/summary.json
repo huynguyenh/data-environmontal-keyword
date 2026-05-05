@@ -1,0 +1,84 @@
+{
+  "company_url": "https://www.readyventures.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://readyventures.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 1592,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://readyventures.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://readyventures.com.sg/values.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://readyventures.com.sg/industries.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://readyventures.com.sg/index.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://readyventures.com.sg/team.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 552,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://readyventures.com.sg/post_investment.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://readyventures.com.sg/investment_process.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://readyventures.com.sg/invested_companies.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

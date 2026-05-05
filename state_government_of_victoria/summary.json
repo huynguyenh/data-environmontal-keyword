@@ -1,0 +1,180 @@
+{
+  "company_url": "https://www.vic.gov.au",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vic.gov.au/"
+  },
+  "translated": 0,
+  "total_word_count": 37514,
+  "env_word_count": 59,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "environment": 15,
+    "water": 8,
+    "energy": 10,
+    "preserving": 3,
+    "natural": 1,
+    "waste": 1,
+    "pollution": 1,
+    "environmental": 1,
+    "recycling": 1,
+    "climate": 1,
+    "sustainability": 1,
+    "environments": 10,
+    "preserve": 1,
+    "contaminating": 2,
+    "contamination": 2,
+    "waterways": 1
+  },
+  "pages": [
+    {
+      "url": "https://vic.gov.au/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "water": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://vic.gov.au/environment-water-and-energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "environment": 10,
+        "water": 7,
+        "energy": 8,
+        "preserving": 1,
+        "natural": 1,
+        "waste": 1,
+        "pollution": 1,
+        "environmental": 1,
+        "recycling": 1,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://vic.gov.au/thinking-about-training",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://vic.gov.au/inquiries-and-commissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 891,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vic.gov.au/about-victorian-government",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vic.gov.au/victorian-government-response-royal-commission-casino-operator-and-licence-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1452,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vic.gov.au/royal-commission-management-police-informants-victorian-government-response-and-implementation-plan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 634,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vic.gov.au/victorian-government-response-royal-commission-institutional-responses-child-sexual-abuse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31230,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "environments": 10,
+        "environment": 3,
+        "preserving": 2,
+        "preserve": 1,
+        "contaminating": 2,
+        "contamination": 2
+      }
+    },
+    {
+      "url": "https://vic.gov.au/royal-commission-victorias-mental-health-system-final-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 448,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vic.gov.au/royal-commission-management-police-informants-annual-progress-report-2022-23",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 326,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vic.gov.au/royal-commission-management-police-informants-annual-progress-report-2021-22",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vic.gov.au/royal-commission-management-police-informants-annual-progress-report-2020-21",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vic.gov.au/translated-information-about-new-serious-vilification-offences",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vic.gov.au/sites/default/files/2019-11/Royal_Commission_Victorian_Government_response_table.xlsx",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vic.gov.au/victorian-government-annual-report-2022-royal-commission-institutional-responses-child-sexual-abuse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterways": 1
+      }
+    }
+  ]
+}

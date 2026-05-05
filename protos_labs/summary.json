@@ -1,0 +1,174 @@
+{
+  "company_url": "https://www.protoslabs.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://protoslabs.io/"
+  },
+  "translated": 0,
+  "total_word_count": 19321,
+  "env_word_count": 54,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "environment": 23,
+    "environments": 12,
+    "preserved": 1,
+    "energy": 9,
+    "natural": 1,
+    "watermark": 7,
+    "contamination": 1
+  },
+  "pages": [
+    {
+      "url": "https://protoslabs.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2236,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://protoslabs.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 667,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://protoslabs.io/ai-as-a-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 411,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://protoslabs.io/platform-tour",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1357,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "preserved": 1,
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://protoslabs.io/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 793,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "energy": 9,
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://protoslabs.io/resources/deep-dive-shanya-packer-as-a-service-shanya-crypter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2559,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://protoslabs.io/resources/what-we-learned-building-protos-ai-a-cyber-first-agentic-ai-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 933,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://protoslabs.io/data-protection-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1267,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://protoslabs.io/eula",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2555,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://protoslabs.io/enterprise-architecture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://protoslabs.io/resources/ai-cyber-espionage-anthropic-stops-gtg-1002-attack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 935,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://protoslabs.io/resources/aisuru-botnet-deep-dive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1368,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://protoslabs.io/resources/apt24-badaudio-supply-chain-espionage-campaign",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1368,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "watermark": 7,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://protoslabs.io/resources/axios-npm-supply-chain-compromise-2026-03-31",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1215,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "environments": 2,
+        "contamination": 1
+      }
+    },
+    {
+      "url": "https://protoslabs.io/resources/deep-dive-analysis-collins-aerospace-ransomware-attack-claimed-by-everest-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1431,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

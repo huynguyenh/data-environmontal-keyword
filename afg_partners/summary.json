@@ -1,0 +1,91 @@
+{
+  "company_url": "https://www.afgvc.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://afgvc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5751,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "environments-as-a-service": 1,
+    "environments": 8,
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://afgvc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 721,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments-as-a-service": 1
+      }
+    },
+    {
+      "url": "https://afgvc.com/afg-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://afgvc.com/why-we-invested-adclear",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 891,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://afgvc.com/why-we-invested-replica",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 832,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environments": 8,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://afgvc.com/why-we-invested-reflectiz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 836,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://afgvc.com/why-we-invested-utila",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 694,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://afgvc.com/why-we-invested-v7-labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 950,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://afgvc.com/why-we-reinvested-supercede",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 809,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

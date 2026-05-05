@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.flashlabs.ai",
+  "crawl_status": "partial",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.flashlabs.ai/",
+    "ja": "https://www.flashlabs.ai/ja/",
+    "de": "https://www.flashlabs.ai/de/",
+    "ko": "https://www.flashlabs.ai/ko/",
+    "fr": "https://www.flashlabs.ai/fr/",
+    "zh": "https://www.flashlabs.ai/zh/",
+    "es": "https://www.flashlabs.ai/es/",
+    "sd": "https://www.flashlabs.ai/sd/",
+    "sv": "https://www.flashlabs.ai/sv/"
+  },
+  "translated": 0,
+  "total_word_count": 7461,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "energy": 3
+  },
+  "pages": [
+    {
+      "url": "https://flashlabs.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 692,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flashlabs.ai/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://flashlabs.ai/about-us-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 849,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://flashlabs.ai/ja/about-us?wg-choose-original=false",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://flashlabs.ai/de/about-us?wg-choose-original=false",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://flashlabs.ai/ko/about-us?wg-choose-original=false",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flashlabs.ai/fr/about-us?wg-choose-original=false",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flashlabs.ai/zh-tw/about-us?wg-choose-original=false",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flashlabs.ai/es/about-us?wg-choose-original=false",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://flashlabs.ai/sd/about-us?wg-choose-original=false",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flashlabs.ai/sv/about-us?wg-choose-original=false",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flashlabs.ai/zh/about-us?wg-choose-original=false",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://flashlabs.ai/people-letter/O",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://flashlabs.ai/people-certifications/Certified Ethical Hacker (CEH)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://flashlabs.ai/people-certifications/Certified%20Ethical%20Hacker%20(CEH)/1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

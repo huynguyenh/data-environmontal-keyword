@@ -1,0 +1,176 @@
+{
+  "company_url": "https://www.shandiglobal.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://shandiglobal.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3660,
+  "env_word_count": 42,
+  "env_orientation_raw": "1.15%",
+  "env_hits_breakdown": {
+    "natural": 6,
+    "water": 17,
+    "sustainable": 6,
+    "sustainability": 2,
+    "environment": 1,
+    "carbon": 1,
+    "waste": 1,
+    "energy": 6,
+    "preservatives": 2
+  },
+  "pages": [
+    {
+      "url": "https://shandiglobal.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 578,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://shandiglobal.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://shandiglobal.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 2,
+        "environment": 1,
+        "water": 1,
+        "carbon": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://shandiglobal.com/products/proty-milk-chocolate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "water": 1,
+        "preservatives": 2
+      }
+    },
+    {
+      "url": "https://shandiglobal.com/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shandiglobal.com/products?e-filter-295b77e-product_category=plant-based-meat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shandiglobal.com/products?e-filter-295b77e-product_category=protein-soups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shandiglobal.com/products?e-filter-295b77e-product_category=protein-drinks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shandiglobal.com/products/sprouty-soup-boiled-corn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://shandiglobal.com/products/snacky-popcorn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 5
+      }
+    },
+    {
+      "url": "https://shandiglobal.com/products/chanza",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "water": 7
+      }
+    },
+    {
+      "url": "https://shandiglobal.com/were-thrilled-to-announce-that-we-had-a-successful-of-our-brand-forever",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://shandiglobal.com/spoon-shandi-raises-700000-seed-round-in-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shandiglobal.com/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shandiglobal.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

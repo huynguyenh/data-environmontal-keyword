@@ -1,0 +1,141 @@
+{
+  "company_url": "https://www.skorlife.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://skorlife.com/id/",
+    "en": "https://skorlife.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 13769,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://skorlife.com/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/id/skorpintar",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/blog",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/id/security-policy",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 562,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/siapa-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/skorbantu",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/hubungi-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/en/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1534,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://skorlife.com/who-we-are",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/id/siapa-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/id/bergabung-dengan-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/id/hubungi-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skorlife.com/id/pertanyaan-umum",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 3294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

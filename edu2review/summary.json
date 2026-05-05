@@ -1,0 +1,182 @@
+{
+  "company_url": "https://www.edu2review.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://edu2review.com/"
+  },
+  "translated": 0,
+  "total_word_count": 25465,
+  "env_word_count": 73,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "nước": 38,
+    "hệ sinh thái": 3,
+    "môi trường": 26,
+    "không khí": 1,
+    "tự nhiên": 5
+  },
+  "pages": [
+    {
+      "url": "https://edu2review.com/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 614,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://edu2review.com/about",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 549,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "môi trường": 1,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://edu2review.com/about/team",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1347,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "nước": 7
+      }
+    },
+    {
+      "url": "https://edu2review.com/about/culture",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1256,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "không khí": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://edu2review.com/edumember",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 322,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edu2review.com/danh-gia/trung-tam-anh-van-hoi-viet-my-vus",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3656,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 2,
+        "môi trường": 7,
+        "tự nhiên": 1,
+        "nước": 5
+      }
+    },
+    {
+      "url": "https://edu2review.com/danh-gia/trung-tam-anh-ngu-zim",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 9734,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "môi trường": 10,
+        "tự nhiên": 3,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://edu2review.com/khoa-hoc-nghiep-vu-tai-ho-chi-minh-139283",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 566,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://edu2review.com/cau-hoi-thuong-gap",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 495,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://edu2review.com/reviews/tai-tro-100phan-tram-hoc-bong-germany-gate-lo-trinh-khoi-nghiep-0-dong-tai-chlb-duc-14755.html?utm_source=internal&utm_medium=floating_bar&utm_campaign=germany_gate_2026&utm_content=mobile_sticky_bar",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1913,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "nước": 6
+      }
+    },
+    {
+      "url": "https://edu2review.com/khoa-hoc-tieng-trung-giao-tiep-tai-ho-chi-minh-127337",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 579,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://edu2review.com/danh-gia/trung-tam-izzi-english",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3131,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "môi trường": 6,
+        "tự nhiên": 1,
+        "nước": 5
+      }
+    },
+    {
+      "url": "https://edu2review.com/news",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 434,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://edu2review.com/khoa-hoc-ky-nang-tai-ho-chi-minh-138921",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 496,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://edu2review.com/trung-tam-tu-van-du-hoc-dai-hoc-191728",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 373,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    }
+  ]
+}

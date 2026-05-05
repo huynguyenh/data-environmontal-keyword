@@ -1,0 +1,175 @@
+{
+  "company_url": "https://anthillventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://anthillventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5382,
+  "env_word_count": 36,
+  "env_orientation_raw": "0.67%",
+  "env_hits_breakdown": {
+    "climate": 16,
+    "energy": 2,
+    "sustainable": 8,
+    "sustainability": 5,
+    "air": 3,
+    "waste": 1,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://anthillventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 656,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "climate": 5,
+        "energy": 1,
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://anthillventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 566,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://anthillventures.com/speedscalers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://anthillventures.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://anthillventures.com/programs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 679,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "energy": 1,
+        "waste": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://anthillventures.com/stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthillventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://anthillventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://anthillventures.com/philosophy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 546,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainable": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://anthillventures.com/info/styleguide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 644,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthillventures.com/info/license",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthillventures.com/info/changelog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthillventures.com/mentors/aditya-ghosh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://anthillventures.com/mentors/ajai-kumar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anthillventures.com/mentors/amit-mehta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 333,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

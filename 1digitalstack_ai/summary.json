@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.1digitalstack.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://1digitalstack.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 8208,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "wasted": 5,
+    "environment": 1,
+    "wasteful": 1
+  },
+  "pages": [
+    {
+      "url": "https://1digitalstack.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 883,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://1digitalstack.ai/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 621,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1digitalstack.ai/revstack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1721,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1digitalstack.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1digitalstack.ai/brand-managers-and-pl-owners-copy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1digitalstack.ai/category-managers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1digitalstack.ai/marketing-managers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1digitalstack.ai/breaking-the-mold-mens-shampoo-preferences-redefining-the-shampoo-market-reveals-1digitalstack-ais-exclusive-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 544,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1digitalstack.ai/code-of-conduct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 829,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://1digitalstack.ai/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1001,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasteful": 1
+      }
+    },
+    {
+      "url": "https://1digitalstack.ai/reviniti",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 869,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "wasted": 4
+      }
+    },
+    {
+      "url": "https://1digitalstack.ai/book-a-demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1digitalstack.ai/daas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1digitalstack.ai/revsight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 722,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1digitalstack.ai/brand-managers-and-pl-owners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

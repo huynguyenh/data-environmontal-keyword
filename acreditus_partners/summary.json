@@ -1,0 +1,108 @@
+{
+  "company_url": "https://www.acreditus.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://acreditus.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10552,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "environmental": 3,
+    "water": 1,
+    "sustainability": 2,
+    "energy": 1,
+    "sustainable": 1,
+    "recycle": 1
+  },
+  "pages": [
+    {
+      "url": "https://acreditus.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 365,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acreditus.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 606,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acreditus.com/coreservices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1563,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://acreditus.com/additional-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1145,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://acreditus.com/2021/12/12/%d0%bf%d1%80%d0%b8%d0%b2%d1%96%d1%82-%d1%81%d0%b2%d1%96%d1%82",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acreditus.com/2021/12/14/khalid-howladar-managing-director-founder-of-acreditus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acreditus.com/knowledge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4815,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "energy": 1,
+        "sustainable": 1,
+        "environment": 3,
+        "recycle": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://acreditus.com/typography",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1581,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acreditus.com/category/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

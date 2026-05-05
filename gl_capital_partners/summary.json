@@ -1,0 +1,90 @@
+{
+  "company_url": "https://www.glrecap.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://glrecap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7612,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "environment": 1,
+    "waterfront": 4,
+    "waterstone": 4,
+    "energy": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://glrecap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://glrecap.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://glrecap.com/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glrecap.com/properties",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3882,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "waterfront": 4,
+        "waterstone": 4
+      }
+    },
+    {
+      "url": "https://glrecap.com/strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://glrecap.com/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1499,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://glrecap.com/accessibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

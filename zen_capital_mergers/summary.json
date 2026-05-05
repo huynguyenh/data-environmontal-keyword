@@ -1,0 +1,83 @@
+{
+  "company_url": "https://www.zencapitalandmergers.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://zencapitalandmergers.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1571,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.45%",
+  "env_hits_breakdown": {
+    "preservation": 1,
+    "water": 4,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://zencapitalandmergers.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://zencapitalandmergers.com/about-zen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 136,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://zencapitalandmergers.com/vision-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zencapitalandmergers.com/criteria-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zencapitalandmergers.com/giving-back",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://zencapitalandmergers.com/structure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zencapitalandmergers.com/strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "company_url": "https://prasetia.co.id",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://prasetia.co.id/new"
+  },
+  "translated": 0,
+  "total_word_count": 2563,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "emission": 1,
+    "environmental": 1,
+    "pollution": 1,
+    "air": 1,
+    "emissions": 3,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://prasetia.co.id/new",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prasetia.co.id/new/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prasetia.co.id/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prasetia.co.id/new/core-value",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prasetia.co.id/new/tattile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://prasetia.co.id/new/call-center-outsourcing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prasetia.co.id/new/audra",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prasetia.co.id/new/pulse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prasetia.co.id/new/qontak",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prasetia.co.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prasetia.co.id/new/netsuite",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prasetia.co.id/new/code-of-conduct",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prasetia.co.id/new/ict/lark",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prasetia.co.id/new/bladon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 479,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "pollution": 1,
+        "air": 1,
+        "emissions": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://prasetia.co.id/new/technogym",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

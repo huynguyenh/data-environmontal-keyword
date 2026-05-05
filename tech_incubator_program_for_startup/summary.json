@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.jointips.or.kr/global",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 5277,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "carbon": 1,
+    "energy": 5,
+    "recharge": 2,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://jointips.or.kr/global",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/board.php?bo_table=eng_company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/eng_contact.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jointips.or.kr/index_eng.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/board.php?bo_table=eng_startup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 611,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/eng_media.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2791,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recharge": 2
+      }
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/board.php?bo_table=eng_company&wr_id=140",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/board.php?bo_table=eng_company&wr_id=139",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/board.php?bo_table=eng_company&wr_id=138",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/board.php?bo_table=eng_company&wr_id=137",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/board.php?bo_table=eng_company&wr_id=136",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/board.php?bo_table=eng_company&wr_id=135",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/board.php?bo_table=eng_company&wr_id=134",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/board.php?bo_table=eng_company&wr_id=133",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jointips.or.kr/bbs/board.php?bo_table=eng_company&wr_id=132",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

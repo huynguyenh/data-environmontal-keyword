@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.lavfund.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lavfund.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9292,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "natural": 1,
+    "toxicities": 1
+  },
+  "pages": [
+    {
+      "url": "https://lavfund.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 227,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lavfund.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://lavfund.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lavfund.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lavfund.com/blog/insilico-medicine-secures-37m-in-series-b-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lavfund.com/_blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 227,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lavfund.com/blog/ionova-raises-us-17-million-series-a-funding-to-accelerate-oncology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 619,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lavfund.com/blog/dmed-raises-nearly-us-50-million-in-series-b-financing-to-strengthen-and",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 927,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lavfund.com/blog/ansun-biopharma-secures-80-million-in-series-b-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lavfund.com/blog/carsgen-therapeutics-officially-listed-on-hkex",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lavfund.com/blog/fountain-medical-development-limited-announces-62-mm-series-d-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 770,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lavfund.com/blog/terns-pharmaceuticals-receives-fast-track-designation-from-fda-for-tern-101",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 946,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://lavfund.com/blog/gracell-announces-progressive-outcomes-from-multiple-human-clinical-trials-to",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1473,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicities": 1
+      }
+    },
+    {
+      "url": "https://lavfund.com/blog/tmunity-raises-75-million-in-series-b-financing-to-advance-next-generation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 780,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lavfund.com/blog/harpoon-therapeutics-and-abbvie-announce-licensing-and-option-collaboration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 825,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

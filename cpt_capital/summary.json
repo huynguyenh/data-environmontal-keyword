@@ -1,0 +1,62 @@
+{
+  "company_url": "https://www.cptcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cptcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1095,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://cptcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cptcap.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cptcap.com/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cptcap.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cptcap.com/homepage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

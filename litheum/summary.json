@@ -1,0 +1,141 @@
+{
+  "company_url": "https://www.litheum.com",
+  "crawl_status": "partial",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 4482,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "environmental": 1,
+    "waste": 2
+  },
+  "pages": [
+    {
+      "url": "https://litheum.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 580,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://litheum.com/company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://litheum.com/company/company/about-us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://litheum.com/technology/runners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://litheum.com/technology/company/about-us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://litheum.com/technology/true-decentralization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1184,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://litheum.com/technology/ai-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://litheum.com/technology/proof-of-performance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 356,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://litheum.com/technology/dapps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 724,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://litheum.com/community/roadmap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://litheum.com/community/company/about-us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://litheum.com/roadmap",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://litheum.com/community/lucky-hash",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://litheum.com/community/tokenomics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://litheum.com/builders-program-account",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

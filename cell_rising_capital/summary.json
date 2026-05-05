@@ -1,0 +1,39 @@
+{
+  "company_url": "https://www.cellrising.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.cellrising.com/",
+    "zh": "https://zh.cellrising.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2953,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://cellrising.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cellrising.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2704,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

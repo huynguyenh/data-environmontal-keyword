@@ -1,0 +1,146 @@
+{
+  "company_url": "https://members.weyoco.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://members.weyoco.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7257,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "waste": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://members.weyoco.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1153,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://members.weyoco.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 937,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://members.weyoco.com/branded-content-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://members.weyoco.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://members.weyoco.com/community-guideline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://members.weyoco.com/how-to-use",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://members.weyoco.com/creator-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1076,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://members.weyoco.com/delete-my-account",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://members.weyoco.com/delete-my-app-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://members.weyoco.com/coming-soon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://members.weyoco.com/creator-id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1013,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://members.weyoco.com/business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://members.weyoco.com/how-to-use/getting-started-with-weyoco",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 448,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://members.weyoco.com/how-to-use/how-to-create-post-in-weyoco",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://members.weyoco.com/how-to-use/managing-your-profile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

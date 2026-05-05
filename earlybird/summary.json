@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.earlybirdfinance.ai",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://earlybirdfinance.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 1374,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "erosion": 2
+  },
+  "pages": [
+    {
+      "url": "https://earlybirdfinance.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1374,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erosion": 2
+      }
+    },
+    {
+      "url": "https://earlybirdfinance.ai/soho",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://earlybirdfinance.ai/soho-contact",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://earlybirdfinance.ai/blog",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

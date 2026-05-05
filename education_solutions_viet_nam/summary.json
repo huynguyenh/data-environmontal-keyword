@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.dtp-education.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://dtp-education.com",
+    "en": "https://dtp-education.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 9016,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "hệ sinh thái": 3,
+    "bền vững": 1,
+    "nước": 5,
+    "môi trường": 4,
+    "năng lượng": 1,
+    "không khí": 1,
+    "độc hại": 2,
+    "bảo vệ": 1
+  },
+  "pages": [
+    {
+      "url": "https://dtp-education.com/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1355,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "bền vững": 1,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://dtp-education.com/higher-education-solutions",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtp-education.com/secondary-education-solutions",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtp-education.com/primary-education-solutions",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtp-education.com/digital-education-solutions",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtp-education.com/preschool-education-solutions",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtp-education.com/san-pham-va-dich-vu/chuong-trinh-dao-tao",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 207,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://dtp-education.com/dtp-to-chuc-hoi-thao-chuyen-doi-so-trong-giao-duc-va-kiem-tra-danh-gia",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1236,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 2,
+        "môi trường": 1
+      }
+    },
+    {
+      "url": "https://dtp-education.com/san-pham-va-dich-vu/giai-phap-so",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 421,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://dtp-education.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 982,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtp-education.com/chuong-trinh-tri-an-thay-co-uu-dai-dac-biet-cung-i-test",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 647,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtp-education.com/uu-dai-danh-tang-ban-moi-100k-khi-dang-ky-eduhome",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 647,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtp-education.com/tin-tuc",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2125,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "năng lượng": 1,
+        "không khí": 1
+      }
+    },
+    {
+      "url": "https://dtp-education.com/thong-bao-chinh-thuc-ve-viec-ngung-truy-cap-cac-lien-ket-hoc-lieu-dien-tu-trong-sach-giao-khoa-tin-hoc",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 847,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "môi trường": 2,
+        "độc hại": 2,
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://dtp-education.com/san-pham-va-dich-vu/thiet-bi-giao-duc",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 415,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.mykuya.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mykuya.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9926,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environmentally": 1,
+    "energy": 1,
+    "air": 2,
+    "waste": 2,
+    "water-based": 1,
+    "climate": 1,
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://mykuya.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mykuya.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://mykuya.com/enterprise-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 656,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mykuya.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 605,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mykuya.com/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 136,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mykuya.com/your-store",
+      "lang": "tl",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mykuya.com/post/we-ve-got-it-all-for-you-sm-supermalls-partners-with-on-demand-service-provider-mykuya",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 864,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mykuya.com/post/choosing-the-right-courier-service-for-your-startup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1143,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmentally": 1,
+        "energy": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://mykuya.com/post/technology-solution-to-manage-your-manpower",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 327,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://mykuya.com/post/business-solutions-tailored-to-you",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mykuya.com/post/how-to-own-your-creative-edge-in-self-quarantine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 976,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water-based": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://mykuya.com/post/ace-the-work-from-home-life-with-mykuya",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mykuya.com/post/the-workspace-of-your-dreams-things-you-need-to-make-it-a-reality",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1131,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://mykuya.com/post/leading-convenience-store-chain-ministop-partners-with-super-app-mykuya-to-boost-retailer-demand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 800,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mykuya.com/post/because-handwashing-alone-isn-t-enough-here-s-how-to-deep-clean-and-sanitize-your-homes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1052,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    }
+  ]
+}

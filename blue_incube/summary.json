@@ -1,0 +1,179 @@
+{
+  "company_url": "https://www.blueincube.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://blueincube.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3887,
+  "env_word_count": 37,
+  "env_orientation_raw": "0.95%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "carbon": 12,
+    "air": 3,
+    "sustainability": 8,
+    "emissions": 2,
+    "natural": 5,
+    "environment": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://blueincube.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "carbon": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://blueincube.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 765,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://blueincube.com/event-details/building-scalable-b2b-cloud-solutions-from-sustainability-to-manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "carbon": 4,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://blueincube.com/venturebuilding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 694,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://blueincube.com/partnerwithus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://blueincube.com/portfolio2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "emissions": 1,
+        "air": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://blueincube.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "emissions": 1,
+        "air": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://blueincube.com/event-details/from-zero-to-one-building-products-that-shape-the-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 219,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blueincube.com/event-details/funding-the-future-deep-tech-venture-building-sg-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blueincube.com/event-details/optimizing-cloud-deployment-for-startup-success",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://blueincube.com/news-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 136,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://blueincube.com/news-1/tags/amazonwebservices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blueincube.com/news-1/categories/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "climate": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://blueincube.com/news-1/categories/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blueincube.com/news-1/categories/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.techleap.nl",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://techleap.nl/"
+  },
+  "translated": 0,
+  "total_word_count": 11556,
+  "env_word_count": 29,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "energy": 14,
+    "environment": 10,
+    "water": 1,
+    "climate": 4
+  },
+  "pages": [
+    {
+      "url": "https://techleap.nl/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 662,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://techleap.nl/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1208,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://techleap.nl/reports/de-impact-van-box-3-op-het-nederlandse-tech-ecosysteem",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techleap.nl/reports/col-impact-report-government-startup-support-during-covid-19",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techleap.nl/reports/the-dutch-tech-ecosystem-and-covid-19-impact-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techleap.nl/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2158,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 8
+      }
+    },
+    {
+      "url": "https://techleap.nl/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://techleap.nl/partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techleap.nl/events",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techleap.nl/reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://techleap.nl/scalingprogrammes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 827,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techleap.nl/aihub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1888,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techleap.nl/stateofdutchtech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 637,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techleap.nl/deeptech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1944,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://techleap.nl/reports/the-potential-of-emerging-technology-in-the-netherlands-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

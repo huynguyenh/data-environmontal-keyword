@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.kitcod.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kitcod.io/"
+  },
+  "translated": 0,
+  "total_word_count": 6971,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://kitcod.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 461,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/tech-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 731,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/marketing-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 584,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kitcod.io/features/features-v2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/features/features-v3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/features/features-v1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/utility-pages/reset-password",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/home-pages/home-v2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 675,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/integrations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/social-api",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1313,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/ai-community-agents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 478,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/blog-pages/blog-v3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/utility-pages/forgot-password",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kitcod.io/utility-pages/demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

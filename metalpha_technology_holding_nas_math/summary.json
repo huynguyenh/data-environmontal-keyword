@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.metalpha.net",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://metalpha.net/"
+  },
+  "translated": 0,
+  "total_word_count": 5574,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "natural": 2,
+    "environment": 5,
+    "environmental": 3
+  },
+  "pages": [
+    {
+      "url": "https://metalpha.net/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 719,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalpha.net/about-us.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalpha.net/licensed-services.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalpha.net/cdn-cgi/content?id=w_cyEBjEflHw7Z8w2FR_JZUArXiFnVKaI5s8yoEjvnM-1778005727.6979842-1.0.1.1-tkh2A9M7E7rimMH_XXJKQw7jj8UpTmPGhU7SsKw0ahc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://metalpha.net/management-team.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://metalpha.net/investor-home.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalpha.net/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalpha.net/ls.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalpha.net/investors-relations.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalpha.net/board-committee-composition.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 719,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalpha.net/board-of-directors.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1037,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://metalpha.net/crypto-business.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalpha.net/cdn-cgi/content?id=d6CpEwrLyP.F3wF.Jdat2Vz_7VX3V1HsI_Nfcm9ndCU-1778005733.1431818-1.0.1.1-VdrrjJW6qNyrDo03XBT63ikxHXqmzc1tMEJkqfsp3mo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "environmental": 3
+      }
+    },
+    {
+      "url": "https://metalpha.net/cdn-cgi/content?id=bU0ZPqHC3Q4VrUVfINqCT_bftEMrWi_lP38tlTvum2w-1778005736.5437806-1.0.1.1-wkenZ6jZE.eeElAde7TB885Amqtncbz4WHpCh2pwmYs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://metalpha.net/investor-relations.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

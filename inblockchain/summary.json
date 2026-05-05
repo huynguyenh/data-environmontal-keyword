@@ -1,0 +1,28 @@
+{
+  "company_url": "https://www.inblockchain.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://inblockchain.com/"
+  },
+  "translated": 0,
+  "total_word_count": 665,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://inblockchain.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 665,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

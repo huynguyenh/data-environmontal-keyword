@@ -1,0 +1,46 @@
+{
+  "company_url": "https://smdv.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://smdv.com/"
+  },
+  "translated": 0,
+  "total_word_count": 723,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://smdv.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 514,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://smdv.com/team.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smdv.com/philosophy.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

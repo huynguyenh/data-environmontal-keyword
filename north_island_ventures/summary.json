@@ -1,0 +1,60 @@
+{
+  "company_url": "https://www.northisland.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://northisland.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 1864,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://northisland.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://northisland.ventures/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 741,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://northisland.ventures/content",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://northisland.ventures/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 814,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://northisland.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.colcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://colcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2644,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environments": 2
+  },
+  "pages": [
+    {
+      "url": "https://colcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 384,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://colcap.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://colcap.com/our-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://colcap.com/style-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://colcap.com/all-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 710,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://colcap.com/portfolio/benestra",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://colcap.com/portfolio/broadsoft",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://colcap.com/portfolio/cloud-sherpas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://colcap.com/portfolio/extenet-systems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://colcap.com/portfolio/gts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://colcap.com/portfolio/hillcrest-labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://colcap.com/portfolio/icg-communications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://colcap.com/portfolio/legendary-pictures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://colcap.com/portfolio/metro-pcs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://colcap.com/portfolio/netuitive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

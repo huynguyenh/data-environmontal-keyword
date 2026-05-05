@@ -1,0 +1,200 @@
+{
+  "company_url": "https://www.garage.co.jp",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://garage.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 6556,
+  "env_word_count": 176,
+  "env_orientation_raw": "2.68%",
+  "env_hits_breakdown": {
+    "sustainability": 107,
+    "environment": 36,
+    "sustainable": 17,
+    "environmental": 6,
+    "climate": 4,
+    "environments": 1,
+    "energy": 1,
+    "conservation": 1,
+    "emissions": 2,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://garage.co.jp/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://garage.co.jp/sustainability/environment",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://garage.co.jp/sustainability/management",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://garage.co.jp/sustainability/social",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://garage.co.jp/sustainability/governance",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://garage.co.jp/sustainability/related-policies-and-guidelines",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://garage.co.jp/sustainability",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://garage.co.jp/company/about-us",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://garage.co.jp/sustainability/data",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 683,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://garage.co.jp/sustainability/management/approach",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://garage.co.jp/en/sustainability/social/human-rights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 879,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "environment": 4,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://garage.co.jp/en/sustainability/social/with-our-employees",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1195,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "environment": 9
+      }
+    },
+    {
+      "url": "https://garage.co.jp/en/sustainability/management/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 475,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "sustainability": 16,
+        "environment": 3,
+        "sustainable": 5
+      }
+    },
+    {
+      "url": "https://garage.co.jp/en/sustainability/management/materiality",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1708,
+      "env_hits_count": 46,
+      "env_hits_breakdown": {
+        "sustainability": 17,
+        "environment": 8,
+        "sustainable": 10,
+        "environmental": 3,
+        "climate": 2,
+        "environments": 1,
+        "energy": 1,
+        "conservation": 1,
+        "emissions": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://garage.co.jp/en/sustainability/related-policies-and-guidelines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 410,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "sustainability": 21,
+        "environment": 6,
+        "environmental": 3,
+        "climate": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "company_url": "https://www.massmutualventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://massmutualventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2904,
+  "env_word_count": 68,
+  "env_orientation_raw": "2.34%",
+  "env_hits_breakdown": {
+    "climate": 25,
+    "energy": 12,
+    "watershed": 8,
+    "water": 4,
+    "emissions": 4,
+    "watershedhealth": 1,
+    "carbon": 2,
+    "sustainable": 2,
+    "environment": 2,
+    "environmental": 2,
+    "waste": 2,
+    "air": 2,
+    "purification": 2
+  },
+  "pages": [
+    {
+      "url": "https://massmutualventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "energy": 5,
+        "watershed": 3,
+        "water": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://massmutualventures.com/companies/crux",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://massmutualventures.com/companies/watershed-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 111,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "watershed": 5,
+        "watershedhealth": 1
+      }
+    },
+    {
+      "url": "https://massmutualventures.com/companies/dune",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://massmutualventures.com/happenings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://massmutualventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://massmutualventures.com/enterprise-saas-fintech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://massmutualventures.com/companies/tuition-io",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://massmutualventures.com/connect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://massmutualventures.com/companies/runwise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://massmutualventures.com/climate-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 659,
+      "env_hits_count": 37,
+      "env_hits_breakdown": {
+        "climate": 15,
+        "carbon": 2,
+        "sustainable": 2,
+        "emissions": 2,
+        "environment": 2,
+        "environmental": 2,
+        "energy": 4,
+        "waste": 2,
+        "water": 2,
+        "air": 2,
+        "purification": 2
+      }
+    },
+    {
+      "url": "https://massmutualventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 6
+      }
+    },
+    {
+      "url": "https://massmutualventures.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://massmutualventures.com/companies/turtlemint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 126,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://massmutualventures.com/companies/tamr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

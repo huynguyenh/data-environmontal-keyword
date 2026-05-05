@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.metalearner.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://metalearner.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 13154,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "environments": 4,
+    "natural": 6,
+    "waste": 1,
+    "sustainable": 1,
+    "erode": 1,
+    "erosion": 1
+  },
+  "pages": [
+    {
+      "url": "https://metalearner.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalearner.ai/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 843,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalearner.ai/demo-roi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalearner.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 442,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalearner.ai/blog/experiential-ontology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 871,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalearner.ai/blog/the-true-problem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 721,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://metalearner.ai/blog/sap-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 963,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalearner.ai/blog/data-readiness",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://metalearner.ai/blog/dynamic-pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1344,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://metalearner.ai/blog/report-agent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 773,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metalearner.ai/blog/data-asset",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 708,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://metalearner.ai/blog/ai-agents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 839,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://metalearner.ai/blog/ai-data-queries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2317,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "erode": 1,
+        "natural": 4
+      }
+    },
+    {
+      "url": "https://metalearner.ai/blog/next-gen-forecast-pipeline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1357,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://metalearner.ai/blog/metalearner-ontology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erosion": 1
+      }
+    }
+  ]
+}

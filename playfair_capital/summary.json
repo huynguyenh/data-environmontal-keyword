@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.playfair.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://playfair.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 11823,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "preserve": 4,
+    "preserving": 2,
+    "recycleye": 2,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://playfair.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://playfair.vc/about.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1029,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playfair.vc/companies/about.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 448,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playfair.vc/thesis.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2441,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "preserving": 1,
+        "recycleye": 1
+      }
+    },
+    {
+      "url": "https://playfair.vc/content.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playfair.vc/portfolio.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 667,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://playfair.vc/pre-seed-funding.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1029,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playfair.vc/pre-seed-resources.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 536,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playfair.vc/pitch-us.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 479,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playfair.vc/team.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 535,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playfair.vc/approach.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2441,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "preserving": 1,
+        "recycleye": 1
+      }
+    },
+    {
+      "url": "https://playfair.vc/companies/approach.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 448,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playfair.vc/angels.php",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playfair.vc/community.php",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playfair.vc/companies/refute",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 662,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

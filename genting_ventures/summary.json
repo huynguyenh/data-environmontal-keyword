@@ -1,0 +1,81 @@
+{
+  "company_url": "https://www.gentingventures.genting",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gentingventures.genting/"
+  },
+  "translated": 0,
+  "total_word_count": 1499,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "climate": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://gentingventures.genting/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gentingventures.genting/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://gentingventures.genting/pdpp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gentingventures.genting/s-projects-side-by-side",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gentingventures.genting/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gentingventures.genting/revolutionizingthelendingexperienceforborrowersandlenderswithlendela",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gentingventures.genting/jatri",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 413,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "company_url": "https://www.soundventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://soundventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1920,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "climate": 1,
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://soundventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soundventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soundventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soundventures.com/team-bios/jill-puente",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://soundventures.com/team-bios/kristin-reilly",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soundventures.com/team-bios/robert-yue",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soundventures.com/team-bios/eder-rocha",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soundventures.com/team-bios/zach-gronfein",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soundventures.com/team-bios/liz-eavey",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soundventures.com/team-bios/lexi-burbey",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soundventures.com/team-bios/juliette-bolea",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soundventures.com/team-bios/guy-oseary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soundventures.com/team-bios/effie-epstein",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://soundventures.com/team-bios/ashton-kutcher",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 163,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

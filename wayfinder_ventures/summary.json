@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.wayfinder.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wayfinder.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1778,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.62%",
+  "env_hits_breakdown": {
+    "climate": 2,
+    "carbon": 9
+  },
+  "pages": [
+    {
+      "url": "https://wayfinder.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "carbon": 4
+      }
+    },
+    {
+      "url": "https://wayfinder.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1259,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 4
+      }
+    },
+    {
+      "url": "https://wayfinder.com/company/luminai",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wayfinder.com/company/albedo",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wayfinder.com/company/pierre",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wayfinder.com/company/supabase",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wayfinder.com/company/leya",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wayfinder.com/company/astroforge",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wayfinder.com/company/finni-health",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wayfinder.com/company/verse-medical",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wayfinder.com/company/compound",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wayfinder.com/company/dagger",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wayfinder.com/company/decagon",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wayfinder.com/company/remora",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://wayfinder.com/company/stoke-space",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

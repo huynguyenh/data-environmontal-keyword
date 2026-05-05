@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.treehouse.finance",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://treehouse.finance/"
+  },
+  "translated": 0,
+  "total_word_count": 5228,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://treehouse.finance/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 498,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://treehouse.finance/company/brand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://treehouse.finance/products/tassets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://treehouse.finance/products/dor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://treehouse.finance/ecosystem/directory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://treehouse.finance/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://treehouse.finance/ecosystem/grants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://treehouse.finance/One_Rate_To_Rule_Them_All.epub",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://treehouse.finance/blog?category=announcements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://treehouse.finance/blog?category=educational",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://treehouse.finance/blog?category=partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://treehouse.finance/ecosystem/grants/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 539,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://treehouse.finance/ecosystem/grants/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://treehouse.finance/blog/tavax-launch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1621,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://treehouse.finance/blog/treehouse-launches-cmeth-vault",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 472,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

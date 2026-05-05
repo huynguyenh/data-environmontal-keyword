@@ -1,0 +1,109 @@
+{
+  "company_url": "https://www.thinkuvate.com",
+  "crawl_status": "partial",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thinkuvate.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4763,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.38%",
+  "env_hits_breakdown": {
+    "sustainable": 9,
+    "energy": 2,
+    "environment": 1,
+    "sustainability": 6
+  },
+  "pages": [
+    {
+      "url": "https://thinkuvate.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 512,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thinkuvate.com/about.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 663,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thinkuvate.com/platform.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 859,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://thinkuvate.com/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 512,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thinkuvate.com/media.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thinkuvate.com/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://thinkuvate.com/for-investors.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 962,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thinkuvate.com/for-startups.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 508,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thinkuvate.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

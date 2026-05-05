@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.mindfi.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mindfi.co/"
+  },
+  "translated": 0,
+  "total_word_count": 12109,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "waste": 1,
+    "energy": 3,
+    "environment": 1,
+    "toxic": 2
+  },
+  "pages": [
+    {
+      "url": "https://mindfi.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfi.co/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfi.co/resources/maximizing-the-impact-is-your-employee-wellbeing-provider-tracking-the-right-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1524,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://mindfi.co/resources/provider-interviews/insights-from-a-healer-about-mental-health-and-counselling",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1578,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://mindfi.co/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 779,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfi.co/how-we-work/features/therapy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 671,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfi.co/how-we-work/features/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 712,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfi.co/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 804,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfi.co/provider-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 945,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfi.co/flexible-benefits-integration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfi.co/join-as-a-provider",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 957,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://mindfi.co/global-workforce-support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfi.co/demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfi.co/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 732,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "toxic": 2
+      }
+    },
+    {
+      "url": "https://mindfi.co/security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

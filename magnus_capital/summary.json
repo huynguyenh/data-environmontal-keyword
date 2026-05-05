@@ -1,0 +1,144 @@
+{
+  "company_url": "https://magnuscapital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://magnuscapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2913,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "sustainable": 4,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://magnuscapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 250,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://magnuscapital.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magnuscapital.com/venture-flagship-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magnuscapital.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magnuscapital.com/venture-growth-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magnuscapital.com/labs-incubation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://magnuscapital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1017,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magnuscapital.com/labs-advisory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magnuscapital.com/portfolio-blockchains/solana",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magnuscapital.com/portfolio-blockchains/pwr",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magnuscapital.com/portfolio-blockchains/polygon",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magnuscapital.com/portfolio-blockchains/metis",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magnuscapital.com/portfolio-blockchains/mantle",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magnuscapital.com/portfolio-blockchains/eth-hypc",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://magnuscapital.com/portfolio-blockchains/eth",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

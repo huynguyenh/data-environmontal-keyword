@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.innovationendeavors.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://innovationendeavors.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7277,
+  "env_word_count": 36,
+  "env_orientation_raw": "0.49%",
+  "env_hits_breakdown": {
+    "climate": 19,
+    "environments": 5,
+    "carbon": 2,
+    "emissions": 1,
+    "energy": 9
+  },
+  "pages": [
+    {
+      "url": "https://innovationendeavors.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://innovationendeavors.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://innovationendeavors.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://innovationendeavors.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://innovationendeavors.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://innovationendeavors.com/portfolio?category=Physical+Economy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://innovationendeavors.com/thesis/physical-economy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 838,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "carbon": 2,
+        "emissions": 1,
+        "energy": 6
+      }
+    },
+    {
+      "url": "https://innovationendeavors.com/curiosity-camp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://innovationendeavors.com/portfolio?category=Engineering+Health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://innovationendeavors.com/thesis/intelligent-software",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 681,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://innovationendeavors.com/portfolio?category=Computing+Infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://innovationendeavors.com/thesis/engineering-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 775,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://innovationendeavors.com/thesis/computing-infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 750,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://innovationendeavors.com/portfolio?category=Intelligent+Software",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://innovationendeavors.com/rdi-registration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

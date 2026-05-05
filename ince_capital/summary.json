@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.incecap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://incecap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6065,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "sustainable": 2,
+    "environmental": 2,
+    "air": 4,
+    "waston": 2,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://incecap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3264,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "sustainable": 2,
+        "environmental": 2,
+        "air": 4,
+        "waston": 2,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://incecap.com/advisory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/news?page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 207,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/news?page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/news?page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/team/detail/1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/team/detail/2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/team/detail/5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/team/detail/3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/team/detail/4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incecap.com/team/detail/8",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

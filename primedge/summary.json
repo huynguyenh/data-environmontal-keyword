@@ -1,0 +1,58 @@
+{
+  "company_url": "https://www.primedge.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://primedge.com/",
+    "fr": "https://www.primedge.com/fr/",
+    "pt": "https://www.primedge.com/pt/",
+    "dk": "https://www.primedge.com/dk/",
+    "es": "https://www.primedge.com/es/",
+    "se": "https://www.primedge.com/se/",
+    "de": "https://www.primedge.com/de/"
+  },
+  "translated": 0,
+  "total_word_count": 1055,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://primedge.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1055,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://primedge.com/about-us/our-story",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primedge.com/product-catalog/grinder-plates-knives-accessories/weiler/weiler-6-inch",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primedge.com/products-services/mimasa-washing-systems/washing-disinfecting-systems/single-chamber-system",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

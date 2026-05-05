@@ -1,0 +1,37 @@
+{
+  "company_url": "https://www.paysaction.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "nl": "https://www.mondu.ai/nl/betalen-op-factuur/",
+    "en": "https://www.mondu.ai/en-gb/payment-terms/",
+    "de": "https://www.mondu.ai/de/kauf-auf-rechnung/",
+    "fr": "https://www.mondu.ai/fr/b2b-bnpl-paiement-sur-facture/",
+    "it": "https://www.mondu.ai/it/termini-di-pagamento/",
+    "es": "https://www.mondu.ai/es/condiciones-de-pago/"
+  },
+  "translated": 0,
+  "total_word_count": 910,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://paysaction.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 910,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paysaction.com/index.htm",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

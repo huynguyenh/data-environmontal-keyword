@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.questflow.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://questflow.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 8385,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "waste": 3,
+    "natural": 11,
+    "environment": 1,
+    "preserving": 1,
+    "environments": 2
+  },
+  "pages": [
+    {
+      "url": "https://questflow.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://questflow.ai/vision?utm_source=website&utm_medium=footer&utm_campaign=questflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://questflow.ai/vision?utm_source=website&utm_medium=navBar&utm_campaign=questflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://questflow.ai/customers?utm_source=website&utm_medium=navBar&utm_campaign=questflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://questflow.ai/pricing?utm_source=website&utm_medium=navBar&utm_campaign=questflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://questflow.ai/pricing?utm_source=website&utm_medium=footer&utm_campaign=questflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://questflow.ai/customers?utm_source=website&utm_medium=footer&utm_campaign=questflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://questflow.ai/qdp?utm_source=website&utm_medium=footer&utm_campaign=questflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 411,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://questflow.ai/qdp?utm_source=website&utm_medium=navBar&utm_campaign=questflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 411,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://questflow.ai/vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://questflow.ai/customers/circle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 954,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://questflow.ai/customers/coinbase",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1178,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://questflow.ai/customers/coingecko",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1166,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 5,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://questflow.ai/customers/google",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 942,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://questflow.ai/customers/mongodb",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 855,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    }
+  ]
+}

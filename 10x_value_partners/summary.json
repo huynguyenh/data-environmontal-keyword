@@ -1,0 +1,81 @@
+{
+  "company_url": "https://www.10xvaluepartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://10xvaluepartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2932,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "waterfall": 1,
+    "carbon": 3,
+    "energy": 2,
+    "climate": 2,
+    "solar": 1
+  },
+  "pages": [
+    {
+      "url": "https://10xvaluepartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "waterfall": 1
+      }
+    },
+    {
+      "url": "https://10xvaluepartners.com/roll-ups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 353,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://10xvaluepartners.com/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://10xvaluepartners.com/accelerator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 886,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://10xvaluepartners.com/imprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://10xvaluepartners.com/venture-studio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "climate": 2,
+        "carbon": 1,
+        "solar": 1
+      }
+    }
+  ]
+}

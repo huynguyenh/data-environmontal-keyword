@@ -1,0 +1,219 @@
+{
+  "company_url": "https://www.investible.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://investible.com/"
+  },
+  "translated": 0,
+  "total_word_count": 36550,
+  "env_word_count": 301,
+  "env_orientation_raw": "0.82%",
+  "env_hits_breakdown": {
+    "climate": 222,
+    "sustainability": 4,
+    "environmental": 3,
+    "conservation": 1,
+    "water-tech": 1,
+    "sustainable": 8,
+    "environment": 2,
+    "carbon": 14,
+    "waste": 5,
+    "energy": 18,
+    "recycling": 3,
+    "emission": 2,
+    "solar": 7,
+    "natural": 3,
+    "recycled": 3,
+    "emissions": 4,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://investible.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1045,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 5
+      }
+    },
+    {
+      "url": "https://investible.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3266,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "climate": 7,
+        "sustainability": 3,
+        "environmental": 1,
+        "conservation": 1,
+        "water-tech": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://investible.com/get-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2012,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "climate": 8,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://investible.com/club-investible",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7011,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "climate": 5,
+        "carbon": 1,
+        "waste": 2,
+        "energy": 3,
+        "sustainable": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://investible.com/methodology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1654,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "climate": 6,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://investible.com/copyright",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 727,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://investible.com/early-stage-fund-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1317,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://investible.com/portfolio",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 5635,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "climate": 5,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://investible.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5401,
+      "env_hits_count": 84,
+      "env_hits_breakdown": {
+        "climate": 40,
+        "energy": 12,
+        "emission": 2,
+        "carbon": 8,
+        "waste": 2,
+        "recycling": 2,
+        "environmental": 2,
+        "solar": 6,
+        "sustainable": 4,
+        "natural": 2,
+        "recycled": 2,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://investible.com/climate-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4618,
+      "env_hits_count": 137,
+      "env_hits_breakdown": {
+        "climate": 123,
+        "carbon": 3,
+        "emissions": 2,
+        "preserve": 1,
+        "environment": 1,
+        "energy": 3,
+        "sustainable": 1,
+        "waste": 1,
+        "natural": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://investible.com/company/airrobe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "sustainability": 1,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://investible.com/company/akin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 725,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://investible.com/company/apate-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 767,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://investible.com/company/applied-ev",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 792,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 4
+      }
+    },
+    {
+      "url": "https://investible.com/company/baskit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 757,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 3
+      }
+    }
+  ]
+}

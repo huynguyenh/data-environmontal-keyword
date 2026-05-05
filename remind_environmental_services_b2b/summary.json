@@ -1,0 +1,234 @@
+{
+  "company_url": "https://www.remind.co.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://remind.co.id/",
+    "id": "https://remind.co.id/id/"
+  },
+  "translated": 0,
+  "total_word_count": 7540,
+  "env_word_count": 165,
+  "env_orientation_raw": "2.19%",
+  "env_hits_breakdown": {
+    "recycling": 60,
+    "sustainable": 29,
+    "waste": 30,
+    "environmental": 4,
+    "eco-friendly": 3,
+    "recycler": 2,
+    "environmentally": 1,
+    "sustainability": 13,
+    "energy": 8,
+    "solar": 5,
+    "recyclers": 2,
+    "recycled": 2,
+    "environment": 4,
+    "environmentally-friendly": 1,
+    "recyclable": 1
+  },
+  "pages": [
+    {
+      "url": "https://remind.co.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 929,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "recycling": 9,
+        "sustainable": 5,
+        "waste": 5,
+        "environmental": 2,
+        "eco-friendly": 1,
+        "recycler": 1,
+        "environmentally": 1,
+        "sustainability": 1,
+        "energy": 2,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://remind.co.id/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 865,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "recycling": 11,
+        "sustainable": 7,
+        "waste": 2,
+        "recyclers": 1,
+        "recycled": 1,
+        "sustainability": 2,
+        "environment": 2,
+        "environmental": 1,
+        "solar": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://remind.co.id/sustainability-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 466,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "sustainable": 2,
+        "recycling": 4,
+        "energy": 2,
+        "waste": 2,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://remind.co.id/id/sustainability-impact",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 466,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://remind.co.id/about-us?s=",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 865,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "recycling": 11,
+        "sustainable": 7,
+        "waste": 2,
+        "recyclers": 1,
+        "recycled": 1,
+        "sustainability": 2,
+        "environment": 2,
+        "environmental": 1,
+        "solar": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://remind.co.id/sustainability-impact?s=",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 466,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "sustainable": 2,
+        "recycling": 4,
+        "energy": 2,
+        "waste": 2,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://remind.co.id/id/sustainability-impact?s=",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 466,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://remind.co.id/e-waste-donation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "waste": 4,
+        "recycling": 3,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://remind.co.id/?s=",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://remind.co.id/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 983,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://remind.co.id/collaboration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "eco-friendly": 1,
+        "recycling": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://remind.co.id/e-waste-collect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "waste": 7,
+        "recycling": 5,
+        "eco-friendly": 1,
+        "environmentally-friendly": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://remind.co.id/e-waste-supply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "waste": 3,
+        "recycler": 1,
+        "recycling": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://remind.co.id/e-waste-processing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "recycling": 4,
+        "recyclable": 1
+      }
+    },
+    {
+      "url": "https://remind.co.id/remind-social-media",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1,
+        "recycling": 2,
+        "waste": 1
+      }
+    }
+  ]
+}

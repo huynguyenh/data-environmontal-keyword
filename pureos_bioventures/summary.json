@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.pureosbio.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pureosbio.com/"
+  },
+  "translated": 0,
+  "total_word_count": 17209,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://pureosbio.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6783,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pureosbio.com/imprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pureosbio.com/news-archive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3535,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pureosbio.com/?showint=false",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6783,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.basepar.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://basepar.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3430,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "water": 1,
+    "wasting": 1
+  },
+  "pages": [
+    {
+      "url": "https://basepar.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/mission",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/people",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/firm/announcing-base-growth-ii",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/firm/what-happened-at-the-base-enterprise-summit-2019",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/firm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/portfolio/without-security-transformation-there-is-no-digital-transformation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 633,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://basepar.com/portfolio/powering-the-passion-economy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/portfolio/next-generation-video-creation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/portfolio/democratizing-the-bloomberg-terminal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/portfolio/disrupting-the-grocery-retail-market-by-building-a-grocery-retailer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 394,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basepar.com/portfolio/predicting-engineering-fineness",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 353,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    }
+  ]
+}

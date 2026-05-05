@@ -1,0 +1,186 @@
+{
+  "company_url": "https://www.homebase.com.vn",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "vi",
+  "languages_available": {
+    "en": "https://homebase.com.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 16499,
+  "env_word_count": 59,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "nước": 17,
+    "sustainable": 10,
+    "natural": 4,
+    "environment": 9,
+    "air": 1,
+    "pollution": 2,
+    "waste": 2,
+    "contamination": 1,
+    "environmental": 2,
+    "climate": 1,
+    "polluted": 1,
+    "sustainability": 1,
+    "môi trường": 2,
+    "bảo vệ": 6
+  },
+  "pages": [
+    {
+      "url": "https://homebase.com.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 532,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "nước": 6
+      }
+    },
+    {
+      "url": "https://homebase.com.vn/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 257,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://homebase.com.vn/about-vn",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 248,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://homebase.com.vn/5-things-you-need-to-know-about-power-of-attorney-in-vietnam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1563,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://homebase.com.vn/everything-you-need-to-know-about-deposit-agreement-in-vietnam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1575,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environment": 2,
+        "air": 1,
+        "pollution": 1,
+        "waste": 2,
+        "contamination": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://homebase.com.vn/everything-you-need-to-know-about-property-valuations-in-vietnam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2161,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environmental": 2,
+        "environment": 3,
+        "climate": 1,
+        "polluted": 1,
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://homebase.com.vn/how-real-estate-agents-in-vietnam-can-earn-more-commission-with-homebase",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://homebase.com.vn/vietnams-real-estate-market-poised-for-sustainable-recovery-new-legal-framework-promises-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1118,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "natural": 1,
+        "environment": 4,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://homebase.com.vn/post/5-things-you-need-to-know-about-power-of-attorney-in-vietnam?utm_source=blog&utm_medium=EN&utm_campaign=SPA",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://homebase.com.vn/for-investor-vn",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 849,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://homebase.com.vn/for-homeowner-vn",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 857,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "nước": 4
+      }
+    },
+    {
+      "url": "https://homebase.com.vn/investor-resource-center-vn",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1536,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "nước": 5
+      }
+    },
+    {
+      "url": "https://homebase.com.vn/toc-vn",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2862,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "môi trường": 2,
+        "bảo vệ": 6
+      }
+    },
+    {
+      "url": "https://homebase.com.vn/homepage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://homebase.com.vn/homeowner-resource-center-vn",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1292,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    }
+  ]
+}

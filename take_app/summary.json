@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.take.app",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://take.app/"
+  },
+  "translated": 0,
+  "total_word_count": 4289,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "sustainability": 3,
+    "natural": 3,
+    "watermelon": 2,
+    "water": 2,
+    "preservatives": 1,
+    "preserva": 1
+  },
+  "pages": [
+    {
+      "url": "https://take.app/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2289,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://take.app/pages/about-us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://take.app/laboutique26",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://take.app/jessiesglowgrowbeauty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "watermelon": 2
+      }
+    },
+    {
+      "url": "https://take.app/salesguruzw",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://take.app/comacafesg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://take.app/midnightmunchiesg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://take.app/takeyourcakesg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://take.app/lesgourmandisesdekarina",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://take.app/testenvironment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://take.app/snapcafesg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://take.app/villagebakehousesg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://take.app/belenepatisseriesg",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://take.app/floofiesg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservatives": 1,
+        "preserva": 1
+      }
+    },
+    {
+      "url": "https://take.app/wolfcafesg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

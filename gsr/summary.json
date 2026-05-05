@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.gsr.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gsr.io/"
+  },
+  "translated": 0,
+  "total_word_count": 9954,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://gsr.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 555,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gsr.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsr.io/services/otc-trading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 807,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsr.io/services/trading-market-making",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 600,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsr.io/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsr.io/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsr.io/gsr-website-terms-and-conditions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2638,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsr.io/insights?type=trading-commentary&query=&year=&page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsr.io/complaints-notice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsr.io/insights?type=reports&query=&year=&page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsr.io/regulatory-legal-notices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 849,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsr.io/gsr-website-acceptable-use-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1820,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gsr.io/who-we-serve",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsr.io/market-commentary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsr.io/gsr-digital-llc-licensed-us-jurisdictions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 842,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

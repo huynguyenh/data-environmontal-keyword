@@ -1,0 +1,153 @@
+{
+  "company_url": "https://moringa-ventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 5236,
+  "env_word_count": 58,
+  "env_orientation_raw": "1.11%",
+  "env_hits_breakdown": {
+    "energy": 26,
+    "sustainability": 12,
+    "sustainable": 8,
+    "environmental": 8,
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://moringa-ventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3177,
+      "env_hits_count": 50,
+      "env_hits_breakdown": {
+        "energy": 24,
+        "sustainability": 8,
+        "sustainable": 8,
+        "environmental": 8,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://moringa-ventures.com/programmes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moringa-ventures.com/form",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moringa-ventures.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://moringa-ventures.com/network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://moringa-ventures.com/track-record/asmech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moringa-ventures.com/track-record/miliki-rumah",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moringa-ventures.com/track-record/sensorflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://moringa-ventures.com/track-record/corsiva-lab",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moringa-ventures.com/track-record/intentai",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moringa-ventures.com/track-record/oosh",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moringa-ventures.com/track-record/somin",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moringa-ventures.com/track-record/awantunai",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moringa-ventures.com/track-record/gozem",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moringa-ventures.com/track-record/securitize",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

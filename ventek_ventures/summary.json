@@ -1,0 +1,36 @@
+{
+  "company_url": "https://www.ventek.vc",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ventek.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 245,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.41%",
+  "env_hits_breakdown": {
+    "waters": 1
+  },
+  "pages": [
+    {
+      "url": "https://ventek.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://ventek.vc/map",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

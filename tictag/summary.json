@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.tictag.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.tictag.io/en/",
+    "id": "https://www.tictag.io/id/",
+    "ja": "https://www.tictag.io/ja/",
+    "vi": "https://www.tictag.io/vi-vn/"
+  },
+  "translated": 0,
+  "total_word_count": 6990,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environments": 4,
+    "sustainable": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://tictag.io/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1481,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tictag.io/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://tictag.io/en/social-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 498,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tictag.io/id/social-impact",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tictag.io/id/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 501,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tictag.io/ja-jp/about-us",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tictag.io/ja-jp/social-impact",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tictag.io/hs/cta/wi/redirect?encryptedPayload=AVxigLLwv7LdzBX2RQrpnOXopF3JZUWcZIZp0du6Yi5%2BaoDCjQHWYmzJBJBpPRrKrl4kBmDflZKc%2BlkqybesGzIFmZQMDWuyJkMD8%2B%2BtoKlOGTrm%2FJ6hX2e4qlGM37xSipmKWD1K%2BMh5UzubkaGByTypjSIXqtrefPDeod8uNewbQhlr4iUO&webInteractiveContentId=185403064838&portalId=8564528",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tictag.io/tictag-ai-solutions-transportation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://tictag.io/ai-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tictag.io/tictag-ai-solutions-manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tictag.io/tictag-ai-solutions-smart-cities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://tictag.io/tictag-ai-solutions-mining",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tictag.io/en/data-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tictag.io/tictag-insight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1723,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

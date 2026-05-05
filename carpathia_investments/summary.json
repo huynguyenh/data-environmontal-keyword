@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.carpathiainvestments.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "es",
+  "languages_available": {
+    "es": "https://carpathiainvestments.com",
+    "en": "https://carpathiainvestments.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 10730,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "preservamos": 1,
+    "preserving": 1,
+    "environmental": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://carpathiainvestments.com/",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 945,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservamos": 1
+      }
+    },
+    {
+      "url": "https://carpathiainvestments.com/aviso-legal",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 2207,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carpathiainvestments.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://carpathiainvestments.com/participadas/baluard-barceloneta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carpathiainvestments.com/participadas/proyecto-a",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 880,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carpathiainvestments.com/politica-de-privacidad",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 1221,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://carpathiainvestments.com/area-de-inversores",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 501,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carpathiainvestments.com/politica-de-cookies",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 1276,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carpathiainvestments.com/participadas/monster-sushi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 818,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carpathiainvestments.com/en/investor-area",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carpathiainvestments.com/participadas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 497,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carpathiainvestments.com/en/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carpathiainvestments.com/en/portfolio/963",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carpathiainvestments.com/en/portfolio/baluard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carpathiainvestments.com/en/portfolio/the-umai-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

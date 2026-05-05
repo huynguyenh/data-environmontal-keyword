@@ -1,0 +1,230 @@
+{
+  "company_url": "https://www.unity.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://unity.com",
+    "fr": "https://unity.com/fr",
+    "es": "https://unity.com/es",
+    "de": "https://unity.com/de",
+    "pt": "https://unity.com/pt",
+    "ru": "https://unity.com/ru",
+    "zh": "https://unity.com/cn",
+    "ja": "https://unity.com/ja",
+    "ko": "https://unity.com/kr"
+  },
+  "translated": 0,
+  "total_word_count": 16233,
+  "env_word_count": 182,
+  "env_orientation_raw": "1.12%",
+  "env_hits_breakdown": {
+    "sustainable": 20,
+    "natural": 1,
+    "environment": 7,
+    "sustainability": 34,
+    "environmental": 24,
+    "pollution": 4,
+    "climate": 9,
+    "conservation": 4,
+    "carbon": 19,
+    "emissions": 23,
+    "energy-efficient": 3,
+    "energy": 20,
+    "solar": 4,
+    "waste": 2,
+    "emission": 2,
+    "environments": 2,
+    "pollutants": 2,
+    "solar-generated": 2
+  },
+  "pages": [
+    {
+      "url": "https://unity.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 996,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://unity.com/impact/social",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1496,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "sustainability": 6,
+        "environmental": 4,
+        "pollution": 1,
+        "climate": 1,
+        "conservation": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "energy-efficient": 1
+      }
+    },
+    {
+      "url": "https://unity.com/social-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1496,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "sustainability": 6,
+        "environmental": 4,
+        "pollution": 1,
+        "climate": 1,
+        "conservation": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "energy-efficient": 1
+      }
+    },
+    {
+      "url": "https://unity.com/esg-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1328,
+      "env_hits_count": 58,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "sustainability": 8,
+        "energy": 10,
+        "solar": 2,
+        "carbon": 8,
+        "emissions": 10,
+        "environment": 3,
+        "environmental": 6,
+        "waste": 1,
+        "emission": 1,
+        "environments": 1,
+        "pollutants": 1,
+        "climate": 3,
+        "solar-generated": 1
+      }
+    },
+    {
+      "url": "https://unity.com/our-company/newsroom/unity-announces-social-impact-division-pledges-750000-shares-unity-equity-fund",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://unity.com/en/impact/social",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1496,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "sustainability": 6,
+        "environmental": 4,
+        "pollution": 1,
+        "climate": 1,
+        "conservation": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "energy-efficient": 1
+      }
+    },
+    {
+      "url": "https://unity.com/de/impact/social",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 1731,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://unity.com/ja/impact/social",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://unity.com/fr/impact/social",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 2049,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "pollution": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://unity.com/pt/impact/social",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1871,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://unity.com/cn/impact/social",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://unity.com/es/impact/social",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 1935,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://unity.com/ru/impact/social",
+      "lang": "ru",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://unity.com/kr/impact/social",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://unity.com/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1328,
+      "env_hits_count": 58,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "sustainability": 8,
+        "energy": 10,
+        "solar": 2,
+        "carbon": 8,
+        "emissions": 10,
+        "environment": 3,
+        "environmental": 6,
+        "waste": 1,
+        "emission": 1,
+        "environments": 1,
+        "pollutants": 1,
+        "climate": 3,
+        "solar-generated": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "company_url": "https://www.reach52.com",
+  "crawl_status": "success",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://reach52.com/"
+  },
+  "translated": 0,
+  "total_word_count": 27298,
+  "env_word_count": 40,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "toxicity": 20,
+    "water": 4,
+    "toxic": 10,
+    "toxicities": 2,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://reach52.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reach52.com/t-c",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1485,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reach52.com/join-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reach52.com/consent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1872,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://reach52.com/en-in-products-aneraze",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1650,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://reach52.com/en-in-products-xcloriz-mr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4398,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "toxicity": 6,
+        "water": 1,
+        "toxic": 2
+      }
+    },
+    {
+      "url": "https://reach52.com/en-in-products-fevnix-650",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1413,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "toxicity": 1,
+        "toxic": 2
+      }
+    },
+    {
+      "url": "https://reach52.com/en-in-products-xcloriz-p",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1797,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "toxicity": 3
+      }
+    },
+    {
+      "url": "https://reach52.com/en-in-products-pepriz-d",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4147,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "water": 1,
+        "toxicity": 2,
+        "toxicities": 1,
+        "toxic": 2
+      }
+    },
+    {
+      "url": "https://reach52.com/en-in-products-xcloriz-sp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4108,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "toxicity": 5,
+        "water": 1,
+        "toxic": 2,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://reach52.com/en-in-products-pepriz40",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3017,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "toxicity": 1,
+        "toxicities": 1,
+        "toxic": 1
+      }
+    },
+    {
+      "url": "https://reach52.com/en-in-products-raniriz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2137,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "toxicity": 1,
+        "toxic": 1
+      }
+    },
+    {
+      "url": "https://reach52.com/india",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reach52.com/growth-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.sixsense.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sixsense.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 18964,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "environment": 7,
+    "erode": 2,
+    "sustainable": 1,
+    "environments": 3,
+    "preserve": 2,
+    "natural": 2,
+    "preserving": 2,
+    "sustainability": 2
+  },
+  "pages": [
+    {
+      "url": "https://sixsense.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1291,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sixsense.ai/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1188,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sixsense.ai/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 646,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sixsense.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 943,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "erode": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sixsense.ai/blog/machine-realignment-using-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sixsense.ai/blog/defect-classification-to-deviation-control-how-our-focus-is-evolving",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 703,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://sixsense.ai/blog/ai-driven-root-cause-analysis-reducing-manufacturing-downtime-in-the-industry-4-0-era",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1108,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sixsense.ai/blog/why-packaging-became-the-new-battleground-in-chips",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2341,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sixsense.ai/blog/from-over-rejection-to-precision-ai-adc-at-post-wire-bond-inspection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1019,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sixsense.ai/blog/die-to-die-registration-semiconductor-defect-detection-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2302,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://sixsense.ai/blog/foundation-model-to-production-speed-inference-in-the-fab",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1004,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://sixsense.ai/blog/clustering-and-knowledge-datalake-for-manufacturing-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 873,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "preserving": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sixsense.ai/blog/ai-chips-and-the-new-shape-of-semiconductor-demand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1347,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sixsense.ai/blog/India-semiconductor-story-from-an-early-start-to-a-new-chapter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1531,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://sixsense.ai/blog/silicon-valley-to-silicon-island-and-back-again",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1527,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

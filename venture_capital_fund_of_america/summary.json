@@ -1,0 +1,100 @@
+{
+  "company_url": "https://www.vcfa.com",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vcfa.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4330,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://vcfa.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 756,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://vcfa.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 502,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vcfa.com/portfolio-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vcfa.com/news_insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1655,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vcfa.com/2026/03/24/new-addition-to-vcfa-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vcfa.com/why-vcfa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vcfa.com/why-secondaries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vcfa.com/what-is-a-secondary-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vcfa.com/category/news-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vcfa.com/author/sbrownvcfa-com",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

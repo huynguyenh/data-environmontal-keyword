@@ -1,0 +1,190 @@
+{
+  "company_url": "https://www.marioceans.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.marioceans.com/",
+    "ja": "https://www.marioceans.com/ja"
+  },
+  "translated": 0,
+  "total_word_count": 4083,
+  "env_word_count": 45,
+  "env_orientation_raw": "1.10%",
+  "env_hits_breakdown": {
+    "sustainable": 17,
+    "environment": 5,
+    "environmentally": 2,
+    "climate": 7,
+    "emissions": 2,
+    "biofertilizer": 1,
+    "sustainability": 2,
+    "carbon": 1,
+    "waste": 1,
+    "pollution": 1,
+    "conservation": 1,
+    "environmental": 2,
+    "natural": 1,
+    "fertilisers": 1,
+    "contamination": 1
+  },
+  "pages": [
+    {
+      "url": "https://marioceans.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://marioceans.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 475,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environmentally": 2,
+        "sustainable": 4,
+        "climate": 3,
+        "emissions": 1,
+        "biofertilizer": 1,
+        "environment": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://marioceans.com/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "emissions": 1,
+        "carbon": 1,
+        "climate": 2,
+        "waste": 1,
+        "pollution": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://marioceans.com/post/mari-on-transformation-into-responsible-and-inclusive-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marioceans.com/post/adb-blue-impact-showcases-mari-oceans-and-sea-green",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marioceans.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environment": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://marioceans.com/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1,
+        "fertilisers": 1,
+        "contamination": 1
+      }
+    },
+    {
+      "url": "https://marioceans.com/administrative-officer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://marioceans.com/copy-of-privacy-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marioceans.com/trading-and-warehouse-coordinator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 615,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://marioceans.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marioceans.com/copy-of-contact-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 609,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marioceans.com/post/icmif-features-mari-oceans-participation-at-cop26-un-climate-change-conference-finance-day",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://marioceans.com/post/the-micro-insurance-network-features-mari-oceans-with-sea-green",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marioceans.com/post/mari-welcomes-new-commercial-director-to-leadership-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

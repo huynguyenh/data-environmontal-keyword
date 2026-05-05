@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.funplus.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://funplus.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11204,
+  "env_word_count": 42,
+  "env_orientation_raw": "0.37%",
+  "env_hits_breakdown": {
+    "energy": 6,
+    "environment": 17,
+    "environmental": 13,
+    "preservation": 2,
+    "emissions": 1,
+    "conservation": 1,
+    "carbon": 1,
+    "wasteland": 1
+  },
+  "pages": [
+    {
+      "url": "https://funplus.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://funplus.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1647,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://funplus.com/info/from-intern-to-impact-a-story-of-success",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 876,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://funplus.com/funplus-joins-the-green-game-jam-environmental-awareness-campaign-in-state-of-survival",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1257,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "environmental": 13,
+        "environment": 12,
+        "preservation": 2,
+        "emissions": 1,
+        "conservation": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://funplus.com/aniimo-adds-platforms-ps5-and-epic-games-store",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 645,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://funplus.com/games/aniimo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 431,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://funplus.com/ourstudios/studio-ellipsis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://funplus.com/foundation-galactic-frontier-valentines-day-event",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://funplus.com/games/guns-of-glory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://funplus.com/funplus-dc-dark-legion-celebrates-first-anniversary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1064,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://funplus.com/games/foundation-galactic-frontier",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://funplus.com/spotlight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 720,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://funplus.com/games/tiles-survive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 484,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "wasteland": 1
+      }
+    },
+    {
+      "url": "https://funplus.com/info/embracing-the-year-of-the-fire-horse-with-andy-zhongs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1076,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://funplus.com/state-of-survival-x-rambo-crossover",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "company_url": "https://ventures.orange.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "fr": "https://ventures.orange.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5140,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "carbon": 3,
+    "emissions": 3,
+    "sustainable": 1,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://ventures.orange.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://ventures.orange.com/about/global-champions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 881,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://ventures.orange.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 881,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://ventures.orange.com/supervizor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.orange.com/africa/africa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 480,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.orange.com/toumai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ventures.orange.com/yzr-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 163,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.orange.com/africa?stage%5B%5D=MEA+Champions&stage%5B%5D=MEA+Seed",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 452,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.orange.com/goshaba",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.orange.com/portfolio?show=Founder+stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.orange.com/africa/mea-seed-challenge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 480,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.orange.com/companies/nucleon-security",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.orange.com/growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.orange.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.orange.com/sayna",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    }
+  ]
+}

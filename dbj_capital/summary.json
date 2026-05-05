@@ -1,0 +1,76 @@
+{
+  "company_url": "https://www.dbj-cap.jp",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://dbj-cap.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 1077,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://dbj-cap.jp/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dbj-cap.jp/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dbj-cap.jp/portfolio",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://dbj-cap.jp/news",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dbj-cap.jp/news/detail-20190322.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dbj-cap.jp/news/detail-20180720.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dbj-cap.jp/news/detail-20180205.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

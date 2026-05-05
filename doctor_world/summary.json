@@ -1,0 +1,151 @@
+{
+  "company_url": "https://www.rafflesconnect.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 11681,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "environment": 2,
+    "air": 2,
+    "contaminated": 4,
+    "water": 2
+  },
+  "pages": [
+    {
+      "url": "https://rafflesconnect.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesconnect.com/features",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesconnect.com/our-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesconnect.com/others",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1148,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://rafflesconnect.com/covid-19-tests-vietnam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 547,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesconnect.com/sys/vaccination-static",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 971,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "contaminated": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://rafflesconnect.com/covid-19-tests",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 845,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesconnect.com/personal-data-protection-notice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1670,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesconnect.com/health-resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 540,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesconnect.com/teleconsultation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesconnect.com/sys/health-screening-static",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 906,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesconnect.com/care-for-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesconnect.com/sys/covid-19-tests-static",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 771,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesconnect.com/health-screening",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesconnect.com/vaccination",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1129,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "contaminated": 2,
+        "air": 1
+      }
+    }
+  ]
+}

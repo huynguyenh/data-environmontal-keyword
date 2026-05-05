@@ -1,0 +1,147 @@
+{
+  "company_url": "https://cdam.co.uk",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cdam.co.uk/"
+  },
+  "translated": 0,
+  "total_word_count": 4087,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "preserve": 1,
+    "sustainable": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://cdam.co.uk/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 258,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cdam.co.uk/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 392,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://cdam.co.uk/investment-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 748,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://cdam.co.uk/our-team/dominique-levy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cdam.co.uk/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cdam.co.uk/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cdam.co.uk/our-team/adam-chamberlain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cdam.co.uk/our-team/scott-davies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cdam.co.uk/regulatory-disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cdam.co.uk/our-team/george-chamberlain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cdam.co.uk/our-team/chuck-chmura",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cdam.co.uk/our-team/cyrus-jahanchahi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cdam.co.uk/our-team/faye-ye",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cdam.co.uk/our-team/louis-hazell",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cdam.co.uk/our-team/emily-hopekibble",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

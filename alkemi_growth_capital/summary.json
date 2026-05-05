@@ -1,0 +1,54 @@
+{
+  "company_url": "https://www.alkemivp.com",
+  "crawl_status": "partial",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://alkemivp.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1215,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://alkemivp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1208,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://alkemivp.com/sitemap_pages_1.xml?from=218492436674&amp;to=218492436674",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alkemivp.com/sitemap_collections_1.xml?from=326661210306&amp;to=326661210306",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alkemivp.com/blogs/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

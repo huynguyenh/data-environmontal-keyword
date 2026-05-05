@@ -1,0 +1,180 @@
+{
+  "company_url": "https://www.bombom.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bombom.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13716,
+  "env_word_count": 67,
+  "env_orientation_raw": "0.49%",
+  "env_hits_breakdown": {
+    "natural": 41,
+    "water-soluble": 3,
+    "water": 12,
+    "environmental": 1,
+    "energy": 5,
+    "air": 2,
+    "environment": 2,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://bombom.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2596,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "water-soluble": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://bombom.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bombom.com/support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1753,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://bombom.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1633,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://bombom.com/raw-food-for-cats",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1137,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "natural": 8,
+        "environmental": 1,
+        "energy": 1,
+        "water": 4
+      }
+    },
+    {
+      "url": "https://bombom.com/cooked-food-for-cats",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 930,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "natural": 5,
+        "water-soluble": 1,
+        "air": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bombom.com/capabilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 416,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bombom.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://bombom.com/sitemap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bombom.com/cooked-food-for-dogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1153,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "natural": 6,
+        "water-soluble": 1,
+        "air": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bombom.com/raw-food-for-dogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1341,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "natural": 7,
+        "water": 4
+      }
+    },
+    {
+      "url": "https://bombom.com/stories",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bombom.com/Auth/ForgetPassword",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bombom.com/can-adult-dogs-and-cats-drink-milk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 806,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://bombom.com/how-to-choose-the-right-diet-for-pets-recovering-from-illness-or-surgery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1066,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "natural": 3
+      }
+    }
+  ]
+}

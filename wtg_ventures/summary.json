@@ -1,0 +1,134 @@
+{
+  "company_url": "https://www.wtgventures.com",
+  "crawl_status": "partial",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wtgventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10819,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "sustainable": 2,
+    "watershed": 1,
+    "climate": 1,
+    "natural": 3,
+    "waters": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://wtgventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wtgventures.com/peforpermissionlesstech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3711,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1,
+        "watershed": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://wtgventures.com/theses",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wtgventures.com/playlists",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wtgventures.com/ideas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1509,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://wtgventures.com/page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wtgventures.com/workouts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wtgventures.com/portfolio",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wtgventures.com/merch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wtgventures.com/challenger",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2850,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waters": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://wtgventures.com/founderarchetypes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2570,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://wtgventures.com/challengers",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

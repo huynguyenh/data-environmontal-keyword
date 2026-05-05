@@ -1,0 +1,187 @@
+{
+  "company_url": "https://games.gg",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://games.gg/en/",
+    "pt": "https://games.gg/pt-BR/en/",
+    "es": "https://games.gg/es/en/",
+    "fr": "https://games.gg/fr/en/",
+    "de": "https://games.gg/de/en/",
+    "it": "https://games.gg/it/en/",
+    "nl": "https://games.gg/nl/en/",
+    "tr": "https://games.gg/tr/en/",
+    "vi": "https://games.gg/vi/en/",
+    "id": "https://games.gg/id/en/",
+    "ja": "https://games.gg/ja/en/",
+    "ar": "https://games.gg/ar/en/",
+    "hi": "https://games.gg/hi/en/",
+    "ko": "https://games.gg/ko/en/",
+    "ru": "https://games.gg/ru/en/",
+    "th": "https://games.gg/th/en/",
+    "ur": "https://games.gg/ur/en/",
+    "zh": "https://games.gg/zh-Hant/en/"
+  },
+  "translated": 0,
+  "total_word_count": 13895,
+  "env_word_count": 28,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "waste": 1,
+    "sustainability": 7,
+    "environmental": 6,
+    "environment": 2,
+    "environments": 6,
+    "natural": 2,
+    "energy": 1,
+    "waters": 3
+  },
+  "pages": [
+    {
+      "url": "https://games.gg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2999,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://games.gg/genres",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1787,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://games.gg/reviews",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1364,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://games.gg/games",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1859,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://games.gg/games-plus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 594,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://games.gg/saros",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 838,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 3,
+        "environmental": 3,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://games.gg/far-far-west",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 887,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://games.gg/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1520,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://games.gg/windrose",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 768,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waters": 3,
+        "environment": 1,
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://games.gg/genres/platformer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://games.gg/[lang]/limbus-company",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://games.gg/genres/action",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 281,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://games.gg/genres/action-adventure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://games.gg/genres/adventure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://games.gg/genres/auto-battler",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

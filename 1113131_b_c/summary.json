@@ -1,0 +1,103 @@
+{
+  "company_url": "https://primeharvestinc.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://primeharvestinc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1973,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.76%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "sustainable": 6,
+    "sustainability": 2,
+    "environment": 4,
+    "waste": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://primeharvestinc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primeharvestinc.com/responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainable": 3,
+        "sustainability": 1,
+        "environment": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://primeharvestinc.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://primeharvestinc.com/our-brand-partners/jaxx-cannabis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://primeharvestinc.com/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 664,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://primeharvestinc.com/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primeharvestinc.com/jaxx-cannabis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://primeharvestinc.com/our-brand-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

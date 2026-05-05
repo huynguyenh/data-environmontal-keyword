@@ -1,0 +1,38 @@
+{
+  "company_url": "https://www.occutrack.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://occutrack.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 430,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.47%",
+  "env_hits_breakdown": {
+    "preserving": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://occutrack.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 413,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://occutrack.com.sg/author/admin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

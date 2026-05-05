@@ -1,0 +1,46 @@
+{
+  "company_url": "https://www.fcc-net.co.jp",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "ja",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 74,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://fcc-net.co.jp/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fcc-net.co.jp/sustainability/social/practices",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fcc-net.co.jp/sustainability/environment",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fcc-net.co.jp/sustainability/regional-contribution/formula",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

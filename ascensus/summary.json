@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.ascensus.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ascensus.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8418,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "environments": 1,
+    "energy": 2,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://ascensus.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 627,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ascensus.com/about-us/our-leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ascensus.com/about-us/our-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ascensus.com/about-us/press-room",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4225,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ascensus.com/about-us/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 678,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ascensus.com/about-us/our-heritage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 906,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ascensus.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ascensus.com/about-us/our-leadership/david-musto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ascensus.com/about-us/our-leadership/nick-good",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ascensus.com/about-us/our-leadership/mike-dunn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 182,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ascensus.com/about-us/our-leadership/peg-creonte",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ascensus.com/about-us/our-leadership/jim-gearin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 207,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ascensus.com/about-us/our-leadership/phillip-gillespie",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ascensus.com/about-us/our-leadership/jeri-hawthorne",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://ascensus.com/about-us/our-leadership/marc-mehlman",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

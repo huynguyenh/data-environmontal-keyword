@@ -1,0 +1,95 @@
+{
+  "company_url": "https://www.alephtech.ai",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://alephtech.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 2536,
+  "env_word_count": 44,
+  "env_orientation_raw": "1.74%",
+  "env_hits_breakdown": {
+    "energy": 26,
+    "emissions": 4,
+    "waste": 3,
+    "sustainability": 1,
+    "conserve": 1,
+    "carbon": 2,
+    "air": 6,
+    "recycle": 1
+  },
+  "pages": [
+    {
+      "url": "https://alephtech.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 269,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "emissions": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://alephtech.ai/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://alephtech.ai/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 577,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "conserve": 1
+      }
+    },
+    {
+      "url": "https://alephtech.ai/usecases/metals-processing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "energy": 17,
+        "carbon": 1,
+        "emissions": 2,
+        "air": 3
+      }
+    },
+    {
+      "url": "https://alephtech.ai/usecases/chemical",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "energy": 8,
+        "carbon": 1,
+        "emissions": 1,
+        "recycle": 1
+      }
+    },
+    {
+      "url": "https://alephtech.ai/usecases/pharmaceutical",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 567,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "air": 3
+      }
+    }
+  ]
+}

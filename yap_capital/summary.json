@@ -1,0 +1,32 @@
+{
+  "company_url": "https://yapcapital.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://yapcapital.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 805,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://yapcapital.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 696,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yapcapital.ventures/imprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

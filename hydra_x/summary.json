@@ -1,0 +1,199 @@
+{
+  "company_url": "https://www.hydrax.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.hydrax.io/",
+    "vi": "https://www.hydrax.io/vn/"
+  },
+  "translated": 0,
+  "total_word_count": 4109,
+  "env_word_count": 58,
+  "env_orientation_raw": "1.41%",
+  "env_hits_breakdown": {
+    "carbon": 28,
+    "sustainable": 17,
+    "environment": 1,
+    "environmentally": 1,
+    "sustainability": 1,
+    "môi trường": 1,
+    "bền vững": 6,
+    "thân thiện với môi trường": 1,
+    "environments": 2
+  },
+  "pages": [
+    {
+      "url": "https://hydrax.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 485,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://hydrax.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 322,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hydrax.io/carbon-and-sustainable-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "carbon": 7,
+        "sustainable": 4,
+        "environmentally": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://hydrax.io/vn/about",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 311,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "bền vững": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://hydrax.io/vn/carbon-and-sustainable-finance",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 275,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "thân thiện với môi trường": 1,
+        "bền vững": 5,
+        "carbon": 7
+      }
+    },
+    {
+      "url": "https://hydrax.io/services/tokenisation-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hydrax.io/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 438,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hydrax.io/services/digitalsecurities-exchange",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hydrax.io/enterprise-solutions/rfq-otc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hydrax.io/services/regulated-brokerdealer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hydrax.io/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hydrax.io/enterprise-solutions/pricing-engine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hydrax.io/intermediary-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hydrax.io/custody-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hydrax.io/enterprise-solutions/matching-engine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "carbon": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "company_url": "https://j17vc.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://j17vc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 377,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.53%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://j17vc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    }
+  ]
+}

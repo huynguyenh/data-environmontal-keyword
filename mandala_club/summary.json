@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.mandala.club",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mandala.club/"
+  },
+  "translated": 0,
+  "total_word_count": 7731,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "sustainability": 3,
+    "environments": 2,
+    "natural": 2,
+    "energy": 6,
+    "environment": 1,
+    "sustainable": 3,
+    "preserving": 2
+  },
+  "pages": [
+    {
+      "url": "https://mandala.club/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2409,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environments": 1,
+        "natural": 2,
+        "energy": 4,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mandala.club/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://mandala.club/private-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 884,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mandala.club/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://mandala.club/membership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 507,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mandala.club/mandalaracquetclub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 366,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandala.club/mandala-mansion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandala.club/cultural-calendar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 746,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mandala.club/sstnblty",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandala.club/residences/residences",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandala.club/residences/the-rocks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandala.club/residences/cliffhouse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandala.club/residences/the-oasis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandala.club/stay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mandala.club/clubs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 892,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

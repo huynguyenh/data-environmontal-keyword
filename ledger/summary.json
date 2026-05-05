@@ -1,0 +1,176 @@
+{
+  "company_url": "https://www.ledger.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.ledger.com/",
+    "fr": "https://www.ledger.com/fr",
+    "tr": "https://www.ledger.com/tr",
+    "de": "https://www.ledger.com/de",
+    "pt": "https://www.ledger.com/pt-br",
+    "es": "https://www.ledger.com/es",
+    "ru": "https://www.ledger.com/ru",
+    "zh": "https://www.ledger.com/zh-hans",
+    "ja": "https://www.ledger.com/ja",
+    "ko": "https://www.ledger.com/ko",
+    "ar": "https://www.ledger.com/ar",
+    "th": "https://www.ledger.com/th"
+  },
+  "translated": 0,
+  "total_word_count": 24610,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "energy": 7,
+    "environmentally": 1,
+    "environments": 2,
+    "natural": 1,
+    "sustainable": 1,
+    "sustainability": 1,
+    "preserving": 1,
+    "energy-efficient": 2
+  },
+  "pages": [
+    {
+      "url": "https://ledger.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1875,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://ledger.com/debate-blockchain-vs-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1599,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://ledger.com/my-crypto-got-hacked-true-stories-about-security-breaches-leading-to-devastating-losses-and-how-these-can-be-prevented",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1935,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ledger.com/leveraging-trusted-execution-environments-for-trustless-bitcoin-applications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1419,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://ledger.com/our-shared-security-responsibly-disclosing-competitor-vulnerabilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1536,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ledger.com/blog-what-you-need-to-know-about-bitcoin-halving-dynamics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1735,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://ledger.com/pt-br/como-resgatar",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1058,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ledger.com/academy/basic-basics/l-doing-your-own-research-dyor/understanding-tokenomics-and-its-impact-on-project-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2021,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ledger.com/ledger-wallets-and-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1920,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://ledger.com/coin/wallet/ripple",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2764,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "energy-efficient": 2
+      }
+    },
+    {
+      "url": "https://ledger.com/th",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ledger.com/academy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 941,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ledger.com/coin/wallet/cardano",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2830,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ledger.com/buy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 933,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ledger.com/coin/wallet/wrapped-bitcoin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1728,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

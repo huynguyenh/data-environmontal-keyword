@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.endowus.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://endowus.com:443/"
+  },
+  "translated": 0,
+  "total_word_count": 22491,
+  "env_word_count": 33,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "sustainable": 13,
+    "climate": 5,
+    "preservation": 6,
+    "environmental": 4,
+    "preserving": 2,
+    "preserve": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://endowus.com:443/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 802,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endowus.com:443/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2503,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endowus.com:443/esg-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2568,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainable": 12,
+        "climate": 2,
+        "preservation": 2,
+        "environmental": 3
+      }
+    },
+    {
+      "url": "https://endowus.com:443/important-notices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endowus.com:443/important-notices/important-information-about-your-right-to-cancel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endowus.com:443/getting-started",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 774,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endowus.com:443/how-we-invest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2342,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainable": 1,
+        "preserving": 1,
+        "preserve": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://endowus.com:443/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1560,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endowus.com:443/vdp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 931,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endowus.com:443/investment-plan-calculator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 663,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://endowus.com:443/cash-smart",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2016,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservation": 2
+      }
+    },
+    {
+      "url": "https://endowus.com:443/institutional-cash-treasury",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2115,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preservation": 2,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://endowus.com:443/fund-smart",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2793,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://endowus.com:443/private-wealth-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2181,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://endowus.com:443/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 977,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

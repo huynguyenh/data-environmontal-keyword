@@ -1,0 +1,38 @@
+{
+  "company_url": "https://www.elephantdesignholdings.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://elephantdesignholdings.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1221,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://elephantdesignholdings.com/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 655,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elephantdesignholdings.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 566,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "natural": 1
+      }
+    }
+  ]
+}

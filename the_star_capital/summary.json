@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.starcapital.co.id",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://starcapital.co.id/"
+  },
+  "translated": 0,
+  "total_word_count": 1809,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.94%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "sustainable": 9,
+    "sustainability": 1,
+    "environment": 1,
+    "water": 1,
+    "waste": 1,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://starcapital.co.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1809,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "sustainable": 9,
+        "sustainability": 1,
+        "environment": 1,
+        "water": 1,
+        "waste": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://starcapital.co.id/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

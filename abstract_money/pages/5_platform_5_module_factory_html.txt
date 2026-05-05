@@ -1,0 +1,67 @@
+Module Factory - Abstract Money Abstract Light Rust Coal Navy Ayu Abstract Money Module Factory The Module Factory is a contract that allows Account owners to install and manage Abstract Modules for their Account. You can install modules by interacting with the Account directly, i.e. via CLI, or by using the Account Console . To recap from that chapter , there are three types of modules: App, Adapter, and Standalone. Flow Diagrams Install Module When a developer requests the installation of a module, the following internal process is initiated: sequenceDiagram
+    autonumber
+    actor U as Owner
+    participant A as Account
+    participant MF as Module Factory
+    participant REG as Registry
+
+    U ->> A: InstallModule
+    A ->> MF: InstallModule
+    MF -->>+ REG: Query reference
+    alt adapter
+        REG -->>+ MF: Return address
+    else app / standalone
+        REG -->>- MF: Return code_id
+        MF -> MF: Instantiate module
+    end
+    MF ->> A: Register module address
+
+    A ->> A: Update module allowlist Installation of a module Execute on Module Once the module is installed, there are essentially three ways to interact with it depending on the type of module: Owner Execution The owner of an Account can always execute on the module directly, even if the module is installed on a sub-account. sequenceDiagram
+    autonumber
+    actor U as Owner
+    participant Md as Module ("addr123")
+    Note right of U: ModuleMsg
+
+    U ->> Md: Execute Module Execution Adapter Execution In the following example, the abstract:dex module is installed on an Account and the user requests a swap on a dex. This swap will use the funds held in the Account to execute the swap on the target dex. sequenceDiagram
+    autonumber
+    actor U as Owner
+    participant D as abstract:dex
+    participant A as ANS
+    participant A as Account
+    participant T as Dex Pool
+    Note right of U: Dex::Swap {account: "juno1xd..."}
+    U ->> D: Call module
+    D -->>+ A: Resolve asset names
+    A -->> D: Asset infos
+    D --> A: Resolve dex pool
+    A -->>- D: Pool metadata
+    D --> D: Build swap msg for target dex
+    D ->> A: Forward execution
+    Note over D, A: DexMsg
+    A ->> T: Execute
+    Note right of A: DexMsg Adapter Execution App Execution w/ Dependencies In this example, we use Equilibrium ’s Rebalance permissionless function as an example. Modules with
+dependencies ( equilibrium:balancer is dependent on abstract:etf and abstract:dex ) have their addresses dynamically
+resolved when called. sequenceDiagram
+    autonumber
+    actor U as User
+    participant B as equilibrium:balancer
+    participant A as Account
+    participant D as abstract:dex
+    participant T as Target Dex
+
+    U ->> B: Rebalance
+    B -->>+ A: Query Allocations (Oracle)
+    A -->>- B: Allocations
+    B --> B: Calculate rebalancing requirements
+
+    B -->>+ A: Query abstract:dex address
+    A -->>- B: Address
+
+    B ->> D: Call SwapRouter on dex
+    D --> D: Build swap msg for target dex
+    D --> D: Load account address
+
+    D ->> A: Forward execution
+    Note over A: DexMsg
+    A ->> T: Execute
+    Note over D, A: DexMsg Dependent Execution

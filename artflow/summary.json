@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.app.artflow.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://app.artflow.ai:443/"
+  },
+  "translated": 0,
+  "total_word_count": 13088,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "natural": 8,
+    "preserved": 2,
+    "preservation": 2,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://app.artflow.ai:443/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.artflow.ai:443/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5711,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.artflow.ai:443/tutorials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 755,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://app.artflow.ai:443/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.artflow.ai:443/actor-studio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.artflow.ai:443/releases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 645,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "preserved": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://app.artflow.ai:443/my-creations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.artflow.ai:443/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.artflow.ai:443/affiliate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 300,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.artflow.ai:443/resources/tutorial%20edit_instruct_guide%202025-09-26",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 755,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://app.artflow.ai:443/resources/tutorial%20ai_video_guide%202025-09-02",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1095,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://app.artflow.ai:443/resources/tutorial%20add_yourself_to_any_image%202024-10-22",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 534,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.artflow.ai:443/resources/tutorial%20personalized_linkedin%202024-10-22",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 989,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.artflow.ai:443/resources/tutorial%20group_images%202024-10-22",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 897,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.artflow.ai:443/resources/release%203.19%202026-01-30",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 645,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "preserved": 1,
+        "preservation": 1
+      }
+    }
+  ]
+}

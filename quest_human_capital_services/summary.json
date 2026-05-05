@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.quest-inc.co",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://quest-inc.co/"
+  },
+  "translated": 0,
+  "total_word_count": 10321,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "wasting": 1,
+    "environment": 3,
+    "water": 1,
+    "sustainable": 2,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://quest-inc.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1235,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quest-inc.co/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 842,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quest-inc.co/about-us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quest-inc.co/homeservices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 677,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quest-inc.co/quest-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 768,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://quest-inc.co/community-guidelines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 740,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://quest-inc.co/errands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 617,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quest-inc.co/quest-in-the-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 461,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quest-inc.co/hero",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quest-inc.co/deliveries-for-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quest-inc.co/questforbusiness",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 907,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quest-inc.co/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 780,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "sustainable": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://quest-inc.co/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quest-inc.co/get-paid-to-post-quest-videos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quest-inc.co/user-guidelines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1414,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    }
+  ]
+}

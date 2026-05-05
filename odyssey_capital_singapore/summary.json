@@ -1,0 +1,32 @@
+{
+  "company_url": "https://www.odysseycapital.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://odysseycapital.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 39,
+  "env_word_count": 3,
+  "env_orientation_raw": "7.69%",
+  "env_hits_breakdown": {
+    "water": 1,
+    "energy": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://odysseycapital.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 1,
+        "waste": 1
+      }
+    }
+  ]
+}

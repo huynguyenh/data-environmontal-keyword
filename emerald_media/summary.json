@@ -1,0 +1,66 @@
+{
+  "company_url": "https://www.emeraldmedia.asia",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 2553,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://emeraldmedia.asia/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emeraldmedia.asia/about.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emeraldmedia.asia/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emeraldmedia.asia/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1060,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://emeraldmedia.asia/team.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emeraldmedia.asia/media.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

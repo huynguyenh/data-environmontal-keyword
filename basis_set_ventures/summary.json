@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.basisset.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://basisset.com/"
+  },
+  "translated": 0,
+  "total_word_count": 17858,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "carbon": 1,
+    "energy": 1,
+    "water": 4,
+    "climate": 1,
+    "air": 1,
+    "environments": 1,
+    "natural": 1,
+    "waterfalls": 1
+  },
+  "pages": [
+    {
+      "url": "https://basisset.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3067,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basisset.com/portfolio-companies/quince",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basisset.com/basis-set-ai-fellowship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basisset.com/portfolio-companies/cusp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://basisset.com/team-members/jennifer-lee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basisset.com/portfolio-companies/openart",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basisset.com/portfolio-companies/simular",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basisset.com/portfolio-companies/path",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basisset.com/team-members/rachel-wong",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://basisset.com/basis-set-faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5394,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "air": 1,
+        "environments": 1,
+        "natural": 1,
+        "water": 2,
+        "waterfalls": 1
+      }
+    },
+    {
+      "url": "https://basisset.com/?28a0cde4_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3067,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basisset.com/?92f1ac7a_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3036,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basisset.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basisset.com/the-enterprise-sales-holiday-wish-list",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://basisset.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1462,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

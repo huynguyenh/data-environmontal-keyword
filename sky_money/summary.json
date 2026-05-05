@@ -1,0 +1,88 @@
+{
+  "company_url": "https://www.sky.money",
+  "crawl_status": "partial",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 4827,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "emissions": 2,
+    "emission": 1
+  },
+  "pages": [
+    {
+      "url": "https://sky.money/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 856,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sky.money/susds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 883,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://sky.money/stusds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 844,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sky.money/sUSDS",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sky.money/vaults",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 720,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sky.money/sky-ecosystem-rewards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 636,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sky.money/stake-sky",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 838,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emission": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://sky.money/metrics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

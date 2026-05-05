@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.brisbaneangels.com.au",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://brisbaneangels.com.au/"
+  },
+  "translated": 0,
+  "total_word_count": 2600,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://brisbaneangels.com.au/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://brisbaneangels.com.au/portfolio",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brisbaneangels.com.au/investment-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brisbaneangels.com.au/sponsors",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brisbaneangels.com.au/search",
+      "lang": "af",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brisbaneangels.com.au/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brisbaneangels.com.au/testimonials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brisbaneangels.com.au/connect",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brisbaneangels.com.au/angels",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brisbaneangels.com.au/founders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 755,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brisbaneangels.com.au/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://brisbaneangels.com.au/investor-mixer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 945,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brisbaneangels.com.au/investor-mixer/2021/12/7/ba-members-meeting-invite-only-fnc48-rh6cj-gtgsb-hxbxj-5d46n-d55l6-kmk78",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brisbaneangels.com.au/investor-mixer/2019/12/3/ba-members-meeting-invite-only-ynmhr-wk9nn-zx9e3-mswxk-3rtst-rlzdy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brisbaneangels.com.au/investor-mixer/2019/12/3/ba-members-meeting-invite-only-ynmhr-wk9nn-zx9e3-mswxk-3rtst",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

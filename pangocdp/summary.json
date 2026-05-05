@@ -1,0 +1,149 @@
+{
+  "company_url": "https://pangocdp.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pangocdp.com/en/",
+    "vi": "https://pangocdp.com/vi/"
+  },
+  "translated": 0,
+  "total_word_count": 13910,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "recharges": 2,
+    "sustainable": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://pangocdp.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1080,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pangocdp.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 442,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pangocdp.com/en/usecase/send-messages-to-your-customers-about-products-theyve-added-to-their-cart",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pangocdp.com/en/customer-stories/education-spa-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pangocdp.com/en/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1430,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharges": 1
+      }
+    },
+    {
+      "url": "https://pangocdp.com/en/product/fmcg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1164,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharges": 1
+      }
+    },
+    {
+      "url": "https://pangocdp.com/en/product/automotive-real-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 956,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pangocdp.com/en/product/edu-spa-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 997,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pangocdp.com/en/product/retail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1098,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pangocdp.com/en/product/electronic-distribution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 932,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pangocdp.com/en/customer-stories/cellphones-x-pangocdp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1037,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pangocdp.com/en/customer-stories/vua-bia-x-the-master-channel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1542,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pangocdp.com/en/customer-stories/vus-optimizes-student-enrollment-and-care-on-zalo-4x-increase-in-quality-leads",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1617,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pangocdp.com/en/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pangocdp.com/en/customer-stories/nutifood-x-master-channel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1035,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

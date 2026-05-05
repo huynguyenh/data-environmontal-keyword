@@ -1,0 +1,102 @@
+{
+  "company_url": "https://kommune.webflow.io",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kommune.webflow.io/"
+  },
+  "translated": 0,
+  "total_word_count": 9057,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "erosion": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://kommune.webflow.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erosion": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://kommune.webflow.io/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kommune.webflow.io/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kommune.webflow.io/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kommune.webflow.io/blogs/defi-exploits-a-comprehensive-list-of-attacks-from-year-2020-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2066,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kommune.webflow.io/blogs/account-abstraction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1447,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kommune.webflow.io/article",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kommune.webflow.io/blogs/blockchain-events-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kommune.webflow.io/blogs/investment-thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2066,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kommune.webflow.io/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 447,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "company_url": "https://asiabusinessbuilders.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://asiabusinessbuilders.com/",
+    "vi": "https://asiabusinessbuilders.com/vi/"
+  },
+  "translated": 0,
+  "total_word_count": 5098,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "sustainable": 9,
+    "bền vững": 1
+  },
+  "pages": [
+    {
+      "url": "https://asiabusinessbuilders.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1244,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 4
+      }
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/talk-to-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/vi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/value-creation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/investment-themes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/vi/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1245,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 4
+      }
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/vi/our-team",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 326,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bền vững": 1
+      }
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/vi/investment-themes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/vi/talk-to-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/vi/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/deals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/deals/vingroup-buys-ocean-retail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://asiabusinessbuilders.com/deals/mondelez-buys-kinh-dos-snack-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

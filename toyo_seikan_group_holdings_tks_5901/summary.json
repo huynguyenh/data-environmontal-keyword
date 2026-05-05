@@ -1,0 +1,49 @@
+{
+  "company_url": "https://www.tskg-hd.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://www.tskg-hd.com/",
+    "en": "https://www.tskg-hd.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 113,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://tskg-hd.com/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tskg-hd.com/sustainability/social/human_rights",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tskg-hd.com/ourimpact/openup/detail/ou2506.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tskg-hd.com/sustainability/governance/cgovernance",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

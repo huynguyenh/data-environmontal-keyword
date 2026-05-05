@@ -1,0 +1,161 @@
+{
+  "company_url": "https://tvs.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tvs.vn/en"
+  },
+  "translated": 0,
+  "total_word_count": 8417,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "sustainable": 10,
+    "sustainability": 1,
+    "environment": 2,
+    "nước": 3,
+    "bền vững": 1,
+    "môi trường": 1
+  },
+  "pages": [
+    {
+      "url": "https://tvs.vn/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 4
+      }
+    },
+    {
+      "url": "https://tvs.vn/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 883,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://tvs.vn/en/investment-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tvs.vn/en/asset-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 435,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tvs.vn/en/homepage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 4
+      }
+    },
+    {
+      "url": "https://tvs.vn/en/investor-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 566,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tvs.vn/en/policies?privacyType=privacyPolicy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tvs.vn/en/investment-banking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 818,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tvs.vn/en/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 326,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tvs.vn/en/policies?privacyType=termsOfUse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tvs.vn/en/principal-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tvs.vn/vi/ngan-hang-dau-tu",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 871,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://tvs.vn/vi/quan-ly-tai-san",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 404,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bền vững": 1
+      }
+    },
+    {
+      "url": "https://tvs.vn/vi/moi-gioi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1165,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://tvs.vn/en/brokerage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1170,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

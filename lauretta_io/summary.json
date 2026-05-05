@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.lauretta.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lauretta.io/"
+  },
+  "translated": 0,
+  "total_word_count": 7657,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "preserves": 2,
+    "environments": 10,
+    "air": 7
+  },
+  "pages": [
+    {
+      "url": "https://lauretta.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "preserves": 2,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://lauretta.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 527,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lauretta.io/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lauretta.io/beyond-labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 467,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 6
+      }
+    },
+    {
+      "url": "https://lauretta.io/beyond-guard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 714,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lauretta.io/beyond-retail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 689,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://lauretta.io/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lauretta.io/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lauretta.io/blog/insight-beyond-sight-homegrown-ai-company-lauretta-io-is-enhancing-retail-experiences-and-bolstering-security-in-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 954,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://lauretta.io/blog/lauretta-ai-announces-groundbreaking-collaboration-with-tsa-to-enhance-video-analytics-technologies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 780,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lauretta.io/blog/breaking-boundaries-lauretta-ai-llc-clinches-contract-with-awferx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 712,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "air": 7,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://lauretta.io/blog/lauretta-ai-joins-sentry-as-the-newest-industry-advisory-board-member",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 567,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lauretta.io/blog/lauretta-among-10-innovative-startups-at-gia-singapore-australia-market-accelerator-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lauretta.io/blog/lauretta-io-real-estate-innovation-festival-2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lauretta.io/blog/lauretta-wins-dhs-contract-for-airport-self-screening-in-february-2021",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 633,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

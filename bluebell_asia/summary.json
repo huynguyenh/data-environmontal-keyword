@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.bluebellgroup.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "http://bluebellgroup.com",
+    "zh": "http://bluebellgroup.com/zh-hant/",
+    "ja": "http://bluebellgroup.com/ja/",
+    "ko": "http://bluebellgroup.com/ko/"
+  },
+  "translated": 0,
+  "total_word_count": 9033,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "sustainability": 4,
+    "environment": 7,
+    "sustainable": 1,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://bluebellgroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 697,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluebellgroup.com/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1266,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "environment": 6
+      }
+    },
+    {
+      "url": "https://bluebellgroup.com/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 717,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluebellgroup.com/our-brands?filterCategory=jewelry-watches",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluebellgroup.com/our-brands?filterCategory=athleisure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluebellgroup.com/ja",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluebellgroup.com/code-of-conduct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bluebellgroup.com/market-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1683,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluebellgroup.com/new/davidoff-of-geneva-asia-celebrates-the-50th-anniversary-of-davidoffs-retail-presence-in-asia-with-a-celebratory-dinner-and-two-exclusive-limited-editions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 933,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://bluebellgroup.com/sitemap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluebellgroup.com/our-brands?filterCategory=gourmet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluebellgroup.com/our-brands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluebellgroup.com/our-brands?filterCategory=fragrance-beauty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluebellgroup.com/new/bateel-debuts-in-singapore-in-partnership-with-the-bluebell-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1250,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://bluebellgroup.com/ko",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 380,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

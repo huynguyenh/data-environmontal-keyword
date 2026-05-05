@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.syndika.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://syndika.co/"
+  },
+  "translated": 0,
+  "total_word_count": 12074,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://syndika.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1174,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://syndika.co/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://syndika.co/about-us/become-a-member",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syndika.co/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syndika.co/perks-goodies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1423,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syndika.co/venture-studio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syndika.co/partners-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syndika.co/economics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syndika.co/syndicate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 659,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syndika.co/syndicate-sundays",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syndika.co/cyber-compliance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://syndika.co/success-stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syndika.co/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4519,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://syndika.co/economics-devision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 597,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://syndika.co/technology/alchemy-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

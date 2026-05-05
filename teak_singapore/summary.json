@@ -1,0 +1,91 @@
+{
+  "company_url": "https://www.teakcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://teakcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2416,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.79%",
+  "env_hits_breakdown": {
+    "preserves": 2,
+    "water": 2,
+    "sustainable": 3,
+    "environments": 3,
+    "preserved": 3,
+    "preserving": 1,
+    "energy": 1,
+    "environmental": 3,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://teakcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://teakcap.com/approach.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://teakcap.com/overview.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://teakcap.com/team.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 554,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://teakcap.com/investments.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1123,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "sustainable": 2,
+        "preserved": 3,
+        "preserving": 1,
+        "energy": 1,
+        "water": 1,
+        "environmental": 3,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://teakcap.com/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserves": 1
+      }
+    }
+  ]
+}

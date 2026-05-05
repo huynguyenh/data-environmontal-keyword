@@ -1,0 +1,301 @@
+{
+  "company_url": "https://www.bbva.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.bbva.com/en/",
+    "es": "https://www.bbva.com/es/ve/"
+  },
+  "translated": 0,
+  "total_word_count": 23616,
+  "env_word_count": 799,
+  "env_orientation_raw": "3.38%",
+  "env_hits_breakdown": {
+    "sustainability": 218,
+    "sustainable": 156,
+    "energy": 188,
+    "water": 16,
+    "natural": 16,
+    "climate": 78,
+    "emission-free": 1,
+    "emissions": 35,
+    "emission": 6,
+    "environment": 9,
+    "environmental": 22,
+    "carbon": 26,
+    "air": 3,
+    "recycling": 2,
+    "waste": 7,
+    "solar": 6,
+    "environments": 1,
+    "recycled": 3,
+    "wastewater": 1,
+    "conservation": 1,
+    "recycle": 1,
+    "fertilizers": 1,
+    "emitting": 1,
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://bbva.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1048,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "sustainable": 9,
+        "energy": 3,
+        "water": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://bbva.com/en/sustainability/strategy/sdg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2741,
+      "env_hits_count": 83,
+      "env_hits_breakdown": {
+        "sustainability": 31,
+        "sustainable": 19,
+        "climate": 19,
+        "energy": 3,
+        "emission-free": 1,
+        "emissions": 2,
+        "emission": 1,
+        "natural": 1,
+        "environment": 2,
+        "environmental": 2,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://bbva.com/en/sustainability/energy/cleantech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2663,
+      "env_hits_count": 93,
+      "env_hits_breakdown": {
+        "sustainability": 16,
+        "sustainable": 10,
+        "energy": 34,
+        "emissions": 8,
+        "carbon": 8,
+        "environmental": 1,
+        "climate": 10,
+        "emission": 1,
+        "water": 1,
+        "air": 1,
+        "recycling": 1,
+        "waste": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://bbva.com/en/sustainability/bbvas-new-york-office-earns-leed-gold-certification-for-sustainable-construction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 939,
+      "env_hits_count": 39,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "sustainable": 9,
+        "energy": 6,
+        "environmental": 4,
+        "environments": 1,
+        "emissions": 1,
+        "water": 2,
+        "air": 1,
+        "waste": 2,
+        "recycled": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://bbva.com/en/sustainability/sustainability-bbvas-commitment-to-a-greener-and-more-inclusive-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3950,
+      "env_hits_count": 139,
+      "env_hits_breakdown": {
+        "sustainable": 29,
+        "sustainability": 38,
+        "energy": 12,
+        "climate": 17,
+        "natural": 5,
+        "environmental": 7,
+        "emissions": 14,
+        "environment": 3,
+        "water": 2,
+        "waste": 2,
+        "solar": 1,
+        "wastewater": 1,
+        "conservation": 1,
+        "recycle": 1,
+        "emission": 2,
+        "carbon": 4
+      }
+    },
+    {
+      "url": "https://bbva.com/en/sustainability/ceraweek-2026-energy-security-strikes-back",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1924,
+      "env_hits_count": 57,
+      "env_hits_breakdown": {
+        "energy": 36,
+        "sustainability": 8,
+        "sustainable": 3,
+        "climate": 4,
+        "fertilizers": 1,
+        "natural": 2,
+        "solar": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bbva.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 672,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://bbva.com/en/enterprises/business-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1029,
+      "env_hits_count": 49,
+      "env_hits_breakdown": {
+        "sustainability": 18,
+        "sustainable": 15,
+        "energy": 7,
+        "natural": 1,
+        "carbon": 2,
+        "emissions": 3,
+        "climate": 1,
+        "environmental": 1,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://bbva.com/en/sustainability/bbva-channeled-e30-billion-into-sustainable-business-for-social-activities-in-2025-52-year-on-year",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1307,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "sustainable": 15,
+        "sustainability": 10,
+        "climate": 2,
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://bbva.com/en/sustainability/energy/energy-transition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 860,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "energy": 15,
+        "sustainability": 9,
+        "sustainable": 5,
+        "water": 3,
+        "climate": 1,
+        "environment": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://bbva.com/en/sustainability/podcast-christophe-galfard-are-we-alone-in-the-universe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 583,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://bbva.com/en/sustainability/infrastructures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "sustainability": 12,
+        "sustainable": 9,
+        "energy": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://bbva.com/en/sustainability/what-are-clean-technologies-also-known-as-cleantech-what-are-its-features",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1359,
+      "env_hits_count": 50,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "sustainable": 3,
+        "energy": 8,
+        "environmental": 4,
+        "climate": 6,
+        "emission": 1,
+        "water": 3,
+        "recycling": 1,
+        "waste": 2,
+        "carbon": 6,
+        "emissions": 3,
+        "air": 1,
+        "emitting": 1
+      }
+    },
+    {
+      "url": "https://bbva.com/en/sustainability/bbva-raises-to-e700-billion-its-sustainable-business-goal-for-the-2025-2029-period",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1180,
+      "env_hits_count": 41,
+      "env_hits_breakdown": {
+        "sustainable": 17,
+        "sustainability": 12,
+        "climate": 5,
+        "natural": 3,
+        "water": 1,
+        "preservation": 1,
+        "environmental": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bbva.com/en/sustainability/energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2657,
+      "env_hits_count": 115,
+      "env_hits_breakdown": {
+        "energy": 61,
+        "sustainability": 20,
+        "sustainable": 7,
+        "water": 2,
+        "solar": 2,
+        "climate": 12,
+        "environment": 2,
+        "environmental": 1,
+        "emission": 1,
+        "carbon": 3,
+        "emissions": 4
+      }
+    }
+  ]
+}

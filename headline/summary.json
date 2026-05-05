@@ -1,0 +1,171 @@
+{
+  "company_url": "https://www.headline.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 16748,
+  "env_word_count": 72,
+  "env_orientation_raw": "0.43%",
+  "env_hits_breakdown": {
+    "sustainability": 15,
+    "sustainable": 21,
+    "environmental": 2,
+    "environment": 4,
+    "recycled": 1,
+    "energy": 9,
+    "pollution": 2,
+    "carbon": 4,
+    "emissions": 2,
+    "air": 5,
+    "natural": 5,
+    "climate": 2
+  },
+  "pages": [
+    {
+      "url": "https://headline.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://headline.com/blog-latest/article-latest/sustainability-is-table-stakes-successful-brands-add",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1042,
+      "env_hits_count": 36,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "sustainable": 16,
+        "environmental": 2,
+        "environment": 3,
+        "recycled": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://headline.com/asia/en-us/post/all-about-dao-part-iii-dao-as-an-operational-project",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1262,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://headline.com/asia/en-us/post/all-about-dao-part-ii-dao-as-investment-vehicles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1017,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://headline.com/asia/en-us/post/all-about-dao-part-v-dao-infrastructure-and-tools",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 831,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://headline.com/asia/en-us/post/all-about-dao-part-i-decision-making-in-a-decentralized-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 746,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://headline.com/asia/en-us/post/everything-we-need-to-know-about-the-new-groundbreaking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1399,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1,
+        "pollution": 2,
+        "carbon": 2,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://headline.com/asia/en-us/post/all-about-dao-part-iv-strengths--weaknesses-of",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 978,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://headline.com/asia/ja-jp/post/all-about-dao-part-ii-dao-as-investment-vehicles",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://headline.com/asia/ja-jp/post/all-about-dao-part-iv-strengths--weaknesses-of-dao",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://headline.com/asia/ja-jp/post/all-about-dao-part-i-decision-making-in-a-decentralized-world",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://headline.com/asia/ja-jp/post/all-about-dao-part-iii-dao-as-an-operational-project",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 227,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://headline.com/asia/ja-jp/post/all-about-dao-part-v-dao-infrastructure-and-tools",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://headline.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://headline.com/blog-latest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8222,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "sustainable": 4,
+        "climate": 2,
+        "sustainability": 2,
+        "air": 4,
+        "natural": 4,
+        "carbon": 2
+      }
+    }
+  ]
+}

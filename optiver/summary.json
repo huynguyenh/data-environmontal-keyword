@@ -1,0 +1,182 @@
+{
+  "company_url": "https://optiver.com/psi",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://optiver.com/psi"
+  },
+  "translated": 0,
+  "total_word_count": 6849,
+  "env_word_count": 40,
+  "env_orientation_raw": "0.58%",
+  "env_hits_breakdown": {
+    "energy": 5,
+    "environmental": 16,
+    "ecological": 1,
+    "sustainability": 3,
+    "sustainable": 2,
+    "water": 2,
+    "conservation": 1,
+    "carbon": 1,
+    "emissions": 1,
+    "climate": 3,
+    "natural": 5
+  },
+  "pages": [
+    {
+      "url": "https://optiver.com/psi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 839,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://optiver.com/about-us/locations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 257,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optiver.com/optiver-foundation-about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 913,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "environmental": 8,
+        "ecological": 1,
+        "sustainability": 2,
+        "sustainable": 1,
+        "water": 1,
+        "conservation": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://optiver.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optiver.com/optiver-foundation-annual-report-2023-creating-meaningful-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 783,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "environmental": 8,
+        "sustainability": 1,
+        "climate": 1,
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://optiver.com/about-us/locations/chicago",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://optiver.com/about-us/locations/austin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 399,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://optiver.com/about-us/locations/london",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://optiver.com/about-us/locations/shanghai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://optiver.com/about-us/locations/singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://optiver.com/about-us/locations/taipei",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optiver.com/about-us/locations/hong-kong",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optiver.com/about-us/locations/mumbai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 361,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://optiver.com/about-us/locations/amsterdam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optiver.com/about-us/locations/sydney",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

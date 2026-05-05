@@ -1,0 +1,150 @@
+{
+  "company_url": "https://appflowy.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://appflowy.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11468,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "preserving": 3,
+    "preserved": 2,
+    "environment": 1,
+    "natural": 4,
+    "wasting": 1
+  },
+  "pages": [
+    {
+      "url": "https://appflowy.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appflowy.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appflowy.com/app",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appflowy.com/what-is-new",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3773,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "preserving": 3,
+        "preserved": 2,
+        "environment": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://appflowy.com/subscribe-newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appflowy.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3876,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://appflowy.com/compare/notion-vs-appflowy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appflowy.com/templates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1014,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appflowy.com/appflowy-blocks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appflowy.com/download",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appflowy.com/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 614,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appflowy.com/join",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 170,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appflowy.com/templates/product-design",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appflowy.com/templates/product-design/bb4839d1-5379-4947-8cf2-12fa3a7a69a6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appflowy.com/5fca8c8a-8126-428e-bb5e-0efeef22ab56/review-product-roadmap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

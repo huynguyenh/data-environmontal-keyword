@@ -1,0 +1,194 @@
+{
+  "company_url": "https://catalyst.wellstar.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://catalyst.wellstar.org/"
+  },
+  "translated": 0,
+  "total_word_count": 6743,
+  "env_word_count": 55,
+  "env_orientation_raw": "0.82%",
+  "env_hits_breakdown": {
+    "sustainable": 15,
+    "environments": 7,
+    "environmental": 10,
+    "waste": 1,
+    "sustainability": 7,
+    "recyclable": 2,
+    "environment": 2,
+    "energy": 4,
+    "emissions": 1,
+    "carbon": 2,
+    "water": 1,
+    "climate": 2,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://catalyst.wellstar.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 154,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://catalyst.wellstar.org/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://catalyst.wellstar.org/opportunity/immersive-environments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://catalyst.wellstar.org/opportunity/understanding-and-leveraging-real-world-data-rwd-for-clinical-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://catalyst.wellstar.org/casestudies/metaimpact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 710,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://catalyst.wellstar.org/casestudies/enrichly-empowers-youth-self-esteem-with-measurable-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1097,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://catalyst.wellstar.org/casestudies/parcel-health-pilots-sustainable-prescription-bottles-at-wellstar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 830,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "environmental": 5,
+        "waste": 1,
+        "sustainability": 4,
+        "recyclable": 1,
+        "environment": 2,
+        "energy": 1,
+        "emissions": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://catalyst.wellstar.org/catalyst-voice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://catalyst.wellstar.org/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1378,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "water": 1,
+        "sustainability": 2,
+        "recyclable": 1,
+        "sustainable": 1,
+        "environmental": 1,
+        "energy": 3,
+        "climate": 2,
+        "carbon": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://catalyst.wellstar.org/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://catalyst.wellstar.org/opportunity/new-economic-model-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://catalyst.wellstar.org/opportunity/care-orchestration-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://catalyst.wellstar.org/casestudies/lights-camera-healthcare-adpipe-boosts-video-production-at-wellstar-with-automation-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1226,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://catalyst.wellstar.org/news-media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://catalyst.wellstar.org/sxsw-form",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

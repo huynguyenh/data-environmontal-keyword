@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.ten13.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ten13.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 16266,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "air": 5,
+    "environmental": 1,
+    "climate": 4,
+    "energy": 2,
+    "water": 1,
+    "environment": 1,
+    "solar": 1,
+    "wasted": 1
+  },
+  "pages": [
+    {
+      "url": "https://ten13.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ten13.vc/get-in-touch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ten13.vc/submit-your-pitch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ten13.vc/founders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ten13.vc/spotlight-series",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ten13.vc/investment-notes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ten13.vc/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ten13.vc/scout-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ten13.vc/conflicts-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1536,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ten13.vc/post/ama-with-founders-kim-teo-holly-cardew",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ten13.vc/post/ten13-wins-qic-mandate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ten13.vc/post/dom-pym",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10798,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "air": 5,
+        "environmental": 1,
+        "climate": 4,
+        "energy": 2,
+        "water": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ten13.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 701,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://ten13.vc/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ten13.vc/post/our-investment-in-appetise---building-the-intelligence-layer-for-fmcg-marketers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1106,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    }
+  ]
+}

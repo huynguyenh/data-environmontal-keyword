@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.swingvy.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.swingvy.com/my/home",
+    "zh": "https://www.swingvy.com/tw/home"
+  },
+  "translated": 0,
+  "total_word_count": 12535,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environments": 6,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://swingvy.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1329,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://swingvy.com/sg/company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swingvy.com/my/company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swingvy.com/tw/company/about-us",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swingvy.com/blog-my/mco-2-0-heres-what-employers-need-to-know-about-working",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 974,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swingvy.com/blog-my/key-highlights-everything-msia-smes-need-to-know-about-permai-assistance-package",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 512,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swingvy.com/blog-sg/how-technology-helps-special-olympics-asia-pacific-make-an-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2489,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://swingvy.com/blog-sg/the-business-impact-of-shifting-to-cloud-based-software",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1038,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 4
+      }
+    },
+    {
+      "url": "https://swingvy.com/sg/products/hr-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1227,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swingvy.com/sg/products/mobile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1238,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swingvy.com/sg/products/claims",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1276,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://swingvy.com/sg/products/hr-hub-old",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swingvy.com/sg/service/recruiting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swingvy.com/sg/company/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 536,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swingvy.com/sg/products/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 574,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

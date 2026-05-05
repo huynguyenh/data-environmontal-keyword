@@ -1,0 +1,198 @@
+{
+  "company_url": "https://www.consensys.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://consensys.io/"
+  },
+  "translated": 0,
+  "total_word_count": 14207,
+  "env_word_count": 118,
+  "env_orientation_raw": "0.83%",
+  "env_hits_breakdown": {
+    "energy": 56,
+    "sustainable": 20,
+    "sustainability": 6,
+    "solar": 2,
+    "environment": 9,
+    "carbon": 2,
+    "environmental": 8,
+    "waste": 1,
+    "recyclable": 1,
+    "pollution": 1,
+    "polluted": 1,
+    "recycle": 2,
+    "air": 4,
+    "climate": 1,
+    "preserve": 2,
+    "waters": 1,
+    "recycling": 1
+  },
+  "pages": [
+    {
+      "url": "https://consensys.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://consensys.io/about/joseph-lubin-founder-of-consensys",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 529,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consensys.io/about/office-locations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consensys.io/blockchain-use-cases/energy-and-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1725,
+      "env_hits_count": 68,
+      "env_hits_breakdown": {
+        "energy": 55,
+        "sustainability": 4,
+        "solar": 2,
+        "environment": 2,
+        "carbon": 1,
+        "environmental": 3,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://consensys.io/blockchain-use-cases/social-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 683,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "environmental": 1,
+        "carbon": 1,
+        "recyclable": 1,
+        "pollution": 1,
+        "polluted": 1,
+        "recycle": 1
+      }
+    },
+    {
+      "url": "https://consensys.io/ethereum-pectra-upgrade/linea-and-how-pectra-impacts-ethereums-scalability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consensys.io/ethereum-pectra-upgrade/maxeb-and-how-pectra-impacts-staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 962,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consensys.io/mythx/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 399,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://consensys.io/staking/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consensys.io/about/joseph-lubin-founder-of-consensys/joes-media-library",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consensys.io/blockchain-use-cases/social-impact/devcon-scholars-case-study",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1178,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://consensys.io/blockchain-use-cases/social-impact/hala-systems-case-study",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1967,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "air": 4,
+        "environmental": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://consensys.io/blockchain-use-cases/social-impact/impactio-case-study",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1604,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 9,
+        "environment": 1,
+        "climate": 1,
+        "preserve": 1,
+        "environmental": 1,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://consensys.io/blockchain-use-cases/social-impact/luxarity-case-study",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1543,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "recycling": 1,
+        "sustainable": 4,
+        "environment": 2,
+        "preserve": 1,
+        "recycle": 1
+      }
+    },
+    {
+      "url": "https://consensys.io/blockchain-use-cases/social-impact/project-unblocked-cash-case-study",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1282,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

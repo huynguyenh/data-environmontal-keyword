@@ -1,0 +1,171 @@
+{
+  "company_url": "https://www.88tuition.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://88tuition.com/"
+  },
+  "translated": 0,
+  "total_word_count": 29620,
+  "env_word_count": 56,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "energy": 18,
+    "water": 8,
+    "sustainable": 2,
+    "waterway": 2,
+    "waste": 5,
+    "conservation": 1,
+    "air": 1,
+    "environment": 11,
+    "natural": 4,
+    "environments": 4
+  },
+  "pages": [
+    {
+      "url": "https://88tuition.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 399,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://88tuition.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://88tuition.com/tutorials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6681,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "water": 3
+      }
+    },
+    {
+      "url": "https://88tuition.com/course/online-chinese-tuition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://88tuition.com/course/primary-4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 863,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://88tuition.com/{{blogCategories[0].link}}",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://88tuition.com/teachers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://88tuition.com/testimonials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5810,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "waterway": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://88tuition.com/library",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 969,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 4,
+        "conservation": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://88tuition.com/course",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7570,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "environment": 8,
+        "energy": 8,
+        "waste": 2,
+        "water": 4,
+        "natural": 4,
+        "environments": 4
+      }
+    },
+    {
+      "url": "https://88tuition.com/course/secondary-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 856,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://88tuition.com/{{blogCategories[1].link}}",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://88tuition.com/course/secondary-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 809,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://88tuition.com/course/online-maths-tuition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2130,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://88tuition.com/psle-signup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

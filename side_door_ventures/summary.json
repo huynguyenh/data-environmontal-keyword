@@ -1,0 +1,47 @@
+{
+  "company_url": "https://www.sdv.vc",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sdv.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 826,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "wasting": 2
+  },
+  "pages": [
+    {
+      "url": "https://sdv.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sdv.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sdv.vc/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasting": 2
+      }
+    }
+  ]
+}

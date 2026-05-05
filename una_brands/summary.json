@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.una-brands.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.una-brands.com/",
+    "id": "https://id.una-brands.com/",
+    "zh": "https://zh.una-brands.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9504,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "sustainable": 7,
+    "environments": 1,
+    "environment": 1,
+    "sustainability": 6,
+    "environmentally-conscious": 1,
+    "environmental": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://una-brands.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://una-brands.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://una-brands.com/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://una-brands.com/archived-post",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 142,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://una-brands.com/archived-post/categories/public",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 182,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://una-brands.com/post/moving-beyond-marketplaces-is-it-time-for-your-own-brand-site",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1034,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://una-brands.com/post/logistics-in-a-nutshell-for-ecommerce-operations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 852,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://una-brands.com/post/thriving-on-the-future-of-digitalization-social-media-marketing-essentials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1096,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://una-brands.com/post/dtc-ecommerce-2023-keeping-your-lead-amidst-challenges",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 876,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 4,
+        "sustainable": 4,
+        "environmentally-conscious": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://una-brands.com/post/influencer-marketing-a-new-wave-of-content-creation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1128,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://una-brands.com/post/acquire-and-grow-fba-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://una-brands.com/post/improve-your-cash-flow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 918,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://una-brands.com/post/selling-an-online-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://una-brands.com/post/top-5-strategies-to-grow-your-e-commerce-brand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 712,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://una-brands.com/post/the-una-brands-acquisition-process-unearthed",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 746,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

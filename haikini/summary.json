@@ -1,0 +1,176 @@
+{
+  "company_url": "https://www.haikini.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://haikini.co/"
+  },
+  "translated": 0,
+  "total_word_count": 10342,
+  "env_word_count": 35,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "environmental": 1,
+    "wastage": 1,
+    "waste": 1,
+    "recycled": 7,
+    "water": 23,
+    "environment": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://haikini.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haikini.co/pages/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 520,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "wastage": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://haikini.co/collections/all-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1136,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haikini.co/products/chocolate-reverie-surf-suit-reversible-front-back",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 883,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "recycled": 2,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://haikini.co/products/pink-hibiscus-britney-bikini-bottom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 802,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://haikini.co/products/elysian-chocolate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "recycled": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://haikini.co/products/elysian-blossom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 730,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "recycled": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://haikini.co/products/elysian-tropicana",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 841,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "recycled": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://haikini.co/products/chocolate-london-surf-bikini-bottom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 816,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "recycled": 1,
+        "water": 4
+      }
+    },
+    {
+      "url": "https://haikini.co/products/haikini-gift-card",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haikini.co/products/chocolate-london-surf-bikini-top",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 857,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "recycled": 1,
+        "water": 4
+      }
+    },
+    {
+      "url": "https://haikini.co/products/pink-hibiscus-britney-triangle-bikini-top",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 819,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://haikini.co/pages/our-community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://haikini.co/pages/the-haikini-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 681,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://haikini.co/pages/fit-size-guide-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    }
+  ]
+}

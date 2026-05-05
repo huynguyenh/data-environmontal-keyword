@@ -1,0 +1,179 @@
+{
+  "company_url": "https://www.sinarmasland.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sinarmasland.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5130,
+  "env_word_count": 62,
+  "env_orientation_raw": "1.21%",
+  "env_hits_breakdown": {
+    "environment": 7,
+    "air": 2,
+    "sustainability": 27,
+    "climate": 2,
+    "sustainable": 7,
+    "environmental": 3,
+    "water": 4,
+    "recycled": 1,
+    "energy": 3,
+    "emission": 4,
+    "waterloo": 2
+  },
+  "pages": [
+    {
+      "url": "https://sinarmasland.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmasland.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://sinarmasland.com/en/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 566,
+      "env_hits_count": 47,
+      "env_hits_breakdown": {
+        "sustainability": 27,
+        "environment": 3,
+        "climate": 2,
+        "sustainable": 4,
+        "environmental": 2,
+        "water": 2,
+        "recycled": 1,
+        "energy": 2,
+        "emission": 4
+      }
+    },
+    {
+      "url": "https://sinarmasland.com/id/about-bumi-serpong-damai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sinarmasland.com/id/about-duta-pertiwi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sinarmasland.com/id/about-us/awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sinarmasland.com/id/about-us/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmasland.com/id/about-us/board-of-directors-bsd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmasland.com/id/about-us/board-of-directors-duti",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmasland.com/id/about-us/history",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 827,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environmental": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://sinarmasland.com/id/about-us/history-bumi-serpong-damai",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 455,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sinarmasland.com/id/about-us/history-duta-pertiwi",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://sinarmasland.com/id/about-us/overseas-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 420,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waterloo": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sinarmasland.com/id/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://sinarmasland.com/id/about-us/structure-organization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

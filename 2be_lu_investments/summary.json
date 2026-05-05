@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.2be.lu",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://2be.lu/"
+  },
+  "translated": 0,
+  "total_word_count": 6515,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.37%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "energy": 18,
+    "sustainability": 3,
+    "sustainable": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://2be.lu/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2be.lu/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2be.lu/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 182,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://2be.lu/o-nas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2be.lu/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://2be.lu/news/2be-lu-leads-e1m-funding-round-for-uk-property-management-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2be.lu/news/chattermill-raises-8m-to-accelerate-global-expansion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2be.lu/news/sensorflow-raises-us-2-7-mil-in-series-a-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 688,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "energy": 13,
+        "sustainability": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://2be.lu/news/swiftr-adds-a-fresh-capital-investment-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2be.lu/news/8-millions-d-euros-leves-chattermill-le-bon-coup-du-ceo-de-vnx",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2be.lu/news/from-sweden-to-luxembourg-swiftr-has-arrived",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 633,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2be.lu/news/fond-2be-lu-investments-i-bogdan-yarovoj-poluchili-okolo-13-3-v-ticketscloud",
+      "lang": "ru",
+      "dict_used": "en",
+      "tokens": 145,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2be.lu/news/tokenization-of-investments-in-vc-funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1305,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://2be.lu/news/sensorflow-raises-us-8-3m-in-series-a-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 573,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://2be.lu/news/2be-lu-investments-becomes-a-cornerstone-investor-in-the-latest-round-of-sprii-startup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 554,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

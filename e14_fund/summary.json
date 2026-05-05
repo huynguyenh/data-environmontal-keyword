@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.e14.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 3910,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "sustainability": 2,
+    "environments": 2,
+    "air": 4,
+    "solar": 1,
+    "energy": 1,
+    "pollution": 1
+  },
+  "pages": [
+    {
+      "url": "https://e14.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://e14.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://e14.vc/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1716,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environments": 2,
+        "air": 4,
+        "solar": 1,
+        "energy": 1,
+        "pollution": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://e14.vc/companies-tags-missions/unleashing-human-creativity-and-ingenuity",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://e14.vc/companies-tags-missions/progressing-human-health-and-well-being",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://e14.vc/companies-tags-missions/empowering-productivity-and-efficiency",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://e14.vc/companies-tags-missions/advancing-sustainability-for-life-and-planet",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://e14.vc/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://e14.vc/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://e14.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 309,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://e14.vc/companies/biological-lattice-industries",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://e14.vc/companies/cision-vision",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://e14.vc/companies/klay-vision",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://e14.vc/companies/maybell-quantum-industries",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://e14.vc/companies/opt-industries",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

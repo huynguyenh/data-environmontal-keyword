@@ -1,0 +1,46 @@
+{
+  "company_url": "https://br.capital",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://br.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 2397,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://br.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 965,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://br.capital/br21",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1390,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://br.capital/pitch-to-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

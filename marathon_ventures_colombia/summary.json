@@ -1,0 +1,94 @@
+{
+  "company_url": "https://www.marathonvc.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://marathonvc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2278,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "sustainable": 4,
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://marathonvc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1862,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://marathonvc.com/our-community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marathonvc.com/log-in",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marathonvc.com/sign-up",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marathonvc.com/reset-password",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marathonvc.com/update-password",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marathonvc.com/access-denied",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marathonvc.com/user-account",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://marathonvc.com/deal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

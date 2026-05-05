@@ -1,0 +1,252 @@
+{
+  "company_url": "https://www.de.energy",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://de.energy/"
+  },
+  "translated": 0,
+  "total_word_count": 14671,
+  "env_word_count": 597,
+  "env_orientation_raw": "4.07%",
+  "env_hits_breakdown": {
+    "energy": 234,
+    "solar": 250,
+    "sustainability": 3,
+    "sustainable": 36,
+    "emissions": 2,
+    "environment": 9,
+    "climate": 10,
+    "environmental": 18,
+    "environmentally-friendly": 2,
+    "environmentally": 2,
+    "air": 3,
+    "pollution": 4,
+    "conservation": 1,
+    "ecological": 1,
+    "natural": 1,
+    "pollution-creating": 1,
+    "emission": 1,
+    "carbon": 8,
+    "water": 8,
+    "wasted": 2,
+    "erosion": 1
+  },
+  "pages": [
+    {
+      "url": "https://de.energy/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1247,
+      "env_hits_count": 48,
+      "env_hits_breakdown": {
+        "energy": 22,
+        "solar": 23,
+        "sustainability": 1,
+        "sustainable": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://de.energy/sustainable-investing-adopting-a-broader-view-to-the-term-value-creation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1062,
+      "env_hits_count": 44,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "energy": 20,
+        "environment": 2,
+        "climate": 1,
+        "environmental": 7,
+        "solar": 5,
+        "environmentally-friendly": 2,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://de.energy/impact-investing-as-an-emerging-asset-class",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1128,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "energy": 10,
+        "environmental": 5,
+        "climate": 1,
+        "air": 1,
+        "pollution": 1,
+        "sustainable": 4,
+        "environment": 1,
+        "conservation": 1,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://de.energy/emerging-trends-in-socially-responsible-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 767,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "energy": 6,
+        "climate": 2,
+        "sustainable": 4,
+        "sustainability": 1,
+        "environmental": 2,
+        "environment": 2,
+        "ecological": 1,
+        "environmentally": 1,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://de.energy/impact-investment-a-growing-green-energy-equation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 730,
+      "env_hits_count": 43,
+      "env_hits_breakdown": {
+        "energy": 24,
+        "environmental": 2,
+        "environment": 1,
+        "climate": 2,
+        "natural": 1,
+        "emissions": 1,
+        "pollution-creating": 1,
+        "emission": 1,
+        "solar": 5,
+        "air": 2,
+        "pollution": 1,
+        "sustainable": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://de.energy/sustainable-investing-the-new-paradigm-for-indias-investment-landscape",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "sustainable": 15,
+        "energy": 9,
+        "climate": 4,
+        "environmental": 1,
+        "sustainability": 1,
+        "environment": 1,
+        "solar": 3
+      }
+    },
+    {
+      "url": "https://de.energy/frequently-asked-questions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3095,
+      "env_hits_count": 121,
+      "env_hits_breakdown": {
+        "energy": 33,
+        "solar": 76,
+        "pollution": 2,
+        "water": 8,
+        "wasted": 2
+      }
+    },
+    {
+      "url": "https://de.energy/partner-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1219,
+      "env_hits_count": 94,
+      "env_hits_breakdown": {
+        "energy": 45,
+        "sustainable": 3,
+        "solar": 46
+      }
+    },
+    {
+      "url": "https://de.energy/projects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 757,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "solar": 22,
+        "carbon": 6
+      }
+    },
+    {
+      "url": "https://de.energy/investor-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2090,
+      "env_hits_count": 55,
+      "env_hits_breakdown": {
+        "energy": 34,
+        "environment": 2,
+        "solar": 16,
+        "sustainable": 2,
+        "erosion": 1
+      }
+    },
+    {
+      "url": "https://de.energy/blogs-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 497,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "energy": 9,
+        "solar": 8,
+        "carbon": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://de.energy/marketplace",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "solar": 14
+      }
+    },
+    {
+      "url": "https://de.energy/how-does-it-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 328,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "solar": 8
+      }
+    },
+    {
+      "url": "https://de.energy/asset-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "solar": 17
+      }
+    },
+    {
+      "url": "https://de.energy/our-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "solar": 3
+      }
+    }
+  ]
+}

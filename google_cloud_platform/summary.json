@@ -1,0 +1,184 @@
+{
+  "company_url": "https://cloud.google.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cloud.google.com/",
+    "de": "https://cloud.google.com/?hl=de",
+    "es": "https://cloud.google.com/?hl=es-419",
+    "fr": "https://cloud.google.com/?hl=fr",
+    "id": "https://cloud.google.com/?hl=id",
+    "it": "https://cloud.google.com/?hl=it",
+    "pt": "https://cloud.google.com/?hl=pt-BR",
+    "zh": "https://cloud.google.com/?hl=zh-TW",
+    "ja": "https://cloud.google.com/?hl=ja",
+    "ko": "https://cloud.google.com/?hl=ko"
+  },
+  "translated": 0,
+  "total_word_count": 7596,
+  "env_word_count": 115,
+  "env_orientation_raw": "1.51%",
+  "env_hits_breakdown": {
+    "environments": 53,
+    "sustainability": 4,
+    "sustainable": 5,
+    "energy": 5,
+    "watershed": 1,
+    "solar": 2,
+    "carbon": 7,
+    "emissions": 1,
+    "environmental": 1,
+    "environment": 34,
+    "environment-1": 2
+  },
+  "pages": [
+    {
+      "url": "https://cloud.google.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1425,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://cloud.google.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "sustainable": 4,
+        "energy": 5,
+        "watershed": 1,
+        "solar": 2,
+        "carbon": 5,
+        "emissions": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://cloud.google.com/about/locations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 872,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/alpha/notebooks/environments/describe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 458,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "environments": 9,
+        "environment": 13
+      }
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/alpha/composer/environments/delete",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "environments": 20,
+        "environment": 5,
+        "environment-1": 2
+      }
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/access-context-manager/supported-permissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 257,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/access-context-manager/supported-permissions/describe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 479,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/access-context-manager/supported-permissions/list",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/alpha/access-context-manager/supported-permissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/alpha/access-context-manager/supported-permissions/describe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/alpha/access-context-manager/supported-permissions/list",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 451,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/alpha/active-directory/domains/migration/check-permissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 431,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/alpha/agent-identity/connectors/test-iam-permissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/alpha/apigee/environments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environments": 13,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cloud.google.com/sdk/gcloud/reference/alpha/apigee/environments/describe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 434,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "environments": 10,
+        "environment": 15
+      }
+    }
+  ]
+}

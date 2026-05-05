@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.artafinance.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 31431,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "waterfall": 2,
+    "preservation": 3,
+    "wasted": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://artafinance.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4958,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "waterfall": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://artafinance.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1031,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://artafinance.com/global/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1031,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://artafinance.com/product/direct-indexing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1054,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://artafinance.com/product/structured-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2838,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://artafinance.com/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 744,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://artafinance.com/partner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://artafinance.com/episode/brett-king",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://artafinance.com/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://artafinance.com/disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10884,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://artafinance.com/ai-for-wealth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 985,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://artafinance.com/cash",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://artafinance.com/episode/rahul-roy-chowdhury",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://artafinance.com/hy-cash-reserve",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1326,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://artafinance.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4472,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "waterfall": 1,
+        "preservation": 1
+      }
+    }
+  ]
+}

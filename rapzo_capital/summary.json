@@ -1,0 +1,115 @@
+{
+  "company_url": "https://www.rapzo.com",
+  "crawl_status": "success",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://rapzo.com/"
+  },
+  "translated": 0,
+  "total_word_count": 573,
+  "env_word_count": 6,
+  "env_orientation_raw": "1.05%",
+  "env_hits_breakdown": {
+    "waste": 2,
+    "energy": 4
+  },
+  "pages": [
+    {
+      "url": "https://rapzo.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://rapzo.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rapzo.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rapzo.com/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rapzo.com/health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rapzo.com/executive-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://rapzo.com/food",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rapzo.com/real-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rapzo.com/travel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rapzo.com/energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://rapzo.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

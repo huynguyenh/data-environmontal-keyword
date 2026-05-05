@@ -1,0 +1,104 @@
+{
+  "company_url": "https://www.semaai.com",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://www.semaai.com/",
+    "en": "https://www.semaai.com/en"
+  },
+  "translated": 0,
+  "total_word_count": 3326,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "fertilizers": 3,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://semaai.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 628,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://semaai.com/impact",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://semaai.com/en/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://semaai.com/hubungi",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://semaai.com/karir",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://semaai.com/tentang-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://semaai.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 659,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "fertilizers": 3
+      }
+    },
+    {
+      "url": "https://semaai.com/en/karir",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://semaai.com/en/tentang-kami",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://semaai.com/en/hubungi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

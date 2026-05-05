@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.deskimo.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.deskimo.com/",
+    "zh": "https://www.deskimo.com/zh-TW/",
+    "fr": "https://www.deskimo.com/fr/",
+    "de": "https://www.deskimo.com/de/",
+    "it": "https://www.deskimo.com/it/",
+    "ja": "https://www.deskimo.com/ja/",
+    "ko": "https://www.deskimo.com/ko/",
+    "ms": "https://www.deskimo.com/ms/",
+    "ru": "https://www.deskimo.com/ru/",
+    "es": "https://www.deskimo.com/es/",
+    "th": "https://www.deskimo.com/th/",
+    "vi": "https://www.deskimo.com/vi/",
+    "id": "https://www.deskimo.com/id/"
+  },
+  "translated": 0,
+  "total_word_count": 8395,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "natural": 2,
+    "water": 3,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://deskimo.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 604,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deskimo.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deskimo.com/about-us-es",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deskimo.com/about-us-pt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 493,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deskimo.com/id/about-us-id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 460,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deskimo.com/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deskimo.com/location/impact-hub-bern",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 933,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://deskimo.com/meeting-room/impact-room",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 904,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://deskimo.com/jakarta/meeting-room/kuaci-meeting-room-id245",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deskimo.com/flexioffice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 787,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deskimo.com/monetize-your-office",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1131,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://deskimo.com/jakarta/locations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deskimo.com/meeting-room/mr402-id192",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://deskimo.com/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 894,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://deskimo.com/location/south-beach-tower-id14",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

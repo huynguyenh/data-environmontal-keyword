@@ -1,0 +1,63 @@
+{
+  "company_url": "https://www.bing-ventures.com",
+  "crawl_status": "partial",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.bing-ventures.com",
+    "es": "https://www.bing-ventures.com",
+    "zh": "https://www.bing-ventures.com",
+    "pt": "https://www.bing-ventures.com",
+    "ar": "https://www.bing-ventures.com",
+    "vi": "https://www.bing-ventures.com",
+    "ru": "https://www.bing-ventures.com",
+    "ja": "https://www.bing-ventures.com",
+    "id": "https://www.bing-ventures.com",
+    "de": "https://www.bing-ventures.com",
+    "th": "https://www.bing-ventures.com",
+    "fr": "https://www.bing-ventures.com",
+    "it": "https://www.bing-ventures.com",
+    "uk": "https://www.bing-ventures.com",
+    "pl": "https://www.bing-ventures.com",
+    "ro": "https://www.bing-ventures.com"
+  },
+  "translated": 0,
+  "total_word_count": 1002,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://bing-ventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bing-ventures.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bing-ventures.com/touch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bing-ventures.com/fe-common/MediaKit.rar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

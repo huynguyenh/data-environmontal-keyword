@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.blockodyssey.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://blockodyssey.io/en",
+    "ko": "https://blockodyssey.io/ko"
+  },
+  "translated": 0,
+  "total_word_count": 4663,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "eco-friendly": 4,
+    "recycling": 2,
+    "recycled": 2
+  },
+  "pages": [
+    {
+      "url": "https://blockodyssey.io/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 805,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://blockodyssey.io/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockodyssey.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockodyssey.io/en/solutions/manufacturing-distribution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "eco-friendly": 2,
+        "recycling": 1,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://blockodyssey.io/en/solutions/entertainment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockodyssey.io/en/solutions/financial",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockodyssey.io/en/solutions/medical-helthcare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockodyssey.io/en/newsroom",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockodyssey.io/en/protection",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockodyssey.io/en/notify",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockodyssey.io/solutions/financial",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockodyssey.io/solutions/manufacturing-distribution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "eco-friendly": 2,
+        "recycling": 1,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://blockodyssey.io/solutions/entertainment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockodyssey.io/solutions/medical-helthcare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockodyssey.io/products/odyssey-wallet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 269,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

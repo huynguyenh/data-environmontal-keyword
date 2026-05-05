@@ -1,0 +1,68 @@
+{
+  "company_url": "https://oxz.capital",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://oxz.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 1001,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://oxz.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 475,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxz.capital/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxz.capital/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxz.capital/our-co-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://oxz.capital/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxz.capital/our-portfolio",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

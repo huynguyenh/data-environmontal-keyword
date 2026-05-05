@@ -1,0 +1,140 @@
+{
+  "company_url": "https://patron.fund",
+  "crawl_status": "success",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://patron.fund/"
+  },
+  "translated": 0,
+  "total_word_count": 10586,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "watermark": 3,
+    "erode": 1,
+    "energy": 3
+  },
+  "pages": [
+    {
+      "url": "https://patron.fund/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 665,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://patron.fund/blog",
+      "lang": "tl",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://patron.fund/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://patron.fund/null",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://patron.fund/consumerwellnesssummit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://patron.fund/blog/we-are-investing-in-sweatpals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 397,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://patron.fund/blog/announcing-patron-fund-ii",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://patron.fund/blog/toward-computational-taste-llms-aesthetics-judgment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1674,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://patron.fund/blog/the-ai-native-shopping-opportunity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1385,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://patron.fund/blog/future-relationship-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 799,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://patron.fund/blog/our-investment-in-flint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://patron.fund/blog/discord-a-founders-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1611,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "watermark": 3
+      }
+    },
+    {
+      "url": "https://patron.fund/blog/our-investment-in-chronicle-studios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 450,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://patron.fund/blog/peptides",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1429,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "erode": 1,
+        "energy": 3
+      }
+    }
+  ]
+}

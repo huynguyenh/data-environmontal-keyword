@@ -1,0 +1,171 @@
+{
+  "company_url": "https://www.a16z.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://a16z.com/"
+  },
+  "translated": 0,
+  "total_word_count": 49656,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "air": 1,
+    "waste": 2,
+    "sustainable": 2,
+    "preserve": 1,
+    "energy": 3,
+    "preserving": 3,
+    "natural": 6,
+    "solar": 2,
+    "eroding": 1,
+    "environment": 1,
+    "preservation": 1,
+    "recycled": 1
+  },
+  "pages": [
+    {
+      "url": "https://a16z.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a16z.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1857,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://a16z.com/its-not-about-video-its-about-always-on-triage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3267,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://a16z.com/3-common-myths-people-have-about-crypto-1-of-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1739,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a16z.com/16-things-to-know-about-the-409a-valuation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7568,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://a16z.com/black-historys-impact-on-entrepreneurship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1382,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://a16z.com/what-china-can-teach-us-about-the-future-of-tiktok-and-video-search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a16z.com/why-do-investors-care-so-much-about-ltvcac",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2313,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a16z.com/its-all-about-the-money-movement-simplifying-cross-border-payments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2402,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a16z.com/beyond-the-opening-bell-what-do-and-dont-ipos-tell-us-about-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2142,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a16z.com/why-we-should-be-optimistic-about-the-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1093,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a16z.com/where-will-ai-have-the-biggest-impact-healthcare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2207,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserving": 3
+      }
+    },
+    {
+      "url": "https://a16z.com/what-builders-talk-about-when-they-talk-about-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8519,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "natural": 6,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://a16z.com/the-hard-things-about-scaling-executive-hiring",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9392,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "eroding": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://a16z.com/how-founders-should-think-about-cash-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3522,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preservation": 1,
+        "recycled": 1
+      }
+    }
+  ]
+}

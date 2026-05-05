@@ -1,0 +1,100 @@
+{
+  "company_url": "https://www.b2vventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://b2vventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2675,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.52%",
+  "env_hits_breakdown": {
+    "environmental": 2,
+    "conservation": 2,
+    "preservation": 3,
+    "solar": 4,
+    "energy": 2,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://b2vventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1299,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "conservation": 1,
+        "preservation": 2,
+        "solar": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://b2vventures.com/press-releases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://b2vventures.com/gallery-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://b2vventures.com/gallery-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://b2vventures.com/gallery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://b2vventures.com/07-04-b2v-main-homepage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1006,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "conservation": 1,
+        "preservation": 1,
+        "solar": 2,
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://b2vventures.com/category/gallery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://b2vventures.com/category/press-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

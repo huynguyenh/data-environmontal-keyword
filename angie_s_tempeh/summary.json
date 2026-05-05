@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.angiestempeh.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://angiestempeh.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7455,
+  "env_word_count": 51,
+  "env_orientation_raw": "0.68%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "sustainable": 2,
+    "water": 42,
+    "preserve": 2,
+    "environment": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://angiestempeh.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angiestempeh.com/pages/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/products/organic-soybean-tempeh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 5
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/products/one-of-each-bundle-pack-6-flavours-savings-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 4
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/products/handcrafted-organic-tempeh-chips",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 601,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 4
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/pages/product-faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 647,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/products/limited-edition-black-green-bean",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 529,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 5
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/products/organic-chickpea-tempeh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 545,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 5
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/products/organic-quinoa-tempeh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 534,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 5
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/products/organic-buckwheat-tempeh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 553,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 5
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/products/organic-soybean-adzuki-bean-blended-tempeh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 504,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 5
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/pages/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/pages/tempeh-bak-kwa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 797,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/pages/order-delivery-faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://angiestempeh.com/blogs/recipes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 491,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 4
+      }
+    }
+  ]
+}

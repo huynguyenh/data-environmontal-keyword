@@ -1,0 +1,104 @@
+{
+  "company_url": "https://www.maioraventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://maioraventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2510,
+  "env_word_count": 37,
+  "env_orientation_raw": "1.47%",
+  "env_hits_breakdown": {
+    "toxicology": 5,
+    "ecology": 8,
+    "environment": 3,
+    "climate": 1,
+    "conservation": 3,
+    "ecologists": 1,
+    "ecological": 1,
+    "environmental": 2,
+    "conserving": 1,
+    "preserving": 1,
+    "sustainable": 2,
+    "preserve": 1,
+    "natural": 1,
+    "emissions": 1,
+    "energy": 4,
+    "toxic": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://maioraventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://maioraventures.com/cdn-cgi/content?id=7NrqhPDP976d4RtkZiN3fKiobbmBb3nbsjqjDgeh7Og-1777996922.166723-1.0.1.1-qwpGn7Fy72M43Hp3UqjdozRe3liUNsUgWXgKgCL4tX0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "toxicology": 5
+      }
+    },
+    {
+      "url": "https://maioraventures.com/home-v7",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://maioraventures.com/home-v6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://maioraventures.com/cdn-cgi/content?id=H1S.7pEZNupgOBMXzcgkxoYNlxYwpOiaZ1dmQsKNtL4-1777996925.560904-1.0.1.1-iLk6s9w2kdZpDgk49rgYqODu1DVgMWspsJ4Jmg2xYb8",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "ecology": 8,
+        "environment": 3,
+        "climate": 1,
+        "conservation": 3,
+        "ecologists": 1,
+        "ecological": 1,
+        "environmental": 1,
+        "conserving": 1,
+        "preserving": 1,
+        "sustainable": 1,
+        "preserve": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://maioraventures.com/cdn-cgi/content?id=HphZ6BUi4QH97grvM.K.TEKWNSQ.CqFGMaLuyf4gP9A-1777996927.8462436-1.0.1.1-v8.e3mIQCoDjOQd1AiD_kXaH3O4LLHYgpldCXZSSoi8",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "emissions": 1,
+        "energy": 4,
+        "environmental": 1,
+        "toxic": 1,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.urbox.vn",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://urbox.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 12980,
+  "env_word_count": 53,
+  "env_orientation_raw": "0.41%",
+  "env_hits_breakdown": {
+    "hệ sinh thái": 12,
+    "phát triển bền vững": 3,
+    "lãng phí": 1,
+    "nước": 15,
+    "sống xanh": 3,
+    "bảo vệ": 16,
+    "môi trường": 2,
+    "bền vững": 1
+  },
+  "pages": [
+    {
+      "url": "https://urbox.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 666,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 5
+      }
+    },
+    {
+      "url": "https://urbox.vn/qua-tang-doanh-nghiep/voucher/phieu-qua-tang",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 587,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://urbox.vn/ve-ur-box",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1205,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 3,
+        "hệ sinh thái": 3,
+        "lãng phí": 1,
+        "nước": 9
+      }
+    },
+    {
+      "url": "https://urbox.vn/qua-tang-doanh-nghiep/qua-tang-hien-vat",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 392,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "sống xanh": 1
+      }
+    },
+    {
+      "url": "https://urbox.vn/qua-tang-doanh-nghiep/voucher",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 600,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://urbox.vn/giai-phap/trade-marketing",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 555,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://urbox.vn/thu-vien/dieu-khoan-su-dung",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2141,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "bảo vệ": 3,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://urbox.vn/thu-vien/chinh-sach-bao-mat",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2351,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "bảo vệ": 13,
+        "nước": 4
+      }
+    },
+    {
+      "url": "https://urbox.vn/thu-vien/cau-hoi-thuong-gap",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 532,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://urbox.vn/thuong-hieu",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 327,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 3
+      }
+    },
+    {
+      "url": "https://urbox.vn/thu-vien/chuong-trinh-khuyen-mai/qua-tang-ung-y-vui-tron-tet-thieu-nhi-uu-dai-doanh-nghiep-len-den-3-5-m",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 667,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://urbox.vn/thu-vien/tin-doanh-nghiep/ur-box-thanh-cong-goi-von-vong-pre-series-a-voi-gia-tri-2-2-trieu-usd-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://urbox.vn/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://urbox.vn/qua-tang-doanh-nghiep/voucher/e-voucher",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://urbox.vn/qua-tang-doanh-nghiep",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1367,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "sống xanh": 2,
+        "bền vững": 1,
+        "nước": 1
+      }
+    }
+  ]
+}

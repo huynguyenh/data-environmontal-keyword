@@ -1,0 +1,176 @@
+{
+  "company_url": "https://www.optty.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://optty.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9251,
+  "env_word_count": 65,
+  "env_orientation_raw": "0.70%",
+  "env_hits_breakdown": {
+    "carbon": 8,
+    "sustainable": 21,
+    "sustainability": 19,
+    "environment": 2,
+    "environmental": 6,
+    "climate": 7,
+    "natural": 1,
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://optty.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1168,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainable": 4,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://optty.com/about-optty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 240,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://optty.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 260,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "sustainability": 5,
+        "environment": 1,
+        "environmental": 2,
+        "climate": 4
+      }
+    },
+    {
+      "url": "https://optty.com/pressroom/ekko-and-optty-partner-to-make-sustainable-payments-a-global-standard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1163,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "sustainability": 9,
+        "carbon": 4,
+        "climate": 3,
+        "environmental": 4,
+        "environment": 1,
+        "natural": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://optty.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 604,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://optty.com/technical-support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optty.com/merchant-account",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optty.com/brand-guidelines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optty.com/partner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://optty.com/board-backers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optty.com/insights-pressroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2419,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://optty.com/banking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optty.com/merchant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 718,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://optty.com/pressroom/optty-partners-with-gocardless-to-bring-global-bank-payments-to-australian-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1002,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optty.com/leadership-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

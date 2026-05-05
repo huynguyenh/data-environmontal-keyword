@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.piventures.in",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://piventures.in/"
+  },
+  "translated": 0,
+  "total_word_count": 11042,
+  "env_word_count": 36,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "energy": 13,
+    "sustainability": 1,
+    "natural": 5,
+    "sustainable": 4,
+    "carbon": 2,
+    "emissions": 1,
+    "climate": 4,
+    "solar": 3,
+    "waste": 1,
+    "solaris": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://piventures.in/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1080,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://piventures.in/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 394,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://piventures.in/website-pages/investor-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://piventures.in/website-pages/term-sheet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://piventures.in/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2527,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://piventures.in/blog-article/global-impact-a-natural-impact-of-deeptech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1054,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "sustainable": 4,
+        "carbon": 2,
+        "emissions": 1,
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://piventures.in/blog-article/pranos-forging-indias-path-to-commercial-nuclear-fusion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "solar": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://piventures.in/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://piventures.in/blog-article/deeptech-investment-architecture-part-3-portfolio-application-example",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 980,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://piventures.in/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 620,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "solaris": 1,
+        "solar": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://piventures.in/blog-article/deeptech-investment-architecture-part-2-market-centricity-framework",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 903,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://piventures.in/blog-article/next-gen-computing-platform-by-quanfluence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 585,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://piventures.in/blog-article/pixis-an-ai-powered-full-stack-marketing-platform-raises-85m",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://piventures.in/blog-article/preimage-ai-led-3d-reconstruction-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://piventures.in/blog-article/our-seed-investment-in-silence-laboratories-decentralized-security-solutions-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 927,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

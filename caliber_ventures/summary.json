@@ -1,0 +1,110 @@
+{
+  "company_url": "https://caliber.vc",
+  "crawl_status": "success",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://caliber.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 6036,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://caliber.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1205,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://caliber.vc/author/user",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 725,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caliber.vc/when-is-it-the-right-time-to-sell-your-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caliber.vc/personal-debt-or-company-debt-we-explore-your-options",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 484,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caliber.vc/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caliber.vc/an-interview-with-a-so-called-business-angel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caliber.vc/10-ways-to-improve-your-credit-score",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 478,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caliber.vc/are-you-working-with-the-right-kind-of-clients",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 516,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caliber.vc/turnover-is-vanity-profit-is-sanity-and-cash-is-king",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caliber.vc/5-cashflow-tips-that-entrepreneurs-wish-they-knew",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caliber.vc/why-most-businesses-fail-in-the-first-year",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

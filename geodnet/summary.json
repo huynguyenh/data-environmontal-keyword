@@ -1,0 +1,119 @@
+{
+  "company_url": "https://www.geodnet.com",
+  "crawl_status": "partial",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://geodnet.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4909,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "solar": 2,
+    "emits": 2,
+    "environments": 2,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://geodnet.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://geodnet.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 366,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://geodnet.com/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 627,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "emits": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://geodnet.com/network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 450,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://geodnet.com/geod",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://geodnet.com/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://geodnet.com/learn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://geodnet.com/free",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 929,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://geodnet.com/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 627,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "emits": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://geodnet.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 929,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://geodnet.com/file/GEOMEASURE_prod_1.0.4.apk",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

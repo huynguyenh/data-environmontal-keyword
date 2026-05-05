@@ -1,0 +1,232 @@
+{
+  "company_url": "https://www.thaiunion.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thaiunion.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8480,
+  "env_word_count": 274,
+  "env_orientation_raw": "3.23%",
+  "env_hits_breakdown": {
+    "sustainable": 20,
+    "sustainability": 146,
+    "emissions": 10,
+    "environment": 13,
+    "energy": 15,
+    "water": 15,
+    "waste": 20,
+    "climate": 13,
+    "emission": 1,
+    "carbon": 2,
+    "solar": 2,
+    "recycling": 3,
+    "environmental": 11,
+    "waters": 1,
+    "conservation": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://thaiunion.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 10,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://thaiunion.com/sustainability/she/environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 836,
+      "env_hits_count": 62,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "energy": 14,
+        "water": 12,
+        "waste": 17,
+        "climate": 4,
+        "emissions": 3,
+        "emission": 1,
+        "carbon": 1,
+        "solar": 2,
+        "recycling": 3,
+        "environmental": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://thaiunion.com/newsroom/sustainability-and-csr/thai-union-advances-seagrass-restoration-research-as-global-habitats-continue-to-decline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 784,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "sustainability": 12,
+        "water": 2,
+        "waters": 1,
+        "conservation": 1,
+        "climate": 2,
+        "environmental": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://thaiunion.com/en/newsroom/reports/sustainability-csr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 112,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 6
+      }
+    },
+    {
+      "url": "https://thaiunion.com/newsroom/sustainability-and-csr/thai-union-tops-the-food-products-industry-in-sp-global-sustainability-yearbook-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 580,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "sustainability": 19,
+        "climate": 3,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://thaiunion.com/newsroom/business-and-finance-news/thai-union-surpasses-2025-blue-finance-target-with-thb-24-billion-in-sustainable-financing-drawing-o",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 805,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "sustainability": 7,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://thaiunion.com/newsroom/sustainability-and-csr/thai-union-achieves-aa-in-set-esg-ratings-reflecting-continued-progress-under-seachange-2030",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 530,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "environmental": 1,
+        "environment": 1,
+        "climate": 1,
+        "sustainable": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://thaiunion.com/sustainability/she/safety",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://thaiunion.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "sustainability": 20,
+        "climate": 3,
+        "emissions": 2,
+        "waste": 2,
+        "sustainable": 1,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://thaiunion.com/newsroom/sustainability-and-csr/thai-union-commits-to-free-wi-fi-for-fishers-on-its-partners-vessels-underscoring-that-quality-seafo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 808,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 14,
+        "sustainable": 1,
+        "natural": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://thaiunion.com/newsroom/sustainability-and-csr/thai-union-advances-end-to-end-digital-traceability-across-its-global-seafood-supply-chain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1203,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainability": 15,
+        "environmental": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thaiunion.com/sustainability/she",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "environment": 6,
+        "sustainable": 2,
+        "environmental": 2,
+        "emissions": 1,
+        "energy": 1,
+        "water": 1,
+        "waste": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://thaiunion.com/newsroom/sustainability-and-csr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 5
+      }
+    },
+    {
+      "url": "https://thaiunion.com/newsroom/sustainability-and-csr/thai-union-and-international-transport-workers-federation-partner-to-strengthen-ethical-recruitment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 620,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 10
+      }
+    },
+    {
+      "url": "https://thaiunion.com/newsroom/sustainability-and-csr/thai-union-group-honored-at-the-asset-triple-a-awards-2026-in-hong-kong-for-landmark-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "sustainable": 2,
+        "emissions": 1
+      }
+    }
+  ]
+}

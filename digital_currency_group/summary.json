@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.dcg.co",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 15398,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "watermark": 1,
+    "preserving": 2,
+    "energy": 3,
+    "emissions": 2,
+    "environmental": 1,
+    "environments": 2,
+    "natural": 3,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://dcg.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcg.co/social-disclaimer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 250,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcg.co/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9995,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "watermark": 1,
+        "preserving": 2,
+        "energy": 2,
+        "emissions": 2,
+        "environmental": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://dcg.co/bermuda-privacy-notice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 692,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcg.co/brand-guidelines/how-we-explain-who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcg.co/brand-guidelines/brand-platform",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcg.co/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcg.co/brand-guidelines/logotype",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 852,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcg.co/brand-guidelines/typography",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 788,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcg.co/brand-guidelines/color",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 594,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://dcg.co/brand-guidelines/imagery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://dcg.co/brand-guidelines/graphic-element",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcg.co/brand-guidelines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcg.co/brand-guidelines/files-templates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dcg.co/poll",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 668,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

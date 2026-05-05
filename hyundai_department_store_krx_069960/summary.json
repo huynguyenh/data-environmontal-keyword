@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.ehyundai.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ko",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 644,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.62%",
+  "env_hits_breakdown": {
+    "eco-friendly": 2,
+    "emission-free": 2
+  },
+  "pages": [
+    {
+      "url": "https://ehyundai.com/",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00121000",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/shop/TW000000_L.do?tab=about",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/RC/ESG00002_V.do?n=1",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "eco-friendly": 1,
+        "emission-free": 1
+      }
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/RC/ESG00001_V.do?n=1",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/member/HD/HD001000_M.do?redirect_url=%2fnewPortal%2fshop%2fTW000000_L.do%3ftab%3dabout",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/member/HD/HD001000_M.do?redirect_url=%2fnewPortal%2fRC%2fESG00002_V.do%3fn%3d1",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/RC/ESG00002_V.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "eco-friendly": 1,
+        "emission-free": 1
+      }
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/RC/ESG00003_V.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/RC/ESG00005_V.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/RC/ESG00006_V.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/RC/ESG00007_V.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/RC/ESG00008_V.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/RC/ESG00009_V.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ehyundai.com/newPortal/RC/ESG00001_V.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

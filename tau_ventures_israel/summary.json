@@ -1,0 +1,178 @@
+{
+  "company_url": "https://www.tauventures.co.il",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tauventures.co.il/"
+  },
+  "translated": 0,
+  "total_word_count": 14462,
+  "env_word_count": 54,
+  "env_orientation_raw": "0.37%",
+  "env_hits_breakdown": {
+    "emissions": 1,
+    "solar": 1,
+    "climate": 5,
+    "natural": 2,
+    "environment": 5,
+    "environmental": 3,
+    "water": 25,
+    "recycling": 3,
+    "waste": 1,
+    "energy-efficient": 1,
+    "wasted": 2,
+    "energy": 1,
+    "fertilizer": 1,
+    "sustainability": 3
+  },
+  "pages": [
+    {
+      "url": "https://tauventures.co.il/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 684,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tauventures.co.il/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2312,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "emissions": 1,
+        "solar": 1,
+        "climate": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://tauventures.co.il/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 959,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://tauventures.co.il/programs-and-partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1395,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://tauventures.co.il/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 777,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tauventures.co.il/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 819,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://tauventures.co.il/sample-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tauventures.co.il/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tauventures.co.il/otw-test2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tauventures.co.il/otw-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tauventures.co.il/xcelerator-application-form",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tauventures.co.il/test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tauventures.co.il/recombinate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3076,
+      "env_hits_count": 43,
+      "env_hits_breakdown": {
+        "water": 25,
+        "recycling": 3,
+        "waste": 1,
+        "environment": 2,
+        "natural": 1,
+        "energy-efficient": 1,
+        "wasted": 2,
+        "environmental": 2,
+        "energy": 1,
+        "fertilizer": 1,
+        "climate": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://tauventures.co.il/programs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1395,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://tauventures.co.il/the-xcelerator-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 861,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

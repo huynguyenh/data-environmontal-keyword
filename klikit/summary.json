@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.klikit.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://klikit.io/en",
+    "id": "https://klikit.io/id",
+    "th": "https://klikit.io/th",
+    "ja": "https://klikit.io/ja",
+    "zh": "https://klikit.io/zh-CN",
+    "ms": "https://klikit.io/ms"
+  },
+  "translated": 0,
+  "total_word_count": 4137,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "waste": 2
+  },
+  "pages": [
+    {
+      "url": "https://klikit.io/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 903,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://klikit.io/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/id/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/th/about",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/ja/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/zh/about",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/zh-CN/about",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/ms/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/en/learn/food-delivery-commission-fees-malaysia-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 898,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/id/learn/food-delivery-commission-fees-malaysia-guide",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 485,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/th/learn/food-delivery-commission-fees-malaysia-guide",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/ja/learn/food-delivery-commission-fees-malaysia-guide",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/zh/learn/food-delivery-commission-fees-malaysia-guide",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/zh-CN/learn/food-delivery-commission-fees-malaysia-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 892,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://klikit.io/ms/learn/food-delivery-commission-fees-malaysia-guide",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 472,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

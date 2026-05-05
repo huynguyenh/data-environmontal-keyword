@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.collabfund.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 1962,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.66%",
+  "env_hits_breakdown": {
+    "energy": 5,
+    "environmental": 2,
+    "sustainability": 2,
+    "climate": 2,
+    "recycling": 1,
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://collabfund.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environmental": 1,
+        "sustainability": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://collabfund.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainability": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://collabfund.com/about/craig-shapiro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recycling": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://collabfund.com/about/sophie-bakalar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://collabfund.com/about/morgan-housel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://collabfund.com/about/jeff-ullrich",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://collabfund.com/about/ena-brdjanovic",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://collabfund.com/about/nicole-diloreto",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://collabfund.com/about/guy-vidra",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://collabfund.com/about/alison-rudolph",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://collabfund.com/about/craig-dalton",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://collabfund.com/about/dani-tann",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://collabfund.com/about/andrew-montgomery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://collabfund.com/about/david-cohen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://collabfund.com/about/martina-stokes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

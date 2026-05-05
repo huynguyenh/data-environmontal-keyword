@@ -1,0 +1,230 @@
+{
+  "company_url": "https://www.kuehne-nagel.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.kuehne-nagel.com",
+    "id": "https://www.kuehne-nagel.com/id",
+    "pl": "https://www.kuehne-nagel.com/pl",
+    "fr": "https://www.kuehne-nagel.com/ca/fr",
+    "vi": "https://www.kuehne-nagel.com/vn",
+    "it": "https://www.kuehne-nagel.com/it",
+    "es": "https://www.kuehne-nagel.com/mx",
+    "zh": "https://www.kuehne-nagel.com/tw",
+    "de": "https://www.kuehne-nagel.com/lu/de",
+    "th": "https://www.kuehne-nagel.com/th",
+    "nl": "https://www.kuehne-nagel.com/be/nl",
+    "pt": "https://www.kuehne-nagel.com/br",
+    "ja": "https://www.kuehne-nagel.com/jp"
+  },
+  "translated": 0,
+  "total_word_count": 5072,
+  "env_word_count": 152,
+  "env_orientation_raw": "3.00%",
+  "env_hits_breakdown": {
+    "sustainable": 30,
+    "air": 9,
+    "sustainability": 44,
+    "emission": 4,
+    "climate": 6,
+    "emissions": 26,
+    "conservation": 1,
+    "environmental": 6,
+    "environment": 12,
+    "energy": 2,
+    "waste": 2,
+    "carbon": 7,
+    "emission-intensive": 2,
+    "toxic": 1
+  },
+  "pages": [
+    {
+      "url": "https://kuehne-nagel.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "air": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://kuehne-nagel.com/services/sustainable-logistics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "emission": 2,
+        "sustainability": 4,
+        "climate": 3,
+        "sustainable": 3,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://kuehne-nagel.com/company/ethics-and-compliance/confidential-reporting-line",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kuehne-nagel.com/services/sustainable-logistics/living-legacy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "sustainable": 8,
+        "conservation": 1,
+        "environmental": 2,
+        "air": 5,
+        "emissions": 3,
+        "sustainability": 5,
+        "environment": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://kuehne-nagel.com/company/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 38,
+      "env_hits_breakdown": {
+        "sustainability": 19,
+        "sustainable": 4,
+        "environmental": 4,
+        "emissions": 4,
+        "environment": 2,
+        "energy": 2,
+        "waste": 1,
+        "climate": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://kuehne-nagel.com/company/ethics-and-compliance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 530,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kuehne-nagel.com/company/about/our-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "air": 1,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://kuehne-nagel.com/services/sea-freight/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "sustainable": 4,
+        "emission-intensive": 2,
+        "emissions": 2,
+        "toxic": 1,
+        "waste": 1,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://kuehne-nagel.com/-/semicon/webinar-a-resilient-sustainable-semiconductor-equipment-supply-chain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "emissions": 2,
+        "sustainability": 5,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://kuehne-nagel.com/company/sustainability/security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://kuehne-nagel.com/company/sustainability/human-rights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kuehne-nagel.com/services/project-logistics/health-safety-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "emissions": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://kuehne-nagel.com/services/sustainable-logistics/customer-collaboration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "sustainable": 3,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://kuehne-nagel.com/company/sustainability/diversity-inclusion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://kuehne-nagel.com/how-to/sustainable-logistics/measure-emissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 313,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "emissions": 10,
+        "emission": 1,
+        "carbon": 1,
+        "sustainable": 2,
+        "sustainability": 1,
+        "air": 1
+      }
+    }
+  ]
+}

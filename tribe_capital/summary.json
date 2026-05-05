@@ -1,0 +1,185 @@
+{
+  "company_url": "https://www.tribecap.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tribecap.co/"
+  },
+  "translated": 0,
+  "total_word_count": 41018,
+  "env_word_count": 55,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "natural": 6,
+    "sustainability": 15,
+    "energy": 13,
+    "climate": 2,
+    "solar": 1,
+    "wasted": 1,
+    "sustainable": 4,
+    "waste": 3,
+    "environment": 5,
+    "eroded": 1,
+    "preserve": 1,
+    "wastes": 1,
+    "environmental": 2
+  },
+  "pages": [
+    {
+      "url": "https://tribecap.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 854,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribecap.co/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1299,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://tribecap.co/essays/our-tech-adoption-gauge-shows-ai-and-sustainability-are-at-an-inflection-point",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4601,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "energy": 13,
+        "natural": 1,
+        "climate": 2,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://tribecap.co/essays/the-pathway-to-1b-indian-consumers-shiprockets-e-commerce-revolution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8088,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "sustainable": 1,
+        "natural": 2,
+        "waste": 3
+      }
+    },
+    {
+      "url": "https://tribecap.co/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 975,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribecap.co/essays",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1006,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://tribecap.co/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 763,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribecap.co/essays/1-trillion-in-equity-how-carta-is-set-to-unlock-the-private-markets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5266,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tribecap.co/incubations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tribecap.co/essays/venture-capital-restarts-navigating-the-funding-desert-to-unlock-extreme-value",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2295,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://tribecap.co/essays/a-quantitative-approach-to-product-market-fit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6301,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://tribecap.co/essays/a-quantitative-approach-to-seed-investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3697,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://tribecap.co/essays/arjun-sethi-on-running-a-technology-company-that-deploys-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribecap.co/essays/from-gaap-to-product-market-fit-on-full-ratchet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribecap.co/essays/how-to-transform-and-build-a-people-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5361,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "eroded": 1,
+        "preserve": 1,
+        "wastes": 1,
+        "environmental": 2,
+        "environment": 1
+      }
+    }
+  ]
+}

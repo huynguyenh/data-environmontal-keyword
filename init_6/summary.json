@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.init-6.fund",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://init-6.fund/"
+  },
+  "translated": 0,
+  "total_word_count": 3160,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "waste4change": 1,
+    "waste": 2,
+    "sustainable": 1,
+    "water": 1,
+    "preservatives": 1
+  },
+  "pages": [
+    {
+      "url": "https://init-6.fund/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://init-6.fund/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://init-6.fund/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://init-6.fund/connect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://init-6.fund/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "waste4change": 1,
+        "waste": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://init-6.fund/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://init-6.fund/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://init-6.fund/portfolio/8",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://init-6.fund/portfolio/7",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://init-6.fund/portfolio/5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "preservatives": 1
+      }
+    },
+    {
+      "url": "https://init-6.fund/team/zaky",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://init-6.fund/team/xinuc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://init-6.fund/portfolio/6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://init-6.fund/news/27",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 594,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://init-6.fund/news/28",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 564,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

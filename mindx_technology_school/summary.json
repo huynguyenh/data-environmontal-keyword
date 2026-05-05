@@ -1,0 +1,193 @@
+{
+  "company_url": "https://mindx.edu.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://mindx.edu.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 35652,
+  "env_word_count": 105,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "môi trường": 28,
+    "hệ sinh thái": 7,
+    "năng lượng": 1,
+    "nước": 41,
+    "tự nhiên": 8,
+    "bền vững": 4,
+    "làm sạch": 5,
+    "thiên nhiên": 9,
+    "tái chế": 2
+  },
+  "pages": [
+    {
+      "url": "https://mindx.edu.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2423,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "môi trường": 4
+      }
+    },
+    {
+      "url": "https://mindx.edu.vn/about",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 584,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 2,
+        "môi trường": 1
+      }
+    },
+    {
+      "url": "https://mindx.edu.vn/center",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindx.edu.vn/students",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindx.edu.vn/student-post/hoang-ngoc-diep",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1629,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "năng lượng": 1,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://mindx.edu.vn/course/lo-trinh-hoc-lap-trinh-cho-tre-tu-co-ban-den-chuyen-sau",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3239,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "môi trường": 5,
+        "tự nhiên": 1,
+        "bền vững": 2,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://mindx.edu.vn/student-post/tran-tue-nhi-1",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 103,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "môi trường": 1
+      }
+    },
+    {
+      "url": "https://mindx.edu.vn/student-post/nhat-quang",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindx.edu.vn/course/lap-trinh-fullstack-web-developer",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2045,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "môi trường": 5,
+        "nước": 4
+      }
+    },
+    {
+      "url": "https://mindx.edu.vn/student-post/bui-quang-huy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 108,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://mindx.edu.vn/course/khoa-hoc-data-analyst",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3833,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "môi trường": 2,
+        "tự nhiên": 2,
+        "làm sạch": 1,
+        "bền vững": 1,
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://mindx.edu.vn/course/khoa-hoc-thiet-ke-my-thuat-so-cho-tre-em",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 16319,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "thiên nhiên": 9,
+        "môi trường": 1,
+        "tự nhiên": 5,
+        "tái chế": 2,
+        "nước": 16
+      }
+    },
+    {
+      "url": "https://mindx.edu.vn/study-program/tong-hop-khoa-hoc-cho-tre-em",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 209,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "môi trường": 2
+      }
+    },
+    {
+      "url": "https://mindx.edu.vn/course/global-developer",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1723,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "môi trường": 4,
+        "nước": 12
+      }
+    },
+    {
+      "url": "https://mindx.edu.vn/course/khoa-hoc-ai-for-work",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3353,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "môi trường": 3,
+        "làm sạch": 4,
+        "bền vững": 1,
+        "nước": 1
+      }
+    }
+  ]
+}

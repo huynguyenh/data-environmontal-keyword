@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.wiharper.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wiharper.com/",
+    "zh": "https://wiharper.com/?lang=zh-hant"
+  },
+  "translated": 0,
+  "total_word_count": 2930,
+  "env_word_count": 35,
+  "env_orientation_raw": "1.19%",
+  "env_hits_breakdown": {
+    "sustainability": 12,
+    "energy": 15,
+    "sustainable": 5,
+    "climate": 1,
+    "environments": 2
+  },
+  "pages": [
+    {
+      "url": "https://wiharper.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://wiharper.com/our-companies?sector=sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://wiharper.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://wiharper.com/wi-harper-group-backed-roadzen-joins-ai-alliance-as-founding-member-to-advance-responsible-ai-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wiharper.com/?lang=zh-hant",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wiharper.com/%e6%8a%95%e8%b3%87-%e7%b5%84%e5%90%88?lang=zh-hant?sector=sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://wiharper.com/wi-harper-group-hosts-2024-shareholders-meeting-in-historic-tainan-global-ai-and-energy-focus-unites-industry-leaders-and-experts-worldwide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 793,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "energy": 10,
+        "sustainable": 4,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://wiharper.com/our-companies?sector=deeptech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://wiharper.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://wiharper.com/our-companies?sector=semiconductor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://wiharper.com/our-companies?sector=ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://wiharper.com/our-companies?sector=biotech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://wiharper.com/our-companies?sector=enterprise-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://wiharper.com/our-companies?sector=healthcare-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://wiharper.com/alpha-ring-rolls-out-alpha-e-educational-fusion-device-in-both-us-and-europe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environments": 2
+      }
+    }
+  ]
+}

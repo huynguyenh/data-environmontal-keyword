@@ -1,0 +1,28 @@
+{
+  "company_url": "https://www.waterdrip.io",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "nl",
+  "languages_available": {
+    "en": "https://waterdrip.io/"
+  },
+  "translated": 0,
+  "total_word_count": 1,
+  "env_word_count": 1,
+  "env_orientation_raw": "100.00%",
+  "env_hits_breakdown": {
+    "waterdrip": 1
+  },
+  "pages": [
+    {
+      "url": "https://waterdrip.io/",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterdrip": 1
+      }
+    }
+  ]
+}

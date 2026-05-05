@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.hostplus.com.au",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hostplus.com.au/"
+  },
+  "translated": 0,
+  "total_word_count": 11300,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "waterways": 1,
+    "emissions": 1,
+    "preserved": 1,
+    "energy": 2,
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://hostplus.com.au/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 825,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "waterways": 1
+      }
+    },
+    {
+      "url": "https://hostplus.com.au/members/learn-about-super/your-retirement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hostplus.com.au/members/learn-about-super",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hostplus.com.au/about-us/company-overview/first-nations-peoples-and-hostplus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hostplus.com.au/members/learn-about-super/super-101/your-overall-net-benefit-considering-the-whole-super-package",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 834,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hostplus.com.au/employers/your-responsibilities/understanding-your-future--your-super",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 839,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hostplus.com.au/members/learn-about-super/educational-videos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hostplus.com.au/about-us/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://hostplus.com.au/members/learn-about-super/know-your-investments/choosing-the-right-investment-options",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 940,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hostplus.com.au/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hostplus.com.au/about-us/hostplus-online-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1146,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://hostplus.com.au/employers/your-responsibilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1392,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hostplus.com.au/members/learn-about-super/investment-case-studies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://hostplus.com.au/members/learn-about-super/super-101/superannuation-101",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1188,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://hostplus.com.au/employers/your-responsibilities/payday-super",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

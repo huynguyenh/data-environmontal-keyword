@@ -1,0 +1,62 @@
+{
+  "company_url": "https://www.refract.gg",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://refract.gg/"
+  },
+  "translated": 0,
+  "total_word_count": 2523,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "water": 2,
+    "waterproof": 1
+  },
+  "pages": [
+    {
+      "url": "https://refract.gg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "waterproof": 1
+      }
+    },
+    {
+      "url": "https://refract.gg/news-and-media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 660,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://refract.gg/refract-and-samsung-to-collaborate-on-next-generation-immersive-entertainment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 714,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://refract.gg/category/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://refract.gg/category/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

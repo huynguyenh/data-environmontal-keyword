@@ -1,0 +1,102 @@
+{
+  "company_url": "https://aarincapital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aarincapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2049,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://aarincapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 574,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://aarincapital.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1009,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://aarincapital.com/company-profile",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aarincapital.com/our-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aarincapital.com/company-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aarincapital.com/view/company-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aarincapital.com/amo-team/dr-ranjan-pai",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aarincapital.com/amo-team/tv-mohandas-pai",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aarincapital.com/amo-team/venkatesh-k",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aarincapital.com/author/aarincap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

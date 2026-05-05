@@ -1,0 +1,68 @@
+{
+  "company_url": "https://botbanhang.vn",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://botbanhang.vn/vi"
+  },
+  "translated": 0,
+  "total_word_count": 8363,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "preserve": 2
+  },
+  "pages": [
+    {
+      "url": "https://botbanhang.vn/vi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 586,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://botbanhang.vn/vi/pricing",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 571,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://botbanhang.vn/chat/oauth",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://botbanhang.vn/tos.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6635,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 2
+      }
+    },
+    {
+      "url": "https://botbanhang.vn/retion.ai/pricing",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 571,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://botbanhang.vn/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

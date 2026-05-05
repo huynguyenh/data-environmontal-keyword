@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.liquidgroup.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://liquidgroup.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 3880,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "sustainability": 2,
+    "eco-friendly": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://liquidgroup.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/about-liquid-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "eco-friendly": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://liquidgroup.sg/merchant-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/wallet-as-a-service?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/wallet-as-a-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/merchant-services?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/liquid-group-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 509,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/paynow-upi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/corporate-payments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/interoperable-qr-payments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 501,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/interoperable-qr-payments?hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 501,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/coming-soon",
+      "lang": "tl",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/hs/cta/wi/redirect?encryptedPayload=AVxigLL1%2BDUdO%2FsU7WrPBfqoNuNDJy8IdRnM8omXbxUE6u3TP2xSmipz4rFWsKljrweAq6zNmSxu8JeCe0hdIT4vv4Krcs8NuWPb4zpbgArpWUJ49jYSOGcqSS%2FX5oPjemLumljy3LYTiU8vg%2FU3zRk9VhZw%2B5gX1YLbalmUrnSxQj%2FilKgolRYwn4a2QhMF8A%3D%3D&webInteractiveContentId=210215552499&portalId=441603138&hsLang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/liquid-account-terms-of-use-sg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liquidgroup.sg/liquidpay-privacy-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

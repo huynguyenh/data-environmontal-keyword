@@ -1,0 +1,168 @@
+{
+  "company_url": "https://www.moonwhale.capital",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://moonwhale.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 5941,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "preserve": 1,
+    "preservation": 1,
+    "sustainable": 2,
+    "climate": 3,
+    "carbon": 2,
+    "emissions": 2,
+    "environmental": 2
+  },
+  "pages": [
+    {
+      "url": "https://moonwhale.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 906,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "preserve": 1,
+        "preservation": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://moonwhale.capital/about/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonwhale.capital/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 639,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://moonwhale.capital/socially-responsible-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://moonwhale.capital/social-impact-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonwhale.capital/climate-impact-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://moonwhale.capital/broad-impact-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonwhale.capital/crypto-sustainable",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://moonwhale.capital/about/testimonials",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 838,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonwhale.capital/about/history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 973,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://moonwhale.capital/about/clients",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonwhale.capital/about/single-service",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonwhale.capital/portfolio-options",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 1,
+        "energy": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://moonwhale.capital/invest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonwhale.capital/reit-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 670,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

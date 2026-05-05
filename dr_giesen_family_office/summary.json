@@ -1,0 +1,150 @@
+{
+  "company_url": "https://dgfo.group",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "de",
+  "languages_available": {
+    "de": "https://dgfo.group/",
+    "en": "https://dgfo.group/en/home/"
+  },
+  "translated": 0,
+  "total_word_count": 6141,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "emissionen": 1,
+    "emittenten": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://dgfo.group/",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 365,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dgfo.group/team",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dgfo.group/immobilien-2",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 827,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dgfo.group/karriere",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dgfo.group/impressum",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dgfo.group/datenschutz",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2023,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dgfo.group/kunst-2",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dgfo.group/das-family-office",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dgfo.group/wertpapiere",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dgfo.group/beteiligungen-2",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dgfo.group/en/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dgfo.group/digital-assets",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 392,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emissionen": 1,
+        "emittenten": 1
+      }
+    },
+    {
+      "url": "https://dgfo.group/en/securities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dgfo.group/en/art",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dgfo.group/en/family-office",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

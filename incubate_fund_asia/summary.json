@@ -1,0 +1,164 @@
+{
+  "company_url": "https://incubatefund.in",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://incubatefund.in/"
+  },
+  "translated": 0,
+  "total_word_count": 8334,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "sustainable": 4,
+    "energy": 3,
+    "solar": 2,
+    "waterbridge": 1,
+    "pollution": 1,
+    "waters": 2,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://incubatefund.in/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 748,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://incubatefund.in/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2068,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://incubatefund.in/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 724,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incubatefund.in/portfolios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 575,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://incubatefund.in/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incubatefund.in/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2488,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "waterbridge": 1
+      }
+    },
+    {
+      "url": "https://incubatefund.in/linkedin.com/in/eric-vince-sy",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incubatefund.in/linkedin.com/in/jasmin-y-390390195",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incubatefund.in/linkedin.com/in/agrim-sharma10",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incubatefund.in/portfolio/plum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incubatefund.in/portfolio/yulu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "pollution": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://incubatefund.in/portfolio/buyeazzy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incubatefund.in/portfolio/captain-fresh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 413,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waters": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://incubatefund.in/portfolio/shopkirana",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://incubatefund.in/portfolio/drip-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

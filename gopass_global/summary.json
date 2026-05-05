@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.gopassglobal.com",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gopassglobal.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11148,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "air": 10,
+    "environment": 7,
+    "natural": 2,
+    "preservation": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://gopassglobal.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1719,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "air": 10
+      }
+    },
+    {
+      "url": "https://gopassglobal.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 380,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopassglobal.com/product-releases",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopassglobal.com/global-travel-agencies-racing-to-adopt-new-data-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 792,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopassglobal.com/pricing-tmc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://gopassglobal.com/api",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopassglobal.com/weighing-up-the-risk-of-one-destination-versus-another",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopassglobal.com/live-covid-risk-map",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopassglobal.com/?page_id=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4567,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://gopassglobal.com/press-releases",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopassglobal.com/travel-restrictions-widgets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopassglobal.com/news",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopassglobal.com/flight-risk-widget",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gopassglobal.com/charles-sturt-university-staff-traveling-abroad-to-benefit-from-new-travel-risk-partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 738,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://gopassglobal.com/pricing-corporate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    }
+  ]
+}

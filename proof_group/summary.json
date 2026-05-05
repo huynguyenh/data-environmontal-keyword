@@ -1,0 +1,167 @@
+{
+  "company_url": "https://proofgroup.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 29681,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "conservation": 7,
+    "energy": 2,
+    "erode": 1,
+    "sustainability": 1,
+    "environment": 2,
+    "wasted": 1,
+    "preserve": 1,
+    "natural": 2,
+    "air": 1,
+    "eroding": 1
+  },
+  "pages": [
+    {
+      "url": "https://proofgroup.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/writing.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/5-unanswered-questions-about-vc-deal-flow.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1828,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/5-things-ray-dalio-hasn-t-learned-about-crypto-yet.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2200,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/venture-situations.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2476,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erode": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/tunnels-and-bridges-oh-my.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1356,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/defi-101-some-basic-primitives.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4959,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "conservation": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/on-homeschooling.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6079,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "natural": 2,
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/what-bankers-wont-tell-you.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2760,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "eroding": 1
+      }
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/the-market-vs-the-frontier.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 753,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/the-conservation-of-centralization.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 959,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "conservation": 5
+      }
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/common-rules-for-uncommon-people.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1898,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/the-dark-side-of-data-confessions-of-a-former-data-hitman.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1673,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/the-ghost-ships-of-crypto.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 959,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://proofgroup.xyz/writing/what-crypto-investors-and-warren-buffett-can-learn-from-vc.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1189,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

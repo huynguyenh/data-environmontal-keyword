@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.sbinvestment.co.jp",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://sbinvestment.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 1116,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://sbinvestment.co.jp/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbinvestment.co.jp/company/access.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbinvestment.co.jp/features/hands-on.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbinvestment.co.jp/company",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

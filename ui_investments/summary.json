@@ -1,0 +1,89 @@
+{
+  "company_url": "https://ui.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ui.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 2109,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://ui.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 747,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ui.ventures/irr.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ui.ventures/tarek-roushdy.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 182,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ui.ventures/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 747,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ui.ventures/performance-4years.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ui.ventures/ahmed-kadri.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 126,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ui.ventures/moic.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ui.ventures/dalia-ibrahim.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

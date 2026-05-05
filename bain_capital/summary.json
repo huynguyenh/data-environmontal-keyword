@@ -1,0 +1,206 @@
+{
+  "company_url": "https://www.baincapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://baincapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9618,
+  "env_word_count": 150,
+  "env_orientation_raw": "1.56%",
+  "env_hits_breakdown": {
+    "sustainability": 92,
+    "environment": 9,
+    "sustainable": 17,
+    "climate": 15,
+    "emissions": 5,
+    "environmental": 7,
+    "carbon": 2,
+    "energy": 1,
+    "environments": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://baincapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1535,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "environment": 2,
+        "sustainable": 4,
+        "climate": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://baincapital.com/sustainability-and-impact/active-governance-and-stewardship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "sustainability": 19,
+        "sustainable": 1,
+        "climate": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://baincapital.com/sustainability-and-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 943,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainability": 18,
+        "sustainable": 2,
+        "climate": 1,
+        "emissions": 1,
+        "environment": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://baincapital.com/sustainability-and-impact/community-engagement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 539,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://baincapital.com/sustainability-and-impact/sustainable-growth-reducing-climate-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 553,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "climate": 7,
+        "sustainability": 12,
+        "emissions": 2,
+        "environmental": 5,
+        "carbon": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://baincapital.com/sustainability-and-impact/opportunity-and-inclusion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 616,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "sustainable": 1,
+        "climate": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://baincapital.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1039,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://baincapital.com/sustainability-and-impact/fair-employment-engagement-well-being",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 527,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "sustainable": 1,
+        "climate": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://baincapital.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 593,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://baincapital.com/esgandimpact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 943,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainability": 18,
+        "sustainable": 2,
+        "climate": 1,
+        "emissions": 1,
+        "environment": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://baincapital.com/healthcare",
+      "lang": "tl",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://baincapital.com/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 529,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://baincapital.com/ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://baincapital.com/news?filter=&newscategory=in-the-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://baincapital.com/fraud-and-cybersecurity-warning-chinese",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 247,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

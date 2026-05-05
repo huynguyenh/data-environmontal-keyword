@@ -1,0 +1,172 @@
+{
+  "company_url": "https://symbolic.capital",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://symbolic.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 78422,
+  "env_word_count": 82,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "energy": 6,
+    "environments": 36,
+    "emits": 2,
+    "water": 2,
+    "watercooling": 2,
+    "air": 2,
+    "sustainable": 2,
+    "preserving": 8,
+    "climate": 2,
+    "environment": 14,
+    "wasted": 4,
+    "wasting": 2
+  },
+  "pages": [
+    {
+      "url": "https://symbolic.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://symbolic.capital/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://symbolic.capital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://symbolic.capital/fellowship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://symbolic.capital/writing/primus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2008,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://symbolic.capital/writing/frontier-training",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17698,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "environments": 8,
+        "emits": 2,
+        "water": 2,
+        "watercooling": 2,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://symbolic.capital/writing/histories-noah-pravecek",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4994,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://symbolic.capital/writing/bitcoin-renaissance-babylon-restakes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6575,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://symbolic.capital/writing/investing-in-tac",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2115,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://symbolic.capital/team",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://symbolic.capital/writing/a-deep-dive-into-bitvm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13315,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "preserving": 8,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://symbolic.capital/writings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://symbolic.capital/writing/the-worlds-rl-gym",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20294,
+      "env_hits_count": 36,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environments": 26,
+        "environment": 8
+      }
+    },
+    {
+      "url": "https://symbolic.capital/writing/a-comprehensive-overview-of-the-bitcoin-ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5678,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "wasted": 4,
+        "wasting": 2
+      }
+    },
+    {
+      "url": "https://symbolic.capital/writing/a-comprehensive-overview-of-the-bitcoin-ecosystem-part-ii---bitcoin-layer-2s",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5044,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 6
+      }
+    }
+  ]
+}

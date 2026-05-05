@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.hd.square-enix.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://hd.square-enix.com/jpn"
+  },
+  "translated": 0,
+  "total_word_count": 326,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://hd.square-enix.com/jpn",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 326,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hd.square-enix.com/jpn/company/purpose_values.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hd.square-enix.com/jpn/company/officer.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hd.square-enix.com/jpn/company/group.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

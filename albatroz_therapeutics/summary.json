@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.albatroztherapeutics.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://albatroztherapeutics.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2808,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "toxicity": 6
+  },
+  "pages": [
+    {
+      "url": "https://albatroztherapeutics.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 359,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/news-type/press-releases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/news-type/in-the-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "toxicity": 6
+      }
+    },
+    {
+      "url": "https://albatroztherapeutics.com/team-member/frederic-bard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/team-member/guy-heathers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/team-member/christopher-tan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/team-member/cheng-i-wang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/team-member/kristina-rutkute",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/team-member/florian-schuster",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/team-member/andreas-wallnoefer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/team-member/roberto-iacone",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://albatroztherapeutics.com/team-member/david-visrup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

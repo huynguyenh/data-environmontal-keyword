@@ -1,0 +1,193 @@
+{
+  "company_url": "https://www.iuiga.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://iuiga.com/"
+  },
+  "translated": 0,
+  "total_word_count": 15070,
+  "env_word_count": 82,
+  "env_orientation_raw": "0.54%",
+  "env_hits_breakdown": {
+    "water": 51,
+    "air": 23,
+    "purifier": 5,
+    "recharge": 1,
+    "natural": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://iuiga.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1485,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "water": 5,
+        "air": 3,
+        "purifier": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/blogs/home-inspiration/what-your-friends-travel-destinations-say-about-their-salary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1554,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 2,
+        "air": 1,
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/collections/bed-bath/products/100-cotton-ultra-soft-face-towel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 805,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 3,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/products/clearwhite-sonic-electric-toothbrush",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 819,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 3,
+        "air": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/products/ultra-soft-5-ply-toilet-tissue",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1134,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/products/modern-luxe-mahjong-set",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 818,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/collections/electronics/products/1-5l-ice-maker",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 926,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 3,
+        "air": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/collections/home-decor/products/english-pear-freesia-reed-diffuser",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 954,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/collections/electronics/products/desktop-quiet-electric-fan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 883,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 3,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/collections/electronics/products/iuiga-3-in-1-air-purifier-with-hepa-h13-filter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 878,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "air": 7,
+        "purifier": 4,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://iuiga.com/collections/kitchen/products/foldable-chopping-board",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 837,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/collections/electronics/products/mini-handheld-fan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 817,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/collections/bed-bath/products/tanza-absorbent-bath-mat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 832,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 3,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/collections/kitchen/products/glass-food-container-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 879,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://iuiga.com/products/portable-instant-hot-water-dispenser",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1449,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "water": 15,
+        "air": 1
+      }
+    }
+  ]
+}

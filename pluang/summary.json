@@ -1,0 +1,173 @@
+{
+  "company_url": "https://www.pluang.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://pluang.com/",
+    "en": "https://pluang.com/en"
+  },
+  "translated": 0,
+  "total_word_count": 38979,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "emiten": 20,
+    "sustainable": 1,
+    "solar": 1
+  },
+  "pages": [
+    {
+      "url": "https://pluang.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1080,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emiten": 1
+      }
+    },
+    {
+      "url": "https://pluang.com/reports/impact-report",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1240,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emiten": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pluang.com/explore/crypto/futures",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emiten": 1
+      }
+    },
+    {
+      "url": "https://pluang.com/tnc/bsc-terms",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 11335,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emiten": 2
+      }
+    },
+    {
+      "url": "https://pluang.com/fitur/pluang-web-trading",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 947,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emiten": 1
+      }
+    },
+    {
+      "url": "https://pluang.com/akademi/berita-analisis",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1108,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emiten": 2
+      }
+    },
+    {
+      "url": "https://pluang.com/tnc/crypto-currency-trading-rules",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 9946,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emiten": 2
+      }
+    },
+    {
+      "url": "https://pluang.com/biaya?feesTab=Gold",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emiten": 1
+      }
+    },
+    {
+      "url": "https://pluang.com/produk/options-trading?utm_source=PluangWebBanner&utm_medium=OptionsTrading&utm_campaign=Direct+Traffic",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1357,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emiten": 1
+      }
+    },
+    {
+      "url": "https://pluang.com/explore/search?query=E",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1177,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emiten": 1
+      }
+    },
+    {
+      "url": "https://pluang.com/akademi/kamus",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 634,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emiten": 2
+      }
+    },
+    {
+      "url": "https://pluang.com/explore/search?query=P",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1704,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emiten": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://pluang.com/hubungi-pluang",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emiten": 1
+      }
+    },
+    {
+      "url": "https://pluang.com/tnc/mutualfund-terms",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 6125,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emiten": 2
+      }
+    },
+    {
+      "url": "https://pluang.com/fitur/24-hour-market",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emiten": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "company_url": "https://www.boost.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://boost.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1331,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.45%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "climate": 3
+  },
+  "pages": [
+    {
+      "url": "https://boost.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://boost.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://boost.vc/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 895,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://boost.vc/new-design/faq",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

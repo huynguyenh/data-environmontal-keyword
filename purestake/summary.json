@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.purestake.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://purestake.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6507,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://purestake.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1151,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://purestake.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 875,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://purestake.com/algorand-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://purestake.com/staking-agreement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3858,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "company_url": "https://robvc.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://robvc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9837,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "environments": 1,
+    "watershed": 1,
+    "wasted": 1,
+    "energy": 7,
+    "erode": 1,
+    "recycling": 1
+  },
+  "pages": [
+    {
+      "url": "https://robvc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://robvc.com/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://robvc.com/research/machine-credit-valuation-model",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2674,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://robvc.com/research/autoformalization-is-required-for-sovereignty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2759,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "watershed": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://robvc.com/research/the-turing-test-was-the-wrong-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://robvc.com/research/who-will-fund-the-ai-century",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1975,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "erode": 1,
+        "recycling": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

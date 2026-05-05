@@ -1,0 +1,229 @@
+{
+  "company_url": "https://www.mozilla.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.mozilla.org/en-US/",
+    "an": "https://www.mozilla.org/an/",
+    "ar": "https://www.mozilla.org/ar/",
+    "az": "https://www.mozilla.org/az/",
+    "be": "https://www.mozilla.org/be/",
+    "bg": "https://www.mozilla.org/bg/",
+    "bn": "https://www.mozilla.org/bn/",
+    "bs": "https://www.mozilla.org/bs/",
+    "ca": "https://www.mozilla.org/ca/",
+    "cs": "https://www.mozilla.org/cs/",
+    "cy": "https://www.mozilla.org/cy/",
+    "da": "https://www.mozilla.org/da/",
+    "de": "https://www.mozilla.org/de/",
+    "el": "https://www.mozilla.org/el/",
+    "eo": "https://www.mozilla.org/eo/",
+    "es": "https://www.mozilla.org/es-MX/",
+    "et": "https://www.mozilla.org/et/",
+    "eu": "https://www.mozilla.org/eu/",
+    "fa": "https://www.mozilla.org/fa/",
+    "fi": "https://www.mozilla.org/fi/",
+    "fr": "https://www.mozilla.org/fr/",
+    "fy": "https://www.mozilla.org/fy-NL/",
+    "gd": "https://www.mozilla.org/gd/",
+    "gl": "https://www.mozilla.org/gl/",
+    "gn": "https://www.mozilla.org/gn/",
+    "gu": "https://www.mozilla.org/gu-IN/",
+    "he": "https://www.mozilla.org/he/",
+    "hi": "https://www.mozilla.org/hi-IN/",
+    "hr": "https://www.mozilla.org/hr/",
+    "hu": "https://www.mozilla.org/hu/",
+    "hy": "https://www.mozilla.org/hy-AM/",
+    "ia": "https://www.mozilla.org/ia/",
+    "id": "https://www.mozilla.org/id/",
+    "is": "https://www.mozilla.org/is/",
+    "it": "https://www.mozilla.org/it/",
+    "ja": "https://www.mozilla.org/ja/",
+    "ka": "https://www.mozilla.org/ka/",
+    "kk": "https://www.mozilla.org/kk/",
+    "ko": "https://www.mozilla.org/ko/",
+    "lo": "https://www.mozilla.org/lo/",
+    "lt": "https://www.mozilla.org/lt/",
+    "ml": "https://www.mozilla.org/ml/",
+    "mr": "https://www.mozilla.org/mr/",
+    "ms": "https://www.mozilla.org/ms/",
+    "my": "https://www.mozilla.org/my/",
+    "nb": "https://www.mozilla.org/nb-NO/",
+    "nl": "https://www.mozilla.org/nl/",
+    "nn": "https://www.mozilla.org/nn-NO/",
+    "pa": "https://www.mozilla.org/pa-IN/",
+    "pl": "https://www.mozilla.org/pl/",
+    "pt": "https://www.mozilla.org/pt-PT/",
+    "rm": "https://www.mozilla.org/rm/",
+    "ro": "https://www.mozilla.org/ro/",
+    "ru": "https://www.mozilla.org/ru/",
+    "si": "https://www.mozilla.org/si/",
+    "sk": "https://www.mozilla.org/sk/",
+    "sl": "https://www.mozilla.org/sl/",
+    "sq": "https://www.mozilla.org/sq/",
+    "sr": "https://www.mozilla.org/sr/",
+    "sv": "https://www.mozilla.org/sv-SE/",
+    "ta": "https://www.mozilla.org/ta/",
+    "tg": "https://www.mozilla.org/tg/",
+    "th": "https://www.mozilla.org/th/",
+    "tr": "https://www.mozilla.org/tr/",
+    "uk": "https://www.mozilla.org/uk/",
+    "ur": "https://www.mozilla.org/ur/",
+    "vi": "https://www.mozilla.org/vi/",
+    "zh": "https://www.mozilla.org/zh-TW/"
+  },
+  "translated": 0,
+  "total_word_count": 20095,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "energy": 5,
+    "solar": 1,
+    "preserving": 3,
+    "environments": 1,
+    "climate": 2,
+    "sustainable": 2,
+    "preserve": 1,
+    "environmental": 4,
+    "sustainability": 1,
+    "emissions": 2
+  },
+  "pages": [
+    {
+      "url": "https://mozilla.org/en-US",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 725,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mozilla.org/en-US/about/this-site",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mozilla.org/en-US/about/manifesto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mozilla.org/en-US/about/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10326,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "solar": 1,
+        "preserving": 3,
+        "environments": 1,
+        "climate": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mozilla.org/en-US/about/governance/policies/participation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2313,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mozilla.org/en-US/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mozilla.org/en-US/about/manifesto/details",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 755,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mozilla.org/en-US/mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 327,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mozilla.org/en-US/about/history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 761,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mozilla.org/en-US/about/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mozilla.org/en-US/about/forums",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mozilla.org/en-US/about/policy/patents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1498,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mozilla.org/en-US/about/webvision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 783,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://mozilla.org/en-US/about/governance/policies/participation/reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 881,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mozilla.org/en-US/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environmental": 4,
+        "sustainability": 1,
+        "emissions": 2
+      }
+    }
+  ]
+}

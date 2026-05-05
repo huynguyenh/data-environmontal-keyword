@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.mantle.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.mantle.xyz/",
+    "ja": "https://www.mantle.xyz/ja/",
+    "ru": "https://www.mantle.xyz/ru/",
+    "zh": "https://www.mantle.xyz/zh/"
+  },
+  "translated": 0,
+  "total_word_count": 20286,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "emitted": 2,
+    "sustainable": 4,
+    "conserve": 2,
+    "natural": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://mantle.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mantle.xyz/mnt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mantle.xyz/ecofund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 892,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mantle.xyz/dapp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13746,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "emitted": 2,
+        "sustainable": 4,
+        "conserve": 2
+      }
+    },
+    {
+      "url": "https://mantle.xyz/buildonmantle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mantle.xyz/contentcreatorterms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3776,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mantle.xyz/dapp-listing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mantle.xyz/developers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mantle.xyz/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 261,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mantle.xyz/fiatonramp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mantle.xyz/grants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 399,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mantle.xyz/grants/_components/BuildthonProgram",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mantle.xyz/grants/_components/Desc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mantle.xyz/grants/_components/Events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mantle.xyz/grants/_components/ScaleWithUs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

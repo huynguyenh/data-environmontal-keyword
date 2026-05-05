@@ -1,0 +1,174 @@
+{
+  "company_url": "https://www.nganluong.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 28896,
+  "env_word_count": 48,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "bảo vệ": 23,
+    "nước": 7,
+    "thiên nhiên": 1,
+    "môi trường": 4,
+    "recharge": 10,
+    "natural": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://nganluong.vn/vn/home.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 375,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "bảo vệ": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://nganluong.vn/vn/about/index.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 380,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "bảo vệ": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://nganluong.vn/vn/about/hanhchinhcong.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 291,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nganluong.vn/vn/about/user_agreement.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 4752,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "thiên nhiên": 1,
+        "bảo vệ": 5,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://nganluong.vn/vn/about/information_policy.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1812,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "bảo vệ": 6
+      }
+    },
+    {
+      "url": "https://nganluong.vn/en/about/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 390,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://nganluong.vn/vn/about/seller_agreement.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2326,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "bảo vệ": 5,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://nganluong.vn/vn/about/complaint_policy.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 4316,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "bảo vệ": 3
+      }
+    },
+    {
+      "url": "https://nganluong.vn/en/about/hanhchinhcong.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 291,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nganluong.vn/en/about/user_agreement.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4648,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "recharge": 9,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://nganluong.vn/en/about/information_policy.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1834,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://nganluong.vn/en/about/seller_agreement.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nganluong.vn/en/about/complaint_policy.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4765,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nganluong.vn/vn/service/online_payment.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 238,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "môi trường": 3,
+        "bảo vệ": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://nganluong.vn/vn/service/tingbox.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 101,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bảo vệ": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "company_url": "https://www.babel.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://babel.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 1840,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.76%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environmentally-responsible": 2,
+    "polluting": 3,
+    "water": 1,
+    "environmental": 4,
+    "sustainability": 2,
+    "recycle": 1
+  },
+  "pages": [
+    {
+      "url": "https://babel.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://babel.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmentally-responsible": 1,
+        "polluting": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://babel.ventures/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://babel.ventures/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycle": 1
+      }
+    },
+    {
+      "url": "https://babel.ventures/copy-of-home-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://babel.ventures/copy-of-home-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmentally-responsible": 1,
+        "polluting": 1
+      }
+    }
+  ]
+}

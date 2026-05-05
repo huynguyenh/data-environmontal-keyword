@@ -1,0 +1,58 @@
+{
+  "company_url": "https://www.hmc.harvard.edu",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hmc.harvard.edu/"
+  },
+  "translated": 0,
+  "total_word_count": 460,
+  "env_word_count": 7,
+  "env_orientation_raw": "1.52%",
+  "env_hits_breakdown": {
+    "preservation": 1,
+    "conservation": 4,
+    "sustainable": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://hmc.harvard.edu/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 460,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "conservation": 4,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://hmc.harvard.edu/sustainable-investing",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hmc.harvard.edu/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hmc.harvard.edu/net-zero",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

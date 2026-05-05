@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.onnivation.in",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://onnivation.in/"
+  },
+  "translated": 0,
+  "total_word_count": 15721,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://onnivation.in/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2835,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onnivation.in/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1005,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onnivation.in/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2523,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://onnivation.in/sitemap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 500,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onnivation.in/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onnivation.in/cloudflare-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onnivation.in/content-square",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 605,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onnivation.in/skyflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 627,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onnivation.in/applause-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onnivation.in/wiz-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 586,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://onnivation.in/ox-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onnivation.in/spot-io",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onnivation.in/fingerprint-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onnivation.in/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onnivation.in/cast-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

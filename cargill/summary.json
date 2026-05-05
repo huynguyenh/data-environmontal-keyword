@@ -1,0 +1,254 @@
+{
+  "company_url": "https://www.cargill.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cargill.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13006,
+  "env_word_count": 196,
+  "env_orientation_raw": "1.51%",
+  "env_hits_breakdown": {
+    "sustainable": 38,
+    "natural": 9,
+    "sustainability": 32,
+    "waterways": 1,
+    "watercraft": 1,
+    "air": 1,
+    "environmental": 16,
+    "fertilizer": 1,
+    "water": 25,
+    "pollution-filtering": 1,
+    "carbon": 11,
+    "climate": 25,
+    "energy": 5,
+    "emissions": 15,
+    "environment": 5,
+    "water-stressed": 2,
+    "water-saving": 1,
+    "conservation": 1,
+    "waste": 2,
+    "preserving": 1,
+    "conserve": 1,
+    "waste-based": 1,
+    "waste-to-biofuel": 1
+  },
+  "pages": [
+    {
+      "url": "https://cargill.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 614,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "natural": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://cargill.com/about/cargill-history-timeline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4068,
+      "env_hits_count": 38,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "waterways": 1,
+        "watercraft": 1,
+        "air": 1,
+        "environmental": 6,
+        "fertilizer": 1,
+        "water": 3,
+        "sustainability": 5,
+        "pollution-filtering": 1,
+        "carbon": 1,
+        "climate": 2,
+        "natural": 4,
+        "energy": 1,
+        "emissions": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cargill.com/about/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 695,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 2,
+        "sustainability": 5,
+        "emissions": 1,
+        "climate": 5,
+        "water": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://cargill.com/about/ethics-and-compliance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cargill.com/about/workplace-safety",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 594,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cargill.com/sustainability/2025-impact-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1172,
+      "env_hits_count": 40,
+      "env_hits_breakdown": {
+        "environmental": 4,
+        "climate": 7,
+        "water": 11,
+        "sustainability": 5,
+        "water-stressed": 1,
+        "emissions": 4,
+        "sustainable": 4,
+        "natural": 2,
+        "energy": 1,
+        "water-saving": 1
+      }
+    },
+    {
+      "url": "https://cargill.com/about/diversity-equity-inclusion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 433,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cargill.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 514,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "conservation": 1,
+        "natural": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://cargill.com/about/2025-annual-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1194,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 4,
+        "climate": 1,
+        "waste": 1,
+        "energy": 1,
+        "emissions": 1,
+        "environmental": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://cargill.com/about/cargill-at-a-glance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 527,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 4,
+        "emissions": 1,
+        "water": 1,
+        "water-stressed": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://cargill.com/about/innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 987,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1,
+        "waste": 1,
+        "climate": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://cargill.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 695,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "sustainability": 6,
+        "climate": 6,
+        "conserve": 1,
+        "water": 7,
+        "environmental": 3,
+        "emissions": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cargill.com/sustainability/decarbonization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 755,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "emissions": 3,
+        "carbon": 10,
+        "sustainable": 2,
+        "water": 1,
+        "energy": 1,
+        "waste-based": 1,
+        "waste-to-biofuel": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://cargill.com/about/strategic-sourcing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://cargill.com/about/executive-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    }
+  ]
+}

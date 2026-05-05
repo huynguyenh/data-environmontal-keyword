@@ -1,0 +1,54 @@
+{
+  "company_url": "https://www.championhillventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://championhillventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 557,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "water": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://championhillventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 154,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://championhillventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://championhillventures.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://championhillventures.com/investments",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

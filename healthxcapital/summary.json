@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.healthxcapital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://healthxcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5156,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://healthxcapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://healthxcapital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://healthxcapital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2780,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://healthxcapital.com/assets/css/style.css",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

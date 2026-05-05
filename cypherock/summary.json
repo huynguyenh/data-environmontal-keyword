@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.cypherock.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cypherock.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9861,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "natural": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://cypherock.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1571,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cypherock.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cypherock.com/features",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 935,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://cypherock.com/product/cypherock-x1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cypherock.com/features/stress-free",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 487,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://cypherock.com/features/open-source",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cypherock.com/features/four-wallets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cypherock.com/blogs/which-platform-is-the-most-secure-for-crypto-swapping",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1181,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cypherock.com/cobranding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cypherock.com/cancellation-and-replacement-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1215,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://cypherock.com/affiliate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cypherock.com/cypherock-cover",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 944,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cypherock.com/resellers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cypherock.com/canton",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 870,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cypherock.com/wallet-backup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 801,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

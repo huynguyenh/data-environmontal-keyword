@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.cmcc.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cmcc.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 12714,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environmental": 1,
+    "water": 1,
+    "environment": 1,
+    "pollution": 2,
+    "natural": 1,
+    "preserve": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://cmcc.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 733,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmcc.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1465,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://cmcc.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmcc.vc/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmcc.vc/cmcc-voyage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 701,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environment": 1,
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://cmcc.vc/videos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 535,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmcc.vc/funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4760,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://cmcc.vc/news?bda3d396_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmcc.vc/insights?017ab8ce_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "pollution": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cmcc.vc/kinode",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmcc.vc/news?bda3d396_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmcc.vc/news?bda3d396_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmcc.vc/insights?017ab8ce_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmcc.vc/insights?017ab8ce_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cmcc.vc/news?bda3d396_page=4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 472,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

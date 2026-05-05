@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.tango.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tango.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 12618,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environment": 1,
+    "preserving": 1,
+    "air": 1,
+    "solar": 1,
+    "climate": 1,
+    "natural": 1,
+    "water": 1,
+    "fertilizer": 1,
+    "fertilizers": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://tango.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tango.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tango.vc/p/how-apple-builds-product-with-daniel-gross",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 327,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tango.vc/archive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tango.vc/p/concentration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tango.vc/p/lovable-series-b",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 736,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tango.vc/p/spectrum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 850,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://tango.vc/p/tolerable-arrogance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tango.vc/p/introduction-to-tangovc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1673,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tango.vc/p/ai-and-truth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1877,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://tango.vc/p/deploying-fund-ii",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1012,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 1,
+        "solar": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://tango.vc/p/intro-vc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tango.vc/p/why-vc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 556,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 1,
+        "fertilizer": 1,
+        "fertilizers": 1
+      }
+    },
+    {
+      "url": "https://tango.vc/p/network-syndicates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 797,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tango.vc/p/the-lonely-middle-of-the-hard-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1258,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

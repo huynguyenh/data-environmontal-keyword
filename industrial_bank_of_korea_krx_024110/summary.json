@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.ibk.co.kr",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "https://ibk.co.kr/"
+  },
+  "translated": 0,
+  "total_word_count": 2127,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environmental": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://ibk.co.kr/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/common/navigation.ibk?linkUrl=/financetech/efinance/mobileb/smart_service_main.jsp",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/common/navigation.ibk?linkUrl=/financetech/efinance/fintech/fintech_solution.jsp&pageId=SM05100100",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/bank_bridge.jsp?bankURL=https://kiup.ibk.co.kr/uib/jsp/online/b2b/b2b10/b2b1010/b2b101010/EB2B101010_p.jsp?APLY_EFNC_MENU_ID=E0301020000&SCRE_ID=EB2B101010_p&MENU_DIV=GNB&chkMenuId=Y",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/common/navigation.ibk?linkUrl=/mall/card/mycard_info.jsp&pageId=CA02010000",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/common/navigation.ibk?linkUrl=/intro/announce/history_07.jsp&pageId=IR01030100",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/common/navigation.ibk?linkUrl=/intro/contrib/esgSrtg01.jsp&pageId=IR06010100",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/common/navigation.ibk?linkUrl=/intro/contrib/esgEnvr01.jsp&pageId=IR06020100",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/ir/bylaws/esgList.ibk?pageId=IR06070000&type=C",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/common/navigation.ibk?linkUrl=/intro/ir/esgBond_intro.jsp&pageId=IR05060000",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ibk.co.kr/common/navigation.ibk?linkUrl=/intro/ir/esgBond_info.jsp&pageId=IR05060000",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/bank_bridge.jsp?bankURL=https://kiup.ibk.co.kr/uib/jsp/online/trn/trn10/trn1010/ETRN101000_i.jsp?APLY_EFNC_MENU_ID=E0201010000&SCRE_ID=ETRN101000_i&MENU_DIV=GNB&chkMenuId=Y",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/bank_bridge.jsp?bankURL=https://mybank.ibk.co.kr/uib/jsp/online/inq/inq10/inq1065/CINQ106500_i.jsp&scriptYN=Y",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/common/navigation.ibk?linkUrl=/customer/special/vip.jsp&pageId=SM06010000",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibk.co.kr/bank_bridge.jsp?bankURL=https://kiup.ibk.co.kr/uib/jsp/online/lon/lon10/lon1010/CLON101000_i.jsp?APLY_EFNC_MENU_ID=E0601010000&SCRE_ID=CLON101000_i&MENU_DIV=GNB&chkMenuId=Y",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

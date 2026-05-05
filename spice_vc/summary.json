@@ -1,0 +1,66 @@
+{
+  "company_url": "https://www.spicevc.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "de": "https://spicevc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4650,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "solar": 1,
+    "energy": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://spicevc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spicevc.com/about.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 805,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spicevc.com/nav-reports.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 326,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spicevc.com/team.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1229,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "solar": 1,
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://spicevc.com/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1918,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

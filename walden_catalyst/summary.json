@@ -1,0 +1,160 @@
+{
+  "company_url": "https://waldencatalyst.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 7586,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "energy": 6,
+    "energy-efficient": 4,
+    "sustainable": 2,
+    "solarisbank": 2,
+    "environments": 3
+  },
+  "pages": [
+    {
+      "url": "https://waldencatalyst.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 392,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldencatalyst.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldencatalyst.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldencatalyst.com/the-next-wave",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldencatalyst.com/blog?category=firm-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 552,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://waldencatalyst.com/blog?category=perspectives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1268,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy-efficient": 1,
+        "energy": 1,
+        "sustainable": 1,
+        "solarisbank": 1
+      }
+    },
+    {
+      "url": "https://waldencatalyst.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy-efficient": 1,
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://waldencatalyst.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2895,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy": 2,
+        "energy-efficient": 1,
+        "sustainable": 1,
+        "solarisbank": 1
+      }
+    },
+    {
+      "url": "https://waldencatalyst.com/lp-login",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldencatalyst.com/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldencatalyst.com/blog?category=portfolio-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1304,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy-efficient": 1
+      }
+    },
+    {
+      "url": "https://waldencatalyst.com/portfolio?category=industry-4-0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldencatalyst.com/portfolio?category=semiconductors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldencatalyst.com/portfolio?category=data-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldencatalyst.com/portfolio?category=quantum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

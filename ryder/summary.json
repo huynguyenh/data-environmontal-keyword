@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.ryder.id",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ryder.id/"
+  },
+  "translated": 0,
+  "total_word_count": 11363,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "natural": 5,
+    "waterproof": 3,
+    "water": 6,
+    "waterproofing": 1
+  },
+  "pages": [
+    {
+      "url": "https://ryder.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1355,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "waterproof": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://ryder.id/pages/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 982,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ryder.id/blogs/post/ryder-will-integrate-solana-joining-the-mission-for-mainstream-web3-adoption",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 501,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryder.id/blogs/post/what-ftx-taught-us-about-self-custody",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1471,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryder.id/products/ryder-one",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1597,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://ryder.id/collections/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryder.id/pages/tapsafe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1697,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "water": 5,
+        "waterproof": 1,
+        "waterproofing": 1
+      }
+    },
+    {
+      "url": "https://ryder.id/customer_authentication/redirect?locale=en&region_country=VN",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryder.id/pages/reviews",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1089,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryder.id/pages/coins",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryder.id/pages/why-ryder",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryder.id/blogs/post",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 366,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryder.id/sitemap_products_1.xml?from=10265446482223&amp;to=13093922308399",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryder.id/blogs/post/ryders-exciting-q1-2023-progress-report-a-look-back-on-a-productive-quarter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 716,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryder.id/blogs/post/ryder-and-alchemy-pay-bridging-170-countries-with-comprehensive-crypto-on-ramp-and-off-ramp-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 717,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

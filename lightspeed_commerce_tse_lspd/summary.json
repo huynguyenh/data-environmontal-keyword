@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.lightspeedhq.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.lightspeedhq.com/au/",
+    "fr": "https://www.lightspeedhq.com/ch/",
+    "nl": "https://www.lightspeedhq.be/",
+    "de": "https://www.lightspeedhq.com/ch-de/",
+    "es": "https://www.lightspeedhq.com/mx/",
+    "no": "https://www.lightspeedhq.no/"
+  },
+  "translated": 0,
+  "total_word_count": 10528,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "sustainability": 4,
+    "environment": 6,
+    "carbon": 1,
+    "environmental": 2,
+    "environments": 2,
+    "waste": 2,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://lightspeedhq.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 845,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lightspeedhq.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 267,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lightspeedhq.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 3,
+        "carbon": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://lightspeedhq.com/uk/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 267,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lightspeedhq.com/au/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lightspeedhq.com/pos/retail/B2B-wholesale-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 822,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lightspeedhq.com/pos/retail/features",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1873,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lightspeedhq.com/pos/restaurant/quick-service-restaurant-pos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1685,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://lightspeedhq.com/pos/restaurant/features",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1103,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://lightspeedhq.com/pos/retail/service-orders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lightspeedhq.com/pos/retail/beauty-products-pos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 937,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lightspeedhq.com/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lightspeedhq.com/experts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lightspeedhq.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1154,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 2,
+        "sustainability": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://lightspeedhq.com/support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

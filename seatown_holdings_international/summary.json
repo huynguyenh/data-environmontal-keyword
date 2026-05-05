@@ -1,0 +1,58 @@
+{
+  "company_url": "https://www.seatowninternational.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://seatowninternational.com/"
+  },
+  "translated": 0,
+  "total_word_count": 420,
+  "env_word_count": 9,
+  "env_orientation_raw": "2.14%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "sustainability": 6,
+    "environmental": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://seatowninternational.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 420,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 6,
+        "environmental": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://seatowninternational.com/sustainability",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seatowninternational.com/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seatowninternational.com/funds/open-end-strategies",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.koinbasket.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://koinbasket.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8531,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://koinbasket.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 804,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://koinbasket.com/research-articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://koinbasket.com/news-rooms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koinbasket.com/tos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4074,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://koinbasket.com/research-articles?b6e1c499_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koinbasket.com/news-rooms?a707bb33_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koinbasket.com/research-articles?b6e1c499_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://koinbasket.com/research-articles?b6e1c499_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koinbasket.com/news-rooms?a707bb33_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koinbasket.com/news-rooms?a707bb33_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koinbasket.com/research-articles?b6e1c499_page=4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koinbasket.com/news-rooms?a707bb33_page=4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 356,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koinbasket.com/research-articles?b6e1c499_page=5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koinbasket.com/news-rooms?a707bb33_page=5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koinbasket.com/research-articles?b6e1c499_page=6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

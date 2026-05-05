@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.eatkarana.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://eatkarana.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5991,
+  "env_word_count": 39,
+  "env_orientation_raw": "0.65%",
+  "env_hits_breakdown": {
+    "wasted": 3,
+    "natural": 5,
+    "sustainability": 2,
+    "waste": 1,
+    "sustainable": 7,
+    "environmentalist": 1,
+    "solar": 1,
+    "water": 19
+  },
+  "pages": [
+    {
+      "url": "https://eatkarana.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eatkarana.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 385,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "wasted": 2,
+        "natural": 1,
+        "sustainability": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://eatkarana.com/foodservice-resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 497,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eatkarana.com/add-us-to-your-menu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 780,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "natural": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://eatkarana.com/media-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 781,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmentalist": 1,
+        "sustainable": 1,
+        "sustainability": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://eatkarana.com/our-foods/jackfruit-burger",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://eatkarana.com/our-foods/potsticker",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "water": 6
+      }
+    },
+    {
+      "url": "https://eatkarana.com/meet-chef-gisela",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://eatkarana.com/recipes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eatkarana.com/our-foods/italian-jackfruit-sausage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://eatkarana.com/our-foods/gyoza",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "water": 8
+      }
+    },
+    {
+      "url": "https://eatkarana.com/our-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 4
+      }
+    },
+    {
+      "url": "https://eatkarana.com/our-foods",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eatkarana.com/find-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eatkarana.com/our-foods/3624-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    }
+  ]
+}

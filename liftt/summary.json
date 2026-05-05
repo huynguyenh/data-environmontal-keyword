@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.liftt.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "mixed",
+  "languages_available": {
+    "it": "https://www.liftt.com/",
+    "en": "https://www.liftt.com/en/liftt-venture-capital-en/"
+  },
+  "translated": 0,
+  "total_word_count": 5701,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "energy": 10,
+    "waste": 2,
+    "sustainability": 2
+  },
+  "pages": [
+    {
+      "url": "https://liftt.com/",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://liftt.com/en/about-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2069,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "sustainability": 2,
+        "energy": 8
+      }
+    },
+    {
+      "url": "https://liftt.com/en/about-en/pierluigi-freni-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liftt.com/en/about-en/marco-parlani-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://liftt.com/en/about-en/teresa-de-nadai-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liftt.com/en/about-en/giovanni-tesoriere-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liftt.com/en/about-en/guido-panizza-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liftt.com/en/about-en/maria-cristina-odasso-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liftt.com/en/about-en/marco-cravetto-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liftt.com/en/about-en/alessandra-scotti-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liftt.com/en/about-en/giuseppe-merlino-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liftt.com/en/about-en/alice-mariotti-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liftt.com/en/about-en/alberto-buzio-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liftt.com/en/about-en/michele-ascolese-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liftt.com/en/about-en/francesca-mongardi-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

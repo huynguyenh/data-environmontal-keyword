@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.nuevocor.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nuevocor.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2085,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "toxicology": 1
+  },
+  "pages": [
+    {
+      "url": "https://nuevocor.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 642,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/news-esgct2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/pipeline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicology": 1
+      }
+    },
+    {
+      "url": "https://nuevocor.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 267,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/copy-of-team/monica-shah%2C-md%2C-facc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/copy-of-team/christian-beck%2C-phd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/copy-of-team/lucie-rouch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/copy-of-team/nicolas-guyon-gellin%2C-md%2C-msc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/copy-of-team/al-gianchetti",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/copy-of-team/cheryl-lee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/copy-2-of-team/monica-shah%2C-md%2C-facc",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/copy-2-of-team/christian-beck%2C-phd",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nuevocor.com/copy-2-of-team/lucie-rouch",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

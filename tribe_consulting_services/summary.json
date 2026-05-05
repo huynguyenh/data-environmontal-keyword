@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.tribex.co",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tribex.co/"
+  },
+  "translated": 0,
+  "total_word_count": 4862,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "sustainability": 3,
+    "sustainable": 2,
+    "energy": 5,
+    "carbon": 3,
+    "emissions": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://tribex.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://tribex.co/services/startup-innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 410,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribex.co/services/government-innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://tribex.co/services/innovation-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribex.co/services/corporate-innovation-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribex.co/flagship-accelerator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tribex.co/xhub-tokyo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 447,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribex.co/success-stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribex.co/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribex.co/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribex.co/network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribex.co/accelerator/alumni",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1533,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "energy": 4,
+        "sustainable": 1,
+        "carbon": 3,
+        "emissions": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://tribex.co/accelerator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribex.co/services",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tribex.co/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

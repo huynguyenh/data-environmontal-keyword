@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.hack.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 14761,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "waterloo": 1,
+    "energy": 3,
+    "sustainable": 3,
+    "solar": 1,
+    "externalities": 1,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://hack.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hack.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hack.vc/data-room",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hack.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1862,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterloo": 1
+      }
+    },
+    {
+      "url": "https://hack.vc/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1946,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hack.vc/disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 974,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hack.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1617,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hack.vc/insights?filter=research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1946,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hack.vc/insights?c698c256_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1584,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://hack.vc/portfolio?16e9b9cb_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 644,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "externalities": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://hack.vc/insights?c698c256_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1946,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hack.vc/portfolio?16e9b9cb_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1617,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hack.vc/portfolio/bybit-fintech-limited",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hack.vc/portfolio/crusoe-energy-systems-inc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hack.vc/portfolio/mysten-labs-6c485",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

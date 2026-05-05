@@ -1,0 +1,223 @@
+{
+  "company_url": "https://www.conservation.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://conservation.org/home"
+  },
+  "translated": 0,
+  "total_word_count": 5896,
+  "env_word_count": 199,
+  "env_orientation_raw": "3.38%",
+  "env_hits_breakdown": {
+    "conservation": 103,
+    "climate": 35,
+    "water": 6,
+    "carbon": 8,
+    "natural": 7,
+    "conserve": 1,
+    "sustainable": 17,
+    "environmental": 7,
+    "ecology": 2,
+    "sustainability": 2,
+    "environment": 6,
+    "ecological": 3,
+    "preservation": 1,
+    "ecologically": 1
+  },
+  "pages": [
+    {
+      "url": "https://conservation.org/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "conservation": 7,
+        "climate": 4
+      }
+    },
+    {
+      "url": "https://conservation.org/climate/small-towns-big-impacts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 740,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "conservation": 12,
+        "water": 1,
+        "carbon": 2,
+        "natural": 2,
+        "conserve": 1,
+        "climate": 4
+      }
+    },
+    {
+      "url": "https://conservation.org/about/our-people/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "conservation": 3
+      }
+    },
+    {
+      "url": "https://conservation.org/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1098,
+      "env_hits_count": 49,
+      "env_hits_breakdown": {
+        "conservation": 36,
+        "climate": 8,
+        "carbon": 3,
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://conservation.org/projects/sustainable-coffee-challenge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "conservation": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://conservation.org/research/politics-of-vulnerability-impacts-of-covid-19-and-cyclone-harold-on-indo-fijians-engaged-in-small-scale-fisheries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "conservation": 1,
+        "environmental": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://conservation.org/research/detecting-gold-mining-impacts-on-insect-biodiversity-in-a-tropical-mining-frontier-with-smallsat-imagery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "conservation": 3,
+        "ecology": 2
+      }
+    },
+    {
+      "url": "https://conservation.org/gef/project/building-a-climate-resilient-and-sustainable-shea-landscape-of-northern-uganda",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "conservation": 1,
+        "sustainability": 1,
+        "climate": 1,
+        "water": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://conservation.org/research/ecosystem-based-water-security-and-the-sustainable-development-goals-(sdgs)",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "water": 3,
+        "sustainable": 3,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://conservation.org/about/fellowships/arnhold-distinguished-fellowship-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "conservation": 12,
+        "climate": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://conservation.org/fr/about/video-the-story-of-conservation-international",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "conservation": 3
+      }
+    },
+    {
+      "url": "https://conservation.org/about/fellowships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "conservation": 5,
+        "environment": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://conservation.org/research/how-deregulation-drought-and-increasing-fire-impact-amazonian-biodiversity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "conservation": 1,
+        "ecological": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://conservation.org/gef/project/strengthen-management-and-climate-change-resilience-in-angolas-conservation-areas-for-sustainable-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "climate": 5,
+        "conservation": 4,
+        "sustainable": 2,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://conservation.org/about/restoration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 978,
+      "env_hits_count": 41,
+      "env_hits_breakdown": {
+        "conservation": 13,
+        "climate": 7,
+        "natural": 3,
+        "carbon": 3,
+        "environment": 2,
+        "sustainable": 4,
+        "ecological": 2,
+        "sustainability": 1,
+        "environmental": 4,
+        "ecologically": 1,
+        "water": 1
+      }
+    }
+  ]
+}

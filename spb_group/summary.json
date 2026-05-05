@@ -1,0 +1,211 @@
+{
+  "company_url": "https://www.spb.eu",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.spb.eu/",
+    "de": "https://www.spb.eu/de/",
+    "es": "https://www.spb.eu/es/",
+    "fr": "https://www.spb.eu/fr/",
+    "it": "https://www.spb.eu/it/",
+    "nl": "https://www.spb.eu/nl/",
+    "pl": "https://www.spb.eu/pl/",
+    "pt": "https://www.spb.eu/pt-pt/"
+  },
+  "translated": 0,
+  "total_word_count": 4520,
+  "env_word_count": 76,
+  "env_orientation_raw": "1.68%",
+  "env_hits_breakdown": {
+    "sustainable": 27,
+    "environmental": 21,
+    "sustainability": 7,
+    "waste": 7,
+    "natural": 7,
+    "emissions": 7
+  },
+  "pages": [
+    {
+      "url": "https://spb.eu/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 452,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://spb.eu/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spb.eu/expertise/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 3,
+        "sustainability": 1,
+        "waste": 1,
+        "natural": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://spb.eu/insight/spb-esg-strategy-responsible-purchasing-supplier-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://spb.eu/de/expertise/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 3,
+        "sustainability": 1,
+        "waste": 1,
+        "natural": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://spb.eu/es/expertise/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 3,
+        "sustainability": 1,
+        "waste": 1,
+        "natural": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://spb.eu/fr/expertise/esg",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spb.eu/it/expertise/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 3,
+        "sustainability": 1,
+        "waste": 1,
+        "natural": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://spb.eu/nl/expertise/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 3,
+        "sustainability": 1,
+        "waste": 1,
+        "natural": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://spb.eu/pl/expertise/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 3,
+        "sustainability": 1,
+        "waste": 1,
+        "natural": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://spb.eu/pt-pt/expertise/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 3,
+        "sustainability": 1,
+        "waste": 1,
+        "natural": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://spb.eu/de/insight/spb-esg-strategy-responsible-purchasing-supplier-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://spb.eu/es/insight/spb-esg-strategy-responsible-purchasing-supplier-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://spb.eu/it/insight/spb-esg-strategy-responsible-purchasing-supplier-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://spb.eu/nl/insight/spb-esg-strategy-responsible-purchasing-supplier-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

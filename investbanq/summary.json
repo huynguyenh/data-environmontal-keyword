@@ -1,0 +1,179 @@
+{
+  "company_url": "https://investbanq.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://investbanq.com/"
+  },
+  "translated": 0,
+  "total_word_count": 18217,
+  "env_word_count": 41,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "water": 1,
+    "preserve": 1,
+    "energy": 25,
+    "waters": 1,
+    "preserving": 1,
+    "climate": 1,
+    "sustainable": 1,
+    "preservation": 1,
+    "environments": 1,
+    "eroding": 1,
+    "erode": 1
+  },
+  "pages": [
+    {
+      "url": "https://investbanq.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://investbanq.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investbanq.com/developers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investbanq.com/b2c",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investbanq.com/ai-parser",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investbanq.com/b2b",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investbanq.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7117,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "water": 1,
+        "preserve": 1,
+        "energy": 1,
+        "waters": 1,
+        "preserving": 1,
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://investbanq.com/reset-password",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investbanq.com/news/-weekly-market-report-april-13",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1472,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://investbanq.com/news/investbanq-insider-april-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1761,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "environment": 3,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://investbanq.com/news/weekly-market-report-april-6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1295,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://investbanq.com/news/weekly-market-report-march-30",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1268,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "eroding": 1
+      }
+    },
+    {
+      "url": "https://investbanq.com/news/weekly-market-report-march-16",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1429,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "erode": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://investbanq.com/news/weekly-market-report-march-10",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1236,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://investbanq.com/news/2026-investor-s-outlook",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1459,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "environment": 1
+      }
+    }
+  ]
+}

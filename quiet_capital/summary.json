@@ -1,0 +1,202 @@
+{
+  "company_url": "https://www.quiet.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://quiet.com/"
+  },
+  "translated": 0,
+  "total_word_count": 18256,
+  "env_word_count": 74,
+  "env_orientation_raw": "0.41%",
+  "env_hits_breakdown": {
+    "wasted": 2,
+    "climate": 7,
+    "water": 16,
+    "emissions": 8,
+    "energy": 9,
+    "fertilizer": 2,
+    "conservation": 1,
+    "fertilizers": 2,
+    "sustainability": 1,
+    "carbon": 1,
+    "emitted": 1,
+    "environments": 3,
+    "air": 2,
+    "environmental": 2,
+    "sustainable": 1,
+    "waste": 1,
+    "emit": 1,
+    "pollution": 1,
+    "environment": 4,
+    "preserve": 5,
+    "preserved": 1,
+    "eroded": 1,
+    "recycled": 1,
+    "conserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://quiet.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quiet.com/essays/reinventing-college-admissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quiet.com/essays/reinventing-college-admissions?share=x&nb=1",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quiet.com/essays/reinventing-college-admissions?share=linkedin&nb=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quiet.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quiet.com/essays",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 181,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quiet.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 707,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quiet.com/essays/the-coming-payments-revolution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1916,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://quiet.com/essays/smarter-farming-for-an-unpredictable-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2145,
+      "env_hits_count": 51,
+      "env_hits_breakdown": {
+        "climate": 6,
+        "water": 13,
+        "emissions": 7,
+        "energy": 6,
+        "fertilizer": 2,
+        "conservation": 1,
+        "fertilizers": 2,
+        "sustainability": 1,
+        "carbon": 1,
+        "emitted": 1,
+        "environments": 3,
+        "air": 1,
+        "wasted": 1,
+        "environmental": 2,
+        "sustainable": 1,
+        "waste": 1,
+        "emit": 1,
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://quiet.com/essays/fintechs-next-frontier-the-outdated-credit-score",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1720,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://quiet.com/essays/fixing-mental-health-treatment-through-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1538,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quiet.com/essays/its-time-to-treat-academics-like-sports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2013,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://quiet.com/essays/move-over-swift",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1916,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preserve": 4,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://quiet.com/essays/how-small-smart-cheap-and-many-is-the-new-era-of-us-national-defense",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1860,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserved": 1,
+        "eroded": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://quiet.com/essays/why-data-is-the-missing-link",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1955,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "air": 1,
+        "water": 3,
+        "recycled": 1,
+        "conserve": 1,
+        "emissions": 1,
+        "energy": 1
+      }
+    }
+  ]
+}

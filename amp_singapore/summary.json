@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.useamp.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://useamp.com/"
+  },
+  "translated": 0,
+  "total_word_count": 20356,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "erosion": 1,
+    "recharge": 10,
+    "wasting": 1
+  },
+  "pages": [
+    {
+      "url": "https://useamp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1830,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erosion": 1
+      }
+    },
+    {
+      "url": "https://useamp.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://useamp.com/products/analytics/customer-journey",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1764,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recharge": 2
+      }
+    },
+    {
+      "url": "https://useamp.com/products/analytics/lifetime-value",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1628,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://useamp.com/products/bundles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://useamp.com/products/analytics/lifetimely-vs-triple-whale",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1305,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://useamp.com/products/analytics/profit-loss",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1770,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://useamp.com/products/analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2520,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://useamp.com/products/amp-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://useamp.com/products/analytics/attribution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1630,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://useamp.com/products/slide-cart",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1476,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://useamp.com/products/back-in-stock",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1562,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://useamp.com/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://useamp.com/products/analytics/lifetimely-vs-beprofit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1334,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://useamp.com/products/analytics/lifetimely-vs-polar-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1301,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recharge": 2
+      }
+    }
+  ]
+}

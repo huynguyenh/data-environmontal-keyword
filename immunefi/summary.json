@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.immunefi.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://immunefi.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11729,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "preserve": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://immunefi.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 500,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://immunefi.com/responsible-publication",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 730,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://immunefi.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://immunefi.com/responsible-publication-guide?utm_source=web&utm_medium=rp-page&utm_campaign=rp-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 598,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://immunefi.com/responsible-publication-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 598,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://immunefi.com/safe-harbor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://immunefi.com/whitehat-awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 819,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://immunefi.com/employee-verification",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://immunefi.com/allstars",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 938,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://immunefi.com/bug-bounty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://immunefi.com/audits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1441,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://immunefi.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://immunefi.com/bug-bounty-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://immunefi.com/immunefi-top-10",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3869,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://immunefi.com/audit-competitions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

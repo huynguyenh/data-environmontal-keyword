@@ -1,0 +1,60 @@
+{
+  "company_url": "https://www.ansible.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ansible.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 1250,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://ansible.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 509,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ansible.ventures/team/valerie-vu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ansible.ventures/team/linh-nguyen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ansible.ventures/team/tiang-lim-foo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ansible.ventures/team/jim-quismorio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

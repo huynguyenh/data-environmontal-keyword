@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.biskventures.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://biskventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8349,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "wasting": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://biskventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biskventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 671,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biskventures.com/events",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biskventures.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biskventures.com/media-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 524,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biskventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3849,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://biskventures.com/sitemap.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biskventures.com/promoting-an-education-mindset-at-your-organization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 880,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://biskventures.com/5-ways-to-grow-client-enrollments-and-leads-in-an-organization-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biskventures.com/5-ways-to-grow-client-enrollments-and-leads-in-an-organization-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biskventures.com/5-ways-to-grow-client-enrollments-and-leads-in-an-organization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biskventures.com/5-ways-to-grow-client-enrollments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biskventures.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biskventures.com/press-releases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biskventures.com/press-releases/bisk-ventures-announces-partnership-with-apl-nexted",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

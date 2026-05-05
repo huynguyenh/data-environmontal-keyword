@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.penguinsecurities.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://penguinsecurities.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 12620,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environment": 7
+  },
+  "pages": [
+    {
+      "url": "https://penguinsecurities.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 728,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://penguinsecurities.sg/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 485,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://penguinsecurities.sg/news-release/penguin-securities-obtains-capital-markets-services-license-approval-in-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://penguinsecurities.sg/news-release/penguin-securities-holdings-pte-ltd-completes-pre-series-a-round-raising-usd-18-million-in-total-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 919,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://penguinsecurities.sg/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2670,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://penguinsecurities.sg/news-release/penguin-securities-selects-lukka-to-transform-valuation-operations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 806,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://penguinsecurities.sg/news-release/penguin-securities-receives-in-principle-approval-for-cms-licence-from-the-monetary-authority-of-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 592,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://penguinsecurities.sg/news-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://penguinsecurities.sg/news-release/notice-on-partnership-and-funding-support-from-daiwa-securities-group-inc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1093,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://penguinsecurities.sg/news-release/fpas-and-penguin-securities-sign-mou-to-promote-financial-literacy-in-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 786,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://penguinsecurities.sg/news-release/penguin-securities-holdings-pte-ltd-announcing-their-co-founders-and-appointment-of-the-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1407,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://penguinsecurities.sg/news-release/penguin-securities-group-to-appoint-head-of-finance-and-accounting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 716,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://penguinsecurities.sg/news-release/%e5%85%b3%e4%ba%8e%e5%a4%a7%e5%92%8c%e8%af%81%e5%88%b8%e9%9b%86%e5%9b%a2%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8%e5%90%88%e4%bd%9c%e5%8f%8a%e8%b5%84%e9%87%91%e6%94%af%e6%8c%81%e7%9a%84",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 353,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://penguinsecurities.sg/news-release/%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%e5%a4%a7%e5%92%8c%e8%a8%bc%e5%88%b8%e3%82%b0%e3%83%ab%e3%83%bc%e3%83%97%e6%9c%ac%e7%a4%be%e3%81%ab%e3%82%88%e3%82%8b-penguin-securities-holdings-pte-ltd-%e3%81%b8",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://penguinsecurities.sg/news-release/penguin-securities-holding-pte-ltd-bolsters-digital-asset-expertise-with-strategic-acquisition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

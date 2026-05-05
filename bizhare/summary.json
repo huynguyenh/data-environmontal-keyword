@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.bizhare.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://bizhare.id/"
+  },
+  "translated": 0,
+  "total_word_count": 5381,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://bizhare.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 576,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/daftar?s=header",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/informasi-penerbit",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 145,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/investor",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/bizhare-loyalty-program",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 738,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/masuk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/daftar?s=bizhare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/institusi",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/bisnis/rangga-it-solution-383855",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 701,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bizhare.id/amankan-masa-depanmu",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 718,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/bantuan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/bisnis",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/daftar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/investasi",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 984,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizhare.id/karir",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

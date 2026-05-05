@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.reinventure.com.au",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://reinventure.com.au/"
+  },
+  "translated": 0,
+  "total_word_count": 4903,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "environment": 3,
+    "wasted": 1
+  },
+  "pages": [
+    {
+      "url": "https://reinventure.com.au/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 269,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reinventure.com.au/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 546,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reinventure.com.au/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reinventure.com.au/pitch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 181,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reinventure.com.au/portfolio-listing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reinventure.com.au/start-ups-must-stare-into-boardroom-battle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reinventure.com.au/job-interviews-by-an-ai-bot-theres-a-curious-thing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://reinventure.com.au/a-guide-to-saas-metrics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reinventure.com.au/opps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reinventure.com.au/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reinventure.com.au/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 610,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://reinventure.com.au/the-hollowing-out-of-financial-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reinventure.com.au/getting-board-npp-new-payments-platform-means-consumers-corporates-startup-community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 881,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reinventure.com.au/reinventures-portfolio-company-assembly-payments-receives-further-backing-from-westpac-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://reinventure.com.au/reinventure-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

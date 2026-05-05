@@ -1,0 +1,171 @@
+{
+  "company_url": "https://www.bybit.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "mixed",
+  "languages_available": {
+    "en": "https://www.bybit.tr/en-TR/",
+    "fr": "https://www.bybit.eu/fr-EU/",
+    "es": "https://www.bybit.eu/es-EU/",
+    "pt": "https://www.bybit.eu/pt-EU/",
+    "vi": "https://www.bybit.com/vi-VN/",
+    "ja": "https://www.bybit.com/ja-JP/",
+    "zh": "https://www.bybitglobal.com/zh-MY/",
+    "ru": "https://www.bybitgeorgia.ge/ru-GEO/",
+    "uk": "https://www.bybit.com/uk-UA/",
+    "ar": "https://www.bybit.com/ar-SA/",
+    "id": "https://www.bybit-global.com/id-ID/",
+    "de": "https://www.bybit.eu/de-EU/",
+    "pl": "https://www.bybit.eu/pl-EU/",
+    "ro": "https://www.bybit.eu/ro-EU/",
+    "it": "https://www.bybit.eu/it-EU/",
+    "nl": "https://www.bybit.eu/nl-EU/",
+    "cs": "https://www.bybit.eu/cs-EU/",
+    "hu": "https://www.bybit.eu/hu-EU/",
+    "lt": "https://www.bybit.eu/lt-EU/",
+    "el": "https://www.bybit.eu/el-EU/",
+    "fi": "https://www.bybit.eu/fi-EU/",
+    "sv": "https://www.bybit.eu/sv-EU/",
+    "da": "https://www.bybit.eu/da-EU/",
+    "no": "https://www.bybit.eu/no-EU/",
+    "kk": "https://www.bybit.kz/kk-KAZ/",
+    "ka": "https://www.bybitgeorgia.ge/ka-GEO/",
+    "tr": "https://www.bybit.tr/tr-TUR/"
+  },
+  "translated": 0,
+  "total_word_count": 3914,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "hệ sinh thái": 2,
+    "môi trường": 1
+  },
+  "pages": [
+    {
+      "url": "https://bybit.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bybit.com/ar-SA/promo/global/aboutus",
+      "lang": "ar",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bybit.com/en/promo/global/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bybit.com/es-AR/promo/global/aboutus",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 564,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bybit.com/es-ES/promo/global/aboutus",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bybit.com/es-MX/promo/global/aboutus",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 571,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bybit.com/ja-JP/promo/global/aboutus",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bybit.com/pt-BR/promo/global/aboutus",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 562,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bybit.com/pt-PT/promo/global/aboutus",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bybit.com/uk-UA/promo/global/aboutus",
+      "lang": "uk",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bybit.com/vi-VN/promo/global/aboutus",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 420,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 2,
+        "môi trường": 1
+      }
+    },
+    {
+      "url": "https://bybit.com/ar-SA/markets/overview",
+      "lang": "ar",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bybit.com/en/markets/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bybit.com/es-AR/markets/overview",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bybit.com/es-ES/markets/overview",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

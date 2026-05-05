@@ -1,0 +1,150 @@
+{
+  "company_url": "https://vnv.global",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vnv.global/"
+  },
+  "translated": 0,
+  "total_word_count": 9377,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "sustainability": 12,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://vnv.global/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vnv.global/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://vnv.global/investor-relations/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "environment": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://vnv.global/investor-relations/share-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vnv.global/investor-relations/financial-calendar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vnv.global/investor-relations/rightsissue2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vnv.global/investor-relations/financial-reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://vnv.global/investor-relations/general-meetings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1248,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vnv.global/investor-relations/press-releases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vnv.global/investor-relations/ownership-structure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 552,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vnv.global/investor-relations/insiders",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 1789,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vnv.global/investor-relations/bonds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vnv.global/investor-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vnv.global/investor-relations/directed-share-issue",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1087,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vnv.global/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2186,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

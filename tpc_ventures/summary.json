@@ -1,0 +1,36 @@
+{
+  "company_url": "https://www.tpc.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "es": "https://tpc.ventures/es/"
+  },
+  "translated": 0,
+  "total_word_count": 741,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://tpc.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 474,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tpc.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 267,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

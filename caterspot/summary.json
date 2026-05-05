@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.caterspot.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 7714,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "wastage": 2,
+    "environments": 2,
+    "eco-friendly": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://caterspot.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2424,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wastage": 1
+      }
+    },
+    {
+      "url": "https://caterspot.sg/caterers?minimum_order_values=100_or_less",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caterspot.sg/caterers?minimum_order_values=200_or_less",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caterspot.sg/caterers?minimum_order_values=300_or_less",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caterspot.sg/caterers?minimum_order_values=400_or_less",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caterspot.sg/caterers?minimum_order_values=500_or_less",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caterspot.sg/p/corporate-pantry-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 734,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wastage": 1
+      }
+    },
+    {
+      "url": "https://caterspot.sg/caterers?catering_partner_types=restaurant_with_catering%2Ccatering_company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caterspot.sg/caterers/poke-theory",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caterspot.sg/pantry-suppliers?food_attributes=drinks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caterspot.sg/l/bento-packed-meal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1235,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://caterspot.sg/caterers/the-coconut-club",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caterspot.sg/caterers/orange-clove-catering",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caterspot.sg/l/asian-food-catering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 968,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://caterspot.sg/l/indian-food-catering",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

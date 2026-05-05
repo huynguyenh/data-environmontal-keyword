@@ -1,0 +1,188 @@
+{
+  "company_url": "https://www.midstay.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://midstay.com/"
+  },
+  "translated": 0,
+  "total_word_count": 24576,
+  "env_word_count": 43,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "environments": 4,
+    "environment": 9,
+    "water": 11,
+    "natural": 3,
+    "recharged": 2,
+    "waterfalls": 2,
+    "recharge": 2,
+    "eco-friendly": 1,
+    "sustainable": 2,
+    "watersport": 2,
+    "conservation": 1,
+    "air": 1,
+    "waste": 1,
+    "environmental": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://midstay.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1939,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://midstay.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4178,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environments": 4,
+        "environment": 1,
+        "water": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://midstay.com/company-offsite",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3107,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "recharged": 1,
+        "waterfalls": 1,
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://midstay.com/use-cases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://midstay.com/services",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://midstay.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://midstay.com/team-retreat/locations/europe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1197,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://midstay.com/team-retreat/locations/india",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1087,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://midstay.com/team-retreat/locations/indonesia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1019,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://midstay.com/team-retreat/rewards-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1260,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://midstay.com/team-building-retreat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3123,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "recharged": 1,
+        "waterfalls": 1,
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://midstay.com/team-building-activities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1946,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "water": 7,
+        "watersport": 2,
+        "conservation": 1,
+        "environment": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://midstay.com/team-building-activities/environment-day-in-hanoi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1051,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "environment": 5,
+        "waste": 1,
+        "sustainable": 1,
+        "environmental": 1,
+        "sustainability": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://midstay.com/team-building-activities/impact-race-in-ho-chi-minh-city",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1136,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://midstay.com/team-retreat/locations/malaysia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 999,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

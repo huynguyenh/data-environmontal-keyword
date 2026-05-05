@@ -1,0 +1,184 @@
+{
+  "company_url": "https://www.ibm.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.ibm.com/uk-en",
+    "ar": "https://www.ibm.com/ae-ar",
+    "de": "https://www.ibm.com/de-de",
+    "ko": "https://www.ibm.com/kr-ko",
+    "pt": "https://www.ibm.com/br-pt",
+    "es": "https://www.ibm.com/mx-es",
+    "zh": "https://www.ibm.com/cn-zh",
+    "fr": "https://www.ibm.com/fr-fr",
+    "it": "https://www.ibm.com/it-it",
+    "id": "https://www.ibm.com/id-id",
+    "ja": "https://www.ibm.com/jp-ja"
+  },
+  "translated": 0,
+  "total_word_count": 15272,
+  "env_word_count": 48,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "environments": 28,
+    "preserved": 1,
+    "preserves": 1,
+    "natural": 2,
+    "environment": 13,
+    "preserving": 1,
+    "energy": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://ibm.com/us-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 842,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://ibm.com/software/ai-productivity?lnk=hpfp2us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserves": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ibm.com/products/offers-and-discounts?lnk=hpthdo1us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 656,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibm.com/solutions/ai-models?lnk=hpfp7us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 942,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ibm.com/trust/responsible-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1039,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibm.com/think/topics/responsible-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2046,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibm.com/impact/ai-ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1039,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibm.com/solutions/analytics?lnk=hpfp8us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1006,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ibm.com/new/announcements/manage-all-your-ai-agents-in-one-place-with-watsonx-orchestrate?lnk=hpthrc1us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 911,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "environment": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://ibm.com/new/announcements/shifting-from-ai-assisted-coding-to-ai-assisted-delivery-with-ibm-bob?lnk=hpthanus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1293,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 5
+      }
+    },
+    {
+      "url": "https://ibm.com/software?lnk=hpfp1us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1472,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 5,
+        "environments": 4
+      }
+    },
+    {
+      "url": "https://ibm.com/consulting?lnk=hpfp9us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 786,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ibm.com/events/think?lnk=hpthls1us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 672,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ibm.com/new/announcements/ibm-sovereign-core-the-new-end-to-end-system-for-sovereign-ai?lnk=hpthanus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1053,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environments": 12,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://ibm.com/new/announcements/from-insight-to-action-closing-the-gap-in-modern-it-operations?lnk=hpthanus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1038,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "environments": 3,
+        "preserve": 1
+      }
+    }
+  ]
+}

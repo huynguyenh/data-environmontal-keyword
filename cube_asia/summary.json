@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.cube.asia",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cube.asia/"
+  },
+  "translated": 0,
+  "total_word_count": 10421,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "sustainable": 1,
+    "air": 1,
+    "eroding": 1,
+    "energy": 1,
+    "environments": 2
+  },
+  "pages": [
+    {
+      "url": "https://cube.asia/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cube.asia/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cube.asia/e-commerce-glossary/commission-fee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cube.asia/e-commerce-glossary/commission-rate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cube.asia/read/what-you-need-to-know-about-shopee-commission-rate-and-fee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 892,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cube.asia/read/singapore-ecommerce-insights-platforms-trends-influencer-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2392,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://cube.asia/read/how-fake-reviews-impact-consumer-trust-ecommerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1142,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "eroding": 1
+      }
+    },
+    {
+      "url": "https://cube.asia/read/alibaba-impact-on-smes-southeast-asia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 951,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cube.asia/product-tagging",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cube.asia/why-cube",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cube.asia/data-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cube.asia/cube-pulse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cube.asia/report_pages/the-rise-of-authenticity-driven-sea-e-commerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 516,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://cube.asia/e-commerce-glossary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cube.asia/shopee-take-rate-tracker",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1808,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

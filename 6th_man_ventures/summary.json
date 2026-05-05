@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.6thman.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://6thman.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 17391,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "preserving": 1,
+    "natural": 1,
+    "environment": 3,
+    "preserved": 1,
+    "environments": 2,
+    "watershed": 1
+  },
+  "pages": [
+    {
+      "url": "https://6thman.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://6thman.ventures/writing/opinion-markets.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://6thman.ventures/writing.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 394,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://6thman.ventures/writing/tokenized-collectibles-markets.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2430,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://6thman.ventures/team.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://6thman.ventures/writing/agentic-venture-capital.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1694,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://6thman.ventures/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://6thman.ventures/writing/depin-evaluation-framework.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1660,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "preserving": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://6thman.ventures/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 410,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://6thman.ventures/writing/gaming-and-crypto.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1181,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://6thman.ventures/writing/composability.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2591,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://6thman.ventures/writing/airdrops-analysis.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1818,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://6thman.ventures/writing/ethereum-validator.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1368,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://6thman.ventures/writing/depin-infrastructure.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2127,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://6thman.ventures/writing/paypal-stablecoin.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 995,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "watershed": 1,
+        "environments": 1
+      }
+    }
+  ]
+}

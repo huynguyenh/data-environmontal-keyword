@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.xora.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://xora.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 2280,
+  "env_word_count": 42,
+  "env_orientation_raw": "1.84%",
+  "env_hits_breakdown": {
+    "energy": 26,
+    "sustainable": 10,
+    "environments": 1,
+    "air": 1,
+    "solar": 1,
+    "sustainability": 1,
+    "emissions": 1,
+    "fertiliser": 1
+  },
+  "pages": [
+    {
+      "url": "https://xora.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://xora.vc/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xora.vc/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "energy": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://xora.vc/stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 6
+      }
+    },
+    {
+      "url": "https://xora.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xora.vc/companies/aether-fuels",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://xora.vc/companies/speqtral",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xora.vc/companies/celestial-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xora.vc/companies/cosmos-innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://xora.vc/companies/amperesand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xora.vc/companies/summit-nanotech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://xora.vc/companies/talus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "emissions": 1,
+        "fertiliser": 1
+      }
+    },
+    {
+      "url": "https://xora.vc/companies/hyperlight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xora.vc/companies/antaris",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xora.vc/companies/peak-energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "energy": 17
+      }
+    }
+  ]
+}

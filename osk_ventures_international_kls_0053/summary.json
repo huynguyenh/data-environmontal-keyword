@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.oskvi.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://oskvi.com/about.php"
+  },
+  "translated": 0,
+  "total_word_count": 5765,
+  "env_word_count": 26,
+  "env_orientation_raw": "0.45%",
+  "env_hits_breakdown": {
+    "sustainable": 7,
+    "environment": 2,
+    "carbon": 1,
+    "emissions": 1,
+    "climate": 2,
+    "sustainability": 8,
+    "environmental": 4,
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://oskvi.com/about.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1,
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://oskvi.com/about_governance.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oskvi.com/about_board.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1174,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://oskvi.com/sustainability.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "environmental": 4,
+        "environment": 1,
+        "conservation": 1,
+        "sustainability": 7
+      }
+    },
+    {
+      "url": "https://oskvi.com/about_corporate_structure.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oskvi.com/pitch.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 126,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oskvi.com/portfolio.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oskvi.com/funds.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 531,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://oskvi.com/whistle_blowing.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oskvi.com/annual_report.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oskvi.com/pdpa.php",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1419,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oskvi.com/research_report.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oskvi.com/announcement.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oskvi.com/agm.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oskvi.com/sitemap.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

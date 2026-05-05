@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.gnosis.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gnosis.io/"
+  },
+  "translated": 0,
+  "total_word_count": 17637,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "waterloo": 8,
+    "externalities": 4,
+    "preserve": 4,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://gnosis.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 672,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gnosis.io/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gnosis.io/business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 834,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gnosis.io/pay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1311,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gnosis.io/ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 555,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gnosis.io/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gnosis.io/chain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 587,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gnosis.io/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 435,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gnosis.io/archive/events/past",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4666,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "waterloo": 8
+      }
+    },
+    {
+      "url": "https://gnosis.io/archive/vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6340,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "externalities": 4,
+        "preserve": 4
+      }
+    },
+    {
+      "url": "https://gnosis.io/money-glitch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 467,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gnosis.io/pay/partner-apps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 380,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gnosis.io/ramp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 410,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://gnosis.io/archive/vc/portfolio/1kx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gnosis.io/archive/vc/portfolio/altlayer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

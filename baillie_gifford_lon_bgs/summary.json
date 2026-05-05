@@ -1,0 +1,177 @@
+{
+  "company_url": "https://www.bailliegifford.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.bailliegifford.com/en/south-korea/qualified-professional-investor/",
+    "ja": "https://www.bailliegifford.com/jp/japan/professional-investor/"
+  },
+  "translated": 0,
+  "total_word_count": 16172,
+  "env_word_count": 122,
+  "env_orientation_raw": "0.75%",
+  "env_hits_breakdown": {
+    "climate": 64,
+    "environmental": 14,
+    "sustainability": 12,
+    "sustainable": 5,
+    "environment": 13,
+    "energy": 13,
+    "toxic": 1
+  },
+  "pages": [
+    {
+      "url": "https://bailliegifford.com/en/global/all-users",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bailliegifford.com/en/global/all-users/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 761,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bailliegifford.com/en/global/all-users/about-us/philosophy-and-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1622,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bailliegifford.com/en/global/all-users/about-us/responsible-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1328,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "climate": 11,
+        "environmental": 6,
+        "sustainability": 6,
+        "sustainable": 2,
+        "environment": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bailliegifford.com/en/global/all-users/about-us/our-history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1533,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bailliegifford.com/en/global/all-users/about-us/actual-investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 554,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bailliegifford.com/en/uk/individual-investors/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 699,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bailliegifford.com/en/uk/individual-investors/about-us/philosophy-and-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1539,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bailliegifford.com/en/uk/individual-investors/about-us/philosophy-and-values/unusual-thinking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 934,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://bailliegifford.com/en/uk/individual-investors/about-us/responsible-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1944,
+      "env_hits_count": 53,
+      "env_hits_breakdown": {
+        "climate": 29,
+        "environmental": 6,
+        "sustainability": 5,
+        "environment": 4,
+        "energy": 6,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://bailliegifford.com/en/uk/individual-investors/about-us/responsible-investment/climate-scenarios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 744,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "climate": 22,
+        "energy": 6,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://bailliegifford.com/en/uk/individual-investors/about-us/responsible-investment/investment-stewardship-activities-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 522,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bailliegifford.com/en/uk/individual-investors/about-us/inclusion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1113,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://bailliegifford.com/en/uk/individual-investors/about-us/inclusion/mental-health-and-wellbeing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1048,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bailliegifford.com/en/uk/individual-investors/about-us/inclusion/what-diversity-means-to-me-kathrin-hamilton",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1218,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "toxic": 1
+      }
+    }
+  ]
+}

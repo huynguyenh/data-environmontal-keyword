@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.astrazeneca.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://astrazeneca.com/"
+  },
+  "translated": 0,
+  "total_word_count": 355,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://astrazeneca.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://astrazeneca.com/what-science-can-do/stories-of-impact.html?filters=impact,Feature",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astrazeneca.com/sustainability.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astrazeneca.com/sustainability/resources/sustainability-governance.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

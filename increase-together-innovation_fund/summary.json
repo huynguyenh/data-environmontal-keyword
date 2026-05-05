@@ -1,0 +1,260 @@
+{
+  "company_url": "https://www.itifund.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://itifund.com",
+    "en": "https://itifund.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 13436,
+  "env_word_count": 209,
+  "env_orientation_raw": "1.56%",
+  "env_hits_breakdown": {
+    "thân thiện môi trường": 3,
+    "tiết kiệm năng lượng": 3,
+    "phát triển bền vững": 8,
+    "chuyển đổi xanh": 1,
+    "hệ sinh thái": 16,
+    "thiên nhiên": 1,
+    "năng lượng": 7,
+    "môi trường": 15,
+    "không khí": 5,
+    "tự nhiên": 3,
+    "bền vững": 11,
+    "rác thải": 28,
+    "khí hậu": 8,
+    "carbon": 9,
+    "bảo vệ": 6,
+    "nước": 44,
+    "waste": 5,
+    "eco-friendly": 2,
+    "sustainable": 6,
+    "emissions": 1,
+    "recycled": 3,
+    "environmental": 2,
+    "sustainability": 2,
+    "environment": 2,
+    "natural": 2,
+    "recyclable": 1,
+    "waterproof": 1,
+    "preserve": 1,
+    "ô nhiễm": 2,
+    "thân thiện với môi trường": 2,
+    "chất thải": 2,
+    "tái chế": 7
+  },
+  "pages": [
+    {
+      "url": "https://itifund.com/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3872,
+      "env_hits_count": 68,
+      "env_hits_breakdown": {
+        "thân thiện môi trường": 2,
+        "tiết kiệm năng lượng": 1,
+        "phát triển bền vững": 6,
+        "chuyển đổi xanh": 1,
+        "hệ sinh thái": 12,
+        "thiên nhiên": 1,
+        "năng lượng": 6,
+        "môi trường": 5,
+        "không khí": 1,
+        "tự nhiên": 2,
+        "bền vững": 10,
+        "rác thải": 2,
+        "khí hậu": 2,
+        "carbon": 1,
+        "bảo vệ": 3,
+        "nước": 13
+      }
+    },
+    {
+      "url": "https://itifund.com/en/what-founders-need-to-know-about-financial-planning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itifund.com/en/what-startup-should-know-about-business-model",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 828,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://itifund.com/en/eco-friendly-fashion-the-4-sustainable-startups-in-vietnam-leading-the-way",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "eco-friendly": 2,
+        "sustainable": 6,
+        "carbon": 2,
+        "emissions": 1,
+        "waste": 4,
+        "recycled": 3,
+        "environmental": 2,
+        "sustainability": 2,
+        "environment": 1,
+        "natural": 2,
+        "recyclable": 1,
+        "waterproof": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://itifund.com/5-xu-huong-digital-marketing-2022-startup-can-biet",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 756,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "rác thải": 1,
+        "khí hậu": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://itifund.com/thong-bao-ve-viec-tang-von-gop-lan-3-cua-quy-dau-tu-khoi-nghiep-sang-tao-iti",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 211,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://itifund.com/2022-thoi-diem-vang-xuat-khau-san-pham-may-tre-coi-tham",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 542,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "thân thiện môi trường": 1,
+        "rác thải": 1,
+        "khí hậu": 1,
+        "carbon": 1,
+        "nước": 5
+      }
+    },
+    {
+      "url": "https://itifund.com/metaverse-xu-huong-khoi-nghiep-nam-2022",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 993,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 2,
+        "môi trường": 1,
+        "rác thải": 1,
+        "khí hậu": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://itifund.com/thong-bao-ve-viec-tang-von-gop-lan-4-cua-quy-dau-tu-khoi-nghiep-sang-tao-iti",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 208,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://itifund.com/senior-investment-associate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 585,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://itifund.com/startup-can-luu-y-gi-ve-lua-dao-thuong-mai-quoc-te",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 864,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "nước": 4
+      }
+    },
+    {
+      "url": "https://itifund.com/thanh-pho-cua-tuong-lai-smart-city-co-hoi-vang-cho-su-phat-trien-cong-nghe-va-kinh-doanh",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 788,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "tiết kiệm năng lượng": 2,
+        "hệ sinh thái": 1,
+        "năng lượng": 1,
+        "môi trường": 3,
+        "không khí": 4,
+        "bền vững": 1,
+        "rác thải": 1,
+        "khí hậu": 1,
+        "ô nhiễm": 1,
+        "carbon": 1,
+        "nước": 6
+      }
+    },
+    {
+      "url": "https://itifund.com/xuat-khau-thuong-mai-dien-tu-manh-dat-tiem-nang-cua-startups-viet",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 561,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "rác thải": 1,
+        "khí hậu": 1,
+        "carbon": 1,
+        "nước": 4
+      }
+    },
+    {
+      "url": "https://itifund.com/demo-diem-danh-nhung-startup-g-y-an-tuong-manh-mua-covid",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 831,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "tự nhiên": 1,
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://itifund.com/doc-dao-cac-startup-giai-quyet-van-de-rac-thai-nhua-thuc-day-nen-kinh-te-tuan-hoan",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1037,
+      "env_hits_count": 53,
+      "env_hits_breakdown": {
+        "thân thiện với môi trường": 2,
+        "phát triển bền vững": 2,
+        "môi trường": 6,
+        "chất thải": 2,
+        "rác thải": 21,
+        "khí hậu": 1,
+        "ô nhiễm": 1,
+        "tái chế": 7,
+        "carbon": 1,
+        "bảo vệ": 3,
+        "nước": 7
+      }
+    }
+  ]
+}

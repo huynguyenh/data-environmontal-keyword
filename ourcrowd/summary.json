@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.ourcrowd.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ourcrowd.com/"
+  },
+  "translated": 0,
+  "total_word_count": 890,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.67%",
+  "env_hits_breakdown": {
+    "fertilizer": 1,
+    "environment": 1,
+    "environments": 1,
+    "environmental": 1,
+    "wastewater": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://ourcrowd.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ourcrowd.com/social-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ourcrowd.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ourcrowd.com/investment-themes/social-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ourcrowd.com/investment-themes/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ourcrowd.com/startup-news/dots-managing-fertilizer-use-protecting-the-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "fertilizer": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ourcrowd.com/startup-news/pan-african-payment-and-settlement-system-papss-selects-thetarays-ai-powered-aml-solution-to-support-its-mission-to-promote-the-growth-of-cross-border-payments-on-the-african-continent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ourcrowd.com/startup-news/xage-security-and-darktrace-partner-to-enhance-zero-trust-protection-for-commercial-critical-infrastructure-environments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ourcrowd.com/startup-news/european-commission-sets-sanotize-trial-for-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ourcrowd.com/startup-news/australian-innovation-trade-mission-meets-ourcrowd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ourcrowd.com/learn/making-the-rounds-what-investors-need-to-know-about-the-different-stages-of-startup-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ourcrowd.com/startup-news/kando-gives-environmental-protection-to-french-municipality-via-wastewater-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "wastewater": 1
+      }
+    },
+    {
+      "url": "https://ourcrowd.com/startup-news/aws-cropx-platform-helps-reduce-climate-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://ourcrowd.com/learn/risk-and-reward-the-truth-about-diversification",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ourcrowd.com/startup-news/axiom-launches-second-private-mission-to-space-station",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

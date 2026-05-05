@@ -1,0 +1,201 @@
+{
+  "company_url": "https://www.suryanesia.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://suryanesia.com/",
+    "en": "https://suryanesia.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 4585,
+  "env_word_count": 78,
+  "env_orientation_raw": "1.70%",
+  "env_hits_breakdown": {
+    "solar-as-a-service": 31,
+    "energy": 21,
+    "solar": 7,
+    "sustainable": 6,
+    "air": 2,
+    "climate": 1,
+    "environmental": 3,
+    "natural": 1,
+    "environment": 1,
+    "sustainability": 5
+  },
+  "pages": [
+    {
+      "url": "https://suryanesia.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 4,
+        "energy": 1,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://suryanesia.com/id/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 747,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 2,
+        "sustainable": 1,
+        "air": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://suryanesia.com/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 747,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 2,
+        "sustainable": 1,
+        "air": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://suryanesia.com/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 801,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "solar": 3,
+        "solar-as-a-service": 2,
+        "energy": 11,
+        "climate": 1,
+        "environmental": 1,
+        "natural": 1,
+        "environment": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://suryanesia.com/id/solar-as-a-service",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://suryanesia.com/solar-as-a-service",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://suryanesia.com/id/get-a-quote",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 1
+      }
+    },
+    {
+      "url": "https://suryanesia.com/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 4,
+        "energy": 1,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://suryanesia.com/id/projects",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 1
+      }
+    },
+    {
+      "url": "https://suryanesia.com/id/news",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 1
+      }
+    },
+    {
+      "url": "https://suryanesia.com/news",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 1
+      }
+    },
+    {
+      "url": "https://suryanesia.com/id/articles",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 1
+      }
+    },
+    {
+      "url": "https://suryanesia.com/en/solar-as-a-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 4,
+        "sustainable": 2,
+        "energy": 2,
+        "sustainability": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://suryanesia.com/projects",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 1
+      }
+    },
+    {
+      "url": "https://suryanesia.com/articles",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar-as-a-service": 1
+      }
+    }
+  ]
+}

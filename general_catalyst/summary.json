@@ -1,0 +1,183 @@
+{
+  "company_url": "https://www.generalcatalyst.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://generalcatalyst.com/"
+  },
+  "translated": 0,
+  "total_word_count": 14990,
+  "env_word_count": 45,
+  "env_orientation_raw": "0.30%",
+  "env_hits_breakdown": {
+    "energy": 10,
+    "preserving": 1,
+    "environment": 4,
+    "environmental": 1,
+    "sustainability": 2,
+    "preserve": 1,
+    "environments": 18,
+    "watermarking": 1,
+    "sustainable": 4,
+    "waste": 2,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://generalcatalyst.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://generalcatalyst.com/stories/a-manifesto-for-responsible-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3450,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "environment": 1,
+        "environmental": 1,
+        "sustainability": 1,
+        "preserve": 1,
+        "environments": 1,
+        "watermarking": 1
+      }
+    },
+    {
+      "url": "https://generalcatalyst.com/stories/an-open-invitation-to-embrace-responsible-innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1508,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://generalcatalyst.com/stories/development-environments-move-to-the-cloud",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environments": 8,
+        "environment": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://generalcatalyst.com/stories/general-catalyst-welcomes-new-members-to-responsible-innovation-labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 811,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://generalcatalyst.com/stories/responsible-innovation-in-india",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1261,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://generalcatalyst.com/companies/mission-control-games",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://generalcatalyst.com/gcamplified/development-environments-move-to-the-cloud",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environments": 8,
+        "environment": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://generalcatalyst.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://generalcatalyst.com/stories/the-future-of-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2044,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://generalcatalyst.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://generalcatalyst.com/stories?category=Insights&tab=categories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1255,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://generalcatalyst.com/companies/anthropic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://generalcatalyst.com/portfolio?sector=Fintech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://generalcatalyst.com/companies/anduril",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

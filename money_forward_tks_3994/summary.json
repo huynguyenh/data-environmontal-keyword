@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.moneyforward.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://moneyforward.com:443/"
+  },
+  "translated": 0,
+  "total_word_count": 37,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://moneyforward.com:443/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moneyforward.com:443/sign_in",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moneyforward.com:443/me",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moneyforward.com:443/sign_up",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

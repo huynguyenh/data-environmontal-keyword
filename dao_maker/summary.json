@@ -1,0 +1,145 @@
+{
+  "company_url": "https://app.daomaker.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://app.daomaker.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10679,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "preserving": 1,
+    "natural": 2,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://app.daomaker.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.daomaker.com/vaults",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.daomaker.com/launchpad",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1589,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.daomaker.com/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.daomaker.com/airdrop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.daomaker.com/farms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.daomaker.com/staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.daomaker.com/toc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.daomaker.com/project/privateai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1906,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://app.daomaker.com/project/gamefi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 848,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.daomaker.com/project/victoria-vr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1218,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.daomaker.com/project/zkrace",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1485,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://app.daomaker.com/project/opulous",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 906,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.daomaker.com/project/step-app",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 530,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://app.daomaker.com/project/xcad-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1679,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "company_url": "https://www.5xcapital.my",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://5xcapital.my/"
+  },
+  "translated": 0,
+  "total_word_count": 4591,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "conserve": 1,
+    "air": 1,
+    "water": 2,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://5xcapital.my/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1064,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://5xcapital.my/focus-on-successful-strategies-in-covid-fight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1020,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "conserve": 1
+      }
+    },
+    {
+      "url": "https://5xcapital.my/smes-should-not-depend-on-the-government-to-survive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1144,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://5xcapital.my/news-room",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://5xcapital.my/focus-on-the-positive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1190,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://5xcapital.my/?liquid-header=main-header",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://5xcapital.my/?liquid-header=main-header-overlay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://5xcapital.my/category/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://5xcapital.my/author/admin5xcapital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

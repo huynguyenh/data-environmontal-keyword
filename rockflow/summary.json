@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.rockflow.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://rockflow.ai:443/"
+  },
+  "translated": 0,
+  "total_word_count": 5535,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "air": 2,
+    "natural": 1,
+    "energy": 1,
+    "ecology": 2
+  },
+  "pages": [
+    {
+      "url": "https://rockflow.ai:443/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1423,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://rockflow.ai:443/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 685,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://rockflow.ai:443/use-case",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockflow.ai:443/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "ecology": 2
+      }
+    },
+    {
+      "url": "https://rockflow.ai:443/download",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 529,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockflow.ai:443/auth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockflow.ai:443/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 738,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockflow.ai:443/use-case/bobby-ai-for-beginners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockflow.ai:443/use-case/bobby-ai-options-trading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockflow.ai:443/use-case/bobby-ai-etf-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockflow.ai:443/use-case/bobby-ai-technical-analysis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockflow.ai:443/use-case/bobby-ai-passive-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockflow.ai:443/research/230824",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockflow.ai:443/research/230804",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockflow.ai:443/research/221027",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

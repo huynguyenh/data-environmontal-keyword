@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.tr-capital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tr-capital.com/main.php?lang=en"
+  },
+  "translated": 0,
+  "total_word_count": 31185,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "salvage": 7,
+    "sustainable": 2,
+    "environment": 2,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://tr-capital.com/main.php?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2178,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "salvage": 1
+      }
+    },
+    {
+      "url": "https://tr-capital.com/aboutus.php?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 825,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tr-capital.com/aboutus.php",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tr-capital.com/aboutus.php?lang=cn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 628,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tr-capital.com/main.php?lang=cn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1049,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tr-capital.com/tracademy.php?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1228,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tr-capital.com/index.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2178,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "salvage": 1
+      }
+    },
+    {
+      "url": "https://tr-capital.com/insights.php?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1392,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tr-capital.com/team.php?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tr-capital.com/investments.php?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1986,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "salvage": 1
+      }
+    },
+    {
+      "url": "https://tr-capital.com/invstrategy.php?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 926,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tr-capital.com/news.php?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10222,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 2,
+        "salvage": 3,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://tr-capital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2178,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "salvage": 1
+      }
+    },
+    {
+      "url": "https://tr-capital.com/invstrategy.php",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tr-capital.com/investments.php",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

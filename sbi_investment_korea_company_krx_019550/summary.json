@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.sbik.co.kr",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "mixed",
+  "languages_available": {
+    "ko": "https://sbik.co.kr/"
+  },
+  "translated": 0,
+  "total_word_count": 7113,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://sbik.co.kr/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbik.co.kr/sbi_ethics_2025.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2177,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbik.co.kr/company",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbik.co.kr/company/esg",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sbik.co.kr/team",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbik.co.kr/portfolio",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 989,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://sbik.co.kr/oversea",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbik.co.kr/stewardshipcode.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2732,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbik.co.kr/company/sbi",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbik.co.kr/company/ceo",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbik.co.kr/company/history",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbik.co.kr/company/organization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbik.co.kr/company/fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbik.co.kr/company/network",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sbik.co.kr/company/ir",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

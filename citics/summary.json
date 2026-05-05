@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.citics.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://citics.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 2920,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "bền vững": 1,
+    "hệ sinh thái": 4,
+    "môi trường": 4
+  },
+  "pages": [
+    {
+      "url": "https://citics.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 752,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bền vững": 1
+      }
+    },
+    {
+      "url": "https://citics.vn/phap-ly",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citics.vn/phap-ly-chi-tiet/dieu-khoan-su-dung",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citics.vn/phap-ly-chi-tiet/thong-bao-xu-ly-du-lieu",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citics.vn/ve-chung-toi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 254,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1
+      }
+    },
+    {
+      "url": "https://citics.vn/cau-hoi-thuong-gap",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citics.vn/phap-ly-chi-tiet/chinh-sach-rieng-tu",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citics.vn/tuyen-dung",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 195,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "môi trường": 1
+      }
+    },
+    {
+      "url": "https://citics.vn/phap-ly-chi-tiet/dieu-khoan-va-dieu-kien-ve-xu-ly-du-lieu-ca-nhan",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citics.vn/phap-ly-chi-tiet/chinh-sach-bao-mat",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citics.vn/ds-tin-tuc",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 830,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1
+      }
+    },
+    {
+      "url": "https://citics.vn/phap-ly/undefined",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citics.vn/ds-tuyen-dung",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citics.vn/chi-tiet-tuyen-dung/4798",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 742,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "môi trường": 3
+      }
+    },
+    {
+      "url": "https://citics.vn/ds-tuyen-dung?category_ids=150",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

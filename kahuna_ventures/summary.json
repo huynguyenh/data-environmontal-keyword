@@ -1,0 +1,218 @@
+{
+  "company_url": "https://www.kahunaventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kahunausa.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8378,
+  "env_word_count": 128,
+  "env_orientation_raw": "1.53%",
+  "env_hits_breakdown": {
+    "energy": 49,
+    "sustainable": 3,
+    "natural": 30,
+    "carbon": 19,
+    "biogas": 2,
+    "water-cooled": 2,
+    "waste": 3,
+    "water": 10,
+    "recycled": 2,
+    "environmental": 2,
+    "erosion": 2,
+    "sustainability": 1,
+    "emissions": 1,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://kahunausa.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1247,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "energy": 11,
+        "sustainable": 1,
+        "natural": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://kahunausa.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://kahunausa.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://kahunausa.com/other-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://kahunausa.com/?page_id=5650",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://kahunausa.com/carbon-capture-renewable-natural-gas-methane-reduction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 893,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "carbon": 7,
+        "natural": 9,
+        "energy": 6,
+        "biogas": 1,
+        "water-cooled": 1,
+        "waste": 1,
+        "water": 3,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://kahunausa.com/civil-structural",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 801,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "water": 1,
+        "erosion": 1
+      }
+    },
+    {
+      "url": "https://kahunausa.com/energy-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "sustainability": 1,
+        "natural": 1,
+        "carbon": 2,
+        "emissions": 1,
+        "waste": 1,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kahunausa.com/design-drafting-laser-scanning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 716,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erosion": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://kahunausa.com/midstream-natural-gas-processing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 730,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "energy": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://kahunausa.com/process-mechanical",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 770,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kahunausa.com/downstream-liquid-bulk-terminals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 219,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://kahunausa.com/upstream-natural-gas-processing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "energy": 1,
+        "environmental": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://kahunausa.com/?page_id=5647",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 893,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "carbon": 7,
+        "natural": 9,
+        "energy": 6,
+        "biogas": 1,
+        "water-cooled": 1,
+        "waste": 1,
+        "water": 3,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://kahunausa.com/join-kahuna-usa-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 4,
+        "sustainable": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.jenfi.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://jenfi.com/",
+    "id": "https://jenfi.com/id/",
+    "vi": "https://jenfi.com/vi/",
+    "scn": "https://jenfi.com/scn/",
+    "my": "https://jenfi.com/my/"
+  },
+  "translated": 0,
+  "total_word_count": 10658,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "môi trường": 1,
+    "nước": 2,
+    "climate": 4
+  },
+  "pages": [
+    {
+      "url": "https://jenfi.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1099,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jenfi.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 480,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jenfi.com/vi/about",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 540,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://jenfi.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 834,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 4
+      }
+    },
+    {
+      "url": "https://jenfi.com/boost",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 629,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jenfi.com/saas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 417,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jenfi.com/referral-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 472,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jenfi.com/scn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jenfi.com/e-commerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 448,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jenfi.com/partner-with-jenfi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jenfi.com/vi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1208,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://jenfi.com/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 701,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jenfi.com/my",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1057,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jenfi.com/obtaining-a-companys-financial-statements-in-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 845,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jenfi.com/flexible-work-arrangements-balancing-productivity-and-well-being",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

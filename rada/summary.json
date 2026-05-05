@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.rada.ac.uk",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://rada.ac.uk/"
+  },
+  "translated": 0,
+  "total_word_count": 29323,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "water": 3,
+    "environment": 8,
+    "environments": 1,
+    "air": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://rada.ac.uk/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 810,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://rada.ac.uk/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 300,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/regulations-and-policies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 751,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/news-and-press/jessie-buckley-wins-best-actress-oscar-for-hamnet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/news-and-press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15798,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "water": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/news-and-press/rada-graduate-miriam-dheva-aksorn-named-linbury-prize-recipient",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/venue-hire",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/library",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/burnt-cafe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/news-and-press/rada-partners-with-nida-and-australia-house-on-panel-featuring-cate-blanchett-kip-williams-suzie-miller-and-david-harewood",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/rada-through-archive-120",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3292,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/governance-advisors/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 365,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/equality-diversity-and-inclusion-rada-about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1401,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/graduates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rada.ac.uk/about-us/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4865,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

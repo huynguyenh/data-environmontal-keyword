@@ -1,0 +1,201 @@
+{
+  "company_url": "https://etnalabs.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://etnalabs.co/"
+  },
+  "translated": 0,
+  "total_word_count": 134960,
+  "env_word_count": 342,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "environment": 165,
+    "environments": 84,
+    "pollution": 3,
+    "energy": 15,
+    "natural": 30,
+    "waterline": 3,
+    "preserving": 6,
+    "waste": 18,
+    "preserves": 3,
+    "erodes": 3,
+    "wasted": 3,
+    "carbon": 3,
+    "climate": 3,
+    "toxicity": 3
+  },
+  "pages": [
+    {
+      "url": "https://etnalabs.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 489,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://etnalabs.co/research-post/decode-the-buzzword-why-harness-engineering-matters-now",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9746,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "environment": 9,
+        "environments": 6,
+        "pollution": 3,
+        "energy": 3,
+        "natural": 3,
+        "waterline": 3
+      }
+    },
+    {
+      "url": "https://etnalabs.co/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://etnalabs.co/research-post/beyond-deepseek-what-chinas-model",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5013,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://etnalabs.co/connect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://etnalabs.co/ethos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://etnalabs.co/research-post/how-openai-could-turn-the-tables",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9346,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://etnalabs.co/research-post/will-chinese-ai-leap-ahead-or-follow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29616,
+      "env_hits_count": 57,
+      "env_hits_breakdown": {
+        "preserving": 3,
+        "environment": 36,
+        "energy": 6,
+        "environments": 9,
+        "waste": 3
+      }
+    },
+    {
+      "url": "https://etnalabs.co/research-post/rl-scaling-from-research-trick-to",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7856,
+      "env_hits_count": 51,
+      "env_hits_breakdown": {
+        "environments": 15,
+        "environment": 30,
+        "waste": 3,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://etnalabs.co/research-post/pulse-how-openai-starts-outrunning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8085,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "waste": 3,
+        "preserves": 3,
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://etnalabs.co/research-post/openclaw-is-the-signal-our-thesis-on-long-horzion-agents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18490,
+      "env_hits_count": 99,
+      "env_hits_breakdown": {
+        "environments": 33,
+        "environment": 60,
+        "erodes": 3,
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://etnalabs.co/research-post/the-ai-bubble-reckoning-1999-all",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14506,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "natural": 9,
+        "energy": 3,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://etnalabs.co/research-post/ai-for-life-science-landscape",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15404,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "waste": 9,
+        "wasted": 3,
+        "carbon": 3,
+        "climate": 3,
+        "toxicity": 3,
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://etnalabs.co/research-post/ai-coding-landscape-how-agents-disrupt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7955,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "natural": 6,
+        "environments": 9,
+        "environment": 9
+      }
+    },
+    {
+      "url": "https://etnalabs.co/research-post/continual-learning-next-paradigm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7743,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "environments": 9,
+        "environment": 18,
+        "preserving": 3
+      }
+    }
+  ]
+}

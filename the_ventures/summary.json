@@ -1,0 +1,89 @@
+{
+  "company_url": "https://www.theventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://theventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1273,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.24%",
+  "env_hits_breakdown": {
+    "preserving": 1,
+    "preserve": 2
+  },
+  "pages": [
+    {
+      "url": "https://theventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventures.com/new-merch-launch-for-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventures.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://theventures.com/music",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventures.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventures.com/other-tunes-acquires-a-stake-in-the-ventures-catalog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://theventures.com/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    }
+  ]
+}

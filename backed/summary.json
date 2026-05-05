@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.backed.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://backed.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 9698,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "environment": 6,
+    "sustainable": 5,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://backed.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 411,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://backed.vc/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://backed.vc/media-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 856,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://backed.vc/fca-regulations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1042,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://backed.vc/code-of-conduct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2926,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 6
+      }
+    },
+    {
+      "url": "https://backed.vc/events/london-bio-in-san-francisco",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://backed.vc/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://backed.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://backed.vc/ethos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 761,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://backed.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1566,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://backed.vc/founder-x",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 764,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://backed.vc/events/annual-investor-forum-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://backed.vc/events/annual-investor-forum-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://backed.vc/events/backed-founder-drinks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://backed.vc/events/backed-investor-update-call",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

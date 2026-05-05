@@ -1,0 +1,229 @@
+{
+  "company_url": "https://www.accenture.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.accenture.com/ae-en",
+    "fr": "https://www.accenture.com/fr-fr",
+    "es": "https://www.accenture.com/es-es",
+    "ja": "https://www.accenture.com/jp-ja",
+    "pl": "https://www.accenture.com/pl-pl",
+    "pt": "https://www.accenture.com/br-pt",
+    "de": "https://www.accenture.com/de-de",
+    "it": "https://www.accenture.com/it-it",
+    "zh": "https://www.accenture.cn/cn-zh"
+  },
+  "translated": 0,
+  "total_word_count": 16299,
+  "env_word_count": 213,
+  "env_orientation_raw": "1.31%",
+  "env_hits_breakdown": {
+    "energy": 8,
+    "pollution": 3,
+    "waste": 6,
+    "sustainability": 75,
+    "waterfall": 2,
+    "waterval": 1,
+    "air": 9,
+    "water": 6,
+    "environmental": 14,
+    "environment": 5,
+    "natural": 4,
+    "climate": 12,
+    "sustainable": 24,
+    "carbon": 22,
+    "emissions": 14,
+    "recycle": 1,
+    "recycled": 1,
+    "recycling": 1,
+    "water-intensive": 1,
+    "pollutants": 1,
+    "pollutant": 2,
+    "environmental-related": 1
+  },
+  "pages": [
+    {
+      "url": "https://accenture.com/sg-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 911,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "pollution": 2,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://accenture.com/sg-en/about/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 565,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://accenture.com/sg-en/about/location",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5870,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waterfall": 2,
+        "waterval": 1,
+        "air": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://accenture.com/sg-en/about/company-index",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 696,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environmental": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://accenture.com/sg-en/about/reinvention-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 935,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://accenture.com/sg-en/about/awards-recognition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 885,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://accenture.com/sg-en/about/corporate-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1593,
+      "env_hits_count": 91,
+      "env_hits_breakdown": {
+        "sustainability": 12,
+        "sustainable": 8,
+        "environmental": 5,
+        "environment": 4,
+        "climate": 7,
+        "carbon": 19,
+        "emissions": 12,
+        "waste": 4,
+        "water": 4,
+        "air": 7,
+        "recycle": 1,
+        "recycled": 1,
+        "recycling": 1,
+        "water-intensive": 1,
+        "pollutants": 1,
+        "pollutant": 2,
+        "pollution": 1,
+        "environmental-related": 1
+      }
+    },
+    {
+      "url": "https://accenture.com/sg-en/about/company/industry-analyst",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://accenture.com/sg-en/about/company/integrated-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 961,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "environmental": 3,
+        "climate": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://accenture.com/sg-en/services/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2067,
+      "env_hits_count": 85,
+      "env_hits_breakdown": {
+        "sustainability": 54,
+        "environmental": 5,
+        "climate": 2,
+        "energy": 5,
+        "sustainable": 11,
+        "water": 1,
+        "carbon": 2,
+        "emissions": 2,
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://accenture.com/ae-en/about/leadership/leadership-index",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 565,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://accenture.com/ae-en/about/leadership/tracey-countryman",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://accenture.com/ae-en/about/leadership/tracy-countryman",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://accenture.com/ae-en/about/company/integrated-reporting-talent-rename",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accenture.com/ae-en/about/leadership/marco-ziegler",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

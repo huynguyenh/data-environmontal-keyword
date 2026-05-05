@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.sggc.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sggc.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 5710,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.40%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "water": 10,
+    "wastewater": 4,
+    "sustainability": 2,
+    "environment": 2,
+    "environments": 2,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://sggc.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 427,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sggc.sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 717,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "water": 5,
+        "wastewater": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sggc.sg/our-people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sggc.sg/news-amp-insights/addepar-expands-in-singapore-as-apac-demands-reshape-data-and-ai-workflows",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1237,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://sggc.sg/news-and-resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sggc.sg/news-amp-insights/thai-ai-startup-amity-announces-us100-million-series-d-funding-round-launches-rd-centre-in-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1279,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sggc.sg/esg?ref=footer",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sggc.sg/content/about-us?ref=footer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 717,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "water": 5,
+        "wastewater": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sggc.sg/news-amp-insights/southeast-asian-startups-total-funding-surges-110-percent-year-on-year-to-2-8b-in-q1-tracxn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 875,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sggc.sg/opinion-features?ref=footer",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sggc.sg/search",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sggc.sg/global?ref=logo",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sggc.sg/international/asean",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sggc.sg/pulse/article/8786501?ref=pulse-article-top",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sggc.sg/zh-hans/international/asean/thai-ai-startup-amity-announces-us100-million-series-d-funding-round-launches-rd-centre-singapore?ref=article-sc",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

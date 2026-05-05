@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.ant-internet.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ant-internet.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4005,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environments": 1,
+    "waste": 3
+  },
+  "pages": [
+    {
+      "url": "https://ant-internet.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 854,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ant-internet.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ant-internet.com/solution/operational-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 326,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://ant-internet.com/solution/customer-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ant-internet.com/solution/financial-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ant-internet.com/solution/ai-agents-automation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ant-internet.com/solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ant-internet.com/solution/marketing-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 313,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://ant-internet.com/our-projects/finex-co",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ant-internet.com/our-projects/kubota-method",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ant-internet.com/our-projects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ant-internet.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ant-internet.com/our-projects/pitchers-plant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ant-internet.com/our-projects/botato-vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ant-internet.com/our-projects/starline-production",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

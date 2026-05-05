@@ -1,0 +1,128 @@
+{
+  "company_url": "https://www.alterpacks.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://alterpacks.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3325,
+  "env_word_count": 71,
+  "env_orientation_raw": "2.14%",
+  "env_hits_breakdown": {
+    "eco-friendly": 1,
+    "waste": 26,
+    "recycle": 1,
+    "sustainable": 13,
+    "natural": 2,
+    "environmental": 2,
+    "pollution": 4,
+    "climate": 4,
+    "sustainability": 7,
+    "recycled": 2,
+    "environment": 5,
+    "carbon": 2,
+    "emissions": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://alterpacks.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "eco-friendly": 1,
+        "waste": 3,
+        "recycle": 1
+      }
+    },
+    {
+      "url": "https://alterpacks.com/our-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "natural": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://alterpacks.com/pilots",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "waste": 4,
+        "environmental": 1,
+        "pollution": 4
+      }
+    },
+    {
+      "url": "https://alterpacks.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alterpacks.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1118,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "waste": 15,
+        "sustainability": 7,
+        "recycled": 2,
+        "sustainable": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://alterpacks.com/interviews",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "climate": 3,
+        "environment": 4,
+        "sustainable": 1,
+        "carbon": 2,
+        "emissions": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://alterpacks.com/our-products-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "natural": 1,
+        "waste": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://alterpacks.com/shop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

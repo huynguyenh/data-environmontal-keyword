@@ -1,0 +1,142 @@
+{
+  "company_url": "https://idgcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://idgcapital.com/",
+    "zh": "https://idgcapital.com/zh/",
+    "ko": "https://idgcapital.com/kr/home-kr/"
+  },
+  "translated": 0,
+  "total_word_count": 5459,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://idgcapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 993,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://idgcapital.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/kr/about-us-3",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/cn/about-us-2",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/cn/home-cn",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2031,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/kr/home-kr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/kr/portfolio-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1026,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/cn/portfolio-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/cn/portfolio/lakrids-by-bulow-cn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/cn/portfolio/yoplait-cn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/portfolio/yoplait",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/cn/portfolio/acne-studios-cn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/portfolio/acne-studios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://idgcapital.com/portfolio/lakrids-by-bulow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

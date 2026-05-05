@@ -1,0 +1,90 @@
+{
+  "company_url": "https://www.taylors.edu.my",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 5131,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "environmental": 2,
+    "environments": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://taylors.edu.my/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 380,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://taylors.edu.my/social-responsibility.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://taylors.edu.my/about-us.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 925,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainable": 1,
+        "environments": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://taylors.edu.my/PDPA.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1076,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://taylors.edu.my/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 380,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://taylors.edu.my/corporate.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1030,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://taylors.edu.my/tnc.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1078,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

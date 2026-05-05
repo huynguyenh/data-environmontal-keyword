@@ -1,0 +1,172 @@
+{
+  "company_url": "https://www.dealism.ai",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dealism.ai/",
+    "pt": "https://dealism.ai/pt/",
+    "es": "https://dealism.ai/es/"
+  },
+  "translated": 0,
+  "total_word_count": 22157,
+  "env_word_count": 36,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "preserve": 4,
+    "environments": 5,
+    "natural": 10,
+    "erodes": 2,
+    "preserved": 2,
+    "preservar": 4,
+    "erode": 2,
+    "preservado": 2,
+    "preserva": 2,
+    "environment": 3
+  },
+  "pages": [
+    {
+      "url": "https://dealism.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1066,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dealism.ai/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 883,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dealism.ai/user-stories/how-admissions-chats-turn-interest-into-enrollment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3260,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "preserve": 4,
+        "environments": 4,
+        "natural": 2,
+        "erodes": 2,
+        "preserved": 2
+      }
+    },
+    {
+      "url": "https://dealism.ai/pt/aboutus",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 800,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dealism.ai/pt/user-stories/how-admissions-chats-turn-interest-into-enrollment",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 4489,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "preservar": 4,
+        "natural": 2,
+        "erode": 2,
+        "preservado": 2
+      }
+    },
+    {
+      "url": "https://dealism.ai/es/aboutus",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 506,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dealism.ai/es/user-stories/how-admissions-chats-turn-interest-into-enrollment",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 4614,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "preserva": 2
+      }
+    },
+    {
+      "url": "https://dealism.ai/ai-sales-agent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1495,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://dealism.ai/auto-reply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1672,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://dealism.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 580,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dealism.ai/price",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dealism.ai/automate-instagram-messager",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1253,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://dealism.ai/learn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dealism.ai/affiliate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 703,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dealism.ai/404",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

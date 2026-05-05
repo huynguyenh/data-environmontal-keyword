@@ -1,0 +1,178 @@
+{
+  "company_url": "https://www.globalbrains.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://globalbrains.com/en"
+  },
+  "translated": 0,
+  "total_word_count": 3236,
+  "env_word_count": 27,
+  "env_orientation_raw": "0.83%",
+  "env_hits_breakdown": {
+    "energy": 5,
+    "solar": 1,
+    "sustainability": 2,
+    "sustainable": 5,
+    "environment": 5,
+    "environment-related": 1,
+    "climate": 1,
+    "waste": 1,
+    "pollution": 1,
+    "carbon": 3,
+    "air": 1,
+    "emission": 1
+  },
+  "pages": [
+    {
+      "url": "https://globalbrains.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 722,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://globalbrains.com/en/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 300,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 2,
+        "environment": 1,
+        "environment-related": 1,
+        "climate": 1,
+        "waste": 1,
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://globalbrains.com/en/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 385,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://globalbrains.com/en/funds/mitsui-fudosan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://globalbrains.com/en/funds/kirin-holdings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://globalbrains.com/en/funds/toho-ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://globalbrains.com/en/harassment-prevention-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://globalbrains.com/en/advisors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://globalbrains.com/en/members/kotona.inaida",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://globalbrains.com/en/funds/kyocera",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://globalbrains.com/en/funds/jgc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://globalbrains.com/en/members/haoqun.jiang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://globalbrains.com/en/funds/the-norinchukin-bank",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://globalbrains.com/en/funds/sfv",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://globalbrains.com/en/funds/ana",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "emission": 1,
+        "energy": 1,
+        "carbon": 1
+      }
+    }
+  ]
+}

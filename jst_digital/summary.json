@@ -1,0 +1,127 @@
+{
+  "company_url": "https://jstdigital.io",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://jstdigital.io/"
+  },
+  "translated": 0,
+  "total_word_count": 3700,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "preserving": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://jstdigital.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://jstdigital.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jstdigital.io/services",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jstdigital.io/scott-freemans-vision-standardizing-liquidity-for-global-stablecoin-adoption",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jstdigital.io/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jstdigital.io/jst-digital-obtains-in-principle-approval-for-a-license-from-monetary-authority-of-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jstdigital.io/its-not-just-stablecoins-its-stablecoins-stablecoin-equivalents-and-stablecoin-adjacents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1093,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jstdigital.io/jst-digital-announces-strong-2023-growth-corporate-update",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jstdigital.io/scott-freeman",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jstdigital.io/todd-morakis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jstdigital.io/john-pennington",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jstdigital.io/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jstdigital.io/author/esteban-gzz-aceros",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

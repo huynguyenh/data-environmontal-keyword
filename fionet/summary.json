@@ -1,0 +1,68 @@
+{
+  "company_url": "https://www.fio.com",
+  "crawl_status": "partial",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://fio.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1473,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://fio.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fio.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 455,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://fio.com/fionet-suite",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 779,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fio.com/panels",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fio.com/panels/blog-post-title-one-4cnpg-m6cns",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fio.com/panels/blog-post-title-two-xyxw9-l83rr",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "company_url": "https://cimaasesoreseaf.com",
+  "crawl_status": "partial",
+  "pages_crawled": 6,
+  "language_detected": "es",
+  "languages_available": {
+    "en": "https://cimaasesoreseaf.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4170,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "preservar": 6
+  },
+  "pages": [
+    {
+      "url": "https://cimaasesoreseaf.com/",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservar": 2
+      }
+    },
+    {
+      "url": "https://cimaasesoreseaf.com/blog.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cimaasesoreseaf.com/publicaciones.php",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cimaasesoreseaf.com/filosofia.php",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 834,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cimaasesoreseaf.com/blog-details.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cimaasesoreseaf.com/index.php",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservar": 2
+      }
+    },
+    {
+      "url": "https://cimaasesoreseaf.com/nosotros.php",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservar": 2
+      }
+    },
+    {
+      "url": "https://cimaasesoreseaf.com/blog-grid.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cimaasesoreseaf.com/privacidad.php",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 746,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cimaasesoreseaf.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cimaasesoreseaf.com/filosofia",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

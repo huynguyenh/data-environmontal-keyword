@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.foom.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://foom.id/id-my",
+    "en": "https://foom.id/en-my"
+  },
+  "translated": 0,
+  "total_word_count": 11460,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "watermelon": 3,
+    "water": 2
+  },
+  "pages": [
+    {
+      "url": "https://foom.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 980,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foom.id/a/product-package/bb/wr1yxpgnhw",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foom.id/products/foom-x-switch-green-bundling-icy-honeydew-15-ml",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 843,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foom.id/blogs/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 554,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foom.id/products/veni-peach-wg-inhale-exhale-series",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 676,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foom.id/products/foom-x-refillable-cartridge-ultra",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 790,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foom.id/products/pod-x-switch-pink-icy-mango-15-ml",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foom.id/products/prefilled-cartridge-foom-x",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1156,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "watermelon": 3
+      }
+    },
+    {
+      "url": "https://foom.id/apps/product-registration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foom.id/products/foom-x-switch-black-bundling-red-apple-15-ml",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 843,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foom.id/products/pod-x-weird-genius-bundling-liquid-15ml",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1097,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://foom.id/products/vici-guava-wg-inhale-exhale-series",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 682,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foom.id/products/foom-tangy-milk-series-tangy-milk-lychee-30-ml",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 843,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foom.id/products/foom-tangy-milk-series-tangy-milk-30-ml",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 706,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foom.id/products/foom-tangy-milk-series-tangy-milk-peach-30-ml",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 843,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

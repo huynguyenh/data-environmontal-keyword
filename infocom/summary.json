@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.infocom.co.jp",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://infocom.co.jp/ja/index.html"
+  },
+  "translated": 0,
+  "total_word_count": 92,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://infocom.co.jp/ja/index.html",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infocom.co.jp/ja/sustainability/society/suppliers.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infocom.co.jp/ja/sustainability/environment/management.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infocom.co.jp/ja/sustainability/environment/climate.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

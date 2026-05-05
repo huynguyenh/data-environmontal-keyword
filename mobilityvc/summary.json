@@ -1,0 +1,90 @@
+{
+  "company_url": "https://www.mobility.vc",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "de": "https://mobility.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 3074,
+  "env_word_count": 56,
+  "env_orientation_raw": "1.82%",
+  "env_hits_breakdown": {
+    "energy": 41,
+    "environment": 2,
+    "sustainable": 4,
+    "sustainability": 9
+  },
+  "pages": [
+    {
+      "url": "https://mobility.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 862,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "energy": 18,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mobility.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobility.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 772,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "energy": 20,
+        "environment": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://mobility.vc/blank-2",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 9,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mobility.vc/mobilitycafe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mobility.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://mobility.vc/imprint",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

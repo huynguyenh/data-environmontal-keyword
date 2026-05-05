@@ -1,0 +1,96 @@
+{
+  "company_url": "https://www.paipal.vc",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://paipal.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1878,
+  "env_word_count": 19,
+  "env_orientation_raw": "1.01%",
+  "env_hits_breakdown": {
+    "natural": 9,
+    "energy": 8,
+    "solar": 2
+  },
+  "pages": [
+    {
+      "url": "https://paipal.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://paipal.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 815,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "natural": 5,
+        "energy": 8,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://paipal.vc/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://paipal.vc/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paipal.vc/?oceanwp_library=header",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://paipal.vc/?oceanwp_library=footer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://paipal.vc/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paipal.vc/author/paipalventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

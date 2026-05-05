@@ -1,0 +1,74 @@
+{
+  "company_url": "https://ventures.arcanys.com",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 4853,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.43%",
+  "env_hits_breakdown": {
+    "energy": 6,
+    "air": 9,
+    "pollution": 3,
+    "emissions": 3
+  },
+  "pages": [
+    {
+      "url": "https://ventures.arcanys.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.arcanys.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 359,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.arcanys.com/portfolio-old",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.arcanys.com/getfunded",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ventures.arcanys.com/how-we-invest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.arcanys.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3561,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "air": 9,
+        "pollution": 3,
+        "energy": 5,
+        "emissions": 3
+      }
+    }
+  ]
+}

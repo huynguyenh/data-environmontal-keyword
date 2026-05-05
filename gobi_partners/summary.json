@@ -1,0 +1,206 @@
+{
+  "company_url": "https://gobi.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gobi.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 10276,
+  "env_word_count": 91,
+  "env_orientation_raw": "0.89%",
+  "env_hits_breakdown": {
+    "climate": 13,
+    "sustainability": 49,
+    "environments": 3,
+    "environmental": 7,
+    "sustainable": 7,
+    "waste": 3,
+    "emissions": 1,
+    "carbon": 1,
+    "environment": 1,
+    "energy": 2,
+    "recycling": 3,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://gobi.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 752,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "sustainability": 3,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://gobi.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1791,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainability": 7,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gobi.vc/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "sustainability": 15,
+        "sustainable": 2,
+        "climate": 4,
+        "waste": 1,
+        "emissions": 1,
+        "environmental": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://gobi.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 466,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://gobi.vc/awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gobi.vc/investment-disclaimer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gobi.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1437,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "energy": 1,
+        "environmental": 1,
+        "sustainable": 1,
+        "waste": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://gobi.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 701,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gobi.vc/internship-programme",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gobi.vc/portfolio?c969a594_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 1,
+        "climate": 2,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://gobi.vc/news?c969a594_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 937,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://gobi.vc/portfolio?c969a594_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 466,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://gobi.vc/portfolio?c969a594_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "climate": 2,
+        "sustainability": 2,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://gobi.vc/news?c969a594_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1437,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "energy": 1,
+        "environmental": 1,
+        "sustainable": 1,
+        "waste": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://gobi.vc/portfolio?c969a594_page=4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 452,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 2,
+        "climate": 1
+      }
+    }
+  ]
+}

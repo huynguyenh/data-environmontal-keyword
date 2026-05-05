@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.andholon.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://andholon.com/",
+    "en": "https://andholon.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 2309,
+  "env_word_count": 27,
+  "env_orientation_raw": "1.17%",
+  "env_hits_breakdown": {
+    "sustainability": 14,
+    "carbon": 2,
+    "sustainable": 4,
+    "environmental": 3,
+    "conservation": 1,
+    "environment": 1,
+    "environmentally": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://andholon.com/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://andholon.com/ir/library/sustainability",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://andholon.com/company/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://andholon.com/ir/library/vision",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 207,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://andholon.com/company/message",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://andholon.com/company/access",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://andholon.com/company/philosophy",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://andholon.com/company/group",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://andholon.com/company/board",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://andholon.com/company",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://andholon.com/company/history",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://andholon.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://andholon.com/en/company/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://andholon.com/en/ir/library/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "sustainable": 4,
+        "environmental": 3,
+        "conservation": 1,
+        "environment": 1,
+        "environmentally": 1,
+        "carbon": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://andholon.com/en//company/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

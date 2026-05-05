@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.sanyo-chemical.co.jp",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://sanyo-chemical.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 15836,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "carbon": 2
+  },
+  "pages": [
+    {
+      "url": "https://sanyo-chemical.co.jp/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/materialissues",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1184,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/social/employee/diversity",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 3615,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/social/employee/kenko-keiei",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 2714,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/social/employee/work-style",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 760,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/material-issues",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1184,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/group-sustainability/message",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/group-sustainability/management",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/group-sustainability/process",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/group-sustainability/stakeholder",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/governance/risk-management",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 671,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/governance/corporate-governance",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1932,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/president-message",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sanyo-chemical.co.jp/sustainability/library",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 399,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.you.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.you.co/au/",
+    "th": "https://www.you.co/th/"
+  },
+  "translated": 0,
+  "total_word_count": 54079,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://you.co/sg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://you.co/sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://you.co/sg/youtrip-perks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://you.co/biz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 805,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://you.co/biz/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://you.co/sg/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://you.co/sg/ytfam-youtrip-creators",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://you.co/sg/youtrip-transfer-overseas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://you.co/biz/corporate-cards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 708,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://you.co/biz/multi-currency-accounts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 595,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://you.co/biz/expense-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://you.co/biz/fx-transfers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 717,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://you.co/biz/team-collaboration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 546,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://you.co/biz/xero-integration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 680,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://you.co/biz/partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

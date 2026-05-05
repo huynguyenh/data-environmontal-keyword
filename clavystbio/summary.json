@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.clavystbio.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://clavystbio.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6797,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "preserve": 3
+  },
+  "pages": [
+    {
+      "url": "https://clavystbio.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clavystbio.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clavystbio.com/node-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 435,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://clavystbio.com/mailing-list?s=popup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clavystbio.com/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 269,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clavystbio.com/press-releases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clavystbio.com/mailing-list",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clavystbio.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 328,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clavystbio.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1387,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://clavystbio.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clavystbio.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clavystbio.com/partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 873,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clavystbio.com/press-releases/cirrus-therapeutics-announces-strategic-expansion-to-singapore-and-other-key-updates-supporting-its-growth-as-a-leading-global-ocular-immunology-company?ref=",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 801,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserve": 2
+      }
+    },
+    {
+      "url": "https://clavystbio.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://clavystbio.com/press-releases/paratus-appoints-alicia-secor-as-president-and-chief-executive-officer-expands-leadership-team-to-support-next-phase-of-growth?ref=",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

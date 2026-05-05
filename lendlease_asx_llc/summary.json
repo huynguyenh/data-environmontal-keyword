@@ -1,0 +1,272 @@
+{
+  "company_url": "https://www.lendlease.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lendlease.com/au"
+  },
+  "translated": 0,
+  "total_word_count": 19237,
+  "env_word_count": 356,
+  "env_orientation_raw": "1.85%",
+  "env_hits_breakdown": {
+    "sustainable": 32,
+    "sustainability": 79,
+    "energy": 24,
+    "emissions": 40,
+    "water": 11,
+    "waste": 7,
+    "environmental": 31,
+    "climate": 37,
+    "conserving": 2,
+    "natural": 13,
+    "pollution": 2,
+    "environment": 19,
+    "carbon": 27,
+    "fertiliser": 2,
+    "environments": 2,
+    "emission": 2,
+    "watermans": 4,
+    "solar": 10,
+    "emitting": 1,
+    "preserving": 2,
+    "waterman": 1,
+    "recycled": 2,
+    "waters": 3,
+    "waterways": 1,
+    "waterfront": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://lendlease.com/au",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/sustainability/reporting-and-disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 838,
+      "env_hits_count": 48,
+      "env_hits_breakdown": {
+        "sustainability": 16,
+        "energy": 2,
+        "emissions": 4,
+        "water": 2,
+        "waste": 2,
+        "environmental": 8,
+        "climate": 4,
+        "sustainable": 10
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/sustainability/sustainability-framework-and-targets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "sustainability": 12,
+        "climate": 5,
+        "environmental": 3,
+        "sustainable": 3,
+        "conserving": 1,
+        "natural": 2,
+        "pollution": 1,
+        "environment": 1,
+        "carbon": 2,
+        "emissions": 3
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/about-us/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7701,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "fertiliser": 2,
+        "sustainability": 6,
+        "energy": 2,
+        "sustainable": 2,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/sustainability/climate-and-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1990,
+      "env_hits_count": 82,
+      "env_hits_breakdown": {
+        "climate": 18,
+        "environment": 4,
+        "carbon": 17,
+        "emissions": 22,
+        "sustainable": 3,
+        "environmental": 1,
+        "energy": 8,
+        "emission": 1,
+        "sustainability": 4,
+        "watermans": 2,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/sustainability/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 694,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "sustainability": 22,
+        "climate": 2,
+        "environment": 1,
+        "sustainable": 4,
+        "environmental": 3,
+        "emitting": 1,
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/sustainability/social-value",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 782,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/about-us/how-we-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/sustainability/nature-and-biodiversity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1920,
+      "env_hits_count": 60,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "sustainable": 5,
+        "natural": 9,
+        "environment": 9,
+        "conserving": 1,
+        "waste": 2,
+        "pollution": 1,
+        "carbon": 2,
+        "emissions": 1,
+        "environmental": 5,
+        "climate": 8,
+        "preserving": 2,
+        "waterman": 1,
+        "recycled": 1,
+        "water": 3,
+        "waters": 1,
+        "waterways": 1
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/about-us/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lendlease.com/au/about-us/diversity-and-inclusion/reconciliation-action-plan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1607,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "waters": 2,
+        "environment": 2,
+        "sustainability": 3,
+        "water": 1,
+        "natural": 2,
+        "recycled": 1,
+        "waterfront": 1
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/investor-centre/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "environmental": 7,
+        "carbon": 1,
+        "emissions": 3,
+        "energy": 3,
+        "water": 3,
+        "waste": 3
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/sustainability/climate-and-environment/mission-zero/scope-2/open-source-library",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 356,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "solar": 8,
+        "energy": 4,
+        "sustainability": 1,
+        "emissions": 1,
+        "sustainable": 3,
+        "environment": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://lendlease.com/au/sustainability/climate-and-environment/mission-zero/scope-1/open-source-library",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 957,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "watermans": 2,
+        "energy": 5,
+        "carbon": 4,
+        "emissions": 5,
+        "emission": 1,
+        "sustainability": 2,
+        "air": 1,
+        "water": 1
+      }
+    }
+  ]
+}

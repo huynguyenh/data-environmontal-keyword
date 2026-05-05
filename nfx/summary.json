@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.nfx.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 22297,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "air": 2,
+    "water": 7,
+    "natural": 2,
+    "solar": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://nfx.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 580,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nfx.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nfx.com/post/truth-about-data-network-effects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2868,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nfx.com/post/10-years-about-market-networks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1682,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nfx.com/masterclass?utm_source=nfx-home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1007,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://nfx.com/post/stack-above-the-cloud",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2211,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 3
+      }
+    },
+    {
+      "url": "https://nfx.com/post/infinite-game",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2254,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://nfx.com/library/psychology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nfx.com/post/agi-is-here",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1548,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://nfx.com/library/network-effects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 535,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nfx.com/masterclass",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1007,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://nfx.com/post/ai-bigger-than-saas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1984,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nfx.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nfx.com/post/ports-roads-rails-orbits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2790,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://nfx.com/post/software-with-a-soul",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2622,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 2,
+        "natural": 1,
+        "environments": 1
+      }
+    }
+  ]
+}

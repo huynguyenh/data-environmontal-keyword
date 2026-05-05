@@ -1,0 +1,189 @@
+{
+  "company_url": "https://www.1office.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://1office.vn/",
+    "en": "https://1office.vn/en/"
+  },
+  "translated": 0,
+  "total_word_count": 17020,
+  "env_word_count": 107,
+  "env_orientation_raw": "0.63%",
+  "env_hits_breakdown": {
+    "hệ sinh thái": 6,
+    "môi trường": 45,
+    "bền vững": 14,
+    "nước": 8,
+    "phát triển bền vững": 7,
+    "thiên nhiên": 2,
+    "năng lượng": 5,
+    "chất thải": 1,
+    "khí thải": 2,
+    "tự nhiên": 2,
+    "khí hậu": 2,
+    "bảo tồn": 1,
+    "ô nhiễm": 1,
+    "bảo vệ": 11
+  },
+  "pages": [
+    {
+      "url": "https://1office.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1330,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "môi trường": 1,
+        "bền vững": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://1office.vn/esg-la-gi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2425,
+      "env_hits_count": 68,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 7,
+        "hệ sinh thái": 2,
+        "thiên nhiên": 2,
+        "năng lượng": 5,
+        "môi trường": 25,
+        "chất thải": 1,
+        "khí thải": 2,
+        "tự nhiên": 2,
+        "bền vững": 11,
+        "khí hậu": 2,
+        "bảo tồn": 1,
+        "ô nhiễm": 1,
+        "bảo vệ": 5,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://1office.vn/khach-hang",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 781,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bền vững": 1
+      }
+    },
+    {
+      "url": "https://1office.vn/ebooks-bieu-mau",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1office.vn/truyen-thong-1office",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2154,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "bền vững": 1,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://1office.vn/quan-tri-okr",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 750,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1office.vn/tuyen-dung",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 662,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "môi trường": 3
+      }
+    },
+    {
+      "url": "https://1office.vn/cong-viec",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 991,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1office.vn/1crm/quan-tri-marketing",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1office.vn/thong-tin-nhan-su",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 608,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1office.vn/cham-cong",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 803,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1office.vn/chinh-sach-bao-mat",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1824,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "bảo vệ": 6,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://1office.vn/1hrm/dao-tao",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 666,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "môi trường": 1
+      }
+    },
+    {
+      "url": "https://1office.vn/gioi-thieu-1office",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2145,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 2,
+        "môi trường": 15,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://1office.vn/cam-ket-sla",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

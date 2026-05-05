@@ -1,0 +1,174 @@
+{
+  "company_url": "https://onlab.jp",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://onlab.jp/",
+    "en": "https://onlab.jp/en/"
+  },
+  "translated": 0,
+  "total_word_count": 3455,
+  "env_word_count": 34,
+  "env_orientation_raw": "0.98%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "sustainable": 8,
+    "sustainability": 2,
+    "waste": 3,
+    "emissions": 1,
+    "natural": 1,
+    "environmental": 3,
+    "air": 8,
+    "energy": 2,
+    "carbon": 3,
+    "climate": 2
+  },
+  "pages": [
+    {
+      "url": "https://onlab.jp/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onlab.jp/esg",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onlab.jp/journal/bio_meetup-bioethics2",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onlab.jp/journal/bio_meetup-bioethics1",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onlab.jp/journal/tips-esgtalk-1",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://onlab.jp/journal/tips-esg-talk-9",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "sustainability": 1,
+        "waste": 2,
+        "emissions": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://onlab.jp/journal/tips-esg-talk-11",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "sustainable": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://onlab.jp/journal/tips-esg-talk-12",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "air": 2,
+        "energy": 2,
+        "sustainable": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://onlab.jp/journal/tips-esg-talk-13",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://onlab.jp/journal/tips-esg-talk-10",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 394,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://onlab.jp/journal/tips-esg-talk-14",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onlab.jp/journal/tips-esg-talk-15",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "air": 6,
+        "carbon": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://onlab.jp/journal/tips-esg-talk-16",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onlab.jp/journal/esg-cavin",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://onlab.jp/journal/esg-oddfuture",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

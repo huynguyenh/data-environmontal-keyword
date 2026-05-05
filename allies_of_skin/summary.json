@@ -1,0 +1,192 @@
+{
+  "company_url": "https://www.allies.shop",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sg.allies.shop/"
+  },
+  "translated": 0,
+  "total_word_count": 45417,
+  "env_word_count": 61,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "water": 14,
+    "natural": 16,
+    "environmental": 5,
+    "pollution": 9,
+    "water-resistance": 1,
+    "preserves": 2,
+    "pollutants": 3,
+    "water-based": 3,
+    "preserve": 3,
+    "waterless": 5
+  },
+  "pages": [
+    {
+      "url": "https://sg.allies.shop/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sg.allies.shop/pages/ingredients/dimethicone-bis-isobutyl-ppg-20-crosspolymer",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sg.allies.shop/products/hydrate-renew-duo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1941,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sg.allies.shop/products/sunless-tan-spf-50-daily-self-tanner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3423,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "water": 4,
+        "natural": 5,
+        "environmental": 2,
+        "pollution": 3,
+        "water-resistance": 1
+      }
+    },
+    {
+      "url": "https://sg.allies.shop/products/peptides-antioxidants-advanced-firming-daily-treatment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5155,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "preserves": 2,
+        "pollutants": 2,
+        "water": 1,
+        "natural": 2,
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://sg.allies.shop/products/multi-peptides-gf-advanced-lifting-serum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6087,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 1,
+        "pollution": 1,
+        "natural": 2,
+        "water-based": 1
+      }
+    },
+    {
+      "url": "https://sg.allies.shop/products/molecular-barrier-recovery-cream-balm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3137,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "water": 1,
+        "preserve": 3,
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://sg.allies.shop/products/promise-keeper-blemish-sleeping-facial",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3181,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://sg.allies.shop/products/renew-skin-lips-duo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sg.allies.shop/products/multi-acids-retinoid-brightening-sleeping-facial",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3284,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://sg.allies.shop/products/overnight-firming-duo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2410,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://sg.allies.shop/products/vitamin-c-20-citrus-cells-advanced-light-reflecting-serum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2987,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "water": 2,
+        "pollutants": 1,
+        "waterless": 5,
+        "pollution": 2,
+        "water-based": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://sg.allies.shop/products/smooth-firm-eyes-duo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sg.allies.shop/products/founders-essence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2752,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 2,
+        "environmental": 1,
+        "pollution": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://sg.allies.shop/products/peptides-omegas-firming-eye-cream",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4300,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environmental": 1,
+        "natural": 1
+      }
+    }
+  ]
+}

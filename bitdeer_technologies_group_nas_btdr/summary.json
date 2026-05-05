@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.bitdeer.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.bitdeer.com/",
+    "ru": "https://www.bitdeer.com/ru/",
+    "de": "https://www.bitdeer.com/de/",
+    "es": "https://www.bitdeer.com/es/",
+    "ja": "https://www.bitdeer.com/ja/",
+    "ko": "https://www.bitdeer.com/ko/",
+    "fr": "https://www.bitdeer.com/fr/",
+    "zh": "https://www.bitdeer.com/zhtw/"
+  },
+  "translated": 0,
+  "total_word_count": 5767,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "energy-efficient": 3,
+    "energy": 4,
+    "environment": 2,
+    "sustainable": 4
+  },
+  "pages": [
+    {
+      "url": "https://bitdeer.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 766,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy-efficient": 3,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://bitdeer.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://bitdeer.com/security-vulnerability-submissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitdeer.com/about-us/story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://bitdeer.com/about-us/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 666,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 4
+      }
+    },
+    {
+      "url": "https://bitdeer.com/security-vulnerability-submissions-terms-and-conditions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 615,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitdeer.com/about-us/community/united-states",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitdeer.com/about-us/community/asia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitdeer.com/about-us/community/europe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitdeer.com/ru/about-us",
+      "lang": "ru",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitdeer.com/ru/security-vulnerability-submissions",
+      "lang": "ru",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitdeer.com/de/about-us",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 451,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitdeer.com/de/security-vulnerability-submissions",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitdeer.com/es/about-us",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 491,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitdeer.com/es/security-vulnerability-submissions",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

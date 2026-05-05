@@ -1,0 +1,151 @@
+{
+  "company_url": "https://www.kurmapartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 28563,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "sustainability": 6,
+    "natural": 3,
+    "recycling": 1,
+    "toxicity": 1,
+    "toxic": 1
+  },
+  "pages": [
+    {
+      "url": "https://kurmapartners.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 666,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://kurmapartners.com/en/our-funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kurmapartners.com/en/politiques-cookies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 809,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kurmapartners.com/en/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kurmapartners.com/en/conditions-dutilisation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kurmapartners.com/en/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 572,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kurmapartners.com/en/videos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kurmapartners.com/en/informations-reglementaires",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 261,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kurmapartners.com/fr",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 841,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://kurmapartners.com/en/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20909,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "recycling": 1,
+        "toxicity": 1,
+        "toxic": 1
+      }
+    },
+    {
+      "url": "https://kurmapartners.com/fr/nos-fonds",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 753,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kurmapartners.com/en/portfolio?fond=kurma-biofund-iv",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 572,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kurmapartners.com/en/portfolio?fond=kurma-growth-opportunities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 572,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kurmapartners.com/en/portfolio?fond=kurma-diagnostics-ii",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 572,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kurmapartners.com/en/portfolio?fond=kurma-biofund-iii",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 572,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

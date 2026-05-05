@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.loyal.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://loyal.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 20018,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "energy": 8,
+    "sustainability": 3,
+    "sustainable": 2,
+    "carbon": 1,
+    "purifire": 1,
+    "climate": 1,
+    "waterfield": 1,
+    "environmental": 4
+  },
+  "pages": [
+    {
+      "url": "https://loyal.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 688,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://loyal.vc/peer-exchange-group/facilitator-program-overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1475,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://loyal.vc/advisor/company-requests",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4558,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "sustainability": 1,
+        "sustainable": 1,
+        "carbon": 1,
+        "purifire": 1
+      }
+    },
+    {
+      "url": "https://loyal.vc/member-portal/investments-portal-lvclpa0925",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1685,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://loyal.vc/peer-exchange-group/founder-interest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 915,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://loyal.vc/quarterly-update-loyalvclpsga72387yebdnjjasi8",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://loyal.vc/member-portal/advisors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://loyal.vc/about/strategy",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://loyal.vc/about/reputation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 817,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "waterfield": 1,
+        "sustainable": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://loyal.vc/about/reading",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://loyal.vc/isif/portfolio-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3649,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://loyal.vc/isif-workshops/building-impact-assessment-models",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://loyal.vc/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 582,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://loyal.vc/network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4568,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://loyal.vc/founder/founder-portal-perks-and-resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 734,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

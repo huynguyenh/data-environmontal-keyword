@@ -1,0 +1,44 @@
+{
+  "company_url": "https://www.aegis.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aegis.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 1134,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "waterfall": 1
+  },
+  "pages": [
+    {
+      "url": "https://aegis.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aegis.ventures/insight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aegis.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterfall": 1
+      }
+    }
+  ]
+}

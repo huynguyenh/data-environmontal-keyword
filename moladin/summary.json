@@ -1,0 +1,177 @@
+{
+  "company_url": "https://www.moladin.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "en": "https://moladin.com/"
+  },
+  "translated": 0,
+  "total_word_count": 40846,
+  "env_word_count": 62,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "air": 15,
+    "climate": 12,
+    "recharge": 33,
+    "sustainable": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://moladin.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1969,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://moladin.com/mobil-baru/changan/changan-deepal-s05",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 3402,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://moladin.com/mobil-baru/baic/baic-bj30/harga-tipe",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1721,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://moladin.com/mobil-baru/hyundai/hyundai-the-all-new-santa-fe",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 9187,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "recharge": 8,
+        "climate": 6,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://moladin.com/mobil-baru/dfsk",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1893,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://moladin.com/mobil-baru/geely",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1662,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://moladin.com/mobil-baru/tata",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1156,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://moladin.com/mobil-baru/byd",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1739,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moladin.com/mobil-baru/toyota/toyota-fortuner/harga-tipe",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 4295,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://moladin.com/mobil-baru/volvo",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1579,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "recharge": 25,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://moladin.com/mobil-baru/honda/honda-new-hr-v/harga-tipe",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 4401,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://moladin.com/mobil-baru/aion/aion-ut",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 4183,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://moladin.com/perbandingan/hyundai-the-new-creta-n-line-turbo-dan-toyota-yaris-cross-1-5l-g-cvt-spot-order",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1591,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://moladin.com/cari/mobil-pick-up",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1424,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://moladin.com/penulis/zihan-berliana",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 644,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

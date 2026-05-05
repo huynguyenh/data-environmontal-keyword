@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.cohovc.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 1813,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "climate": 1,
+    "purification": 1,
+    "solar": 1
+  },
+  "pages": [
+    {
+      "url": "https://cohovc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cohovc.com/coho-lab",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cohovc.com/coho-lab-apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cohovc.com/notes-organoids",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 657,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cohovc.com/notes-material",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 1,
+        "purification": 1,
+        "solar": 1
+      }
+    }
+  ]
+}

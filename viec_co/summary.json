@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.viec.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 9286,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "môi trường": 4,
+    "bảo vệ": 1,
+    "nước": 1
+  },
+  "pages": [
+    {
+      "url": "https://viec.co/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 390,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "môi trường": 2
+      }
+    },
+    {
+      "url": "https://viec.co/ho-tro",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 715,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://viec.co/quy-che-hoat-dong-san-tmdt-viec-co",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://viec.co/freelancer",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 649,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "môi trường": 2
+      }
+    },
+    {
+      "url": "https://viec.co/download/business",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://viec.co/tuyen-dung",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://viec.co/chinh-sach-hop-tac",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://viec.co/chinh-sach-bao-mat",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1267,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://viec.co/blog",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://viec.co/chinh-sach-hop-tac-voi-viec-co",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://viec.co/download/freelancer",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://viec.co/gioi-thieu",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 294,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://viec.co/bai-viet",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://viec.co/bai-viet/managed-service-provider-msp-la-gi/3450",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://viec.co/bai-viet/gioi-thieu-ban-moi-nhan-thuong-hon-5-000-000d/4349",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 525,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

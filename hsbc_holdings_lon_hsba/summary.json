@@ -1,0 +1,184 @@
+{
+  "company_url": "https://www.hsbc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hsbc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11585,
+  "env_word_count": 124,
+  "env_orientation_raw": "1.07%",
+  "env_hits_breakdown": {
+    "sustainable": 34,
+    "energy": 2,
+    "environmental": 21,
+    "emissions": 24,
+    "carbon": 14,
+    "sustainability": 14,
+    "climate": 6,
+    "environment": 7,
+    "natural": 1,
+    "erosion": 1
+  },
+  "pages": [
+    {
+      "url": "https://hsbc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 332,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/our-strategy-and-values/our-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 883,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/esg-and-responsible-business/modern-slavery-act",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/esg-and-responsible-business/esg-reporting-centre",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2100,
+      "env_hits_count": 96,
+      "env_hits_breakdown": {
+        "environmental": 16,
+        "sustainable": 27,
+        "emissions": 23,
+        "carbon": 14,
+        "sustainability": 7,
+        "climate": 6,
+        "environment": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/our-strategy-and-values/our-history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/esg-and-responsible-business/working-with-suppliers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2307,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/esg-and-responsible-business/health-and-safety",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 686,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/esg-and-responsible-business/tax-transparency",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 556,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erosion": 1
+      }
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/esg-and-responsible-business/fighting-financial-crime",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 627,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/our-strategy-and-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/our-strategy-and-values/our-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 570,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/esg-and-responsible-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 609,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmental": 4,
+        "emissions": 1,
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/our-strategy-and-values/our-conduct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 779,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/esg-and-responsible-business/managing-risk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 480,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1,
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://hsbc.com/who-we-are/esg-and-responsible-business/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

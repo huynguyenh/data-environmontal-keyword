@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.sherpalo.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sherpalo.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4330,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "sustainable": 1,
+    "waterproof": 1,
+    "energy": 2,
+    "environment": 2,
+    "carbon": 2
+  },
+  "pages": [
+    {
+      "url": "https://sherpalo.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sherpalo.com/about-sherpalo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sherpalo.com/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3590,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "sustainable": 1,
+        "waterproof": 1,
+        "energy": 1,
+        "environment": 2,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://sherpalo.com/meet-ram-shriram",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 531,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

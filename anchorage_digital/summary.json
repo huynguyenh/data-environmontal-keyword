@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.anchorage.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://anchorage.com/"
+  },
+  "translated": 0,
+  "total_word_count": 17232,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://anchorage.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2710,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://anchorage.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 910,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/platform/stablecoin-solutions-for-banks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/platform/self-custody",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2800,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/platform/tge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 840,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/platform/banking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1083,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/platform/settlement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/platform/staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/platform/trading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 836,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/platform/custody",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1047,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/platform/stablecoin-rewards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 870,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/platform/transparency-stablecoin-reserves",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 531,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/platform/prime",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1060,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/platform/stablecoin-issuance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1019,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anchorage.com/who-we-serve/hedge-funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

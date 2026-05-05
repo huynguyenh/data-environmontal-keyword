@@ -1,0 +1,119 @@
+{
+  "company_url": "https://www.k3ventures.com",
+  "crawl_status": "partial",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://k3ventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 17649,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "natural": 2,
+    "fertiliser": 2,
+    "sustainable": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://k3ventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 984,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k3ventures.com/partner-with-us-corporate-others",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k3ventures.com/partner-with-us-startup",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k3ventures.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k3ventures.com/partner-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k3ventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1055,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "natural": 2,
+        "fertiliser": 2
+      }
+    },
+    {
+      "url": "https://k3ventures.com/partner-with-us-coinvestment",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k3ventures.com/in-the-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12910,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://k3ventures.com/partner-with-us-corporate-join",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k3ventures.com/testimonials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2224,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://k3ventures.com/partner-with-us-corporate-partnership",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

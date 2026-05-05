@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.daily.co.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://daily.co.id/"
+  },
+  "translated": 0,
+  "total_word_count": 4628,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "preserving": 1,
+    "preservative-free": 3
+  },
+  "pages": [
+    {
+      "url": "https://daily.co.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 399,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daily.co.id/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://daily.co.id/food-facility-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daily.co.id/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daily.co.id/a-new-era-begins-at-antarasa-tribeca-with-partner-chef-appointment-and-a-reimagined-menu-copy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 757,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://daily.co.id/dailyco-acquires-waku-catering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 719,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daily.co.id/enterprise-catering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daily.co.id/daily-next",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daily.co.id/breadlife-expansion-jakarta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 696,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservative-free": 2
+      }
+    },
+    {
+      "url": "https://daily.co.id/our-brands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservative-free": 1
+      }
+    },
+    {
+      "url": "https://daily.co.id/higeorge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daily.co.id/brand-detail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daily.co.id/delico",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daily.co.id/shirato",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://daily.co.id/dailybox-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

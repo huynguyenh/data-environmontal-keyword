@@ -1,0 +1,227 @@
+{
+  "company_url": "https://www.telekom.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.telekom.com/en",
+    "de": "https://www.telekom.com/de"
+  },
+  "translated": 0,
+  "total_word_count": 6936,
+  "env_word_count": 184,
+  "env_orientation_raw": "2.65%",
+  "env_hits_breakdown": {
+    "climate": 25,
+    "emissions": 10,
+    "ecology": 2,
+    "environmentally": 1,
+    "environmental": 23,
+    "environment": 21,
+    "energy": 9,
+    "waste": 2,
+    "sustainability": 52,
+    "sustainable": 27,
+    "ecological": 6,
+    "conservation": 1,
+    "conserve": 1,
+    "water": 2,
+    "carbon": 2
+  },
+  "pages": [
+    {
+      "url": "https://telekom.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 708,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "emissions": 2,
+        "ecology": 1
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility/governance/details/definitely-environmentally-friendly-355320",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 356,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "environmentally": 1,
+        "environmental": 9,
+        "environment": 4,
+        "energy": 1,
+        "waste": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility/governance/details/our-approach-353746",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 9,
+        "sustainable": 4,
+        "ecological": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility/quicklinks/recommended-content",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "climate": 4,
+        "conservation": 1,
+        "energy": 2,
+        "ecological": 2,
+        "sustainability": 6,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility/our-approach/awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility/environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "climate": 4,
+        "environmental": 4,
+        "emissions": 1,
+        "conserve": 1,
+        "energy": 2,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility/governance/details/stakeholder-management-355298",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 397,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 5
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility/social-commitment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility/governance/details/risk-management-1042610",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 461,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility/social-commitment/human-rights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://telekom.com/en/investor-relations/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1506,
+      "env_hits_count": 40,
+      "env_hits_breakdown": {
+        "sustainability": 16,
+        "environment": 5,
+        "climate": 5,
+        "sustainable": 8,
+        "emissions": 3,
+        "energy": 1,
+        "waste": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility/quicklinks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainability": 2,
+        "environmental": 2,
+        "ecological": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "sustainable": 4,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://telekom.com/en/corporate-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 672,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "sustainability": 9,
+        "climate": 7,
+        "emissions": 4,
+        "ecology": 1,
+        "energy": 3,
+        "environment": 3,
+        "sustainable": 5,
+        "carbon": 2,
+        "ecological": 1
+      }
+    }
+  ]
+}

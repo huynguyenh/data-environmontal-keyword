@@ -1,0 +1,109 @@
+{
+  "company_url": "https://www.beyondearth.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 3763,
+  "env_word_count": 52,
+  "env_orientation_raw": "1.38%",
+  "env_hits_breakdown": {
+    "energy": 24,
+    "solar": 9,
+    "energy-efficient": 1,
+    "climate": 5,
+    "sustainability": 3,
+    "sustainable": 4,
+    "waste": 2,
+    "water": 2,
+    "purification": 1,
+    "recycling": 1
+  },
+  "pages": [
+    {
+      "url": "https://beyondearth.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1587,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "energy": 10,
+        "solar": 5,
+        "energy-efficient": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://beyondearth.vc/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beyondearth.vc/venture-builder",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 871,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "sustainable": 3,
+        "energy": 3,
+        "waste": 2,
+        "water": 2,
+        "purification": 1,
+        "climate": 4,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://beyondearth.vc/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beyondearth.vc/apply-syndicate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beyondearth.vc/page69135181.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 508,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://beyondearth.vc/test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 657,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "energy": 10,
+        "solar": 4
+      }
+    },
+    {
+      "url": "https://beyondearth.vc/team-map",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

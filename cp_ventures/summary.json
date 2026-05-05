@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.cp.ventures",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cp.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 7861,
+  "env_word_count": 36,
+  "env_orientation_raw": "0.46%",
+  "env_hits_breakdown": {
+    "energy": 23,
+    "air": 4,
+    "environmentally": 1,
+    "water": 1,
+    "emission": 2,
+    "climate": 3,
+    "natural": 1,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://cp.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cp.ventures/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cp.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cp.ventures/tech-101",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cp.ventures/fund-2-portfolio-details",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "air": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://cp.ventures/portfolio-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cp.ventures/tech-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cp.ventures/venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cp.ventures/team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cp.ventures/fund-1-portfolio-details",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 269,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cp.ventures/the-exponential-growth-of-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 945,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cp.ventures/the-major-trends-in-vc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 547,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cp.ventures/the-4th-industrial-revolution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1972,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "energy": 14,
+        "water": 1,
+        "air": 1,
+        "emission": 1,
+        "climate": 3,
+        "natural": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://cp.ventures/tech-the-rise-of-the-800-pound-gorilla",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 949,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://cp.ventures/8-reasons-to-consider-startup-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1167,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "emission": 1
+      }
+    }
+  ]
+}

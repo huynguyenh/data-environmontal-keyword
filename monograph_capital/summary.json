@@ -1,0 +1,68 @@
+{
+  "company_url": "https://www.monograph.bio",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://monograph.bio/"
+  },
+  "translated": 0,
+  "total_word_count": 3395,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://monograph.bio/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monograph.bio/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monograph.bio/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 976,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monograph.bio/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2225,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://monograph.bio/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monograph.bio/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "company_url": "https://www.lumispartners.com",
+  "crawl_status": "partial",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lumispartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6289,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "sustainability": 2
+  },
+  "pages": [
+    {
+      "url": "https://lumispartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1434,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://lumispartners.com/our-team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lumispartners.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 743,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://lumispartners.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1992,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://lumispartners.com/insights/videos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 256,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lumispartners.com/insights/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1463,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://lumispartners.com/insights/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

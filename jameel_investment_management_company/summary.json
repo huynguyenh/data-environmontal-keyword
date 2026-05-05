@@ -1,0 +1,200 @@
+{
+  "company_url": "https://www.jimco.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 16742,
+  "env_word_count": 110,
+  "env_orientation_raw": "0.66%",
+  "env_hits_breakdown": {
+    "energy": 47,
+    "sustainable": 29,
+    "sustainability": 3,
+    "air": 7,
+    "water": 7,
+    "emissions": 1,
+    "waterways": 1,
+    "environmental": 5,
+    "climate": 4,
+    "environment": 3,
+    "environmentally": 1,
+    "solar": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://jimco.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2958,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "energy": 11,
+        "sustainable": 6,
+        "sustainability": 1,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://jimco.com/en/who-we-are/our-people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 710,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jimco.com/en/media-center/insights-features",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 596,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "air": 2,
+        "sustainable": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://jimco.com/en/funds/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1085,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "water": 2,
+        "air": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://jimco.com/en/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 655,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jimco.com/en/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 929,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "waterways": 1,
+        "sustainable": 3,
+        "environmental": 2,
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://jimco.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2958,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "energy": 11,
+        "sustainable": 6,
+        "sustainability": 1,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://jimco.com/en/sitemap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jimco.com/en/strength-in-heritage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1027,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "energy": 2,
+        "water": 2,
+        "environmental": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://jimco.com/en/funds/strategic-asset",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 765,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "water": 3,
+        "energy": 8,
+        "environmental": 2,
+        "environment": 1,
+        "sustainability": 1,
+        "environmentally": 1,
+        "climate": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://jimco.com/en/funds/life-sciences",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 595,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jimco.com/en/copyright-notice-disclaimer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 795,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jimco.com/en/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2069,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy": 11,
+        "climate": 1,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jimco.com/en/media-center/in-the-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 506,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jimco.com/en/accessibility-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 782,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "company_url": "https://www.hermitagecap.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "zh": "https://hermitagecap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2372,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.38%",
+  "env_hits_breakdown": {
+    "energy": 5,
+    "sustainable": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://hermitagecap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://hermitagecap.com/article_search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hermitagecap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1321,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 2,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://hermitagecap.com/article",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hermitagecap.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

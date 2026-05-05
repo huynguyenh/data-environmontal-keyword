@@ -1,0 +1,176 @@
+{
+  "company_url": "https://www.potatoproductions.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://potatoproductions.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10379,
+  "env_word_count": 26,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "sustainability": 2,
+    "salvagegarden": 2,
+    "environment": 2,
+    "sustainable": 6,
+    "preservation": 1,
+    "climate": 2,
+    "environmental": 1,
+    "carbon": 1,
+    "waste": 4,
+    "environmentally-friendly": 1,
+    "water": 1,
+    "recycled": 2,
+    "solar": 1
+  },
+  "pages": [
+    {
+      "url": "https://potatoproductions.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 784,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://potatoproductions.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 835,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://potatoproductions.com/2021/03/09/3-ways-to-make-a-social-impact-with-your-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1064,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "salvagegarden": 2,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://potatoproductions.com/2021/03/24/storytelling-for-social-impact-fact-or-fiction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1160,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://potatoproductions.com/2021/03/25/a-story-about-a-girl-who-was-late-for-everything-in-life",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 964,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://potatoproductions.com/our-companies/potato-impact-partners-usa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "sustainable": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://potatoproductions.com/?page_id=74",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://potatoproductions.com/our-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 267,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://potatoproductions.com/join-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 431,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "carbon": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://potatoproductions.com/our-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 328,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://potatoproductions.com/2021/03/04/what-is-social-entrepreneurship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1457,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "waste": 4,
+        "environmentally-friendly": 1,
+        "sustainable": 2,
+        "water": 1,
+        "recycled": 2
+      }
+    },
+    {
+      "url": "https://potatoproductions.com/2020/11/11/view-from-the-edge-post-covid-this-is-here-to-stay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 855,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://potatoproductions.com/2020/02/05/feb-view-from-the-edge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 847,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://potatoproductions.com/2019/03/28/know-your-t",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://potatoproductions.com/2019/12/26/staring-at-the-sun",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 409,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    }
+  ]
+}

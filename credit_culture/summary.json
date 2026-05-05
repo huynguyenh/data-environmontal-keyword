@@ -1,0 +1,72 @@
+{
+  "company_url": "https://www.creditculture.sg",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://creditculture.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 7329,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://creditculture.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://creditculture.sg/about.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://creditculture.sg/Personal-Loan-Interest-Rates-and-Other-Factors.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 703,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://creditculture.sg/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://creditculture.sg/how-it-works.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://creditculture.sg/Understanding-Different-Types-of-Personal-Loans.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 708,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://creditculture.sg/faq.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2709,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

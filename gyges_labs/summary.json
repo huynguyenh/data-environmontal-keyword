@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.gygeslabs.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gygeslabs.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4868,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "natural": 4,
+    "environments": 4,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://gygeslabs.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gygeslabs.com/solutions/vocci",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gygeslabs.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gygeslabs.com/solutions/digiwindow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gygeslabs.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gygeslabs.com/solutions/proactive-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://gygeslabs.com/news/vocci",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://gygeslabs.com/news/halliday-kick-off",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gygeslabs.com/news/vocci-ces",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gygeslabs.com/news/ces-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gygeslabs.com/news/gosim-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 384,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://gygeslabs.com/news/neurips-2025-workshop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 515,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gygeslabs.com/blog/design-decisions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 684,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gygeslabs.com/blog/minimalist-style",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 684,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gygeslabs.com/blog/creative-workflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 684,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.montecarlocap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://montecarlocap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4860,
+  "env_word_count": 36,
+  "env_orientation_raw": "0.74%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "solar": 2,
+    "emissions": 2,
+    "air": 2,
+    "sustainability": 18,
+    "sustainable": 2,
+    "environmental": 3,
+    "natural": 1,
+    "environment": 1,
+    "wasting": 1
+  },
+  "pages": [
+    {
+      "url": "https://montecarlocap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 436,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://montecarlocap.com/portfolio-company-news-starcloud-raises-170m-series-a",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 460,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://montecarlocap.com/new-fund-investment-samara",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "emissions": 2,
+        "air": 2,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://montecarlocap.com/investor-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://montecarlocap.com/pitch-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://montecarlocap.com/companies",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://montecarlocap.com/sfdr-disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 832,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "sustainability": 18,
+        "sustainable": 2,
+        "environmental": 3
+      }
+    },
+    {
+      "url": "https://montecarlocap.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 739,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://montecarlocap.com/ai-and-autonomy-at-the-centre-of-modern-defense",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://montecarlocap.com/ian",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://montecarlocap.com/portfolio-company-news-assetwatch-raises-75-mio-series-c",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://montecarlocap.com/company/born-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://montecarlocap.com/company/chaiz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://montecarlocap.com/company/corflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://montecarlocap.com/company/direto-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

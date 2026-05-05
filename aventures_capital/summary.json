@@ -1,0 +1,40 @@
+{
+  "company_url": "https://www.aventurescapital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 1734,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "solargaps": 1,
+    "solar": 1,
+    "energy": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://aventurescapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1734,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "solargaps": 1,
+        "solar": 1,
+        "energy": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://aventurescapital.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

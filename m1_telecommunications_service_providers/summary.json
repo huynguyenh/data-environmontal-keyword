@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.m1.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://m1.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 8741,
+  "env_word_count": 30,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "air": 1,
+    "sustainability": 16,
+    "environment": 2,
+    "environmental": 2,
+    "natural": 1,
+    "energy": 1,
+    "carbon": 1,
+    "emissions": 4,
+    "sustainable": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://m1.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2670,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://m1.com.sg/about-us/news-releases/media-contact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m1.com.sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m1.com.sg/about-us/our-company/senior-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m1.com.sg/about-us/our-company/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 574,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "environment": 2,
+        "environmental": 2,
+        "natural": 1,
+        "energy": 1,
+        "carbon": 1,
+        "emissions": 4,
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://m1.com.sg/about-us/our-company/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 260,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m1.com.sg/about-us/our-company/corporate-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m1.com.sg/about-us/contractor-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m1.com.sg/about-us/our-company/community-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 744,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m1.com.sg/about-us/our-company/awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m1.com.sg/about-us/news-releases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m1.com.sg/about-us/our-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m1.com.sg/about-us/our-company/corporate-governance/anti-bribery-provisions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m1.com.sg/about-us/our-company/community-relations/community-relations-dynamic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 706,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://m1.com.sg/about-us/our-company/sustainability-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 10
+      }
+    }
+  ]
+}

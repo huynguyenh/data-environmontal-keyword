@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.dreamit.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dreamit.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8188,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "environment": 9,
+    "environments": 2,
+    "natural": 1,
+    "water": 1,
+    "solar": 1,
+    "waterproof": 1
+  },
+  "pages": [
+    {
+      "url": "https://dreamit.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dreamit.com/eventscalendar/2019/6/13/tech-nyc-transform-the-built-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://dreamit.com/journal/2025/1/17/best-practices-for-securing-ot-environments-the-power-of-network-segmentation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 655,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://dreamit.com/journal/2020/12/4/jason-calacanis-answers-the-top-5-questions-he-gets-about-angel-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1018,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dreamit.com/journal/2020/10/29/healthcare-cio-survey-reveals-how-covid-19-is-impacting-startup-collaboration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dreamit.com/journal/2018/1/30/the-venture-funds-investing-in-the-built-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 6,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://dreamit.com/journal/2017/6/15/how-urban-tech-startups-will-impact-commercial-real-estate-in-2017-and-beyond",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1702,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "water": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://dreamit.com/journal/2017/3/2/two-dreamit-startups-recognized-by-impact-pediatric-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 841,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterproof": 1
+      }
+    },
+    {
+      "url": "https://dreamit.com/tell-us-about-your-startup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dreamit.com/about-dreamit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dreamit.com/eventscalendar/2019/6/13/tech-nyc-transform-the-built-environment?format=ical",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dreamit.com/newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dreamit.com/securetech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dreamit.com/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dreamit.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2405,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

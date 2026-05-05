@@ -1,0 +1,110 @@
+{
+  "company_url": "https://www.entropicalabs.com",
+  "crawl_status": "partial",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://entropicalabs.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10662,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "preserve": 2,
+    "natural": 2,
+    "preserves": 2,
+    "preservation": 1,
+    "water": 2
+  },
+  "pages": [
+    {
+      "url": "https://entropicalabs.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 543,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://entropicalabs.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 574,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://entropicalabs.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 692,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://entropicalabs.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2220,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://entropicalabs.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://entropicalabs.com/news/2024-08-fault-tolerant-embedding-of-quantum-circuits-on-hardware-architectures-via-swap-gates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1439,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "preserves": 2,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://entropicalabs.com/news/2024-07-compiling-stabilizer-circuits-for-quantum-error-correction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1591,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://entropicalabs.com/news/2022-11-implementing-real-world-optimisation-use-cases-in-state-of-the-art-quantum-devices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1571,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://entropicalabs.com/news/2022-06-quantum-computing-on-a-budget",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2032,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

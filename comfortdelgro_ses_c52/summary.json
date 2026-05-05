@@ -1,0 +1,194 @@
+{
+  "company_url": "https://www.comfortdelgro.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.comfortdelgro.com/",
+    "zh": "https://www.comfortdelgro.com/zh/"
+  },
+  "translated": 0,
+  "total_word_count": 2908,
+  "env_word_count": 77,
+  "env_orientation_raw": "2.65%",
+  "env_hits_breakdown": {
+    "sustainability": 26,
+    "environment": 6,
+    "climate": 3,
+    "sustainable": 10,
+    "emissions": 7,
+    "environmental": 4,
+    "energy": 8,
+    "solar": 2,
+    "water": 4,
+    "waste": 5,
+    "carbon": 1,
+    "emission": 1
+  },
+  "pages": [
+    {
+      "url": "https://comfortdelgro.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://comfortdelgro.com/about/board-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comfortdelgro.com/cdg-sustainability/environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "sustainability": 1,
+        "climate": 2,
+        "sustainable": 2,
+        "emissions": 4,
+        "environmental": 2,
+        "energy": 5,
+        "solar": 2,
+        "water": 3,
+        "waste": 4
+      }
+    },
+    {
+      "url": "https://comfortdelgro.com/cdg-sustainability/our-approach-to-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainability": 9,
+        "sustainable": 3,
+        "environment": 1,
+        "carbon": 1,
+        "emission": 1,
+        "emissions": 2,
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://comfortdelgro.com/about/purpose-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://comfortdelgro.com/cdg-sustainability/sustainability-reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 5
+      }
+    },
+    {
+      "url": "https://comfortdelgro.com/cdg-sustainability/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 375,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1,
+        "emissions": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://comfortdelgro.com/cdg-sustainability/policies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "energy": 1,
+        "waste": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://comfortdelgro.com/cdg-sustainability/social",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://comfortdelgro.com/about/key-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://comfortdelgro.com/zh/about/purpose-values",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comfortdelgro.com/zh/cdg-sustainability/policies",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comfortdelgro.com/zh/cdg-sustainability/our-approach-to-sustainability",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://comfortdelgro.com/zh/cdg-sustainability/sustainability-reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 5
+      }
+    },
+    {
+      "url": "https://comfortdelgro.com/zh/about/key-management",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

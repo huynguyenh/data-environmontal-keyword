@@ -1,0 +1,215 @@
+{
+  "company_url": "https://www.komunidad.global",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://komunidad.global/"
+  },
+  "translated": 0,
+  "total_word_count": 9804,
+  "env_word_count": 208,
+  "env_orientation_raw": "2.12%",
+  "env_hits_breakdown": {
+    "climate": 109,
+    "environmental": 30,
+    "sustainability": 32,
+    "emissions": 4,
+    "carbon": 8,
+    "energy": 5,
+    "sustainable": 5,
+    "environment": 3,
+    "waste": 1,
+    "water": 1,
+    "natural": 5,
+    "air": 4,
+    "waters": 1
+  },
+  "pages": [
+    {
+      "url": "https://komunidad.global/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 805,
+      "env_hits_count": 53,
+      "env_hits_breakdown": {
+        "climate": 32,
+        "environmental": 5,
+        "sustainability": 8,
+        "emissions": 2,
+        "carbon": 2,
+        "energy": 1,
+        "sustainable": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://komunidad.global/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1249,
+      "env_hits_count": 67,
+      "env_hits_breakdown": {
+        "climate": 39,
+        "environmental": 8,
+        "emissions": 1,
+        "sustainability": 15,
+        "environment": 1,
+        "waste": 1,
+        "water": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://komunidad.global/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 776,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "carbon": 6,
+        "sustainability": 4,
+        "emissions": 1,
+        "climate": 12,
+        "environmental": 6,
+        "natural": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://komunidad.global/hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://komunidad.global/sectors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 597,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "climate": 7,
+        "environmental": 6,
+        "sustainability": 4,
+        "energy": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://komunidad.global/news-and-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://komunidad.global/demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://komunidad.global/ph-curbeet-terms-and-conditions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1933,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://komunidad.global/ph-curbeet-privacy-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2142,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://komunidad.global/ph-curbeet-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 913,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "air": 4,
+        "waters": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://komunidad.global/ph-curbeet-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://komunidad.global/tutorials-and-resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://komunidad.global/databourg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "climate": 4
+      }
+    },
+    {
+      "url": "https://komunidad.global/sectors?d0e90ee8_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "sustainability": 1,
+        "environmental": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://komunidad.global/news-and-insights?e7d7ddc3_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    }
+  ]
+}

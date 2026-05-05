@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.microport.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://microport.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6955,
+  "env_word_count": 32,
+  "env_orientation_raw": "0.46%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "sustainable": 2,
+    "environment": 13,
+    "environmental": 6,
+    "conservation": 2,
+    "waste": 1,
+    "carbon": 3,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://microport.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 552,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microport.com/about-us/code-of-conduct-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microport.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 385,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microport.com/about-us/leadership-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microport.com/about-us/purpose-and-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://microport.com/about-us/history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2425,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microport.com/about-us/corporate-social-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://microport.com/healthcare-professional/cardiac-rhythm-management-home-page/ethics/ethics-hotline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microport.com/documents/2022-microport-esg-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microport.com/healthcare-professional/cardiac-rhythm-management-home-page/ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microport.com/about-us/leadership-team/orthopedic-leadership-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microport.com/about-us/corporate-social-responsibility/corporate-compliance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microport.com/about-us/corporate-social-responsibility/employer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 8,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://microport.com/about-us/corporate-social-responsibility/corporate-citizenship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "environmental": 6,
+        "energy": 3,
+        "conservation": 2,
+        "waste": 1,
+        "carbon": 3,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://microport.com/healthcare-professional/cardiac-rhythm-management-home-page/ethics/ethics-hotline/sistema-interno-de-informacion",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 889,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

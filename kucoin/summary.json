@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.kucoin.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "http://www.kucoin.com",
+    "es": "http://www.kucoin.com",
+    "fr": "http://www.kucoin.com",
+    "pt": "http://www.kucoin.com",
+    "ru": "http://www.kucoin.com",
+    "tr": "http://www.kucoin.com",
+    "vi": "http://www.kucoin.com",
+    "zh": "http://www.kucoin.com",
+    "id": "http://www.kucoin.com",
+    "ms": "http://www.kucoin.com",
+    "hi": "http://www.kucoin.com",
+    "th": "http://www.kucoin.com",
+    "ja": "http://www.kucoin.com",
+    "bn": "http://www.kucoin.com",
+    "tl": "http://www.kucoin.com",
+    "ar": "http://www.kucoin.com",
+    "ur": "http://www.kucoin.com",
+    "uk": "http://www.kucoin.com",
+    "fil": null
+  },
+  "translated": 0,
+  "total_word_count": 11327,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "preserve": 1,
+    "environment": 1,
+    "energy": 4,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://kucoin.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kucoin.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1099,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://kucoin.com/trade/margin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kucoin.com/trade/futures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kucoin.com/broker",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kucoin.com/land/kucoinlabs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kucoin.com/trade",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kucoin.com/converter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kucoin.com/referral",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3357,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kucoin.com/pay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kucoin.com/announcement/KuCoin-New-Bug-Bounty-Program-Announcement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1210,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kucoin.com/support/47497300093767",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 546,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kucoin.com/price/ETH",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2333,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://kucoin.com/sitemap/crypto/1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 257,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kucoin.com/price/KCS",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1721,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

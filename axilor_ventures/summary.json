@@ -1,0 +1,181 @@
+{
+  "company_url": "https://www.axilor.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://axilor.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8636,
+  "env_word_count": 37,
+  "env_orientation_raw": "0.43%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "climate": 10,
+    "recycling": 2,
+    "air": 4,
+    "pollution": 3,
+    "solar": 3,
+    "sustainability": 1,
+    "carbon": 1,
+    "pollutant": 1,
+    "water": 3,
+    "purification": 1,
+    "sustainable": 1,
+    "environment": 2,
+    "watermarks": 1,
+    "emitrr": 1
+  },
+  "pages": [
+    {
+      "url": "https://axilor.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axilor.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 332,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axilor.com/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2315,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 6,
+        "recycling": 1,
+        "air": 2,
+        "pollution": 2
+      }
+    },
+    {
+      "url": "https://axilor.com/about.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axilor.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axilor.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1522,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://axilor.com/labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1056,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "carbon": 1,
+        "pollutant": 1,
+        "water": 1,
+        "purification": 1,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://axilor.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 838,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watermarks": 1
+      }
+    },
+    {
+      "url": "https://axilor.com/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axilor.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 769,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "solar": 2,
+        "water": 2,
+        "emitrr": 1,
+        "air": 2,
+        "pollution": 1,
+        "energy": 2,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://axilor.com/company-jobs/prolance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axilor.com/company-jobs/kaagaz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axilor.com/company-jobs/kb-cols",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axilor.com/company-jobs/leremitt",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axilor.com/company-jobs/leucine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

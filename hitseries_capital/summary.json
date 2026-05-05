@@ -1,0 +1,172 @@
+{
+  "company_url": "https://www.hitseries.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hitseries.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8303,
+  "env_word_count": 31,
+  "env_orientation_raw": "0.37%",
+  "env_hits_breakdown": {
+    "water": 3,
+    "natural": 2,
+    "energy": 6,
+    "climate": 1,
+    "carbon": 10,
+    "air": 5,
+    "preservation": 2,
+    "sustainable": 1,
+    "solar": 1
+  },
+  "pages": [
+    {
+      "url": "https://hitseries.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 998,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "water": 1,
+        "natural": 1,
+        "energy": 3,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://hitseries.com/about/diversity-and-inclusion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 3
+      }
+    },
+    {
+      "url": "https://hitseries.com/about/greetings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "carbon": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://hitseries.com/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hitseries.com/about/talents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2255,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "air": 5
+      }
+    },
+    {
+      "url": "https://hitseries.com/about/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 136,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hitseries.com/about/identity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 318,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hitseries.com/about/interoception-and-performance-correlation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hitseries.com/about/genius-loci",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hitseries.com/vision/rise-and-fall-of-supernations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hitseries.com/vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hitseries.com/vision/acquisition-policy",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservation": 2
+      }
+    },
+    {
+      "url": "https://hitseries.com/vision/strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 632,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hitseries.com/vision/pace-maker",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 762,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://hitseries.com/intangibles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 833,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "carbon": 6,
+        "energy": 1,
+        "solar": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "company_url": "https://caladan.xyz",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://caladan.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 16166,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "environments": 1,
+    "energy": 1,
+    "environment": 1,
+    "sustainability": 2,
+    "preservation": 1,
+    "conserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://caladan.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1103,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://caladan.xyz/defi-solutions",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caladan.xyz/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 627,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://caladan.xyz/methods-for-creating-more-efficient-algorithms-for-crypto-trading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2198,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://caladan.xyz/important-disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 610,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caladan.xyz/the-road-to-token-listing-success-part-ii-listing-and-launch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3033,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://caladan.xyz/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caladan.xyz/otc-trading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://caladan.xyz/market-making",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 848,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://caladan.xyz/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caladan.xyz/term",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3812,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caladan.xyz/retainer-vs-options",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1882,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "conserve": 1
+      }
+    },
+    {
+      "url": "https://caladan.xyz/defi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caladan.xyz/api-liquidity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://caladan.xyz/caladan-announces-options-and-structured-products-desk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 700,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

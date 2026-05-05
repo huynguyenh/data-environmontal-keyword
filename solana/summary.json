@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.solana.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://solana.com",
+    "ar": "https://solana.com/ar/",
+    "de": "https://solana.com/de/",
+    "el": "https://solana.com/el/",
+    "es": "https://solana.com/es/",
+    "fi": "https://solana.com/fi/",
+    "fr": "https://solana.com/fr/",
+    "id": "https://solana.com/id/",
+    "it": "https://solana.com/it/",
+    "ja": "https://solana.com/ja/",
+    "ko": "https://solana.com/ko/",
+    "nl": "https://solana.com/nl/",
+    "pl": "https://solana.com/pl/",
+    "pt": "https://solana.com/pt/",
+    "ru": "https://solana.com/ru/",
+    "tr": "https://solana.com/tr/",
+    "uk": "https://solana.com/uk/",
+    "vi": "https://solana.com/vi/",
+    "zh": "https://solana.com/zh/"
+  },
+  "translated": 0,
+  "total_word_count": 12137,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "environment": 7,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://solana.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 695,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://solana.com/developers/bootcamp/solana-crashcourse/set-up-your-solana-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://solana.com/developers/cookbook/development/connect-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://solana.com/solutions/tokenization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 383,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://solana.com/solutions/solana-permissioned-environments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://solana.com/tos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://solana.com/branding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://solana.com/staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3609,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://solana.com/validators",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 327,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://solana.com/github",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 763,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://solana.com/youtube",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://solana.com/twitter",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://solana.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 392,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://solana.com/reddit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://solana.com/discord",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

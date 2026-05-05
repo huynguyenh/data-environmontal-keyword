@@ -1,0 +1,75 @@
+{
+  "company_url": "https://www.summer-cap.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.summer-cap.com/",
+    "zh": "https://www.summer-cap.com/sc-cn/"
+  },
+  "translated": 0,
+  "total_word_count": 2154,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "preserve": 4,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://summer-cap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 876,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://summer-cap.com/research-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://summer-cap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://summer-cap.com/sc-cn",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://summer-cap.com/sc-cn/portfolio",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://summer-cap.com/sc-cn/research-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

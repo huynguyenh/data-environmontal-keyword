@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.presstar.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://presstar.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2088,
+  "env_word_count": 64,
+  "env_orientation_raw": "3.07%",
+  "env_hits_breakdown": {
+    "environmental": 4,
+    "environmentally": 1,
+    "natural": 2,
+    "fertilizers": 1,
+    "water": 3,
+    "water-depleting": 1,
+    "pollute": 1,
+    "emissions": 3,
+    "pollution": 1,
+    "pollutants": 1,
+    "sustainable": 28,
+    "sustainability": 5,
+    "recycled": 1,
+    "environment": 1,
+    "waste": 6,
+    "waste-to-wardrobe": 2,
+    "carbon": 2,
+    "polluting": 1
+  },
+  "pages": [
+    {
+      "url": "https://presstar.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environmentally": 1,
+        "natural": 1,
+        "fertilizers": 1,
+        "water": 3,
+        "water-depleting": 1,
+        "pollute": 1,
+        "emissions": 2,
+        "pollution": 1,
+        "pollutants": 1
+      }
+    },
+    {
+      "url": "https://presstar.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainable": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://presstar.com/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://presstar.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainable": 4,
+        "recycled": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://presstar.com/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://presstar.com/aware",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 9,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://presstar.com/alt-tex-raises-1-5m-to-scale-waste-to-wardrobe-fabric",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "waste": 4,
+        "waste-to-wardrobe": 1,
+        "sustainable": 2,
+        "environmental": 2,
+        "carbon": 2,
+        "emissions": 1,
+        "polluting": 1
+      }
+    },
+    {
+      "url": "https://presstar.com/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "waste": 1,
+        "waste-to-wardrobe": 1
+      }
+    }
+  ]
+}

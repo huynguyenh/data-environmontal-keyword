@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.betalife.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://betalife.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 4204,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "preservation": 1,
+    "air": 2,
+    "contamination": 1,
+    "sustainable": 1,
+    "preserved": 1
+  },
+  "pages": [
+    {
+      "url": "https://betalife.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betalife.sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 941,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betalife.sg/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betalife.sg/technology-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betalife.sg/our-facilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "preservation": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://betalife.sg/for-institutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betalife.sg/quality-control",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "contamination": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://betalife.sg/cell-replacement-therapy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://betalife.sg/publications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 800,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betalife.sg/why-betalife",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betalife.sg/personalized-ips-cell-banking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 269,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://betalife.sg/science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betalife.sg/brochures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betalife.sg/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://betalife.sg/sitemap_index.xml",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

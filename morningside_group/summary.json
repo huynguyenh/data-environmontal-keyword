@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.morningside.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://morningside.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2800,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "preservation": 4,
+    "climate": 1,
+    "preserving": 1,
+    "conservation": 1,
+    "preserve": 1,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://morningside.com/",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morningside.com/today",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morningside.com/tomorrow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://morningside.com/yesterday",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 616,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morningside.com/today/portfolio",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morningside.com/tomorrow/philanthropy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morningside.com/tomorrow/philanthropy/supporting-science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morningside.com/tomorrow/philanthropy/enabling-education",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 564,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://morningside.com/tomorrow/preservation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "preservation": 3,
+        "preserving": 1,
+        "conservation": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://morningside.com/today/portfolio/venture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morningside.com/today/portfolio/venture/biotech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morningside.com/today/portfolio/venture/biotech/anti-infectives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morningside.com/today/portfolio/venture/biotech/vaccines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://morningside.com/today/portfolio/venture/biotech/oncology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morningside.com/today/portfolio/venture/biotech/immune-disorders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

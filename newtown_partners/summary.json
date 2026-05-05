@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.newtownpartners.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://newtownpartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8921,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "solar": 3,
+    "energy": 4,
+    "air": 1,
+    "preservation": 1,
+    "natural": 1,
+    "waters": 1,
+    "erodes": 1,
+    "preserves": 1
+  },
+  "pages": [
+    {
+      "url": "https://newtownpartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 586,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://newtownpartners.com/about/company-profile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newtownpartners.com/newtown-mezzanine-impact-fund",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newtownpartners.com/about/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2013,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "solar": 3,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://newtownpartners.com/about/portfolio-of-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://newtownpartners.com/newtown-impact-credit-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 300,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://newtownpartners.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newtownpartners.com/about/exits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newtownpartners.com/about/partner-profiles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 771,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newtownpartners.com/about/director-profiles",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newtownpartners.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1315,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://newtownpartners.com/why-we-back-business-models",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 575,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://newtownpartners.com/why-newtown-partners-is-betting-on-credit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1189,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waters": 1,
+        "erodes": 1,
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://newtownpartners.com/entrepreneurs/dragons-den",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newtownpartners.com/entrepreneurs/pitch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

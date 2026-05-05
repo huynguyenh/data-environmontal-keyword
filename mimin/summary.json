@@ -1,0 +1,148 @@
+{
+  "company_url": "https://mimin.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mimin.io/"
+  },
+  "translated": 0,
+  "total_word_count": 11804,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "preserve": 1,
+    "preserved": 1,
+    "environment": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://mimin.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 839,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://mimin.io/solutions/food-and-beverage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 824,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mimin.io/solutions/financial-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 892,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mimin.io/solutions/education",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 920,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mimin.io/solutions/logistic-and-transportation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 866,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mimin.io/services/implementation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mimin.io/services/waba-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 664,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mimin.io/solutions/hospitality",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 826,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mimin.io/services/integration-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://mimin.io/products/mass-messaging",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 800,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mimin.io/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 622,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mimin.io/solutions/health-and-pharmacy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 951,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://mimin.io/products/unified-dashboard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 732,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mimin.io/solutions/property-developer-and-real-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1054,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mimin.io/services/solution-design-and-configuration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 602,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.bioactivx.com",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bioactivx.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1103,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://bioactivx.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 550,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://bioactivx.com/2025/11/11/bioactivx-raises-us1-425-million-seed-round-to-redefine-wound-healing-with-synthetic-regenerative-implants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 438,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://bioactivx.com/2025/11/11/bioactivx-raises-us1-425-million-seed-round-to-redefine-wound-healing-with-synthetic-regenerative-implants?share=twitter",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bioactivx.com/2025/11/11/bioactivx-raises-us1-425-million-seed-round-to-redefine-wound-healing-with-synthetic-regenerative-implants?share=facebook",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bioactivx.com/category/press-releases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

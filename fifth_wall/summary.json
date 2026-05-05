@@ -1,0 +1,228 @@
+{
+  "company_url": "https://www.fifthwall.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://fifthwall.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5036,
+  "env_word_count": 129,
+  "env_orientation_raw": "2.56%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "climate": 12,
+    "environment": 4,
+    "emission": 6,
+    "sustainable": 6,
+    "emissions": 4,
+    "carbon": 7,
+    "environmentally": 1,
+    "solar": 15,
+    "air": 4,
+    "water": 26,
+    "sustainability": 7,
+    "conservation": 1,
+    "recycling": 12,
+    "landscaping": 1,
+    "recycled": 1,
+    "solarcycle": 3,
+    "waste": 10,
+    "recycle": 2,
+    "wasted": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://fifthwall.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 986,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/building-blocks-for-the-built-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/can-the-paris-olympics-be-fully-sustainable",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/defining-zero-emission-buildings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "emission": 1,
+        "sustainable": 2,
+        "energy": 3,
+        "emissions": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/everything-you-need-to-know-about-carbon-offsets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "carbon": 4,
+        "environmentally": 1,
+        "solar": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/everything-you-need-to-know-about-carbon-offsets-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/how-much-water-does-the-built-environment-use",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 514,
+      "env_hits_count": 40,
+      "env_hits_breakdown": {
+        "water": 26,
+        "environment": 1,
+        "sustainability": 1,
+        "climate": 1,
+        "conservation": 1,
+        "recycling": 5,
+        "landscaping": 1,
+        "recycled": 1,
+        "air": 1,
+        "solar": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/how-solarcycle-unlocks-sustainable-materials-for-the-solar-industry-through-recycling",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "solarcycle": 3,
+        "sustainable": 3,
+        "solar": 8,
+        "recycling": 2,
+        "climate": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/how-waste-impacts-real-estates-sustainability-goals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "waste": 5,
+        "sustainability": 3,
+        "recycling": 2,
+        "emissions": 1,
+        "carbon": 1,
+        "recycle": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/how-waste-impacts-real-estates-sustainability-goals-8f737",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "waste": 5,
+        "sustainability": 3,
+        "recycling": 3,
+        "emissions": 1,
+        "carbon": 1,
+        "recycle": 1,
+        "wasted": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/how-will-driverless-cars-impact-the-future-of-real-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/how-will-the-inflation-reduction-act-impact-climate-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 497,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "climate": 9,
+        "solar": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/industrious-ceo-jamie-hodari-speaks-with-fifth-wall-about-their-future-with-cbre",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://fifthwall.com/insight/keeping-the-lights-on-and-leveling-the-built-environment-up",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

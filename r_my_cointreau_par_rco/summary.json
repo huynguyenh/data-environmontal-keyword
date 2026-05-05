@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.remy-cointreau.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.remy-cointreau.com/en/",
+    "fr": "https://www.remy-cointreau.com/fr/",
+    "zh": "https://www.remy-cointreau.com/lzh/",
+    "it": "https://www.remy-cointreau.com/it/"
+  },
+  "translated": 0,
+  "total_word_count": 4791,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "recycling": 4,
+    "environment": 1,
+    "preserving": 1,
+    "water": 3,
+    "natural": 2,
+    "climate": 2
+  },
+  "pages": [
+    {
+      "url": "https://remy-cointreau.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://remy-cointreau.com/en/media_category/ethics-charter-and-group-policies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://remy-cointreau.com/en/media_category/ethics-line",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://remy-cointreau.com/en/ethics-charter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://remy-cointreau.com/en/%e9%81%93%e5%be%b7%e5%87%86%e5%88%99-ethics-charter-chinese",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://remy-cointreau.com/en/%e5%80%ab%e7%90%86%e6%86%b2%e7%ab%a0-ethics-charter-japanese-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://remy-cointreau.com/en/talents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 142,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://remy-cointreau.com/en/finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 359,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://remy-cointreau.com/en/group/our-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://remy-cointreau.com/en/group/our-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 514,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://remy-cointreau.com/en/group/ethics-compliance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 328,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://remy-cointreau.com/en/brands/louis-xiii",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1159,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://remy-cointreau.com/en/brands/mount-gay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 946,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "water": 3,
+        "natural": 2,
+        "climate": 2,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://remy-cointreau.com/en/talents/our-crafts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://remy-cointreau.com/en/brands/remy-martin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 595,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycling": 1
+      }
+    }
+  ]
+}

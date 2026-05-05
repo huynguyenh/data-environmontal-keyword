@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.prosperity7vc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://prosperity7vc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7863,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "air": 1,
+    "energy": 10,
+    "sustainability": 2,
+    "natural": 1,
+    "sustainable": 2,
+    "recycling": 1
+  },
+  "pages": [
+    {
+      "url": "https://prosperity7vc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 433,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prosperity7vc.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://prosperity7vc.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://prosperity7vc.com/investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://prosperity7vc.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 831,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prosperity7vc.com/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prosperity7vc.com/press-release/prosperity7-venture-capital-announces-program-expansion-to-3-billion-to-support-growth-of-innovative-companies-with-disruptive-technologies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prosperity7vc.com/press-release/kognitos-launches-neurosymbolic-ai-platform-for-automating-business-operations-ensuring-no-hallucinations-and-full-governance-backed-by-25m-series-b",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 903,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://prosperity7vc.com/press-release/avicena-announces-series-b-funding-round-led-by-tiger-global-with-participation-from-sk-hynix",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 637,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "sustainability": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://prosperity7vc.com/press-release/womens-health-early-diagnosis-innovator-cispoly-announces-rmb-100-million-series-b-financing-prosperity7-ventures-leads-the-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 756,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://prosperity7vc.com/press-release/cequence-security-secures-investment-from-prosperity7-ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 413,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prosperity7vc.com/fourier-intelligence-completes-rmb-400-million-series-d-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 585,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://prosperity7vc.com/mental-health-treatment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 914,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://prosperity7vc.com/virtaitech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 782,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recycling": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://prosperity7vc.com/submit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

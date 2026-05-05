@@ -1,0 +1,131 @@
+{
+  "company_url": "https://www.whizpace.com",
+  "crawl_status": "success",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://whizpace.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7452,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "preserve": 1,
+    "air": 1,
+    "wastage": 1,
+    "water": 3,
+    "fertilizers": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://whizpace.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 988,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "air": 1,
+        "wastage": 1,
+        "water": 1,
+        "fertilizers": 1
+      }
+    },
+    {
+      "url": "https://whizpace.com/company-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 740,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://whizpace.com/use-cases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whizpace.com/products-and-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whizpace.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 600,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whizpace.com/media-and-awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2199,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://whizpace.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whizpace.com/post/digital-regulator-regulations-on-the-fly",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 776,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whizpace.com/post/is-totally-unoccupied-tv-band-considered-tv-white-space",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://whizpace.com/post/what-is-tv-white-space-myth-and-truth-explained",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 815,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whizpace.com/blank-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://whizpace.com/staff",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

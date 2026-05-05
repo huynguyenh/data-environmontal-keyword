@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.neobael.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://neobael.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7540,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "climate": 2,
+    "water": 1,
+    "recycle": 1
+  },
+  "pages": [
+    {
+      "url": "https://neobael.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2192,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://neobael.com/class/feeltheforce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neobael.com/class/bakerybusiness",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neobael.com/class/animalorchestra",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neobael.com/camps/summer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neobael.com/class/rainforesttrip",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://neobael.com/class/shapesandcoordinates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neobael.com/class/bestbackpack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 414,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neobael.com/class/createnewworld",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neobael.com/class/onedaycompounds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neobael.com/worksheets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycle": 1
+      }
+    },
+    {
+      "url": "https://neobael.com/class/tgit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 385,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://neobael.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://neobael.com/class/areatriangle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://neobael.com/class/habitatsounds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

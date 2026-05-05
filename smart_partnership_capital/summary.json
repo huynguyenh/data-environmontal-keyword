@@ -1,0 +1,46 @@
+{
+  "company_url": "https://www.spc-vc.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://spc-vc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 815,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://spc-vc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://spc-vc.com/projects-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spc-vc.com/new-design",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "company_url": "https://www.opampcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://opampcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1763,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "climate": 2,
+    "sustainable": 1,
+    "sustainability": 1,
+    "environments": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://opampcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1763,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "sustainable": 1,
+        "sustainability": 1,
+        "environments": 1,
+        "waste": 1
+      }
+    }
+  ]
+}

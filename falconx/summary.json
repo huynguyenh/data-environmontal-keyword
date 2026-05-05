@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.falconx.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://falconx.io/"
+  },
+  "translated": 0,
+  "total_word_count": 12922,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environments": 3,
+    "environment": 7,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://falconx.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://falconx.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://falconx.io/about-us/ceo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 297,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://falconx.io/newsroom/bitcoin-nears-100k-what-liquidity-trends-tell-us-about-the-rallys-continuation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1598,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://falconx.io/newsroom/fed-loosens-up-initial-thoughts-on-crypto-cycles-and-interest-rate-environments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1383,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://falconx.io/newsroom/the-impact-of-2024-presidential-election-odds-on-crypto-prices-an-initial-exploration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1868,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://falconx.io/newsroom/what-can-spot-etf-flows-tell-us-about-the-trajectory-of-bitcoin-prices-a-preliminary-statistical-investigation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1942,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://falconx.io/newsroom/what-eths-relative-liquidity-dynamics-tell-us-about-the-potential-price-impact-of-initial-etf-flows",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1756,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://falconx.io/services/custody",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://falconx.io/services/electronic-options",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://falconx.io/services/trading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 694,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://falconx.io/services/financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 658,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://falconx.io/services/direct-market-access",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 577,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://falconx.io/services/etf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 514,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://falconx.io/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

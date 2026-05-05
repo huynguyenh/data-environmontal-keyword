@@ -1,0 +1,94 @@
+{
+  "company_url": "https://www.ausgulf.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ausgulf.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1638,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://ausgulf.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ausgulf.com/our-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ausgulf.com/real-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ausgulf.com/corporate-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ausgulf.com/venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ausgulf.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ausgulf.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 686,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ausgulf.com/digital-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ausgulf.com/private-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

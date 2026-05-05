@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.blume.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://blume.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 20832,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "air": 4,
+    "solar": 1,
+    "carbon": 6,
+    "environmental": 1,
+    "energy": 3,
+    "climate": 1,
+    "environments": 2,
+    "water": 1,
+    "environment-aware": 1,
+    "natural": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://blume.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3633,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 2,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://blume.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 689,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blume.vc/carbon-clean-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "carbon": 6,
+        "environmental": 1,
+        "energy": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://blume.vc/reports/product-management-playbook",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 580,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://blume.vc/podcasts/blume-podcast/how-15-co-founders-built-an-18-000-cr-company-s4e8-destiny-avenged-weekend-ep",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14080,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 1,
+        "air": 2,
+        "environment-aware": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://blume.vc/commentaries/how-to-evaluate-voice-ai-platforms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1722,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://blume.vc/funds",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blume.vc/commentaries/ai-in-commerce-where-the-real-moats-get-built",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blume.vc/ultrahuman",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blume.vc/spotlight/purplle",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blume.vc/commentaries/why-we-invested-in-bidso",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blume.vc/startups",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blume.vc/exits",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blume.vc/podcasts/blume-podcast/ather-at-26-000-cr-the-iit-madras-experiment-that-became-an-ev-giant-s4e6-destiny-avenged-weekend-ep",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blume.vc/podcasts/blume-podcast/the-25-year-grind-behind-indias-travel-revolution-the-makemytrip-story-s4e4-destiny-avenged-weekend-ep",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "company_url": "https://www.hatch.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hatch.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6587,
+  "env_word_count": 128,
+  "env_orientation_raw": "1.94%",
+  "env_hits_breakdown": {
+    "energy": 55,
+    "carbon": 8,
+    "sustainable": 13,
+    "environments": 2,
+    "sustainability": 13,
+    "water": 2,
+    "climate": 4,
+    "environment": 6,
+    "emissions": 5,
+    "emitters": 1,
+    "environmental": 8,
+    "waste": 2,
+    "solar": 2,
+    "air": 1,
+    "natural": 5,
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://hatch.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 112,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://hatch.com/en/Expertise/Topics/Sustainable-Urban-Development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 545,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environments": 1,
+        "sustainability": 2,
+        "water": 1,
+        "energy": 1,
+        "climate": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hatch.com/en/About-Us/Ethics-And-Sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 738,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hatch.com/en/Expertise/Topics/Responsible-Energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1560,
+      "env_hits_count": 83,
+      "env_hits_breakdown": {
+        "energy": 46,
+        "carbon": 7,
+        "climate": 3,
+        "emissions": 5,
+        "sustainable": 9,
+        "emitters": 1,
+        "environmental": 2,
+        "waste": 2,
+        "solar": 2,
+        "air": 1,
+        "natural": 4,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://hatch.com/en/About-Us/Information-for-Suppliers-Registration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hatch.com/en/About-Us/Office-Locations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hatch.com/en/About-Us/Publications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hatch.com/en/About-Us/News-And-Media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hatch.com/en/About-Us/About-the-Company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 1,
+        "sustainability": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://hatch.com/en/About-Us/Publications/Performance-Innovations/2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 659,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainability": 1,
+        "natural": 1,
+        "environments": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://hatch.com/About-Us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 416,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environmental": 2,
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://hatch.com/es-CL/About-Us",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hatch.com/fr-CA/About-Us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environmental": 2,
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://hatch.com/About-Us/About-the-Company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 1,
+        "sustainability": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://hatch.com/es-CL/About-Us/About-the-Company",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 676,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

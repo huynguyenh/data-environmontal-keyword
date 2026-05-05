@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.outboundcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://outboundcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7632,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "sustainable": 4,
+    "environment": 2,
+    "toxic": 1,
+    "wasted": 1,
+    "energy": 2,
+    "natural": 1,
+    "recycling": 1
+  },
+  "pages": [
+    {
+      "url": "https://outboundcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://outboundcap.com/the-early-stage-growth-misconception",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1308,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 3,
+        "environment": 1,
+        "toxic": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://outboundcap.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 390,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://outboundcap.com/outbound-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://outboundcap.com/outbound-connect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://outboundcap.com/founders-do-you-have-what-it-takes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1400,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://outboundcap.com/our-investment-in-dataships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1429,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://outboundcap.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://outboundcap.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://outboundcap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://outboundcap.com/outbound-capital-manifesto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 933,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://outboundcap.com/home-old",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://outboundcap.com/under-construction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://outboundcap.com/category/product-market-fit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://outboundcap.com/category/b2b-software",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

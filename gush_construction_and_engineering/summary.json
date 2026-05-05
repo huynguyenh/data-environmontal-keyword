@@ -1,0 +1,273 @@
+{
+  "company_url": "https://www.gush.earth",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gush.earth/"
+  },
+  "translated": 0,
+  "total_word_count": 11674,
+  "env_word_count": 264,
+  "env_orientation_raw": "2.26%",
+  "env_hits_breakdown": {
+    "water-based": 1,
+    "environments": 8,
+    "sustainable": 22,
+    "climate": 10,
+    "air": 58,
+    "pollution": 2,
+    "pollutants": 4,
+    "energy": 33,
+    "sustainability": 42,
+    "environment": 35,
+    "environmental": 15,
+    "solar": 10,
+    "natural": 4,
+    "emission": 1,
+    "emissions": 3,
+    "purifiers": 1,
+    "carbon": 4,
+    "water": 3,
+    "toxic": 4,
+    "wastage": 1,
+    "contaminate": 1,
+    "emit": 1,
+    "toxic-levels": 1
+  },
+  "pages": [
+    {
+      "url": "https://gush.earth/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water-based": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://gush.earth/pages/mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "climate": 2,
+        "air": 4,
+        "pollution": 1,
+        "pollutants": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "air": 2,
+        "energy": 1,
+        "environment": 1,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability/lets-make-healthy-buildings-together",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 945,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "sustainable": 7,
+        "environmental": 5,
+        "environment": 8,
+        "air": 4,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability/lower-energy-bills",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1058,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "energy": 6,
+        "sustainability": 3,
+        "environment": 2,
+        "air": 4,
+        "solar": 2,
+        "environments": 1,
+        "natural": 1,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability/gush-s-guide-to-indoor-air-quality-gush",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1170,
+      "env_hits_count": 37,
+      "env_hits_breakdown": {
+        "air": 13,
+        "sustainability": 4,
+        "environment": 5,
+        "emission": 1,
+        "pollutants": 3,
+        "emissions": 2,
+        "climate": 1,
+        "purifiers": 1,
+        "carbon": 1,
+        "water": 1,
+        "pollution": 1,
+        "toxic": 1,
+        "energy": 1,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability/battling-the-heatwave-the-how-what-and-why",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1619,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "environment": 4,
+        "climate": 6,
+        "air": 10,
+        "solar": 2,
+        "natural": 1,
+        "energy": 2,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability/10-steps-to-diy-painting-your-home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1692,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environment": 2,
+        "natural": 1,
+        "wastage": 1,
+        "contaminate": 1,
+        "water": 2,
+        "air": 3,
+        "energy": 1,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability/do-paint-brands-live-up-to-their-promises-a-guide-on-what-to-look-out-for",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1744,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environment": 3,
+        "toxic": 3,
+        "air": 9,
+        "emit": 1,
+        "toxic-levels": 1,
+        "energy": 1,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability/how-gush-contributes-to-the-greening-of-built-environments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1836,
+      "env_hits_count": 60,
+      "env_hits_breakdown": {
+        "environments": 6,
+        "sustainability": 7,
+        "environment": 7,
+        "emissions": 1,
+        "energy": 16,
+        "climate": 1,
+        "carbon": 3,
+        "air": 5,
+        "environmental": 2,
+        "sustainable": 5,
+        "natural": 1,
+        "solar": 6
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability/tagged/1-min",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 1,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability/tagged/built-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 2,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability/tagged/gush-clearcool",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 163,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability/tagged/gush-paints",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://gush.earth/blogs/sustainability/tagged/science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "air": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.verichains.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://verichains.io/"
+  },
+  "translated": 0,
+  "total_word_count": 9176,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://verichains.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 945,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-services/security-compliance?q=pci-dss",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 857,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-products/true-id",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://verichains.io/security-services/blockchain-security?q=research-and-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-services/security-compliance?q=soc-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 857,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-products/bshield",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 181,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-services/full-scale-penetration-testing?q=social-engineering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-services/full-scale-penetration-testing?q=red-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-services/security-compliance?q=iso-27000-series",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 857,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-services/security-compliance?q=gdpr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 857,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-services/blockchain-security?q=cryptography-audit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-services/full-scale-penetration-testing?q=application",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-services/blockchain-security?q=blockchain-audit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-services/full-scale-penetration-testing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://verichains.io/security-services/full-scale-penetration-testing?q=network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

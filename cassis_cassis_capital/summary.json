@@ -1,0 +1,32 @@
+{
+  "company_url": "https://www.cassiscapital.io",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cassiscapital.io/"
+  },
+  "translated": 0,
+  "total_word_count": 780,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.64%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "water": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://cassiscapital.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 780,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "water": 1,
+        "energy": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "company_url": "https://www.grandprixcapital.com.au",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://grandprixcapital.com.au/"
+  },
+  "translated": 0,
+  "total_word_count": 1286,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://grandprixcapital.com.au/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 460,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://grandprixcapital.com.au/about-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 201,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://grandprixcapital.com.au/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

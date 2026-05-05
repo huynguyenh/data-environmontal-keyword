@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.itaskgroup.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://itaskgroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4461,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "landscaping": 3,
+    "environmental": 4,
+    "environments": 4,
+    "air": 4
+  },
+  "pages": [
+    {
+      "url": "https://itaskgroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 774,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itaskgroup.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 448,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "landscaping": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://itaskgroup.com/smart-restroom-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "air": 3
+      }
+    },
+    {
+      "url": "https://itaskgroup.com/icleaner-app",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itaskgroup.com/smart-facilities-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 451,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "environments": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://itaskgroup.com/testimonials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itaskgroup.com/admin-portal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itaskgroup.com/cleaning-management-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 822,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://itaskgroup.com/schedule-free-demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itaskgroup.com/client-portal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 227,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itaskgroup.com/rtelements_pro/service-step-2-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itaskgroup.com/rtelements_pro/service-step-3-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itaskgroup.com/rtelements_pro/service-step-1-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itaskgroup.com/rtelements_pro/service-step-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://itaskgroup.com/rtelements_pro/service-step-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

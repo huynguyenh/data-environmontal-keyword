@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.astradigital.id",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://astradigital.id/"
+  },
+  "translated": 0,
+  "total_word_count": 304,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://astradigital.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astradigital.id/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astradigital.id/service",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astradigital.id/article",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astradigital.id/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astradigital.id/portfolio",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

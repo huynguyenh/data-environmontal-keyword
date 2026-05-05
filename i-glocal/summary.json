@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.i-glocal.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://www.i-glocal.com/",
+    "en": "https://www.i-glocal.com/en/",
+    "vi": "https://www.i-glocal.com/vi/"
+  },
+  "translated": 0,
+  "total_word_count": 10318,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "môi trường": 2,
+    "bảo vệ": 4,
+    "nước": 8
+  },
+  "pages": [
+    {
+      "url": "https://i-glocal.com/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i-glocal.com/aboutus/member",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 475,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i-glocal.com/aboutus",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i-glocal.com/aboutus/related-company",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i-glocal.com/aboutus/office",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i-glocal.com/aboutus/mvv",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i-glocal.com/aboutus/message",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i-glocal.com/aboutus/company-profile",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i-glocal.com/en/aboutus/member",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4251,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://i-glocal.com/vi/aboutus/member",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 4082,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "môi trường": 2,
+        "bảo vệ": 4,
+        "nước": 8
+      }
+    },
+    {
+      "url": "https://i-glocal.com/en/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i-glocal.com/vi/aboutus",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 177,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i-glocal.com/en/aboutus/related-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i-glocal.com/vi/aboutus/related-company",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 174,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://i-glocal.com/en/aboutus/office",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

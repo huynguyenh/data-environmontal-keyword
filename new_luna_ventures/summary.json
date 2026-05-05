@@ -1,0 +1,104 @@
+{
+  "company_url": "https://newlunaventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://newlunaventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2664,
+  "env_word_count": 40,
+  "env_orientation_raw": "1.50%",
+  "env_hits_breakdown": {
+    "sustainable": 11,
+    "environment": 4,
+    "water": 2,
+    "energy": 7,
+    "sustainability": 2,
+    "environmental": 8,
+    "natural": 4,
+    "waterways": 1,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://newlunaventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1102,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "environment": 1,
+        "water": 2,
+        "energy": 3,
+        "sustainability": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://newlunaventures.com/values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 4
+      }
+    },
+    {
+      "url": "https://newlunaventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "natural": 4,
+        "environment": 1,
+        "environmental": 2,
+        "energy": 4,
+        "waterways": 1
+      }
+    },
+    {
+      "url": "https://newlunaventures.com/library",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://newlunaventures.com/connect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newlunaventures.com/learn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://newlunaventures.com/operational-support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

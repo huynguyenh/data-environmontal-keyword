@@ -1,0 +1,199 @@
+{
+  "company_url": "https://www.stag.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://stag.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 15646,
+  "env_word_count": 78,
+  "env_orientation_raw": "0.50%",
+  "env_hits_breakdown": {
+    "hệ sinh thái": 2,
+    "bền vững": 35,
+    "bảo vệ": 11,
+    "nước": 17,
+    "môi trường": 7,
+    "phát triển bền vững": 2,
+    "độc hại": 1,
+    "rác": 1,
+    "phân bón": 2
+  },
+  "pages": [
+    {
+      "url": "https://stag.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 616,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 2,
+        "bền vững": 6,
+        "bảo vệ": 1,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://stag.vn/about",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1015,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "bền vững": 8,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://stag.vn/futureflex",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 564,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1,
+        "môi trường": 2,
+        "bền vững": 5,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://stag.vn/app",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 89,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "bền vững": 2
+      }
+    },
+    {
+      "url": "https://stag.vn/bao-mat",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2722,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "bền vững": 1,
+        "bảo vệ": 6
+      }
+    },
+    {
+      "url": "https://stag.vn/dieu-khoan",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 4356,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "bền vững": 1,
+        "độc hại": 1,
+        "bảo vệ": 1,
+        "nước": 4,
+        "rác": 1
+      }
+    },
+    {
+      "url": "https://stag.vn/khoa-hoc",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 250,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bền vững": 1
+      }
+    },
+    {
+      "url": "https://stag.vn/blog",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2136,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1,
+        "môi trường": 1,
+        "bền vững": 2,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://stag.vn/ung-dung-stag-invest",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 539,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "bền vững": 3,
+        "bảo vệ": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://stag.vn/dau-tu-quy-etf",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 814,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "bền vững": 2,
+        "bảo vệ": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://stag.vn/dau-tu-quy-mo",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 669,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "bền vững": 3,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://stag.vn/etfs",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 396,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://stag.vn/funds",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 458,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bền vững": 1
+      }
+    },
+    {
+      "url": "https://stag.vn/fund-managers",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stag.vn/stocks",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 831,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "phân bón": 2,
+        "nước": 2
+      }
+    }
+  ]
+}

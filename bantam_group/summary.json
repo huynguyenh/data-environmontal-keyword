@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.bantamgroup.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bantamgroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8681,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "energy": 3,
+    "water": 1,
+    "emits": 1
+  },
+  "pages": [
+    {
+      "url": "https://bantamgroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 994,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bantamgroup.com/about-us/affiliations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bantamgroup.com/about-us/grandvizier",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 562,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bantamgroup.com/about-us/bio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bantamgroup.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 353,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bantamgroup.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 700,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bantamgroup.com/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 564,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bantamgroup.com/about/affiliations/index.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bantamgroup.com/work-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bantamgroup.com/bantam-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bantamgroup.com/grandvizier",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 562,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bantamgroup.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 584,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://bantamgroup.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2407,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emits": 1
+      }
+    },
+    {
+      "url": "https://bantamgroup.com/joe-caruso",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bantamgroup.com/2017/08/25/cake",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

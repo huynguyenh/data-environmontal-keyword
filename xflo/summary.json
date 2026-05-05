@@ -1,0 +1,204 @@
+{
+  "company_url": "https://www.xflo.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://xflo.io/"
+  },
+  "translated": 0,
+  "total_word_count": 12684,
+  "env_word_count": 100,
+  "env_orientation_raw": "0.79%",
+  "env_hits_breakdown": {
+    "sustainable": 13,
+    "wasted": 2,
+    "environment": 11,
+    "sustainability": 15,
+    "air": 1,
+    "environments": 4,
+    "natural": 3,
+    "waste": 14,
+    "wastage": 1,
+    "eco-friendly": 4,
+    "carbon": 3,
+    "energy": 5,
+    "environmental": 12,
+    "environmentally": 1,
+    "emissions": 2,
+    "recyclable": 1,
+    "energy-efficient": 1,
+    "recycling": 3,
+    "conservation": 1,
+    "contamination": 2,
+    "ecologically": 1
+  },
+  "pages": [
+    {
+      "url": "https://xflo.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 503,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xflo.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://xflo.io/platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 536,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xflo.io/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xflo.io/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xflo.io/integrations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xflo.io/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 878,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://xflo.io/early-access",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xflo.io/blog/cut-invoice-processing-costs-insights-and-automation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 540,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xflo.io/blog/maximize-sales-top-channels-for-supply-chain-success",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 950,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://xflo.io/blog/overcoming-barriers-to-successful-ai-adoption-in-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://xflo.io/blog/436",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1495,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://xflo.io/blog/addressing-pharmaceutical-supply-chain-challenges-with-ai-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2047,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "natural": 2,
+        "waste": 2,
+        "wastage": 1
+      }
+    },
+    {
+      "url": "https://xflo.io/blog/comparing-supply-chain-management-in-asia-usa-and-europe-key-differences-explained",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2160,
+      "env_hits_count": 58,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "waste": 7,
+        "environment": 3,
+        "sustainability": 10,
+        "eco-friendly": 4,
+        "carbon": 3,
+        "energy": 2,
+        "environments": 3,
+        "environmental": 9,
+        "environmentally": 1,
+        "emissions": 2,
+        "recyclable": 1,
+        "energy-efficient": 1,
+        "recycling": 3,
+        "conservation": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://xflo.io/blog/how-ai-powered-workflow-automation-enhances-inventory-management-in-food-manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2088,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "waste": 5,
+        "contamination": 2,
+        "energy": 3,
+        "sustainable": 4,
+        "environmental": 3,
+        "sustainability": 3,
+        "ecologically": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

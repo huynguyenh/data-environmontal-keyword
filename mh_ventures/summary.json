@@ -1,0 +1,179 @@
+{
+  "company_url": "https://www.mhventures.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mhventures.io/"
+  },
+  "translated": 0,
+  "total_word_count": 7511,
+  "env_word_count": 115,
+  "env_orientation_raw": "1.53%",
+  "env_hits_breakdown": {
+    "energy": 77,
+    "environments": 1,
+    "environment": 2,
+    "solar": 11,
+    "climate": 1,
+    "sustainable": 2,
+    "environmental": 2,
+    "carbon": 7,
+    "air": 2,
+    "water": 1,
+    "environmentally-friendly": 1,
+    "energy-efficient": 1,
+    "emissions": 1,
+    "recycling": 6
+  },
+  "pages": [
+    {
+      "url": "https://mhventures.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mhventures.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mhventures.io/brand-guidelines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 545,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mhventures.io/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mhventures.io/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://mhventures.io/advisory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mhventures.io/funds1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mhventures.io/validator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mhventures.io/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mhventures.io/institutional-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 453,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://mhventures.io/funds2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mhventures.io/marketmaking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mhventures.io/insights/pharos-secures-8m-in-seed-funding-to-accelerate-development-of-its-ultra-fast-full-stack-parallel-layer-1-blockchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 528,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mhventures.io/insights/depin-research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1164,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mhventures.io/insights/crypto-x-energy-research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1853,
+      "env_hits_count": 106,
+      "env_hits_breakdown": {
+        "energy": 71,
+        "solar": 11,
+        "climate": 1,
+        "sustainable": 2,
+        "environmental": 2,
+        "carbon": 7,
+        "air": 2,
+        "water": 1,
+        "environmentally-friendly": 1,
+        "energy-efficient": 1,
+        "emissions": 1,
+        "recycling": 6
+      }
+    }
+  ]
+}

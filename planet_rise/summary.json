@@ -1,0 +1,238 @@
+{
+  "company_url": "https://www.planetrise.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 5997,
+  "env_word_count": 252,
+  "env_orientation_raw": "4.20%",
+  "env_hits_breakdown": {
+    "sustainable": 49,
+    "climate": 48,
+    "emissions": 28,
+    "energy": 37,
+    "sustainability": 18,
+    "water": 14,
+    "conserve": 1,
+    "air": 12,
+    "pollution": 5,
+    "carbon": 11,
+    "solar-powered": 2,
+    "solar": 5,
+    "toxic": 1,
+    "waste": 5,
+    "conserving": 3,
+    "environment": 6,
+    "natural": 1,
+    "environmental": 2,
+    "environmentally": 1,
+    "wastewater": 3
+  },
+  "pages": [
+    {
+      "url": "https://planetrise.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 642,
+      "env_hits_count": 42,
+      "env_hits_breakdown": {
+        "sustainable": 13,
+        "climate": 8,
+        "emissions": 4,
+        "energy": 6,
+        "sustainability": 1,
+        "water": 3,
+        "conserve": 1,
+        "air": 1,
+        "pollution": 1,
+        "carbon": 2,
+        "solar-powered": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://planetrise.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2061,
+      "env_hits_count": 72,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "climate": 16,
+        "energy": 10,
+        "water": 3,
+        "air": 4,
+        "sustainable": 9,
+        "pollution": 1,
+        "toxic": 1,
+        "emissions": 6,
+        "waste": 2,
+        "solar": 1,
+        "carbon": 1,
+        "conserving": 1,
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://planetrise.com/portfolios/better-bite",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://planetrise.com/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "solar-powered": 1,
+        "climate": 6,
+        "solar": 1,
+        "energy": 2,
+        "sustainable": 2,
+        "emissions": 1,
+        "natural": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://planetrise.com/portfolios/ampd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 6,
+        "air": 1,
+        "pollution": 1,
+        "carbon": 1,
+        "emissions": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://planetrise.com/blog",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://planetrise.com/portfolios/capture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "emissions": 2,
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://planetrise.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 900,
+      "env_hits_count": 72,
+      "env_hits_breakdown": {
+        "energy": 12,
+        "air": 6,
+        "pollution": 2,
+        "emissions": 12,
+        "carbon": 2,
+        "sustainable": 18,
+        "climate": 6,
+        "water": 4,
+        "waste": 2,
+        "sustainability": 2,
+        "solar": 2,
+        "environmental": 2,
+        "conserving": 2
+      }
+    },
+    {
+      "url": "https://planetrise.com/portfolios/wavemaker-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://planetrise.com/portfolios/circular",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://planetrise.com/portfolios/eco-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environmentally": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://planetrise.com/portfolios/fairventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://planetrise.com/portfolios/hydroleap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "water": 4,
+        "wastewater": 3
+      }
+    },
+    {
+      "url": "https://planetrise.com/portfolios/iix",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://planetrise.com/portfolios/intensel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "climate": 10,
+        "energy": 1
+      }
+    }
+  ]
+}

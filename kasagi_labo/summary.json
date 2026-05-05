@@ -1,0 +1,72 @@
+{
+  "company_url": "https://www.kasagilabo.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kasagilabo.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4022,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "preserving": 1,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://kasagilabo.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1421,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kasagilabo.com/old-home-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 987,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kasagilabo.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kasagilabo.com/news/1-kasagi-labo-announces-exclusive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 436,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kasagilabo.com/news/2-kasagi-labo-secures-us12",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 562,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kasagilabo.com/news/naz-studio-premieres-special-kid-factory-trailer-and-launches-interactive-experience-at-anime-expo-2024-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 543,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

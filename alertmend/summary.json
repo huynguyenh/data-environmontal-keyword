@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.alertmend.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://alertmend.io/"
+  },
+  "translated": 0,
+  "total_word_count": 30086,
+  "env_word_count": 51,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "environments": 32,
+    "waste": 2,
+    "environment-scoped": 1,
+    "sustainable": 1,
+    "environment": 8,
+    "carbon": 2,
+    "natural": 4,
+    "wasted": 1
+  },
+  "pages": [
+    {
+      "url": "https://alertmend.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2556,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "waste": 1,
+        "environment-scoped": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://alertmend.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 359,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alertmend.io/blogs/Debugging-Kubernetes-Admission-Webhooks.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 498,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alertmend.io/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alertmend.io/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17329,
+      "env_hits_count": 38,
+      "env_hits_breakdown": {
+        "environments": 27,
+        "environment": 6,
+        "carbon": 2,
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://alertmend.io/blogs/Error-Kv-Get-Failed-503-Service-Temporarily-Unavailable.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 869,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://alertmend.io/blogs/DNS-Resolution-Failures-in-Kubernetes.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1071,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alertmend.io/blogs/Kubernetes-Service-Discovery-Failures.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1197,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alertmend.io/blogs/Debugging-Kubernetes-OOMKilled-(Exit-Code-137)-Causes-and-Solutions.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1000,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alertmend.io/auto-remediation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 846,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alertmend.io/kubernetes-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 849,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://alertmend.io/on-call-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 838,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alertmend.io/kubernetes-cost-optimization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 839,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://alertmend.io/blogs/Errimagepull.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 886,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://alertmend.io/blogs/Error-Remote-Origin-Already-Exists-1.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 855,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    }
+  ]
+}

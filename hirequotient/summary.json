@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.hirequotient.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hirequotient.com/"
+  },
+  "translated": 0,
+  "total_word_count": 14217,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "natural": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://hirequotient.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1424,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://hirequotient.com/company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hirequotient.com/client-love/Roy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 906,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hirequotient.com/easysource-privacy-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1782,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://hirequotient.com/client-love/Ann",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1086,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hirequotient.com/client-love/Niki",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hirequotient.com/client-love/Kate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hirequotient.com/client-love/Michael",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1319,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hirequotient.com/client-love/Christine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1458,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hirequotient.com/client-love/Hank",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 946,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hirequotient.com/client-love/Jeff-Doris",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 998,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hirequotient.com/company/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hirequotient.com/dei-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hirequotient.com/easysource-terms-of-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2569,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hirequotient.com/products",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "company_url": "https://www.avalabs.org",
+  "crawl_status": "success",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://avalabs.org/"
+  },
+  "translated": 0,
+  "total_word_count": 7258,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://avalabs.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avalabs.org/whitepapers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avalabs.org/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avalabs.org/api-and-data-terms-of-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avalabs.org/beta-version-testing-terms-conditions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1390,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://avalabs.org/important-notice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1039,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avalabs.org/sponsorship-terms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1499,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avalabs.org/email-subscription-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avalabs.org/subscribe-core",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avalabs.org/subscription-confirmed-core",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avalabs.org/optout-confirmation-core",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avalabs.org/subscription-confirmation-email",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avalabs.org/opt-out-core-memecoin-month-notifications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

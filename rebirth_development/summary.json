@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.rebirthdevelopment.nl",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://rebirthdevelopment.nl/"
+  },
+  "translated": 0,
+  "total_word_count": 3732,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "natural": 1,
+    "environment": 2,
+    "waterman": 3,
+    "environmental": 1,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://rebirthdevelopment.nl/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 775,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 801,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waterman": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/projects/central-parkstraat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/projects/acaciastraat-fahrenheitstraat-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/vacancies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/projects/loosduinse-hoofdstraat-315",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/?page_id=24",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/rebirth-secures-full-acquisition-of-baia-vista-ground",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/sami-verde-enters-pre-launch-phase",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/projects/zeekant-107-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 181,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/projects/havenplein",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 126,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebirthdevelopment.nl/projects/baia-vista-residence-curacao",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

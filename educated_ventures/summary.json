@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.educatedventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://educatedventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3124,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://educatedventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://educatedventures.com/template/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 466,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://educatedventures.com/template/style-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://educatedventures.com/404",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://educatedventures.com/template/license",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://educatedventures.com/template/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

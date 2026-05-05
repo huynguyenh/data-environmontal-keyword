@@ -1,0 +1,202 @@
+{
+  "company_url": "https://wavescantech.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wavescantech.org/"
+  },
+  "translated": 0,
+  "total_word_count": 6899,
+  "env_word_count": 138,
+  "env_orientation_raw": "2.00%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environments": 6,
+    "energy": 38,
+    "environment": 71,
+    "preserves": 1,
+    "water": 19,
+    "carbon": 2
+  },
+  "pages": [
+    {
+      "url": "https://wavescantech.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 256,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environments": 1,
+        "energy": 2,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://wavescantech.org/built-environment-pfi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 736,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "preserves": 1,
+        "energy": 3,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://wavescantech.org/built-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 8,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://wavescantech.org/built-environment-psi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 831,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "water": 9,
+        "energy": 3,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://wavescantech.org/built-environment-restoration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "water": 1,
+        "energy": 3,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://wavescantech.org/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 475,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://wavescantech.org/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://wavescantech.org/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://wavescantech.org/scanner-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environment": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://wavescantech.org/use-cases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "energy": 5,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://wavescantech.org/o",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://wavescantech.org/scanning-systems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 474,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://wavescantech.org/energy-sector",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 883,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "energy": 12,
+        "environments": 1,
+        "water": 8,
+        "carbon": 2,
+        "environment": 7
+      }
+    },
+    {
+      "url": "https://wavescantech.org/thanks-sabic-for-hosting-our-wavescan-team-and-allowing-us-to-showcase-our-technological-solution-in-saudi-arabia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://wavescantech.org/product-spec-sheet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 446,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "energy": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "company_url": "https://www.node.capital",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://node.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 62880,
+  "env_word_count": 83,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "eroding": 1,
+    "preserving": 5,
+    "natural": 7,
+    "erosion": 1,
+    "erodes": 1,
+    "environment": 16,
+    "sustainable": 13,
+    "air": 6,
+    "sustainability": 6,
+    "environments": 7,
+    "wasteful": 2,
+    "climate": 4,
+    "energy": 5,
+    "conserving": 1,
+    "emission": 2,
+    "erode": 1,
+    "waters": 3,
+    "preserve": 1,
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://node.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 858,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "eroding": 1
+      }
+    },
+    {
+      "url": "https://node.capital/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://node.capital/blog/the-battle-against-airdrop-sybil-attacks-insights-from-layerzero-and-ether-fi-strategies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11023,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "natural": 1,
+        "erosion": 1,
+        "erodes": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://node.capital/research/part-1-tokenomics-the-engine-the-fuel-and-the-generator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2266,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://node.capital/research/airdropping-some-truths",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8238,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "air": 3,
+        "sustainability": 2,
+        "natural": 1,
+        "environment": 1,
+        "environments": 1,
+        "wasteful": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://node.capital/research",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://node.capital/research/part-2-tokenomics-the-builders-handbook",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2830,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "conserving": 1,
+        "environment": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://node.capital/blog/abstracadabra-the-liquid-restaking-over",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7583,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environments": 1,
+        "natural": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://node.capital/blog/move-fast-and-build-things-the-sui-suite-of-innovations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10620,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "environment": 8,
+        "environments": 4,
+        "natural": 1,
+        "sustainable": 5,
+        "preserving": 1,
+        "sustainability": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://node.capital/blog/airdropping-some-truths",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8238,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "air": 3,
+        "sustainability": 2,
+        "natural": 1,
+        "environment": 1,
+        "environments": 1,
+        "wasteful": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://node.capital/blog/from-money-legos-to-castles-the-crypto-superapp-race-has-begun",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4685,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "erode": 1,
+        "sustainable": 3,
+        "natural": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://node.capital/blog/the-goldfish-who-got-rugged",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 922,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "waters": 2,
+        "sustainable": 2,
+        "preserve": 1,
+        "sustainability": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://node.capital/blog/rebirth-of-privacy-a-new-beginning-to-end-to-end-encryption",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2259,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://node.capital/blog/guardians-of-the-chains-how-fortas-bots-protect-blockchains-with-their-new-incentive-structure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1596,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://node.capital/blog/control-yourself-the-key-to-keeping-the-world-computer-running",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1463,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

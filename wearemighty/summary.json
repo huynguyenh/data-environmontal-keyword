@@ -1,0 +1,54 @@
+{
+  "company_url": "https://www.wearemighty.ai",
+  "crawl_status": "partial",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wearemighty.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 6053,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environments": 6,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://wearemighty.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5306,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environments": 6,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://wearemighty.ai/games",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 677,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearemighty.ai/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearemighty.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

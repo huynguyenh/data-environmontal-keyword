@@ -1,0 +1,137 @@
+{
+  "company_url": "https://www.dacm.io",
+  "crawl_status": "success",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dacm.io/"
+  },
+  "translated": 0,
+  "total_word_count": 9114,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "watershed": 1,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://dacm.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dacm.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://dacm.io/dacm-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dacm.io/insights-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dacm.io/crypto-current",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 911,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dacm.io/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dacm.io/in-the-media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dacm.io/our-funds-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dacm.io/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dacm.io/insights?offset=1760059500454",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1778,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "watershed": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://dacm.io/insights?offset=1759283940254&reversePaginate=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dacm.io/insights?offset=1737004020279",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dacm.io/insights?offset=1723096800191&reversePaginate=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dacm.io/insights?offset=1771216859489&reversePaginate=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

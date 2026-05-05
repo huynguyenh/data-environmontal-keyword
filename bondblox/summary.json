@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.bondblox.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bondblox.com:443/"
+  },
+  "translated": 0,
+  "total_word_count": 22988,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "carbon": 1,
+    "energy": 5,
+    "sustainable": 1,
+    "sustainability": 1,
+    "water": 2,
+    "air": 2
+  },
+  "pages": [
+    {
+      "url": "https://bondblox.com:443/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 665,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondblox.com:443/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 414,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondblox.com:443/all-featured-articles/what-is-bondblox-how-it-works",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 737,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondblox.com:443/features/portfolio-manager",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1501,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondblox.com:443/features/bond-screener",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 677,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondblox.com:443/trade-bonds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondblox.com:443/trade-bonds/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondblox.com:443/trade-bonds/buy-us-treasuries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondblox.com:443/trade-bonds/market-information/notices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1438,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondblox.com:443/announcements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondblox.com:443/trade-bonds/market-information/member-directory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bondblox.com:443/bond-market/search-bond",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11744,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "energy": 2,
+        "sustainable": 1,
+        "sustainability": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://bondblox.com:443/bond-market/Adani-Transmission-Ltd-XS1391575161",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bondblox.com:443/trade-bonds/live-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2322,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 2,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://bondblox.com:443/bond-investing-basics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

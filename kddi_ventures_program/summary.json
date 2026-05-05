@@ -1,0 +1,181 @@
+{
+  "company_url": "https://sg.kddi.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kr.kddi.com/en/",
+    "ja": "https://kr.kddi.com/ja/",
+    "zh": "https://tw.kddi.com/zh_tw/",
+    "fr": "https://www.fr.kddi.com/fr/",
+    "de": "https://www.de.kddi.com/de/",
+    "ko": "https://kr.kddi.com/ko/",
+    "vi": "https://vn.kddi.com/vi/",
+    "id": "https://id.kddi.com/id/",
+    "th": "https://th.kddi.com/th/"
+  },
+  "translated": 0,
+  "total_word_count": 8544,
+  "env_word_count": 46,
+  "env_orientation_raw": "0.54%",
+  "env_hits_breakdown": {
+    "environment": 36,
+    "carbon": 2,
+    "environmental": 1,
+    "environments": 6,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://sg.kddi.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 660,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://sg.kddi.com/en/aboutkddi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 505,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://sg.kddi.com/ja/aboutkddi",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sg.kddi.com/en/needs-Industries/needs/secure-platform/ot-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1067,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "environment": 10,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://sg.kddi.com/en/needs-Industries/needs/it-governance/it-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1300,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://sg.kddi.com/en/needs-Industries/needs/dx/smart-factory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sg.kddi.com/en/services/datacenter/global-datacenter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sg.kddi.com/en/services/office-it",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sg.kddi.com/en/searchresult?query=managed%20service&start=0&count=10&group=sg-en&site=27OHV90L&charset=utf-8&category=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sg.kddi.com/en/services/security/total_security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 507,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://sg.kddi.com/en/services/security/global-managed",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 851,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://sg.kddi.com/en/services/office-factory-relocation/office",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 725,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environment": 8,
+        "environments": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://sg.kddi.com/en/needs-Industries/needs/office-launch-relocation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://sg.kddi.com/en/needs-Industries/industries/Trade",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://sg.kddi.com/en/needs-Industries/needs/work-style-change/smart-offices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 735,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "environments": 1
+      }
+    }
+  ]
+}

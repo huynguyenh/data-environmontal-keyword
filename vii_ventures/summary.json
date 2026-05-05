@@ -1,0 +1,64 @@
+{
+  "company_url": "https://viiventures.co",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 769,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.78%",
+  "env_hits_breakdown": {
+    "sustainable": 4,
+    "energy": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://viiventures.co/about/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://viiventures.co/our-vision/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 142,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://viiventures.co/the-team/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://viiventures.co/portfolio/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://viiventures.co/news/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

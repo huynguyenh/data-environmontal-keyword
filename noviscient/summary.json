@@ -1,0 +1,141 @@
+{
+  "company_url": "https://www.noviscient.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 8097,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://noviscient.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1662,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://noviscient.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 643,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://noviscient.com/alpha-partner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 598,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://noviscient.com/blog?00adfdda_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 948,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://noviscient.com/blog?00adfdda_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 643,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://noviscient.com/blog?00adfdda_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://noviscient.com/blog/fairlight-capital-partners-takes-strategic-stake-in-noviscient",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://noviscient.com/tags/fintech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 451,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://noviscient.com/tags/fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://noviscient.com/blog/real-time-information-and-transparency-through-digital-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 596,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://noviscient.com/blog/navigating-investment-strategies-seeking-alpha-or-embracing-beta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 697,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://noviscient.com/tags/alpha",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://noviscient.com/tags/investor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://noviscient.com/tags/pure-alpha",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://noviscient.com/tags/hedge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "company_url": "https://celo.org",
+  "crawl_status": "partial",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://celo.org/"
+  },
+  "translated": 0,
+  "total_word_count": 10172,
+  "env_word_count": 62,
+  "env_orientation_raw": "0.61%",
+  "env_hits_breakdown": {
+    "carbon": 27,
+    "climate": 13,
+    "emissions": 12,
+    "natural": 3,
+    "ecological": 3,
+    "sustainable": 3,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://celo.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2769,
+      "env_hits_count": 50,
+      "env_hits_breakdown": {
+        "carbon": 26,
+        "climate": 12,
+        "emissions": 12
+      }
+    },
+    {
+      "url": "https://celo.org/vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 672,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "ecological": 3,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://celo.org/whitepapers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://celo.org/audits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://celo.org/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://celo.org/builders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2574,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://celo.org/brand-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 417,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://celo.org/security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://celo.org/code-of-conduct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 815,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://celo.org/user-agreement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1505,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://celo.org/agent-visa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://celo.org/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

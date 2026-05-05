@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.openmarkets.com.au",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://openmarkets.com.au/"
+  },
+  "translated": 0,
+  "total_word_count": 11322,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://openmarkets.com.au/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1316,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://openmarkets.com.au/about/defi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://openmarkets.com.au/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 857,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://openmarkets.com.au/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://openmarkets.com.au/brokerage-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://openmarkets.com.au/corporate-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 770,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://openmarkets.com.au/risk-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://openmarkets.com.au/fintech-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 932,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://openmarkets.com.au/retail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://openmarkets.com.au/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://openmarkets.com.au/trading-terminal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 683,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://openmarkets.com.au/financial-advisers-wealth-managers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://openmarkets.com.au/execution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://openmarkets.com.au/wealth-management-saas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 475,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://openmarkets.com.au/pw-car",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 632,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "company_url": "https://www.microventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://microventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 15031,
+  "env_word_count": 72,
+  "env_orientation_raw": "0.48%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "environment": 5,
+    "sustainable": 18,
+    "environmental": 21,
+    "sustainability": 12,
+    "recycled": 2,
+    "waste": 5,
+    "conservation": 1,
+    "energy": 3,
+    "climate": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://microventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microventures.com/about/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microventures.com/title-iii-of-the-jobs-act-the-impact-on-investors-and-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 980,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microventures.com/three-questions-we-ask-about-historical-financials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 645,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microventures.com/the-initial-public-offering-landscape-what-investors-need-to-know-about-an-ipo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1598,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microventures.com/the-ai-investment-boom-impact-on-venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1037,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://microventures.com/beyond-profit-achieving-sustainable-entrepreneurship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1030,
+      "env_hits_count": 38,
+      "env_hits_breakdown": {
+        "sustainable": 15,
+        "environmental": 7,
+        "sustainability": 9,
+        "recycled": 2,
+        "waste": 3,
+        "conservation": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://microventures.com/the-digital-frontier-impact-of-technology-on-venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1178,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environmental": 2,
+        "sustainability": 2,
+        "sustainable": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://microventures.com/the-impact-of-private-market-investing-on-public-markets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1076,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microventures.com/impact-of-digitalization-on-private-markets-and-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microventures.com/impact-of-covid-19-on-private-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1000,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://microventures.com/ai-impact-on-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1048,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://microventures.com/investment-strategies-ethical-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1080,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1,
+        "environmental": 10,
+        "sustainability": 1,
+        "waste": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://microventures.com/how-to-talk-about-your-crowdfunding-raise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1309,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://microventures.com/how-government-grants-and-incentives-impact-private-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1261,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "energy": 1
+      }
+    }
+  ]
+}

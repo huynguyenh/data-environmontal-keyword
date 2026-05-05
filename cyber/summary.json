@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.cyber.co",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cyber.co/"
+  },
+  "translated": 0,
+  "total_word_count": 9277,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "environments": 2,
+    "water": 1,
+    "preserves": 1,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://cyber.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://cyber.co/bridge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyber.co/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 930,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyber.co/article/more-about-cyber-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 693,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://cyber.co/article/what-is-a-social-graph-and-what-people-get-wrong-about-them",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1628,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://cyber.co/mint",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyber.co/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1581,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyber.co/stake",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyber.co/restaking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyber.co/cyber-id",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyber.co/article/sunsetting-cyber-wallet-and-passkey-wallet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 765,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyber.co/article/cyber-foundation-welcomes-enlightify-inc-20m-investment-in-cyber",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 297,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyber.co/article/cyber-joins-the-crypto-ai-benchmark-alliance-caiba",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1218,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyber.co/article/reflecting-on-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 863,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyber.co/article/own-your-identity-with-cyberid",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 505,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserves": 1,
+        "preserving": 1
+      }
+    }
+  ]
+}

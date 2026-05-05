@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.nittsu.co.jp",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://nittsu.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 527,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://nittsu.co.jp/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 527,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nittsu.co.jp/about/j-7b.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nittsu.co.jp/about/trans_safety_mng.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nittsu.co.jp/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

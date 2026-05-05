@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.thrixen.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thrixen.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5113,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://thrixen.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thrixen.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thrixen.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 711,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thrixen.com/copy-of-home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thrixen.com/privace-and-data-protection-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1812,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thrixen.com/data-protection-notice-for-job-applicant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2036,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

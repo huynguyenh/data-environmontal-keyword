@@ -1,0 +1,196 @@
+{
+  "company_url": "https://www.apollo.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://apollo.com/"
+  },
+  "translated": 0,
+  "total_word_count": 18320,
+  "env_word_count": 222,
+  "env_orientation_raw": "1.21%",
+  "env_hits_breakdown": {
+    "sustainability": 145,
+    "sustainable": 30,
+    "energy": 25,
+    "environmental": 4,
+    "climate": 6,
+    "emissions": 8,
+    "waste": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://apollo.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1265,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "sustainable": 3,
+        "energy": 4,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://apollo.com/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1297,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://apollo.com/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1725,
+      "env_hits_count": 67,
+      "env_hits_breakdown": {
+        "sustainability": 35,
+        "sustainable": 14,
+        "climate": 2,
+        "energy": 10,
+        "emissions": 4,
+        "environmental": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://apollo.com/aboutus/apollo-history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2069,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "sustainable": 2,
+        "energy": 5,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://apollo.com/impact/transparency-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1289,
+      "env_hits_count": 50,
+      "env_hits_breakdown": {
+        "sustainability": 23,
+        "sustainable": 11,
+        "energy": 5,
+        "emissions": 4,
+        "climate": 3,
+        "environment": 1,
+        "environmental": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://apollo.com/aboutus/leadership-and-people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5860,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 7
+      }
+    },
+    {
+      "url": "https://apollo.com/impact/expanding-opportunity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 894,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://apollo.com/impact/the-apollo-opportunity-foundation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 998,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 9
+      }
+    },
+    {
+      "url": "https://apollo.com/aboutus/leadership-and-people/marcus-villanueva",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 6
+      }
+    },
+    {
+      "url": "https://apollo.com/aboutus/leadership-and-people/amit-joshi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 6
+      }
+    },
+    {
+      "url": "https://apollo.com/aboutus/leadership-and-people/cory-calvert",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 6
+      }
+    },
+    {
+      "url": "https://apollo.com/aboutus/leadership-and-people/vikram-kavthekar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 6
+      }
+    },
+    {
+      "url": "https://apollo.com/aboutus/leadership-and-people/angelo-lombardo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 458,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 6
+      }
+    },
+    {
+      "url": "https://apollo.com/aboutus/leadership-and-people/lixian-liu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 6
+      }
+    },
+    {
+      "url": "https://apollo.com/aboutus/leadership-and-people/nancy-de-liban",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 543,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "company_url": "https://canopusadvisors.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://canopusadvisors.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2870,
+  "env_word_count": 42,
+  "env_orientation_raw": "1.46%",
+  "env_hits_breakdown": {
+    "sustainable": 9,
+    "solar-powered": 2,
+    "environment": 3,
+    "waste": 2,
+    "carbon": 1,
+    "air": 5,
+    "water": 2,
+    "wastewater": 2,
+    "natural": 2,
+    "environmental": 2,
+    "eco-friendly": 1,
+    "emissions": 1,
+    "energy": 7,
+    "conserving": 1,
+    "sustainability": 1,
+    "solar": 1
+  },
+  "pages": [
+    {
+      "url": "https://canopusadvisors.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://canopusadvisors.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://canopusadvisors.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://canopusadvisors.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2564,
+      "env_hits_count": 39,
+      "env_hits_breakdown": {
+        "solar-powered": 2,
+        "environment": 3,
+        "waste": 2,
+        "sustainable": 6,
+        "carbon": 1,
+        "air": 5,
+        "water": 2,
+        "wastewater": 2,
+        "natural": 2,
+        "environmental": 2,
+        "eco-friendly": 1,
+        "emissions": 1,
+        "energy": 7,
+        "conserving": 1,
+        "sustainability": 1,
+        "solar": 1
+      }
+    }
+  ]
+}

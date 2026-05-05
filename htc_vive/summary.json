@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.vive.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ko",
+  "languages_available": {
+    "en": "https://www.vive.com/uk/",
+    "fr": "https://www.vive.com/ca-fr/",
+    "ru": "https://www.vive.com/cis/",
+    "zh": "https://www.vive.com/tw/",
+    "ko": "https://www.vive.com/kr/",
+    "de": "https://www.vive.com/de/",
+    "uk": "https://www.vive.com/ua/",
+    "ar": "https://www.vive.com/mea-ar/",
+    "ja": "https://www.vive.com/jp/"
+  },
+  "translated": 0,
+  "total_word_count": 1419,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://vive.com/sea",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/camtrack/category_howto/about-vive-mars-camtrack.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/cosmos-elite/category_howto/about-the-base-stations.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/cosmos-elite/category_howto/about-the-controllers.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/cosmos-elite/category_howto/about-the-converter.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/cosmos-elite/category_howto/about-the-headset.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/cosmos/category_howto/about-the-controllers.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/cosmos/category_howto/about-the-converter.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/cosmos/category_howto/about-the-headset.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/cosmos/category_howto/about-the-link-box.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/cosmos/category_howto/does-vive-store-my-room-or-environment-image.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/facial-tracker/category_howto/about-the-tracker.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/flow/category_howto/about-cleaning-and-sanitizing.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/flow/category_howto/about-phone-controller.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vive.com/kr/support/flow/category_howto/about-vive-flow.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 136,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

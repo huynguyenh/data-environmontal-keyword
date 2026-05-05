@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.paracrinetherapeutics.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://paracrinetherapeutics.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4937,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "purification": 1,
+    "toxicity": 2
+  },
+  "pages": [
+    {
+      "url": "https://paracrinetherapeutics.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 770,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/our-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/our-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 497,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/product/paracrine-therapeutics-exosomes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "purification": 1
+      }
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/board-advisors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 649,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/liver-injury",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1854,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "toxicity": 2
+      }
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/rheumatoid-arthritis-ra",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/psoriasis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/nonalcoholic-steatohepatitis-nash",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/graft-versus-host-disease-gvhd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/shop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/leadership",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/osteoarthritis-oa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paracrinetherapeutics.com/publication",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

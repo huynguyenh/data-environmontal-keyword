@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.oxfordbiodynamics.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://oxfordbiodynamics.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7581,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "natural": 2,
+    "environment": 1,
+    "toxicity": 1
+  },
+  "pages": [
+    {
+      "url": "https://oxfordbiodynamics.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 454,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/about-us/leadership-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 644,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/about-us/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 921,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/about-us/historical-timeline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 506,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/about-us/advisory-panel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 500,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/products-services/specimen-submission-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/media-center/in-the-news/detail/24488/what-your-psa-test-says-about-your-prostate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/about/a29134632/about-mens-health",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/episwitch-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/products-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 646,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/investors/company-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/products-services/episwitch-cirt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 728,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxfordbiodynamics.com/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 392,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

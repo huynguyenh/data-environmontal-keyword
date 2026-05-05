@@ -1,0 +1,186 @@
+{
+  "company_url": "https://www.heliosinvestment.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://heliosinvestment.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7726,
+  "env_word_count": 71,
+  "env_orientation_raw": "0.92%",
+  "env_hits_breakdown": {
+    "climate": 28,
+    "environmental": 1,
+    "sustainable": 4,
+    "energy": 27,
+    "preserves": 1,
+    "waste": 2,
+    "natural": 1,
+    "fertilizers": 1,
+    "fertilizer": 1,
+    "solar": 2,
+    "environment": 2,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://heliosinvestment.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://heliosinvestment.com/our-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://heliosinvestment.com/investments/impact-oil-and-gas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://heliosinvestment.com/value-creation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "preserves": 1,
+        "waste": 2,
+        "energy": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://heliosinvestment.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 201,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://heliosinvestment.com/strategies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://heliosinvestment.com/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2825,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "energy": 19,
+        "natural": 1,
+        "fertilizers": 1,
+        "fertilizer": 1,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://heliosinvestment.com/our-firm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 685,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://heliosinvestment.com/strategies/helios-private-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 813,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://heliosinvestment.com/statement-re-possible-offer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://heliosinvestment.com/strategies/helios-digital-ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 782,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://heliosinvestment.com/strategies/seven-rivers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://heliosinvestment.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://heliosinvestment.com/strategies/helios-climate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 459,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "climate": 17,
+        "carbon": 1,
+        "energy": 4,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://heliosinvestment.com/investments/tema-lng-terminal-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

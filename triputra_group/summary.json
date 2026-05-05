@@ -1,0 +1,154 @@
+{
+  "company_url": "https://triputra-group.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://triputra-group.com/",
+    "en": "https://triputra-group.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 3157,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.32%",
+  "env_hits_breakdown": {
+    "energy": 8,
+    "environment": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://triputra-group.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 181,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://triputra-group.com/bisnis/trading-services",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://triputra-group.com/give-back-to-the-nation/yayasan-aa-rachmat",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://triputra-group.com/bisnis/energy",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://triputra-group.com/give-back-to-the-nation/pendidikan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://triputra-group.com/bisnis/education",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://triputra-group.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://triputra-group.com/ruang-untuk-tumbuh/culture-development-program",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://triputra-group.com/bisnis/agribusiness",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://triputra-group.com/ruang-untuk-tumbuh/collaboration-program",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://triputra-group.com/give-back-to-the-nation/sosial",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://triputra-group.com/ruang-untuk-tumbuh/gradual-leadership-development-program",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://triputra-group.com/give-back-to-the-nation/dana-pensiun",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://triputra-group.com/join-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://triputra-group.com/bisnis/manufacturing",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

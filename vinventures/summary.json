@@ -1,0 +1,189 @@
+{
+  "company_url": "https://vinventures.net",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vinventures.net/"
+  },
+  "translated": 0,
+  "total_word_count": 18116,
+  "env_word_count": 74,
+  "env_orientation_raw": "0.41%",
+  "env_hits_breakdown": {
+    "energy": 16,
+    "environment": 9,
+    "environments": 3,
+    "sustainable": 12,
+    "preservation": 1,
+    "environmental": 1,
+    "môi trường": 2,
+    "bảo vệ": 21,
+    "nước": 7,
+    "climate": 2
+  },
+  "pages": [
+    {
+      "url": "https://vinventures.net/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://vinventures.net/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1239,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainable": 3,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://vinventures.net/post/the-trolley-problem-a-framework-for-ai-ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1085,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "environmental": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://vinventures.net/post/vietnam-s-path-to-becoming-a-sustainable-tech-power",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 910,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://vinventures.net/post/vinventures-reaffirms-mission-to-empower-vietnam-s-tech-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vinventures.net/data-policy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 7027,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "môi trường": 2,
+        "bảo vệ": 21,
+        "nước": 7
+      }
+    },
+    {
+      "url": "https://vinventures.net/post/vietnam-tech-venture-capital-outlook-2025-report-released",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 201,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://vinventures.net/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://vinventures.net/activities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1129,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainable": 2,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://vinventures.net/application",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vinventures.net/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 564,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://vinventures.net/post/m-a-in-uncertainty-when-smaller-deals-win-big-programmatic-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1792,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://vinventures.net/post/why-ai-alone-isn-t-enough-to-build-a-proper-b2b-saas-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://vinventures.net/post/advanced-industries-m-a-in-southeast-asia-a-nascent-market-poised-for-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1673,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://vinventures.net/post/f88-is-preparing-to-list-on-the-unlisted-public-company-market-upcom-within-30-days",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 606,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

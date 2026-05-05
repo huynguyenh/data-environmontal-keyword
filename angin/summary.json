@@ -1,0 +1,198 @@
+{
+  "company_url": "https://www.angin.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.angin.id/",
+    "id": "https://www.angin.id/?lang=id"
+  },
+  "translated": 0,
+  "total_word_count": 9771,
+  "env_word_count": 76,
+  "env_orientation_raw": "0.78%",
+  "env_hits_breakdown": {
+    "conservation": 1,
+    "energy": 6,
+    "watercolor": 1,
+    "environments": 1,
+    "water": 1,
+    "environment": 6,
+    "waste4change": 3,
+    "recycling": 2,
+    "waste": 4,
+    "recycled": 1,
+    "recycle": 1,
+    "sustainability": 16,
+    "environmentally": 1,
+    "sustainable": 25,
+    "climate": 1,
+    "solarhome": 2,
+    "environmental": 4
+  },
+  "pages": [
+    {
+      "url": "https://angin.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angin.id/about-angin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2692,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "conservation": 1,
+        "energy": 2,
+        "watercolor": 1,
+        "environments": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://angin.id/2024/12/03/sembrani-impact-accelerator-event-highlight-impact-day",
+      "lang": "tl",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angin.id/2018/06/06/recap-world-environment-day-at-greenhouse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "environment": 6,
+        "waste4change": 1,
+        "recycling": 2,
+        "waste": 4,
+        "recycled": 1,
+        "recycle": 1
+      }
+    },
+    {
+      "url": "https://angin.id/2018/06/05/recap-bizcom-ids-talk-on-the-sustainability-of-business-in-indonesia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "environmentally": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://angin.id/2018/05/09/recap-indonesia-sustainability-seminar-2018",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "sustainable": 4,
+        "waste4change": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://angin.id/2018/02/27/upcoming-avpn-myanmar-social-impact-forum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1100,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "energy": 2,
+        "climate": 1,
+        "solarhome": 2
+      }
+    },
+    {
+      "url": "https://angin.id/2018/02/12/upcoming-responsible-business-forum-on-food-agriculture-2018",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://angin.id/2017/11/19/responsible-business-forum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://angin.id/2017/11/19/gender-lens-investing-is-the-use-of-investment-to-generate-sustainable-impact-to-improve-livelihood-of-women-as-well-as-achieving-gender-equality-and-empower-all-women-and-girls-as-o",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://angin.id/2018/07/16/impact-accelerator-batch-3-awarding-ceremony",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angin.id/2017/11/21/upcoming-impact-nights-innovating-sustainable-food-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 566,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://angin.id/2017/11/21/upcoming-avpn-november-webinar-fostering-innovation-and-creating-impact-via-sustainable-and-responsible-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 808,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainable": 8,
+        "environmental": 3,
+        "sustainability": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://angin.id/2017/11/17/upcoming-remake-city-jakarta-global-impact-accelerator-demo-day",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 614,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angin.id/2017/11/03/rich-and-impactful-social-enterprise-incubation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 657,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    }
+  ]
+}

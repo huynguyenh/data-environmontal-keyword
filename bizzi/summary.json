@@ -1,0 +1,244 @@
+{
+  "company_url": "https://www.bizzi.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://bizzi.vn/",
+    "en": "https://bizzi.vn/en/"
+  },
+  "translated": 0,
+  "total_word_count": 26385,
+  "env_word_count": 199,
+  "env_orientation_raw": "0.75%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "phát triển bền vững": 24,
+    "năng lượng": 3,
+    "môi trường": 31,
+    "phát thải": 4,
+    "chất thải": 2,
+    "phân bón": 1,
+    "bền vững": 17,
+    "khí hậu": 3,
+    "carbon": 2,
+    "bảo vệ": 5,
+    "nước": 5,
+    "sustainability": 10,
+    "environmental": 16,
+    "environment": 18,
+    "emissions": 3,
+    "water": 1,
+    "waste": 4,
+    "climate": 2,
+    "energy": 3,
+    "emission": 1,
+    "fertilizer": 1,
+    "sustainable": 32,
+    "rác": 3,
+    "wasteful": 1,
+    "erosion": 1,
+    "sống xanh": 3,
+    "rác thải": 1,
+    "environment-society-governance": 1
+  },
+  "pages": [
+    {
+      "url": "https://bizzi.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 707,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizzi.vn/en/what-does-a-cfo-need-to-know-about-gpt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1362,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://bizzi.vn/chu-doanh-nghiep-cfo-finance-controller-can-quan-tam-esg",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1055,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 4,
+        "năng lượng": 2,
+        "môi trường": 6,
+        "phát thải": 3,
+        "chất thải": 1,
+        "phân bón": 1,
+        "bền vững": 1,
+        "khí hậu": 1,
+        "carbon": 1,
+        "bảo vệ": 2,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://bizzi.vn/en/business-owner-cfo-finance-controller-can-care-esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1141,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environmental": 2,
+        "environment": 5,
+        "carbon": 1,
+        "emissions": 2,
+        "water": 1,
+        "waste": 1,
+        "climate": 1,
+        "energy": 2,
+        "emission": 1,
+        "fertilizer": 1,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://bizzi.vn/hanh-trinh-chuyen-hoa-thu-vi-tu-big4-den-big-impact",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1274,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "môi trường": 2
+      }
+    },
+    {
+      "url": "https://bizzi.vn/en/interesting-transformation-journey-from-big4-to-big-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1331,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://bizzi.vn/en/everything-you-need-to-know-about-invoice-processing-rates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1723,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bizzi.vn/ket-noi-yeu-to-xa-hoi-trong-esg",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3874,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 4,
+        "năng lượng": 1,
+        "môi trường": 9,
+        "phát thải": 1,
+        "chất thải": 1,
+        "bền vững": 10,
+        "khí hậu": 1,
+        "bảo vệ": 1,
+        "rác": 1
+      }
+    },
+    {
+      "url": "https://bizzi.vn/en/social-factors-connection-in-esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4165,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "sustainability": 9,
+        "environmental": 9,
+        "sustainable": 6,
+        "emissions": 1,
+        "energy": 1,
+        "waste": 1,
+        "wasteful": 1
+      }
+    },
+    {
+      "url": "https://bizzi.vn/en/comprehensive-financial-solutions-for-businesses-in-todays-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1771,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "erosion": 1
+      }
+    },
+    {
+      "url": "https://bizzi.vn/en/5-things-to-keep-in-mind-about-early-rent-in-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 890,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bizzi.vn/en/updated-2023-should-know-about-invoice-processing-process",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1185,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bizzi.vn/en/report-on-the-impact-of-the-attack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2020,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "waste": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bizzi.vn/don-song-esg-giup-pnj-but-pha",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1891,
+      "env_hits_count": 48,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 16,
+        "môi trường": 14,
+        "sống xanh": 3,
+        "bền vững": 6,
+        "rác thải": 1,
+        "khí hậu": 1,
+        "bảo vệ": 2,
+        "nước": 3,
+        "rác": 2
+      }
+    },
+    {
+      "url": "https://bizzi.vn/en/esg-help-pnj-but-pha",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1996,
+      "env_hits_count": 37,
+      "env_hits_breakdown": {
+        "sustainable": 21,
+        "environment": 8,
+        "environment-society-governance": 1,
+        "environmental": 5,
+        "climate": 1,
+        "waste": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "company_url": "https://www.kilde.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kilde.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 41121,
+  "env_word_count": 46,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "preserve": 10,
+    "eroding": 1,
+    "erosion": 1,
+    "sustainable": 2,
+    "sustainability": 2,
+    "environments": 2,
+    "preservation": 14,
+    "natural": 2,
+    "environment": 6,
+    "recycle": 1,
+    "energy": 1,
+    "solar": 2,
+    "preserving": 1,
+    "salvage": 1
+  },
+  "pages": [
+    {
+      "url": "https://kilde.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1635,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "eroding": 1,
+        "erosion": 1
+      }
+    },
+    {
+      "url": "https://kilde.sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kilde.sg/investing/make-an-impact-on-lives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kilde.sg/post/could-impact-investing-provide-double-digit-returns",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1006,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://kilde.sg/post/esg-investing-means-funding-more-female-entrepreneurs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kilde.sg/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1750,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://kilde.sg/statistics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 359,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservation": 2
+      }
+    },
+    {
+      "url": "https://kilde.sg/glossary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4656,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://kilde.sg/news-and-insights/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kilde.sg/comparisons/kilde-vs-syfe-income-plus-comparison",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7286,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "preserve": 4,
+        "preservation": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kilde.sg/news-and-insights/basics-of-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kilde.sg/news-and-insights/video-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kilde.sg/investing/private-credit-investing-guide-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10938,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "environment": 5,
+        "preserve": 4,
+        "preservation": 5,
+        "natural": 1,
+        "recycle": 1,
+        "energy": 1,
+        "solar": 2,
+        "preserving": 1,
+        "salvage": 1,
+        "sustainable": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://kilde.sg/comparisons/kilde-vs-stashaway-comparison",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4819,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservation": 2
+      }
+    },
+    {
+      "url": "https://kilde.sg/comparisons/kilde-vs-chocolate-finance-comparison",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4747,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservation": 2
+      }
+    }
+  ]
+}

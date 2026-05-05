@@ -1,0 +1,195 @@
+{
+  "company_url": "https://www.t8cap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://t8cap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 21846,
+  "env_word_count": 497,
+  "env_orientation_raw": "2.28%",
+  "env_hits_breakdown": {
+    "energy": 355,
+    "environmental": 23,
+    "sustainable": 6,
+    "sustainability": 8,
+    "natural": 3,
+    "environment": 5,
+    "fertilisers": 1,
+    "fertiliser": 1,
+    "climate": 16,
+    "carbon": 14,
+    "solar": 33,
+    "emissions": 24,
+    "wateringly": 2,
+    "air": 1,
+    "solar-powered": 2,
+    "conservation": 2,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://t8cap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 605,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 10,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://t8cap.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 611,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environmental": 5,
+        "sustainable": 1,
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://t8cap.com/how-to-invest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 671,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 6
+      }
+    },
+    {
+      "url": "https://t8cap.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1696,
+      "env_hits_count": 36,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "energy": 10,
+        "environmental": 8,
+        "sustainable": 1,
+        "environment": 2,
+        "sustainability": 7,
+        "fertilisers": 1,
+        "fertiliser": 1,
+        "climate": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://t8cap.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13253,
+      "env_hits_count": 382,
+      "env_hits_breakdown": {
+        "energy": 293,
+        "solar": 32,
+        "emissions": 20,
+        "climate": 14,
+        "carbon": 12,
+        "environmental": 4,
+        "wateringly": 2,
+        "air": 1,
+        "solar-powered": 2,
+        "conservation": 2
+      }
+    },
+    {
+      "url": "https://t8cap.com/our-funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2927,
+      "env_hits_count": 53,
+      "env_hits_breakdown": {
+        "energy": 35,
+        "emissions": 4,
+        "solar": 1,
+        "environmental": 4,
+        "carbon": 1,
+        "sustainable": 4,
+        "environment": 3,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://t8cap.com/colours/white",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t8cap.com/colours/black",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t8cap.com/colours/dark-navy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t8cap.com/colours/forest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t8cap.com/colours/dusk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t8cap.com/colours/sand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t8cap.com/colours/dark-gold",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t8cap.com/colours/light-sand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t8cap.com/colours/sand-25",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

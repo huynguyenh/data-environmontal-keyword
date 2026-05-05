@@ -1,0 +1,137 @@
+{
+  "company_url": "https://www.scoutvenues.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "fr",
+  "languages_available": {
+    "en": "https://scoutvenues.com/",
+    "ar": "https://scoutvenues.com/ar/"
+  },
+  "translated": 0,
+  "total_word_count": 76,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://scoutvenues.com/",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/ar",
+      "lang": "ar",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/houses",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/ar/houses",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/studios",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/ar/studios",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/scouter",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/ar/scouter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/office",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/restaurants",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/cafes",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/halls",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/camps",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/medical",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scoutvenues.com/shops",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

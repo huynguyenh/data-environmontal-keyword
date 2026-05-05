@@ -1,0 +1,60 @@
+{
+  "company_url": "https://blockchainff.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://blockchainff.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1458,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://blockchainff.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockchainff.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockchainff.com/consulting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 867,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://blockchainff.com/succeed",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blockchainff.com/speaking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

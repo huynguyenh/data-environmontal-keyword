@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.metatrust.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://metatrust.io/"
+  },
+  "translated": 0,
+  "total_word_count": 15833,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 7,
+    "environments": 3,
+    "natural": 1,
+    "sustainability": 1,
+    "sustainable": 1,
+    "water": 3,
+    "ecological": 1
+  },
+  "pages": [
+    {
+      "url": "https://metatrust.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 813,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://metatrust.io/about",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metatrust.io/service/auditing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1128,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://metatrust.io/product/metascan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1308,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://metatrust.io/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metatrust.io/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metatrust.io/publications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1666,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://metatrust.io/blogs/post/new-progress-in-blockchain-security-indepth-exploration-of-smart-contract-sast-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1577,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metatrust.io/blogs/post/uniswap-v4-mainnet-preview-part-1-uniswap-v4-overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 992,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://metatrust.io/blogs/post/those-solutions-on-scalability-in-btc-ecosystem-1-inscriptions-where-to-go",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4402,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 3,
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://metatrust.io/newsroom/post/metascore-11-enhanced-features-for-smarter-security-assessment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 592,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://metatrust.io/newsroom/post/metascores-exciting-new-features-elevating-crypto-asset-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 781,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://metatrust.io/newsroom/post/metascan-v17-supercharge-web3-security-with-aiboosted-new-features",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://metatrust.io/newsroom/post/metatrust-labs-x-shib-original-vision-drive-inclusion-and-ai-security-in-defi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metatrust.io/blogs/1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.kaironlabs.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kaironlabs.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9512,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "sustainable": 1,
+    "energy": 1,
+    "environments": 2
+  },
+  "pages": [
+    {
+      "url": "https://kaironlabs.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kaironlabs.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kaironlabs.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kaironlabs.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 258,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kaironlabs.com/404",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kaironlabs.com/kyc-and-aml-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1473,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://kaironlabs.com/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 789,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kaironlabs.com/blog/our-view-on-crypto-market-making",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kaironlabs.com/blog/weekly-crypto-market-update-september-11-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 847,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kaironlabs.com/blog/karate-combat-x-kairon-labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 693,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://kaironlabs.com/blog/weekly-crypto-market-update-october-17-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kaironlabs.com/blog/weekly-crypto-market-update-july-31-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 884,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kaironlabs.com/blog/crypto-market-update-dec-26-2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 804,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kaironlabs.com/blog/accountability-over-anonymity-redbelly-s-purpose-built-rwa-tokenization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 895,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kaironlabs.com/blog/weekly-crypto-market-update-march-20-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 965,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

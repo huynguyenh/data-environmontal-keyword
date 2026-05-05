@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.khoslaventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 13286,
+  "env_word_count": 30,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "carbon": 1,
+    "energy": 9,
+    "sustainable": 4,
+    "sustainability": 6,
+    "climate": 3,
+    "fertilizer": 1,
+    "air": 2,
+    "solar": 1,
+    "pollution": 3
+  },
+  "pages": [
+    {
+      "url": "https://khoslaventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 635,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://khoslaventures.com/about/how-we-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 431,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://khoslaventures.com/about/opportunity-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 714,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://khoslaventures.com/about/how-we-decide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 674,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://khoslaventures.com/about/main-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 853,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://khoslaventures.com/about/seed-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 909,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://khoslaventures.com/about/what-we-work-on",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 797,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://khoslaventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://khoslaventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://khoslaventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 818,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "energy": 2,
+        "fertilizer": 1,
+        "air": 2,
+        "solar": 1,
+        "pollution": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://khoslaventures.com/entrepreneurs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 571,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://khoslaventures.com/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://khoslaventures.com/entrepreneurs/ceo-summits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2937,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://khoslaventures.com/entrepreneurs/entrepreneurship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2872,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "climate": 1,
+        "energy": 2,
+        "pollution": 2
+      }
+    },
+    {
+      "url": "https://khoslaventures.com/entrepreneurs/fundraising",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

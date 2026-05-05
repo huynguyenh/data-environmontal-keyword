@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.st-c.co.jp",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://st-c.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 382,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://st-c.co.jp/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://st-c.co.jp/sustainability/materiality-and-main-measures.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://st-c.co.jp/sustainability/participation.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://st-c.co.jp/sustainability/policy.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

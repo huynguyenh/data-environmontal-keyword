@@ -1,0 +1,76 @@
+{
+  "company_url": "https://www.indiescp.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://indiescp.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3628,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.66%",
+  "env_hits_breakdown": {
+    "sustainability": 9,
+    "sustainable": 11,
+    "environmental": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://indiescp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 960,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://indiescp.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "sustainable": 9,
+        "environmental": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://indiescp.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1907,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://indiescp.com/strategy/private-credit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://indiescp.com/strategy/private-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

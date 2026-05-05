@@ -1,0 +1,171 @@
+{
+  "company_url": "https://ari.ae",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ari.ae/"
+  },
+  "translated": 0,
+  "total_word_count": 5112,
+  "env_word_count": 45,
+  "env_orientation_raw": "0.88%",
+  "env_hits_breakdown": {
+    "sustainable": 8,
+    "energy": 27,
+    "sustainability": 5,
+    "climate": 4,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://ari.ae/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ari.ae/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://ari.ae/sector",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "sustainability": 1,
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ari.ae/our_sectors/information-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 438,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "sustainability": 1,
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ari.ae/our_sectors/communication-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "energy": 10,
+        "sustainable": 2,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ari.ae/2022/02/18/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ari.ae/2022/02/20/blackstone-acquires-majority-stake-in-ask-investment-managers-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ari.ae/2022/02/21/fidelity-international-enables-direct-investment-in-bitcoin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 411,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ari.ae/2022/02/22/blackstone-acquires-majority-stake-in-ask-investment-managers-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 446,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ari.ae/2022/02/17/egyptian-investment-app-thndr-nabs-20m-from-tiger-global-prosus-ventures-and-others",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 455,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ari.ae/2022/02/19/blackstone-acquires-majority-stake-in-ask-investment-managers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 446,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ari.ae/newsletter",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ari.ae/news",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 190,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ari.ae/our_sectors/health-care",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "sustainability": 1,
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ari.ae/our_sectors/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 353,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "sustainability": 1,
+        "climate": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

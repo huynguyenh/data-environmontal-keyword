@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.kairous.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kairous.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9193,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "sustainability": 4,
+    "energy": 3,
+    "waste": 1,
+    "sustainable": 1,
+    "environment": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://kairous.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kairous.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 873,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kairous.com/backing-bold-founders-transforming-industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 817,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://kairous.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3402,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "sustainable": 1,
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://kairous.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kairous.com/private-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://kairous.com/kairous-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kairous.com/venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kairous.com/my-account",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kairous.com/blog-standard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kairous.com/blog-grid-2-columns",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kairous.com/blog-grid-4-columns",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kairous.com/coming-soon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kairous.com/pxl-template/main-header-default",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kairous.com/pxl-template/main-header-default-sticky",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

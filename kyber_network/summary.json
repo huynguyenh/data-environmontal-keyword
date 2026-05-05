@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.kyber.network",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "en": "https://kyber.network/"
+  },
+  "translated": 0,
+  "total_word_count": 8982,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "hệ sinh thái": 4
+  },
+  "pages": [
+    {
+      "url": "https://kyber.network/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 801,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyber.network/about/knc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 489,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyber.network/about/kyber",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 611,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyber.network/about/knc?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 489,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyber.network/about/knc?lang=kr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 453,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyber.network/about/knc?lang=cn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyber.network/about/knc?lang=tr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyber.network/about/knc?lang=vi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 506,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 2
+      }
+    },
+    {
+      "url": "https://kyber.network/about/kyber?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 611,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyber.network/about/kyber?lang=kr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 567,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyber.network/about/kyber?lang=cn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 577,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyber.network/about/kyber?lang=tr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 627,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyber.network/about/kyber?lang=vi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 659,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 2
+      }
+    },
+    {
+      "url": "https://kyber.network/?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 801,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyber.network/?lang=vi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 829,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

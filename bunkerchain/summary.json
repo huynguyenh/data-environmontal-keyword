@@ -1,0 +1,94 @@
+{
+  "company_url": "https://www.bunkerchain.io",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bunkerchain.io/"
+  },
+  "translated": 0,
+  "total_word_count": 5757,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "waste": 1,
+    "energy": 3,
+    "water": 1,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://bunkerchain.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bunkerchain.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1036,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bunkerchain.io/solutions-touch-and-sail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://bunkerchain.io/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bunkerchain.io/solutions-vessel-connect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bunkerchain.io/solutions-marine-vessel-pass",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 633,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://bunkerchain.io/wp-content/uploads/2024/10/PDPA-Data-Protection-Policy.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1475,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bunkerchain.io/success-stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 948,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "emissions": 1,
+        "energy": 2
+      }
+    }
+  ]
+}

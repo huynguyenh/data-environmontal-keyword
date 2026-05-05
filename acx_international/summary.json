@@ -1,0 +1,63 @@
+{
+  "company_url": "https://acxinternational.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://acxinternational.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2228,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "wastes": 1
+  },
+  "pages": [
+    {
+      "url": "https://acxinternational.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 747,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://acxinternational.com/enterprise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wastes": 1
+      }
+    },
+    {
+      "url": "https://acxinternational.com/startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acxinternational.com/request-quote",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://acxinternational.com/our-leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

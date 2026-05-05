@@ -1,0 +1,65 @@
+{
+  "company_url": "https://www.presage.health",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://presage.health/"
+  },
+  "translated": 0,
+  "total_word_count": 2514,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "preserving": 8,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://presage.health/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 765,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserving": 4
+      }
+    },
+    {
+      "url": "https://presage.health/about.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://presage.health/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 765,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserving": 4
+      }
+    },
+    {
+      "url": "https://presage.health/presage-for-homes.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://presage.health/faq.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

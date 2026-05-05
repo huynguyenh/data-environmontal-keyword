@@ -1,0 +1,139 @@
+{
+  "company_url": "https://www.t2.world",
+  "crawl_status": "success",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://t2.world/"
+  },
+  "translated": 0,
+  "total_word_count": 14392,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "sustainable": 3,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://t2.world/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2823,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t2.world/fww3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2687,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://t2.world/1000fans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1457,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://t2.world/manifesto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 528,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t2.world/style-guide/Colors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t2.world/style-guide/components",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t2.world/style-guide/structure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 705,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t2.world/style-guide/style-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1931,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t2.world/style-guide/support/class-configurator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t2.world/style-guide/typography",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 691,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t2.world/style-guide/ui-elements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t2.world/style-guide/utility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t2.world/style-guide/webflow-elements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://t2.world/fww",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2687,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    }
+  ]
+}

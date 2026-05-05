@@ -1,0 +1,141 @@
+{
+  "company_url": "https://www.zellic.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 16089,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "emit": 1
+  },
+  "pages": [
+    {
+      "url": "https://zellic.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1016,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1394,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/brandkit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/our-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 927,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/installation-complete",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/our-work?cc2554af_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 928,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/our-work?cc2554af_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 927,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/our-work?cc2554af_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 928,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/our-work?cc2554af_page=4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 927,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/blog/algebraic-attacks-on-zk-hash-functions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5490,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/blog/announcing-smart-contract-fiesta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 983,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://zellic.io/blog/ante-x-zellic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zellic.io/blog/audit-drift",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1096,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emit": 1
+      }
+    }
+  ]
+}

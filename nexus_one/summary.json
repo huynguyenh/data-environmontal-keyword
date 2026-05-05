@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.nexusonecap.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "kr": "https://nexusonecap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1209,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://nexusonecap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nexusonecap.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nexusonecap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nexusonecap.com/view",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nexusonecap.com/post/panic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 660,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

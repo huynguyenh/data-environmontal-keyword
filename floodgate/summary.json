@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.floodgate.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 15951,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "carbon": 3,
+    "climate": 2,
+    "natural": 1,
+    "energy": 10,
+    "air": 1,
+    "wasted": 1
+  },
+  "pages": [
+    {
+      "url": "https://floodgate.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floodgate.com/beliefs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floodgate.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2624,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "climate": 2,
+        "natural": 1,
+        "energy": 8
+      }
+    },
+    {
+      "url": "https://floodgate.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floodgate.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floodgate.com/insights?47dd18c4_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floodgate.com/insights?47dd18c4_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floodgate.com/insights/languaging-the-software-of-belief",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1534,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floodgate.com/insights/from-found-revenue-to-found-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 999,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floodgate.com/insights/the-heresy-of-breakthrough-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2347,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://floodgate.com/insights/era-of-mass-cognition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1764,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floodgate.com/insights/the-reframe-is-the-startup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1596,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://floodgate.com/insights/superbuilders-and-superthinkers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 967,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floodgate.com/team/mike-maples-jr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 654,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floodgate.com/team/ann-miura-ko",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

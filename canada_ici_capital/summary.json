@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.canadaici.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.canadaici.com/",
+    "fr": "https://www.canadaici.com/fr/"
+  },
+  "translated": 0,
+  "total_word_count": 7831,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "environmental": 2,
+    "energy": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://canadaici.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 720,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://canadaici.com/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 650,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://canadaici.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 851,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://canadaici.com/experts/jamie-macinnes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://canadaici.com/experts/jacob-hatch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://canadaici.com/experts/stephanie-gruhle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 479,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://canadaici.com/experts/jennifer-nguyen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 487,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://canadaici.com/market-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://canadaici.com/experts/jodi-godwin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 417,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://canadaici.com/experts/tyler-hildebrand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://canadaici.com/experts/zhen-liang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://canadaici.com/experts/andy-brar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://canadaici.com/experts/alannah-hanrahan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 583,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://canadaici.com/experts/patric-joly",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 529,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://canadaici.com/experts/evan-klutke",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 515,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

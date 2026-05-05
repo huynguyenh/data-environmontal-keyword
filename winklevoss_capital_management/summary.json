@@ -1,0 +1,183 @@
+{
+  "company_url": "https://www.winklevosscapital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://winklevosscapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 14154,
+  "env_word_count": 55,
+  "env_orientation_raw": "0.39%",
+  "env_hits_breakdown": {
+    "energy": 27,
+    "natural": 11,
+    "air": 5,
+    "waste": 5,
+    "solar": 5,
+    "pollution": 1,
+    "erode": 1
+  },
+  "pages": [
+    {
+      "url": "https://winklevosscapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://winklevosscapital.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://winklevosscapital.com/portfolio?categories=Crypto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1799,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "natural": 2,
+        "air": 1,
+        "waste": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://winklevosscapital.com/old-home",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://winklevosscapital.com/portfolio?categories=Bio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1799,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "natural": 2,
+        "air": 1,
+        "waste": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://winklevosscapital.com/thoughts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://winklevosscapital.com/portfolio?categories=Space",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1799,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "natural": 2,
+        "air": 1,
+        "waste": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://winklevosscapital.com/portfolio?categories=Energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1799,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "natural": 2,
+        "air": 1,
+        "waste": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://winklevosscapital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1799,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "natural": 2,
+        "air": 1,
+        "waste": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://winklevosscapital.com/thoughts/bitcoin-space-and-beyond",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1088,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://winklevosscapital.com/thoughts/coachability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 606,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://winklevosscapital.com/thoughts/digital-darwinism",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 691,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://winklevosscapital.com/thoughts/frothy-markets-are-like-a-party-with-an-open-bar-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 578,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erode": 1
+      }
+    },
+    {
+      "url": "https://winklevosscapital.com/thoughts/introducing-the-winklevoss-capital-syndicate-on-angellist",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://winklevosscapital.com/thoughts/introducing-winklevoss-radio-on-sirius-xm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

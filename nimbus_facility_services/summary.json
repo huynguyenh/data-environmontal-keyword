@@ -1,0 +1,222 @@
+{
+  "company_url": "https://www.nimbusfacility.com/sg/home",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nimbusfacility.com/sg/home"
+  },
+  "translated": 0,
+  "total_word_count": 16354,
+  "env_word_count": 121,
+  "env_orientation_raw": "0.74%",
+  "env_hits_breakdown": {
+    "landscaping": 15,
+    "recycling": 23,
+    "recycle": 2,
+    "waste": 25,
+    "sustainable": 2,
+    "environment": 18,
+    "sustainability": 10,
+    "environmental": 11,
+    "air": 5,
+    "water": 1,
+    "carbon": 1,
+    "energy": 1,
+    "environmentally": 1,
+    "preservation": 1,
+    "preserving": 1,
+    "eco-friendly": 2,
+    "recycled": 1,
+    "recyclable": 1
+  },
+  "pages": [
+    {
+      "url": "https://nimbusfacility.com/sg/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2215,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "landscaping": 3,
+        "recycling": 3,
+        "recycle": 1,
+        "waste": 2,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/about-us/our-mission-and-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 766,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "landscaping": 1,
+        "recycling": 1,
+        "waste": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/about-us/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "environmental": 2,
+        "sustainable": 1,
+        "air": 1,
+        "water": 1,
+        "carbon": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/about-us/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 584,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nimbusfacility.com/front-desk-staffing-about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 399,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/services/commercial-cleaning/building-cleaning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmentally": 1,
+        "landscaping": 1
+      }
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/services/commercial-cleaning/spring-cleaning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 610,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "landscaping": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/services/moving-services/packing-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1947,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preservation": 1,
+        "preserving": 1,
+        "landscaping": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/services/office-cleaning/spring-cleaning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 781,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "landscaping": 2,
+        "recycling": 1,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/services/moving-services/professional-moving-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1857,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "landscaping": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/services/moving-services/internal-moving-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 491,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "landscaping": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/services/office-cleaning/disinfection-cleaning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 930,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 4
+      }
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/services/office-cleaning/regular-cleaning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1453,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environment": 9,
+        "landscaping": 2,
+        "recycling": 1,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/services/moving-services/furniture-movers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2041,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainability": 1,
+        "recycling": 2,
+        "waste": 1,
+        "landscaping": 1
+      }
+    },
+    {
+      "url": "https://nimbusfacility.com/sg/services/moving-services/disposal-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1483,
+      "env_hits_count": 50,
+      "env_hits_breakdown": {
+        "waste": 17,
+        "sustainability": 4,
+        "environmental": 8,
+        "recycling": 11,
+        "environment": 4,
+        "eco-friendly": 2,
+        "recycled": 1,
+        "landscaping": 1,
+        "recyclable": 1,
+        "recycle": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.ma.tt",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ma.tt/"
+  },
+  "translated": 0,
+  "total_word_count": 17825,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "water": 4,
+    "preserved": 1,
+    "solar": 1,
+    "environments": 1,
+    "preserving": 1,
+    "waste": 1,
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://ma.tt/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4502,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://ma.tt/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1576,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://ma.tt/2026/03/selling-your-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 501,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ma.tt/2026/03/hov",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ma.tt/2026/03/mesh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ma.tt/2026/04/easter-thoughts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ma.tt/2025/06/clay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ma.tt/2026/04/theopensource",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ma.tt/2026/04/pedro-franceschi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ma.tt/2026/03/stockfish",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ma.tt/page/2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5712,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "preserving": 1,
+        "waste": 1,
+        "water": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://ma.tt/2026/03/community-antibodies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 361,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ma.tt/2026/04/taxonomist",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1712,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ma.tt/2026/03/bay-relighting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://ma.tt/2026/04/emdash-feedback",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1499,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

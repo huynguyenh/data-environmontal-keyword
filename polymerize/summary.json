@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.polymerize.io",
+  "crawl_status": "partial",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://polymerize.io/"
+  },
+  "translated": 0,
+  "total_word_count": 4681,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "sustainability": 3,
+    "energy": 1,
+    "wasting": 1,
+    "environmental": 1,
+    "erosion": 1,
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://polymerize.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 565,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://polymerize.io/company-pages/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 447,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "energy": 1,
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://polymerize.io/products/connect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 406,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymerize.io/products/labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 392,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://polymerize.io/products/polymerize-one",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymerize.io/resources/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 385,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymerize.io/knowledge-hub/blogs/from-data-chaos-to-real-impact-how-enterprises-can-unlock-material-informatics-without-waiting-for-perfect-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1995,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environmental": 1,
+        "erosion": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://polymerize.io/knowledge-hub/interviews",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymerize.io/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymerize.io/knowledge-hub/webinar",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymerize.io/resources/webinar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://polymerize.io/resources/white-paper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymerize.io/knowledge-hub/blogs",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymerize.io/resources/interviews",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polymerize.io/knowledge-hub/white-paper",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

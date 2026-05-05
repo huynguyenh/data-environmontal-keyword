@@ -1,0 +1,57 @@
+{
+  "company_url": "https://www.peer.vc",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://peer.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 567,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.88%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://peer.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://peer.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://peer.vc/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://peer.vc/welcome",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

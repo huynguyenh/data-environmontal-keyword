@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.lyrik.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lyrik.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 26358,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "carbon": 3,
+    "natural": 2,
+    "energy": 1,
+    "environment": 7,
+    "sustainable": 7,
+    "sustainability": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://lyrik.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lyrik.ventures/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 846,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://lyrik.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lyrik.ventures/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 531,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lyrik.ventures/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 580,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lyrik.ventures/research/gpt-as-the-next-major-platform-from-apps-to-ai-agents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1927,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://lyrik.ventures/research/lyrik-open-web-ai-investment-thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4289,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 2,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://lyrik.ventures/research/living-on-chain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3385,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://lyrik.ventures/research/from-cities-to-ecosystem-societies-a-framework-for-evaluating-l1-ecosystems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3855,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://lyrik.ventures/research/the-living-on-chain-introduction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 879,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://lyrik.ventures/research/lyrik-defi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1100,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://lyrik.ventures/research/investment-themes-in-web3-games",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4566,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://lyrik.ventures/research/investors-faq-and-testimonials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1687,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://lyrik.ventures/research/aa-wallet-thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1839,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

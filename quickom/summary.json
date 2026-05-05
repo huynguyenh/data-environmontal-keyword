@@ -1,0 +1,141 @@
+{
+  "company_url": "https://www.quickom.com",
+  "crawl_status": "success",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 1789,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.78%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "môi trường": 2,
+    "lãng phí": 1,
+    "nước": 9
+  },
+  "pages": [
+    {
+      "url": "https://quickom.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://quickom.com/en/blog",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1013,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "môi trường": 2,
+        "lãng phí": 1,
+        "nước": 7
+      }
+    },
+    {
+      "url": "https://quickom.com/en/blog/lop-hoc-tuong-lai-ai-va-project-based-learning-dang-tai-dinh-hinh-giao-duc-toan-cau",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quickom.com/en/blog/case-study-quickom-trien-khai-hybrid-event-quy-mo-lon-tai-techfest-viet-nam-2025-nhu-the-nao",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quickom.com/en/blog/phan-quyen-truy-cap-trong-he-thong-hop-so-tai-sao-quan-trong",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quickom.com/en/blog/tuong-lai-cua-san-giao-duc-so",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quickom.com/en/blog/so-hoa-quy-trinh-hop-giup-giam-bao-nhieu-chi-phi-hanh-chinh",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quickom.com/en/blog/checklist-trien-khai-he-thong-hop-so-cho-don-vi-hanh-chinh",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quickom.com/en/blog/trien-khai-phan-mem-hop-noi-bo-tren-ha-tang-rieng-loi-ich-va-cach-thuc-hien",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quickom.com/en/blog/cach-theo-doi-tien-do-cong-viec-sau-cuoc-hop-hieu-qua",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quickom.com/en/blog/an-toan-thong-tin-trong-hop-truc-tuyen-tieu-chi-danh-gia-cho-co-quan-nha-nuoc",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 25,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://quickom.com/en/blog/so-sanh-cac-phan-mem-hop-truc-tuyen-pho-bien-cho-co-quan-nha-nuoc-nam-2025",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 26,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://quickom.com/en/blog/bien-ban-cuoc-hop-tu-dong-bang-ai-hoat-dong-nhu-the-nao-giai-phap-toi-uu-cho-co-quan-va-doanh-nghiep",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quickom.com/en/blog/chuyen-doi-so-trong-khu-vuc-cong-thuc-trang-va-thach-thuc-tai-viet-nam",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

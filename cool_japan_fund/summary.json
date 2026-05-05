@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.cj-fund.co.jp",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://cj-fund.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 5848,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://cj-fund.co.jp/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 653,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cj-fund.co.jp/about/cjfund.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cj-fund.co.jp/about",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cj-fund.co.jp/about/privatefund.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 484,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cj-fund.co.jp/about/message.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cj-fund.co.jp/about/organization.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cj-fund.co.jp/about/stockholder.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cj-fund.co.jp/about/scheme.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 256,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cj-fund.co.jp/about/company.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 356,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cj-fund.co.jp/about/management.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cj-fund.co.jp/about/committee.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cj-fund.co.jp/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cj-fund.co.jp/en/about/cjfund.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 484,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cj-fund.co.jp/en/about/message.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 550,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://cj-fund.co.jp/en/about/company.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

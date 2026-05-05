@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.chainfir.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://chainfir.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4485,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "ecology": 1,
+    "ecological": 1,
+    "environment": 1,
+    "sustainable": 1,
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://chainfir.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 707,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "ecology": 1
+      }
+    },
+    {
+      "url": "https://chainfir.com/tz.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://chainfir.com/news.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainfir.com/2",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainfir.com/view.php?id=248",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 784,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://chainfir.com/view.php?id=272",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://chainfir.com/cn",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainfir.com/view.php?id=273",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainfir.com/view.php?id=201",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 904,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://chainfir.com/view.php?id=199",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 516,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainfir.com/view.php?id=252",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainfir.com/view.php?id=251",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainfir.com/view.php?id=250",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainfir.com/view.php?id=249",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chainfir.com/view.php?id=245",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

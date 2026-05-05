@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.cgv.fund",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.cgv.fund/"
+  },
+  "translated": 0,
+  "total_word_count": 11489,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "sustainability": 3,
+    "natural": 3,
+    "sustainable": 1,
+    "externalities": 3,
+    "ecological": 3
+  },
+  "pages": [
+    {
+      "url": "https://cgv.fund/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cgv.fund/about-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cgv.fund/post/the-second-japan-web3-hackathon-competition-tokyo-web3-spring-hackathon-is-about-to-begin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1236,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 1,
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cgv.fund/copy-of-kirin-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cgv.fund/file-share",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cgv.fund/post/cgv-research-when-news-gets-priced-and-truth-gets-financialized-how-prediction-markets-could-rev",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2084,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "externalities": 2,
+        "natural": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://cgv.fund/copy-of-rocktreecapital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cgv.fund/chinese",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cgv.fund/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 913,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cgv.fund/copy-of-cryptomeria",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cgv.fund/post/cgv-26-predictions-on-the-development-of-prediction-markets-in-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2014,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "externalities": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://cgv.fund/post/cgv-research-when-the-game-is-priced-and-the-outcome-is-quantified-how-prediction-markets-will-r",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1867,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://cgv.fund/english",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cgv.fund/post/cgv-announces-investment-in-cedefi-platform-bitfi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cgv.fund/post/cgvhe-era-of-sats-is-approaching-ordinals-protocol-and-lightning-networkmay-activate-the-explosion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2404,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "ecological": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.mirana.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mirana.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 25526,
+  "env_word_count": 30,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environments": 4,
+    "natural": 3,
+    "recycle": 1,
+    "recycles": 1,
+    "sustainability": 6,
+    "environment": 6,
+    "sustainable": 8,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://mirana.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 470,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirana.xyz/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mirana.xyz/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1394,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirana.xyz/research/new-financial-infrastructure-building-blocks-worth-backing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2468,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "recycle": 1,
+        "recycles": 1
+      }
+    },
+    {
+      "url": "https://mirana.xyz/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirana.xyz/research/stablecoins-unlocking-fintechs-next-frontier",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1637,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirana.xyz/research/why-we-invested-in-sahara-ai-the-ai-platform-building-a-collaborative-ai-economy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 935,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirana.xyz/research/arise-hyperliquid",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2874,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://mirana.xyz/research/convergence-in-the-digital-era-why-we-believe-ai-and-web3-are-poised-to-grow-part-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2432,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mirana.xyz/research/convergence-in-the-digital-era-why-we-believe-ai-and-web3-are-poised-to-grow-part-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3921,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "preserving": 1,
+        "sustainability": 3,
+        "environment": 2,
+        "natural": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mirana.xyz/research/how-projects-can-leverage-kaito-for-growth-and-influence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1437,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mirana.xyz/research/more-than-digital-gold-why-the-bitcoin-ecosystem-has-upside-potential-part-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2470,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://mirana.xyz/research/more-than-digital-gold-why-the-bitcoin-ecosystem-has-upside-potential-part-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1865,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://mirana.xyz/research/revolutionizing-zk-tech-with-hardware",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 790,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirana.xyz/research/unlocking-web3s-full-potential-the-critical-role-of-privacy-enhancing-technologies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2069,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environments": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "company_url": "https://www.somethinc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://somethinc.com/en"
+  },
+  "translated": 0,
+  "total_word_count": 17356,
+  "env_word_count": 134,
+  "env_orientation_raw": "0.77%",
+  "env_hits_breakdown": {
+    "waterproof": 42,
+    "polluted": 2,
+    "environment": 2,
+    "natural": 43,
+    "watery": 26,
+    "water": 13,
+    "emit": 2,
+    "water-proof": 4
+  },
+  "pages": [
+    {
+      "url": "https://somethinc.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 991,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterproof": 2
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/calm-down-skinpair-r-cover-cream",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1813,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "polluted": 2,
+        "environment": 2,
+        "natural": 8,
+        "waterproof": 2,
+        "watery": 2,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/diamond-phyto-stem-cell-serum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1603,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "emit": 2,
+        "natural": 10,
+        "waterproof": 2,
+        "watery": 2
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/low-ph-gentle-jelly-cleanser",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1191,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 2,
+        "waterproof": 1,
+        "natural": 1,
+        "watery": 1
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/skinglow-bright-radiance-moisturizer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1383,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "water": 4,
+        "waterproof": 2,
+        "natural": 2,
+        "watery": 2
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/2-pcs-one-piece-travel-brush-set-refill-coverblur-powder-foundation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1076,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "waterproof": 2,
+        "watery": 2
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/hooman-breathable-cushion-spf-35-pa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1535,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "water": 3,
+        "waterproof": 2,
+        "natural": 2,
+        "watery": 2
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/ombrella-hydra-juicy-lip-tint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 933,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "water": 2,
+        "waterproof": 2,
+        "natural": 2,
+        "watery": 2
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/forever-stay-comfort-lip-glaze?utm_source=BannerClick&utm_medium=Banner&utm_campaign=Lip+Glaze+New+Shades",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1055,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waterproof": 2,
+        "natural": 2,
+        "watery": 2
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/hangover-voluminous-fiber-lash-smudgeproof-mascara",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 991,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "water-proof": 4,
+        "waterproof": 2,
+        "watery": 2
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/3-pcs-one-piece-vivid-gradient-powder-blush-forever-stay-waterproof-liquid-eyeliner-refill-coverblur-powder-foundation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1261,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "waterproof": 14,
+        "natural": 2,
+        "watery": 2
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/checkmatte-transferproof-lipstick",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1195,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waterproof": 2,
+        "natural": 2,
+        "watery": 2
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/forever-stay-lightcomfort-lip-matte?utm_source=BannerClick&utm_medium=Banner&utm_campaign=LIP+MATTE",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 737,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waterproof": 2,
+        "natural": 2,
+        "watery": 2
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 855,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waterproof": 3,
+        "watery": 1
+      }
+    },
+    {
+      "url": "https://somethinc.com/en/product/detail/forever-stay-lightcomfort-lip-matte",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 737,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waterproof": 2,
+        "natural": 2,
+        "watery": 2
+      }
+    }
+  ]
+}

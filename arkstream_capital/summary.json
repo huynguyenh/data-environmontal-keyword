@@ -1,0 +1,48 @@
+{
+  "company_url": "https://arkstream.capital",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://arkstream.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 3488,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://arkstream.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 390,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arkstream.capital/blog1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1354,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arkstream.capital/blog-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1354,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arkstream.capital/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 390,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

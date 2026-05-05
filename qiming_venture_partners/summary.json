@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.qimingvc.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "zh-cn",
+  "languages_available": {
+    "zh": "https://qimingvc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11097,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "conservation": 1,
+    "environmental": 2,
+    "environment": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://qimingvc.com/",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/cn/about",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 3207,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4667,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "conservation": 1,
+        "environmental": 2,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://qimingvc.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 748,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/cn/portfolio",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 1918,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/cn/insights",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/cn/team",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/cn/newsroom",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/cn",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/sitemap",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/cn/home",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/cn/job-detail.html",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/cn/ceo-say/%E9%A9%AC%E8%9C%82%E7%AA%9D",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/cn/ceo-say/%E4%BA%91%E7%9F%A5%E5%A3%B0",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qimingvc.com/cn/ceo-say/%E6%B5%B7%E5%8D%9A%E6%80%9D%E5%88%9B",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

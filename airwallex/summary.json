@@ -1,0 +1,168 @@
+{
+  "company_url": "https://www.airwallex.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.airwallex.com/vn-en",
+    "fr": "https://www.airwallex.com/fr",
+    "zh": "https://www.airwallex.com/hk-zh",
+    "de": "https://www.airwallex.com/de",
+    "ja": "https://www.airwallex.com/jp",
+    "ko": "https://www.airwallex.com/kr",
+    "nl": "https://www.airwallex.com/nl",
+    "vi": "https://www.airwallex.com/vn"
+  },
+  "translated": 0,
+  "total_word_count": 15299,
+  "env_word_count": 42,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "sustainable": 1,
+    "nước": 37,
+    "bảo vệ": 2,
+    "lãng phí": 1
+  },
+  "pages": [
+    {
+      "url": "https://airwallex.com/vn-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1484,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airwallex.com/newsroom/airwallex-impact-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1300,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://airwallex.com/newsroom/hong-kongs-securities-and-futures-commission-grants-airwallex-licence-to",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 622,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airwallex.com/vn/platform-api-and-embedded-finance/banking-as-a-service",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1710,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "nước": 8
+      }
+    },
+    {
+      "url": "https://airwallex.com/vn/who-we-are",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1037,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "nước": 6
+      }
+    },
+    {
+      "url": "https://airwallex.com/vn/platform-api-and-embedded-finance/connected-accounts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 770,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airwallex.com/vn/platform-api-and-embedded-finance/global-treasury",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1366,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "nước": 8
+      }
+    },
+    {
+      "url": "https://airwallex.com/vn/platform-api-and-embedded-finance/transactional-fx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airwallex.com/vn/platform-api-and-embedded-finance",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 728,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "bảo vệ": 2,
+        "nước": 6
+      }
+    },
+    {
+      "url": "https://airwallex.com/vn/platform-api-and-embedded-finance/issuing",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 757,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://airwallex.com/vn/platform-api-and-embedded-finance/payouts",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 860,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "lãng phí": 1,
+        "nước": 4
+      }
+    },
+    {
+      "url": "https://airwallex.com/vn/explore-product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airwallex.com/vn/platform-api-and-embedded-finance/accounts",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 528,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://airwallex.com/ca-fr",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 2134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airwallex.com/vn-en/business-account",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 736,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

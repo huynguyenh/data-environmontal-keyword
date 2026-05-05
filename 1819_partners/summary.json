@@ -1,0 +1,32 @@
+{
+  "company_url": "https://www.1819partners.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "mixed",
+  "languages_available": {
+    "en": "https://1819partners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 34,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://1819partners.com/",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://1819partners.com/home",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

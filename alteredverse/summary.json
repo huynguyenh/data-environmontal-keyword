@@ -1,0 +1,104 @@
+{
+  "company_url": "https://www.alteredverse.net",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://alteredverse.net/"
+  },
+  "translated": 0,
+  "total_word_count": 3157,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.44%",
+  "env_hits_breakdown": {
+    "environments": 4,
+    "natural": 6,
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://alteredverse.net/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alteredverse.net/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alteredverse.net/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://alteredverse.net/conversational-ai-engineer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 679,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "natural": 6,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://alteredverse.net/videos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alteredverse.net/submit-your-application",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alteredverse.net/unreal-engine-programmer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://alteredverse.net/3d-deep-learning-engineer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 637,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://alteredverse.net/economic-ai-engineer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 702,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    }
+  ]
+}

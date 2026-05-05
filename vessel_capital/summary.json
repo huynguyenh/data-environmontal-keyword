@@ -1,0 +1,56 @@
+{
+  "company_url": "https://vessel.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vessel.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1011,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://vessel.vc/",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vessel.vc/404",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vessel.vc/blog",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vessel.vc/blog/techcrunch-vessel-capital-emerges-from-stealth-with-55m-fund-focused-on-web3-infrastructure-and-apps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 553,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vessel.vc/blog/cointelegraph-vessel-capital-secures-55m-to-invest-in-web3-infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 454,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

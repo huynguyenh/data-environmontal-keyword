@@ -1,0 +1,92 @@
+{
+  "company_url": "https://www.hehealth.ai",
+  "crawl_status": "partial",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hehealth.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 4787,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://hehealth.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hehealth.ai/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hehealth.ai/science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1605,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hehealth.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hehealth.ai/blog/how-can-designers-prepare-for-the-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 943,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hehealth.ai/blog/starting-a-career-in-web-design",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 475,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hehealth.ai/blog/building-a-navigation-component",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hehealth.ai/blog/create-a-landing-page-that-performs-great",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 502,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hehealth.ai/blog/how-to-create-an-effective-design-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 522,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

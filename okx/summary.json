@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.okx.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tr.okx.com/en",
+    "zh": "https://www.okx.com/zh-hans-sg",
+    "pt": "https://www.okx.com/pt-br",
+    "fr": "https://www.okx.com/fr-ae",
+    "id": "https://www.okx.com/id",
+    "ru": "https://www.okx.com/ru-ae",
+    "vi": "https://www.okx.com/vi",
+    "es": "https://www.okx.com/es-ar",
+    "uk": "https://www.okx.com/ua-eu",
+    "ar": "https://www.okx.com/ar-ae",
+    "fi": "https://www.okx.com/fi",
+    "sv": "https://www.okx.com/sv",
+    "pl": "https://www.okx.com/pl",
+    "nl": "https://www.okx.com/nl",
+    "de": "https://www.okx.com/de",
+    "it": "https://www.okx.com/it",
+    "ro": "https://www.okx.com/ro",
+    "cs": "https://www.okx.com/cs",
+    "nb": "https://www.okx.com/nb",
+    "tr": "https://tr.okx.com"
+  },
+  "translated": 0,
+  "total_word_count": 7597,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "preservation": 3,
+    "conservation": 1,
+    "preserva": 1
+  },
+  "pages": [
+    {
+      "url": "https://okx.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 250,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://okx.com/about.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 715,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://okx.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 715,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://okx.com/zh-hans/about",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://okx.com/zh-hant/about",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://okx.com/vi/about",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 787,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://okx.com/ru/about",
+      "lang": "ru",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://okx.com/es-la/about",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 869,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://okx.com/id/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 684,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://okx.com/fr/about",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 956,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://okx.com/pt/about",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 839,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserva": 1
+      }
+    },
+    {
+      "url": "https://okx.com/ua/about",
+      "lang": "uk",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://okx.com/ar/about",
+      "lang": "ar",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://okx.com/en-ar/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 715,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://okx.com/es-ar/about",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 869,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

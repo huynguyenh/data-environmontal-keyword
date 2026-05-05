@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.optimism.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://optimism.io/"
+  },
+  "translated": 0,
+  "total_word_count": 21623,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "environment": 1,
+    "preserving": 2,
+    "environments": 5,
+    "waterloo": 1
+  },
+  "pages": [
+    {
+      "url": "https://optimism.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 829,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optimism.io/learn-more",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optimism.io/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14829,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://optimism.io/brand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optimism.io/community-agreement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optimism.io/collective",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 858,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://optimism.io/actions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 4
+      }
+    },
+    {
+      "url": "https://optimism.io/fintech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 417,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optimism.io/centralized-exchanges",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optimism.io/op-enterprise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://optimism.io/build",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optimism.io/op-stack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 333,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optimism.io/learn-more?utm_source=actions_product_site&utm_medium=actions_site&utm_id=actions&variant=actions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optimism.io/scalingsummit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterloo": 1
+      }
+    },
+    {
+      "url": "https://optimism.io/learn-more?variant=enterprise-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

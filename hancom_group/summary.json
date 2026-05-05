@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.hancomgroup.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "ko": "https://hancomgroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4685,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environment": 5,
+    "environmental": 1,
+    "environments": 1,
+    "energy": 1,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://hancomgroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hancomgroup.com/itc/company/identity?parentId=19&menuId=26",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hancomgroup.com/itc/company/greeting?parentId=19&menuId=25",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 219,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hancomgroup.com/itc/company/affiliate?parentId=19&menuId=40",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1578,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 5,
+        "environmental": 1,
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hancomgroup.com/itc/company/company?parentId=19&menuId=24",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hancomgroup.com/switchLang/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hancomgroup.com/switchLang/ko",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hancomgroup.com/itc/ir/ir?parentId=23&menuId=37",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 524,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hancomgroup.com/posts/6?parentId=&menuId=54",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hancomgroup.com/itc/company/company?parentId=&menuId=19",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hancomgroup.com/itc/media/promotion?parentId=22&menuId=47",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hancomgroup.com/posts/3?parentId=22&menuId=46",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hancomgroup.com/itc/media/contribution?parentId=22&menuId=33",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hancomgroup.com/posts/3?page=1&parentId=22&menuId=46",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hancomgroup.com/posts/3?page=2&parentId=22&menuId=46",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    }
+  ]
+}

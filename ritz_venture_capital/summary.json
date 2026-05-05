@@ -1,0 +1,32 @@
+{
+  "company_url": "https://www.ritzventurecapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ritzventurecapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 161,
+  "env_word_count": 4,
+  "env_orientation_raw": "2.48%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "energy-efficient": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://ritzventurecapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "energy-efficient": 1,
+        "energy": 1
+      }
+    }
+  ]
+}

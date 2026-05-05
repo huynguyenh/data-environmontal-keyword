@@ -1,0 +1,182 @@
+{
+  "company_url": "https://amavi.capital",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://amavi.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 11267,
+  "env_word_count": 87,
+  "env_orientation_raw": "0.77%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "water": 4,
+    "waste": 4,
+    "sustainability": 18,
+    "environmental": 6,
+    "sustainable": 10,
+    "carbon": 2,
+    "emissions": 2,
+    "waterland": 12,
+    "energy": 17,
+    "solar": 4,
+    "ecological": 4,
+    "climate": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://amavi.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "water": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://amavi.capital/esg-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 980,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "sustainability": 18,
+        "environmental": 5,
+        "sustainable": 5,
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://amavi.capital/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6342,
+      "env_hits_count": 40,
+      "env_hits_breakdown": {
+        "waterland": 12,
+        "sustainable": 4,
+        "energy": 16,
+        "solar": 4,
+        "ecological": 4
+      }
+    },
+    {
+      "url": "https://amavi.capital/for-founders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 365,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amavi.capital/for-corporates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "carbon": 1,
+        "energy": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://amavi.capital/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amavi.capital/reop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amavi.capital/for-talents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amavi.capital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amavi.capital/for-investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amavi.capital/proptech-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amavi.capital/insights/shapy-google-aquasegura",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "water": 3,
+        "waste": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://amavi.capital/insights/amavi-acquires-de-singel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 493,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://amavi.capital/insights/amavi-invests-in-the-sacred-sauna",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://amavi.capital/insights/why-we-invested-in-holacamp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 761,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    }
+  ]
+}

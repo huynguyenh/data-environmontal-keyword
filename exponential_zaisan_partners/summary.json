@@ -1,0 +1,80 @@
+{
+  "company_url": "https://www.xzp.fund",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://xzp.fund/"
+  },
+  "translated": 0,
+  "total_word_count": 875,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://xzp.fund/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xzp.fund/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xzp.fund/wps-members/lee-cashell",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xzp.fund/wps-members/delgernaran-denar-bayar",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xzp.fund/wps-members/adeo-ressi",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xzp.fund/wps-members/francesco-cracolici",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xzp.fund/wps-members/azbayar-altangerel",
+      "lang": "tl",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xzp.fund/wps-members/gema-gerelsaikhan",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

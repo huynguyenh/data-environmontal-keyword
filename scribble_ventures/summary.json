@@ -1,0 +1,151 @@
+{
+  "company_url": "https://www.scribble.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://scribble.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 18125,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "carbon": 2,
+    "erode": 1,
+    "watershed": 1
+  },
+  "pages": [
+    {
+      "url": "https://scribble.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 732,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://scribble.vc/founders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1451,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scribble.vc/thoughts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 455,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scribble.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scribble.vc/friends",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1151,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://scribble.vc/post/how-startups-win-an-inside-look-at-the-product-decisions-that-made-whatnot-a-3-7b-phenomena",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9531,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erode": 1
+      }
+    },
+    {
+      "url": "https://scribble.vc/post/17-product-lessons-from-building-instagram-and-now-retro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1520,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watershed": 1
+      }
+    },
+    {
+      "url": "https://scribble.vc/thoughts/categories/culture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scribble.vc/thoughts/categories/running-a-startup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scribble.vc/thoughts/categories/explorers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scribble.vc/thoughts/categories/hiring",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scribble.vc/thoughts/categories/fundraising",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scribble.vc/post/announcing-scribble-ventures-new-84m-funds-doubling-down-on-early-stage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1182,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://scribble.vc/post/debunking-startup-myths-iconic-cmo-lee-applbaum-on-why-brand-matters-from-day-one",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 896,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scribble.vc/post/the-hiring-myth-startups-are-told",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

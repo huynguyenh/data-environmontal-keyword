@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.iqt.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://iqt.org/"
+  },
+  "translated": 0,
+  "total_word_count": 29317,
+  "env_word_count": 76,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "energy": 61,
+    "air": 10,
+    "sustainability": 2,
+    "environmentalism": 3
+  },
+  "pages": [
+    {
+      "url": "https://iqt.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 697,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://iqt.org/about/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18634,
+      "env_hits_count": 51,
+      "env_hits_breakdown": {
+        "energy": 40,
+        "air": 10,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://iqt.org/impact-stories/microelectronics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://iqt.org/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1079,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iqt.org/impact-stories/biotechnology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 573,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://iqt.org/impact-stories/space",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 497,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://iqt.org/impact-stories/energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "energy": 14
+      }
+    },
+    {
+      "url": "https://iqt.org/mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 935,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://iqt.org/about/our-milestones",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 780,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iqt.org/do-not-edit/mission-copy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 654,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iqt.org/do-not-edit/about-copy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 978,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iqt.org/speaker-request-submission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iqt.org/library/7-questions-about-microelectronics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1563,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iqt.org/library/a-plea-the-case-for-digital-environmentalism",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmentalism": 3
+      }
+    },
+    {
+      "url": "https://iqt.org/library/ai-assurance-an-ethical-matrix-for-fakefinder",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

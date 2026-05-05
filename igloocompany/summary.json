@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.igloohome.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://igloohome.co/"
+  },
+  "translated": 0,
+  "total_word_count": 14234,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environments": 3,
+    "sustainable": 1,
+    "environment": 3,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://igloohome.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1166,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://igloohome.co/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1458,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://igloohome.co/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://igloohome.co/products/mortise-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://igloohome.co/products/key-fob",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://igloohome.co/products/mortise-touch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://igloohome.co/solutions/access-control",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://igloohome.co/products/cellular-deadbolt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 940,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://igloohome.co/products/push-pull-mortise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://igloohome.co/products/keybox-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 895,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://igloohome.co/products/mortise-2-plus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1398,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://igloohome.co/products/lever-mortise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1013,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://igloohome.co/products/rim-lock",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://igloohome.co/solutions/single-family-rental",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 690,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://igloohome.co/products/deadbolt-2s-metal-grey",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

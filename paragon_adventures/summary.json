@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.paragonadventure.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://paragonadventure.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5688,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "environments": 2,
+    "water": 6,
+    "waterfall": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://paragonadventure.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paragonadventure.com/service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paragonadventure.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paragonadventure.com/zip-line-programs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 407,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paragonadventure.com/rock-climbing-rappelling-adventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 586,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://paragonadventure.com/beat-the-summer-heat-adventure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 333,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://paragonadventure.com/canyoneering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://paragonadventure.com/adventure-day-hikes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterfall": 1
+      }
+    },
+    {
+      "url": "https://paragonadventure.com/rock-climbing-adventures/private-rock-climbing-adventure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 454,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://paragonadventure.com/instructional-courses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://paragonadventure.com/special-offers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paragonadventure.com/mountain-biking-adventures/half-day-mountain-bike-adventure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 534,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://paragonadventure.com/canyoneering/half-day-canyoneering-intro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://paragonadventure.com/large-group-adventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paragonadventure.com/mountain-biking-adventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    }
+  ]
+}

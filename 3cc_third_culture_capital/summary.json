@@ -1,0 +1,126 @@
+{
+  "company_url": "https://www.thirdculturecapital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thirdculturecapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12657,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "sustainability": 2,
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://thirdculturecapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 927,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://thirdculturecapital.com/pages/newsletters.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thirdculturecapital.com/pages/team.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thirdculturecapital.com/pages/repository.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 983,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thirdculturecapital.com/pages/resources.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1326,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://thirdculturecapital.com/pages/newsroom.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thirdculturecapital.com/index.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 927,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://thirdculturecapital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thirdculturecapital.com/newsletters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thirdculturecapital.com/edda-form",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thirdculturecapital.com/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1326,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://thirdculturecapital.com/repository",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 983,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

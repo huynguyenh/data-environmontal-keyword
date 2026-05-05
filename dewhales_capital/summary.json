@@ -1,0 +1,84 @@
+{
+  "company_url": "https://www.dewhales.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dewhales.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1897,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "waste": 2
+  },
+  "pages": [
+    {
+      "url": "https://dewhales.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1613,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://dewhales.com/apply-to-raise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dewhales.com/liquidity",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dewhales.com/become-a-member",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dewhales.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dewhales.com/disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dewhales.com/funding",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dewhales.com/apply-to-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

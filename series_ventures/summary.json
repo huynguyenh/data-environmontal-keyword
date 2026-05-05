@@ -1,0 +1,150 @@
+{
+  "company_url": "https://s-ventures.co.kr",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "kr": "https://s-ventures.co.kr/"
+  },
+  "translated": 0,
+  "total_word_count": 2013,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.70%",
+  "env_hits_breakdown": {
+    "air": 5,
+    "environment": 5,
+    "eco-friendly": 3,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://s-ventures.co.kr/",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://s-ventures.co.kr/vensday/bvensday",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://s-ventures.co.kr/?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 887,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "air": 4,
+        "environment": 4,
+        "eco-friendly": 3
+      }
+    },
+    {
+      "url": "https://s-ventures.co.kr/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://s-ventures.co.kr/vensday",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://s-ventures.co.kr/ourworks",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://s-ventures.co.kr/news",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://s-ventures.co.kr/seriesstrong",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://s-ventures.co.kr/post/74343",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://s-ventures.co.kr/post/74342",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://s-ventures.co.kr/post/72413",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://s-ventures.co.kr/post/72405",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://s-ventures.co.kr/post/71672",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://s-ventures.co.kr/post/70504",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://s-ventures.co.kr/post/67961",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

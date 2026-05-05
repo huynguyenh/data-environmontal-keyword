@@ -1,0 +1,70 @@
+{
+  "company_url": "https://www.parablevc.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://parablevc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6447,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "contaminated": 1
+  },
+  "pages": [
+    {
+      "url": "https://parablevc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1477,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "contaminated": 1
+      }
+    },
+    {
+      "url": "https://parablevc.com/essays/debuting-parable",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 375,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parablevc.com/essays/the-small-problem-with-silicon-valley",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1728,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parablevc.com/essays/lifes-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parablevc.com/essays/miracles-from-the-struggle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1475,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parablevc.com/essays/trusted-recommenders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1023,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

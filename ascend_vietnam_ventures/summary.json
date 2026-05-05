@@ -1,0 +1,180 @@
+{
+  "company_url": "https://www.avv.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://avv.co/",
+    "vi": "https://avv.co/vi"
+  },
+  "translated": 0,
+  "total_word_count": 12773,
+  "env_word_count": 31,
+  "env_orientation_raw": "0.24%",
+  "env_hits_breakdown": {
+    "environmental": 4,
+    "hệ sinh thái": 1,
+    "môi trường": 1,
+    "bền vững": 2,
+    "natural": 4,
+    "environments": 2,
+    "climate": 6,
+    "recharge": 1,
+    "energy": 3,
+    "sustainable": 4,
+    "sustainability": 2,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://avv.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 554,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avv.co/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 413,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avv.co/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://avv.co/vi/about",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 512,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "môi trường": 1,
+        "bền vững": 2
+      }
+    },
+    {
+      "url": "https://avv.co/vi/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 474,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://avv.co/vietnam-vc-brief/what-lps-are-missing-about-southeast-asias-funding-downturn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1605,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://avv.co/vi/vietnam-vc-brief/what-lps-are-missing-about-southeast-asias-funding-downturn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1660,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://avv.co/vietnam-vc-brief/vietnams-digital-technology-law",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 969,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 5
+      }
+    },
+    {
+      "url": "https://avv.co/vietnam-vc-brief/vietnams-planned-startup-stock-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1127,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://avv.co/vietnam-vc-brief/sea-tech-and-startups-in-the-tariff-era",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1323,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://avv.co/vietnam-vc-brief/a-decade-of-building-together",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1364,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://avv.co/connect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avv.co/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avv.co/vietnam-vc-brief/how-to-avoid-an-investment-blunder",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 875,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://avv.co/vietnam-vc-brief/unleashing-vietnams-private-sector",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1339,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 2,
+        "air": 1,
+        "sustainable": 3
+      }
+    }
+  ]
+}

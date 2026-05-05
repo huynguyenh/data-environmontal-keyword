@@ -1,0 +1,32 @@
+{
+  "company_url": "https://www.shengyupartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "zh-cn",
+  "languages_available": {
+    "zh": "https://shengyupartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 86,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://shengyupartners.com/",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shengyupartners.com/index.jsp",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

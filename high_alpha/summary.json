@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.highalpha.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://highalpha.com/"
+  },
+  "translated": 0,
+  "total_word_count": 29700,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "waste": 2,
+    "climate": 8,
+    "environmental": 2,
+    "preserve": 1,
+    "environment": 4,
+    "sustainability": 1,
+    "emission": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://highalpha.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://highalpha.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://highalpha.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://highalpha.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4178,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://highalpha.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3960,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://highalpha.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5736,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "preserve": 1,
+        "environment": 2,
+        "environments": 1,
+        "climate": 2,
+        "sustainability": 1,
+        "waste": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://highalpha.com/capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://highalpha.com/2024-saas-benchmarks-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2444,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://highalpha.com/studio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://highalpha.com/saas-benchmarks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2444,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://highalpha.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4261,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://highalpha.com/recap/happier-employees-secrets-company-culture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://highalpha.com/recap/product-marketing-best-practices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 877,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://highalpha.com/recap/service-members-in-the-tech-workforce-enhancing-workforce-inclusion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3960,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://highalpha.com/recap/the-journey-to-productmarket-fit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

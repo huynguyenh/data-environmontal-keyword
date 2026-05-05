@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.augmentus.tech",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://augmentus.tech/"
+  },
+  "translated": 0,
+  "total_word_count": 14345,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "environment": 10,
+    "preserve": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://augmentus.tech/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 633,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://augmentus.tech/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://augmentus.tech/solutions-finishing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1261,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://augmentus.tech/product/product-pro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1137,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://augmentus.tech/solutions-welding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://augmentus.tech/solutions-spraying",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1279,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://augmentus.tech/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1244,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://augmentus.tech/product/product-auto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 891,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://augmentus.tech/product/product-core",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1276,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://augmentus.tech/blog",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://augmentus.tech/blogs/recap-augmentus-hannover-messe-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 685,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://augmentus.tech/augmentus-system-integrator-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 705,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://augmentus.tech/release-notes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1149,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://augmentus.tech/blogs/kuka-robot-programming",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1623,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://augmentus.tech/our-careers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 761,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

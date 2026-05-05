@@ -1,0 +1,150 @@
+{
+  "company_url": "https://juvovc.org",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://juvovc.org/"
+  },
+  "translated": 0,
+  "total_word_count": 8115,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "sustainable": 6,
+    "environments": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://juvovc.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://juvovc.org/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://juvovc.org/22-23-impact-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://juvovc.org/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3354,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://juvovc.org/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1229,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://juvovc.org/news-and-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://juvovc.org/news-and-events/juvo-ventures-announced-as-gold-sponsor-at-utah-bankers-association-cra-conference-advancing-community-impact-and-inclusion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://juvovc.org/news-and-events/small-acts-big-impact-juvo-ventures-joins-justserve-org-to-support-days-for-girls",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://juvovc.org/news-and-events/celebrating-our-community-of-founders-investors-and-impact-oriented-stakeholders-at-juvo-ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://juvovc.org/news-and-events/juvo-portfolio-company-orijin-acquires-honest-jobs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://juvovc.org/news-and-events-wgu-labs-accelerator",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://juvovc.org/news-and-events-wgu-labs",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://juvovc.org/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://juvovc.org/interns",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://juvovc.org/scott-pulsipher",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 170,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

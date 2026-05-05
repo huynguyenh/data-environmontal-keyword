@@ -1,0 +1,144 @@
+{
+  "company_url": "https://ventures.paribu.com",
+  "crawl_status": "partial",
+  "pages_crawled": 10,
+  "language_detected": "tr",
+  "languages_available": {
+    "en": "https://ventures.paribu.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6995,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 3
+  },
+  "pages": [
+    {
+      "url": "https://ventures.paribu.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.paribu.com/clarification-text",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 1606,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ventures.paribu.com/explicit-consent",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.paribu.com/lighting-text",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.paribu.com/consent-text",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 493,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.paribu.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.paribu.com/tr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.paribu.com/en/clarification-text",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 1606,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ventures.paribu.com/en/consent-text",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 493,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.paribu.com/tr/clarification-text",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 1606,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ventures.paribu.com/tr/consent-text",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 493,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.paribu.com/tr/iletisim",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.paribu.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.paribu.com/www.paribu.com",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.paribu.com/en/www.paribu.com",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "company_url": "https://www.guardianlink.io",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://guardianlink.io/"
+  },
+  "translated": 0,
+  "total_word_count": 4671,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "natural": 4,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://guardianlink.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3119,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 4
+      }
+    },
+    {
+      "url": "https://guardianlink.io/blog/the-future-of-ai-automation-how-it-s-changing-business-operations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://guardianlink.io/blog/5-must-have-ai-tools-to-streamline-your-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 410,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://guardianlink.io/blog/ai-vs-manual-work-which-one-saves-more-time-money",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://guardianlink.io/blog/how-ai-is-transforming-workflow-automation-for-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 365,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "company_url": "https://www.livwell.asia",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://livwell.asia/"
+  },
+  "translated": 0,
+  "total_word_count": 1136,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://livwell.asia/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1136,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

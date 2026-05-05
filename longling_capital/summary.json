@@ -1,0 +1,113 @@
+{
+  "company_url": "https://www.longling.com",
+  "crawl_status": "success",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "zh": "http://www.longling.com",
+    "en": "http://www.longling.com/?lang=en"
+  },
+  "translated": 0,
+  "total_word_count": 2265,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://longling.com/",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://longling.com/index.php/news",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://longling.com/?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://longling.com/index.php/2016/07/05/yinjielangchao",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://longling.com/index.php/2016/04/22/chuangyeshizhan",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://longling.com/index.php/2015/12/01/future_no_angel",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://longling.com/index.php/2015/10/24/caishare",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://longling.com/index.php/home-7?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 300,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://longling.com/index.php/renjunfei",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://longling.com/index.php/category/share",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://longling.com/index.php/category/news",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://longling.com/index.php/author/admin",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 458,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

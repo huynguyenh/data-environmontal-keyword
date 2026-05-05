@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.blinkco.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.blinkco.io/",
+    "ar": "https://www.blinkco.io/ar/"
+  },
+  "translated": 0,
+  "total_word_count": 7341,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "climate": 2,
+    "environmental": 1,
+    "sustainability": 1,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://blinkco.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blinkco.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 640,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blinkco.io/glossary/three-misconceptions-restaurant-franchisors-have-about-selecting-pr-agencies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blinkco.io/glossary/5-things-that-customers-wont-tell-you-about-your-food-ordering-app",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blinkco.io/glossary/5-things-to-know-about-restaurant-franchises",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://blinkco.io/glossary/automated-kitchens-what-to-know-about-this-new-trend-in-2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blinkco.io/glossary/what-restaurants-need-to-know-about-agile-marketing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blinkco.io/glossary/what-you-need-to-know-about-starting-a-pop-up-restaurant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blinkco.io/glossary/word-of-mouth-marketing-how-restaurants-get-people-talking-about-them",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blinkco.io/glossary/gluten-free-marketing-campaigns-what-you-can-do-to-make-more-of-an-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 771,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blinkco.io/glossary/trends-that-will-impact-the-restaurant-industry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environmental": 1,
+        "sustainability": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://blinkco.io/alternative-orderem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 630,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blinkco.io/blink-for-restaurants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 861,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blinkco.io/our-integrations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 545,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blinkco.io/release-notes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

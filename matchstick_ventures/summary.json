@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.matchstick.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 13623,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "energy": 5,
+    "waterfall": 1,
+    "emissions": 2,
+    "water": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://matchstick.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1383,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://matchstick.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1688,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://matchstick.vc/companies/ordermark",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 653,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://matchstick.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 885,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://matchstick.vc/companies/soona",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://matchstick.vc/companies/parallax",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://matchstick.vc/companies/tilt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 605,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://matchstick.vc/companies/airspace-link",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://matchstick.vc/companies/river",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 515,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://matchstick.vc/companies/base",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://matchstick.vc/companies/stackhawk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 474,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterfall": 1
+      }
+    },
+    {
+      "url": "https://matchstick.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2653,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://matchstick.vc/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1631,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "emissions": 2,
+        "energy": 1,
+        "water": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://matchstick.vc/companies/spekit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 586,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://matchstick.vc/companies/fiveable",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 615,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

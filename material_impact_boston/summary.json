@@ -1,0 +1,184 @@
+{
+  "company_url": "https://www.materialimpact.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://materialimpact.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6282,
+  "env_word_count": 83,
+  "env_orientation_raw": "1.32%",
+  "env_hits_breakdown": {
+    "sustainable": 34,
+    "sustainability": 7,
+    "water": 19,
+    "air": 3,
+    "energy": 2,
+    "climate": 2,
+    "environmental": 5,
+    "emits": 1,
+    "environment": 1,
+    "environmentally": 1,
+    "pollution": 1,
+    "recycle": 1,
+    "environments": 1,
+    "emissions": 1,
+    "carbon": 1,
+    "water-soluble": 1,
+    "waste": 2
+  },
+  "pages": [
+    {
+      "url": "https://materialimpact.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://materialimpact.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://materialimpact.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://materialimpact.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1885,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "sustainability": 4,
+        "water": 4,
+        "air": 1,
+        "energy": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://materialimpact.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2318,
+      "env_hits_count": 62,
+      "env_hits_breakdown": {
+        "sustainable": 27,
+        "water": 15,
+        "environmental": 3,
+        "energy": 1,
+        "sustainability": 2,
+        "emits": 1,
+        "environment": 1,
+        "environmentally": 1,
+        "pollution": 1,
+        "recycle": 1,
+        "environments": 1,
+        "air": 2,
+        "emissions": 1,
+        "carbon": 1,
+        "water-soluble": 1,
+        "waste": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://materialimpact.com/building",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1105,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://materialimpact.com/companies/folio-photonics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://materialimpact.com/companies/infinite-cooling",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://materialimpact.com/companies/nohbo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://materialimpact.com/companies/orbion-space-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://materialimpact.com/companies/source",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://materialimpact.com/companies/bloomertech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://materialimpact.com/companies/nauticus-robotics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://materialimpact.com/companies/jump-aero",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://materialimpact.com/companies/maglev-aero",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

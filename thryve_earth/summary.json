@@ -1,0 +1,252 @@
+{
+  "company_url": "https://www.thryve.earth",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.thryve.earth/",
+    "id": "https://www.thryve.earth/id"
+  },
+  "translated": 0,
+  "total_word_count": 25571,
+  "env_word_count": 364,
+  "env_orientation_raw": "1.42%",
+  "env_hits_breakdown": {
+    "carbon": 132,
+    "climate": 72,
+    "environmental": 19,
+    "ecological": 16,
+    "ecology": 9,
+    "environment": 26,
+    "conservation": 7,
+    "energy": 8,
+    "sustainability": 8,
+    "preserving": 1,
+    "environmentally": 6,
+    "water": 27,
+    "erode": 1,
+    "natural": 11,
+    "sustainable": 10,
+    "fertilizers": 2,
+    "erodes": 2,
+    "air": 5,
+    "water-efficient": 1,
+    "conserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://thryve.earth/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2297,
+      "env_hits_count": 44,
+      "env_hits_breakdown": {
+        "carbon": 9,
+        "climate": 13,
+        "environmental": 1,
+        "ecological": 3,
+        "ecology": 2,
+        "environment": 10,
+        "conservation": 2,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://thryve.earth/mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3797,
+      "env_hits_count": 60,
+      "env_hits_breakdown": {
+        "climate": 19,
+        "sustainability": 1,
+        "ecological": 3,
+        "carbon": 12,
+        "preserving": 1,
+        "environmentally": 6,
+        "ecology": 2,
+        "environment": 10,
+        "conservation": 2,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://thryve.earth/id/mission",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 3766,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://thryve.earth/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1649,
+      "env_hits_count": 45,
+      "env_hits_breakdown": {
+        "carbon": 30,
+        "ecology": 1,
+        "climate": 7,
+        "water": 3,
+        "erode": 1,
+        "ecological": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://thryve.earth/landowners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 498,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "carbon": 6,
+        "ecological": 1,
+        "conservation": 1,
+        "sustainable": 1,
+        "natural": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://thryve.earth/id/project/south-india",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thryve.earth/project/north-sulawesi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1839,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "water": 10,
+        "environmental": 1,
+        "sustainable": 4,
+        "carbon": 2,
+        "fertilizers": 1,
+        "erodes": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://thryve.earth/id/project/north-sulawesi",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1738,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "air": 5,
+        "natural": 1,
+        "water": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thryve.earth/project/india",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1762,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "ecological": 1,
+        "water": 11,
+        "sustainable": 3,
+        "fertilizers": 1,
+        "erodes": 1,
+        "natural": 3,
+        "water-efficient": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://thryve.earth/our-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1257,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "carbon": 14,
+        "environmental": 1,
+        "climate": 1,
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://thryve.earth/capital-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thryve.earth/knowledge-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 649,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "carbon": 16,
+        "sustainability": 1,
+        "conservation": 2,
+        "climate": 6,
+        "conserve": 1
+      }
+    },
+    {
+      "url": "https://thryve.earth/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2289,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://thryve.earth/implementation-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 453,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "carbon": 4,
+        "ecological": 2,
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://thryve.earth/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3174,
+      "env_hits_count": 85,
+      "env_hits_breakdown": {
+        "environmental": 15,
+        "carbon": 34,
+        "climate": 18,
+        "sustainability": 6,
+        "environment": 2,
+        "ecological": 4,
+        "natural": 2,
+        "ecology": 4
+      }
+    }
+  ]
+}

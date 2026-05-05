@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.gopluslabs.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gopluslabs.io/en",
+    "zh": "https://gopluslabs.io/zh",
+    "ja": "https://gopluslabs.io/ja"
+  },
+  "translated": 0,
+  "total_word_count": 8521,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 3
+  },
+  "pages": [
+    {
+      "url": "https://gopluslabs.io/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 836,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopluslabs.io/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gopluslabs.io/zh/about",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopluslabs.io/ja/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gopluslabs.io/en/use-case",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 930,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopluslabs.io/security-api",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 872,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopluslabs.io/en/micar-whitepaper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopluslabs.io/en/media-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopluslabs.io/en/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gopluslabs.io/en/security-api",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 872,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopluslabs.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 836,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopluslabs.io/en/safe-token-protocol",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 693,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopluslabs.io/zh/use-case",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 300,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopluslabs.io/ja/use-case",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 924,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gopluslabs.io/zh",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 256,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.kepco.co.jp",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://kepco.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 360,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://kepco.co.jp/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kepco.co.jp/sustainability/society/index.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kepco.co.jp/sustainability/society/contribution/index.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kepco.co.jp/sustainability/environment/zerocarbon/index.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

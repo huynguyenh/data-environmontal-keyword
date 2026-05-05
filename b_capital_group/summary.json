@@ -1,0 +1,183 @@
+{
+  "company_url": "https://b.capital",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://b.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 11218,
+  "env_word_count": 135,
+  "env_orientation_raw": "1.20%",
+  "env_hits_breakdown": {
+    "energy": 69,
+    "carbon": 3,
+    "climate": 37,
+    "sustainability": 9,
+    "solar": 4,
+    "environment": 6,
+    "preserving": 1,
+    "emissions": 1,
+    "sustainable": 4,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://b.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://b.capital/about/our-focus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://b.capital/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://b.capital/why-we-invested/claris-mission-revolutionizing-how-teams-run-revenue",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1297,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://b.capital/news-article/b-capital-selected-as-a-registered-vc-by-amed-to-accelerate-japans-drug-development-ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 787,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://b.capital/bcapital-bcg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://b.capital/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 610,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://b.capital/news-and-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://b.capital/why-we-invested/why-we-invested-in-lunar-energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2025,
+      "env_hits_count": 53,
+      "env_hits_breakdown": {
+        "energy": 46,
+        "solar": 4,
+        "environment": 1,
+        "preserving": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://b.capital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 884,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 6
+      }
+    },
+    {
+      "url": "https://b.capital/how-we-help",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://b.capital/why-we-invested/the-financial-services-opportunity-in-emerging-markets-why-we-invested-in-branch-international",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 809,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://b.capital/news-article/how-should-your-company-respond-to-gender-inequality-driven-by-work-from-home-policies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1197,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://b.capital/news-article/technology-will-play-pivotal-role-in-addressing-gaps-in-indias-healthcare-sector",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 689,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://b.capital/news-article/b-capital-builds-a-world-class-climate-investment-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1094,
+      "env_hits_count": 47,
+      "env_hits_breakdown": {
+        "climate": 32,
+        "sustainability": 8,
+        "sustainable": 4,
+        "carbon": 1,
+        "environmental": 1,
+        "energy": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "company_url": "https://www.db.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://db.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9737,
+  "env_word_count": 333,
+  "env_orientation_raw": "3.42%",
+  "env_hits_breakdown": {
+    "sustainable": 89,
+    "conservation": 3,
+    "sustainability": 62,
+    "environmentally": 2,
+    "environmental": 16,
+    "climate": 47,
+    "emissions": 13,
+    "preserving": 3,
+    "water": 32,
+    "waste": 8,
+    "ecological": 2,
+    "carbon": 10,
+    "natural": 6,
+    "air": 2,
+    "pollution": 2,
+    "energy": 13,
+    "solar": 1,
+    "ecology": 4,
+    "environment": 12,
+    "recycling": 3,
+    "recyclers": 1,
+    "preservation": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://db.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 427,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://db.com/what-we-do/responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "environmentally": 1,
+        "sustainable": 1,
+        "environmental": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://db.com/what-next/responsible-growth/dossier-covid-sustainable-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 380,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "sustainable": 9,
+        "sustainability": 4,
+        "environmental": 1,
+        "climate": 3,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://db.com/what-next/responsible-growth/biodiversity--biodiversitaet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 427,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "water": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://db.com/what-next/responsible-growth/index?language_id=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 775,
+      "env_hits_count": 42,
+      "env_hits_breakdown": {
+        "climate": 15,
+        "waste": 2,
+        "sustainability": 3,
+        "ecological": 1,
+        "sustainable": 10,
+        "carbon": 2,
+        "preserving": 1,
+        "natural": 1,
+        "air": 1,
+        "pollution": 1,
+        "water": 5
+      }
+    },
+    {
+      "url": "https://db.com/what-next/responsible-growth/construction-bauen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 596,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "climate": 9,
+        "carbon": 2,
+        "sustainable": 18,
+        "energy": 4,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://db.com/what-we-do/responsibility/reports/sustainability-publications?language_id=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2363,
+      "env_hits_count": 91,
+      "env_hits_breakdown": {
+        "sustainability": 26,
+        "environmental": 10,
+        "emissions": 12,
+        "energy": 7,
+        "sustainable": 21,
+        "climate": 1,
+        "ecology": 4,
+        "environment": 6,
+        "carbon": 4
+      }
+    },
+    {
+      "url": "https://db.com/what-next/responsible-growth/water-investment-for-sustainable-future/index?language_id=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "water": 18,
+        "sustainable": 3,
+        "climate": 2,
+        "natural": 1,
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://db.com/what-next/responsible-growth/circular-economy--kreislaufwirtschaft",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 406,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "waste": 4,
+        "natural": 1,
+        "sustainability": 2,
+        "sustainable": 2,
+        "recycling": 3,
+        "energy": 1,
+        "recyclers": 1
+      }
+    },
+    {
+      "url": "https://db.com/what-we-do/responsibility/index?language_id=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "environmentally": 1,
+        "sustainable": 1,
+        "environmental": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://db.com/what-we-do/responsibility/art-culture-sports/sports?language_id=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://db.com/what-we-do/responsibility/society",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 908,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environment": 5,
+        "energy": 1,
+        "water": 1,
+        "sustainable": 1,
+        "natural": 2,
+        "preservation": 1,
+        "climate": 1,
+        "preserve": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://db.com/what-next/responsible-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 775,
+      "env_hits_count": 42,
+      "env_hits_breakdown": {
+        "climate": 15,
+        "waste": 2,
+        "sustainability": 3,
+        "ecological": 1,
+        "sustainable": 10,
+        "carbon": 2,
+        "preserving": 1,
+        "natural": 1,
+        "air": 1,
+        "pollution": 1,
+        "water": 5
+      }
+    },
+    {
+      "url": "https://db.com/what-we-do/responsibility/sustainability/sustainability-deep-dive?language_id=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 448,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainability": 9,
+        "sustainable": 8,
+        "climate": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://db.com/what-we-do/responsibility/art-culture-sports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 655,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.atomionics.com",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://atomionics.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6049,
+  "env_word_count": 46,
+  "env_orientation_raw": "0.76%",
+  "env_hits_breakdown": {
+    "energy": 10,
+    "solar": 1,
+    "wasted": 3,
+    "wasteful": 1,
+    "waste": 1,
+    "environmental": 13,
+    "waterloo": 1,
+    "carbon": 2,
+    "emissions": 3,
+    "climate": 2,
+    "environment": 3,
+    "environments": 4,
+    "sustainable": 1,
+    "emitting": 1
+  },
+  "pages": [
+    {
+      "url": "https://atomionics.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "solar": 1,
+        "wasted": 2,
+        "wasteful": 1,
+        "waste": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://atomionics.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 719,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterloo": 1
+      }
+    },
+    {
+      "url": "https://atomionics.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1213,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "environmental": 10,
+        "carbon": 2,
+        "emissions": 2,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://atomionics.com/applications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 322,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://atomionics.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 725,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://atomionics.com/news-detail/atomionics-urban-quantum-gravimetry-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 715,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environments": 4,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://atomionics.com/news-detail/atomionics-expands-into-united-states-quantum-sensing-critical-minerals-strategic-subsurface-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 645,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environmental": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://atomionics.com/news-detail/john-bain-new-advisor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atomionics.com/news-detail/atomionics-india-office",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atomionics.com/news-detail/atomionics-raises-12-7m-pre-series-copy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 735,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "emitting": 1
+      }
+    }
+  ]
+}

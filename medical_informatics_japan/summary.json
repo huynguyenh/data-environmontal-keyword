@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.mics.tokyo",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://mics.tokyo/"
+  },
+  "translated": 0,
+  "total_word_count": 1851,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.32%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://mics.tokyo/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mics.tokyo/about/security.html",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mics.tokyo/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mics.tokyo/about/index.html",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mics.tokyo/about/en.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 711,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://mics.tokyo/company",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mics.tokyo/service/outsourcing.html",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mics.tokyo/service/consulting.html",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mics.tokyo/service",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mics.tokyo/service/digital.html",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mics.tokyo/recruit",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://mics.tokyo/news",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mics.tokyo/company/index.html",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mics.tokyo/service/index.html",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mics.tokyo/service/en.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 467,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    }
+  ]
+}

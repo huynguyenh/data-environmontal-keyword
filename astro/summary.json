@@ -1,0 +1,168 @@
+{
+  "company_url": "https://www.astronauts.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://astronauts.id/"
+  },
+  "translated": 0,
+  "total_word_count": 8060,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "air": 13,
+    "natural": 3,
+    "recharge": 2
+  },
+  "pages": [
+    {
+      "url": "https://astronauts.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://astronauts.id/c/cokelat-3567",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 410,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://astronauts.id/promo/daily-protein-af",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1386,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://astronauts.id/sites/jaminan-segar",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astronauts.id/c/vitamin-2906",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://astronauts.id/sites/area",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://astronauts.id/c/perawatan-hewan-2810",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://astronauts.id/c/skincare-5894",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://astronauts.id/c/flavours-of-korea-14695",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://astronauts.id/promo/pengguna-baru",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1254,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 3
+      }
+    },
+    {
+      "url": "https://astronauts.id/c/perlengkapan-pesta-6654",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://astronauts.id/c/sarapan-2871",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://astronauts.id/promo/electronics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1134,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recharge": 2
+      }
+    },
+    {
+      "url": "https://astronauts.id/c/kebutuhan-ibu-bayi-2748",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://astronauts.id/c/perawatan-mulut-3583",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 683,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "natural": 1
+      }
+    }
+  ]
+}

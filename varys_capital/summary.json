@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.varys.capital",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://varys.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 6107,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "emissions": 2,
+    "toxic": 2,
+    "environments": 2,
+    "environment": 4,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://varys.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2303,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "emissions": 1,
+        "toxic": 1,
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://varys.capital/projectsubmission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://varys.capital/venturesubmissioncomplete",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://varys.capital/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 813,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://varys.capital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 728,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "emissions": 1,
+        "toxic": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://varys.capital/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://varys.capital/investor-profile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://varys.capital/complete",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://varys.capital/newsletterconfirmation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://varys.capital/subscription-form-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://varys.capital/open-positions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://varys.capital/test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 142,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://varys.capital/internshipapplicants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 593,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://varys.capital/internshipconfirmation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://varys.capital/completedjobapplication",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

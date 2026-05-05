@@ -1,0 +1,172 @@
+{
+  "company_url": "https://www.concentric.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://concentric.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 10213,
+  "env_word_count": 28,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "climate": 5,
+    "energy": 5,
+    "waste": 1,
+    "natural": 1,
+    "sustainable": 9,
+    "recycling": 1,
+    "environment": 4,
+    "sustainability": 2
+  },
+  "pages": [
+    {
+      "url": "https://concentric.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 416,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://concentric.vc/thinking/what-family-offices-can-learn-about-assessing-ai-startups-from-a-vc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1539,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://concentric.vc/thinking/activist-venture-investors-a-portrait-of-concentric",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1328,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://concentric.vc/thinking/entrepreneurial-vcs-are-the-best-partners-for-start-ups-in-the-current-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 909,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://concentric.vc/thinking/concentric-partner-letter-37-the-shift-in-investment-priorities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://concentric.vc/thinking/concentric-partner-letter-41",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://concentric.vc/thinking/talking-enriching-partnerships-with-denis-shafranik-co-founder-of-concentric",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1266,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://concentric.vc/thinking/stablecoins-the-internets-upgrade-to-money",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://concentric.vc/thinking/concentric-completes-first-close-of-second-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 508,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://concentric.vc/thinking/concentric-partner-letter-38",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 227,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://concentric.vc/thinking/venture-capital-and-profitability-navigating-the-new-investment-paradigm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 870,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "environment": 3,
+        "sustainability": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://concentric.vc/culture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://concentric.vc/thinking/concentric-partner-letter-43",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://concentric.vc/thinking/concentric-partner-letter-42",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://concentric.vc/timechain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 560,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    }
+  ]
+}

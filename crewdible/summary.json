@@ -1,0 +1,134 @@
+{
+  "company_url": "https://www.crewdible.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://crewdible.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9775,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "air": 2
+  },
+  "pages": [
+    {
+      "url": "https://crewdible.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 527,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crewdible.com/enterprise-solution",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crewdible.com/mitra-gudang",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://crewdible.com/kebijakan-privasi",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1553,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crewdible.com/instant-fulfillment",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 917,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crewdible.com/dropshipper-network",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crewdible.com/mitra-lainnya",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crewdible.com/syarat-ketentuan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 4256,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://crewdible.com/tentang",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 431,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crewdible.com/simulasi-biaya-gudang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 170,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crewdible.com/daftar-gudang",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crewdible.com/edukasi",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crewdible.com/dropshipper",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crewdible.com/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 502,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

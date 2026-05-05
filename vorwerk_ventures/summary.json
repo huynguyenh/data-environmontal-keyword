@@ -1,0 +1,98 @@
+{
+  "company_url": "https://www.vorwerkventures.com",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vorwerkventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10538,
+  "env_word_count": 74,
+  "env_orientation_raw": "0.70%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "recycling": 4,
+    "carbon": 2,
+    "waste": 2,
+    "sustainable": 13,
+    "natural": 4,
+    "solar": 2,
+    "climate": 4,
+    "sustainability": 16,
+    "environmental": 22,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://vorwerkventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2549,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "recycling": 2,
+        "carbon": 1,
+        "waste": 1,
+        "sustainable": 3,
+        "natural": 2,
+        "solar": 1,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://vorwerkventures.com/start",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2549,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "recycling": 2,
+        "carbon": 1,
+        "waste": 1,
+        "sustainable": 3,
+        "natural": 2,
+        "solar": 1,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://vorwerkventures.com/%23elementor-action%3Aaction%3Dpopup%3Aclose%26settings%3DeyJkb19ub3Rfc2hvd19hZ2FpbiI6IiJ9",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vorwerkventures.com/sfdr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3571,
+      "env_hits_count": 43,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "environmental": 22,
+        "sustainable": 6,
+        "environmentally": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://vorwerkventures.com/imprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1869,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    }
+  ]
+}

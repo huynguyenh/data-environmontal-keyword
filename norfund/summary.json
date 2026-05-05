@@ -1,0 +1,259 @@
+{
+  "company_url": "https://www.norfund.no",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.norfund.no/",
+    "no": "https://www.norfund.no/no/"
+  },
+  "translated": 0,
+  "total_word_count": 10404,
+  "env_word_count": 290,
+  "env_orientation_raw": "2.79%",
+  "env_hits_breakdown": {
+    "energy": 57,
+    "sustainable": 55,
+    "water": 7,
+    "solar": 11,
+    "recycling": 4,
+    "climate": 70,
+    "environmental": 18,
+    "emissions": 31,
+    "waste": 7,
+    "emission": 2,
+    "environment": 4,
+    "sustainability": 5,
+    "pollution": 1,
+    "natural": 4,
+    "conserving": 1,
+    "preserved": 1,
+    "preservation": 1,
+    "recycle": 1,
+    "carbon": 4,
+    "recycled": 1,
+    "environmentally": 3,
+    "erosion": 1,
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://norfund.no/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 2,
+        "water": 1,
+        "solar": 1,
+        "recycling": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://norfund.no/creating-sustainable-businesses-a-quantitative-analysis-of-norfunds-exited-projects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 594,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 4
+      }
+    },
+    {
+      "url": "https://norfund.no/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1353,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "energy": 6,
+        "climate": 10,
+        "environmental": 1,
+        "emissions": 1,
+        "waste": 2,
+        "water": 1,
+        "solar": 2,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://norfund.no/responsible-investor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2008,
+      "env_hits_count": 56,
+      "env_hits_breakdown": {
+        "sustainable": 10,
+        "environmental": 12,
+        "environment": 4,
+        "sustainability": 3,
+        "pollution": 1,
+        "energy": 4,
+        "water": 1,
+        "emissions": 2,
+        "natural": 3,
+        "conserving": 1,
+        "preserved": 1,
+        "preservation": 1,
+        "climate": 12,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://norfund.no/about-norfund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1253,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "climate": 5,
+        "energy": 7,
+        "environmental": 3,
+        "emissions": 1,
+        "recycle": 1
+      }
+    },
+    {
+      "url": "https://norfund.no/norfund-invests-in-sustainable-steel-production-in-ghana",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "energy": 3,
+        "solar": 2,
+        "carbon": 1,
+        "emissions": 2,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://norfund.no/fisde-a-regional-effort-for-sustainable-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "environmentally": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://norfund.no/investing-in-high-impact-sme-fund-in-africas-least-developed-countries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 453,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "energy": 2,
+        "sustainable": 5,
+        "recycling": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://norfund.no/investing-in-sustainable-cities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "energy": 2,
+        "waste": 4,
+        "climate": 2,
+        "erosion": 1,
+        "water": 4,
+        "recycling": 1,
+        "environmental": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://norfund.no/profitable-investments-help-avoid-more-than-1-6-of-norways-emissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "emissions": 8,
+        "climate": 13,
+        "energy": 10,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://norfund.no/norways-climate-investment-fund-and-klp-invest-in-indian-transmission-sector",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 714,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "climate": 10,
+        "energy": 15,
+        "solar": 5,
+        "recycling": 1,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://norfund.no/africado-celebrates-outstanding-tax-compliance-sustainability-endorsement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://norfund.no/new-platform-will-scale-sustainable-forestry-in-africa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "climate": 3,
+        "energy": 1,
+        "natural": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://norfund.no/new-climate-investment-to-avoid-1-3-million-tonnes-of-emissions-per-year",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 593,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "climate": 10,
+        "emissions": 4,
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://norfund.no/investment-in-cement-manufacturing-to-create-jobs-and-reduce-carbon-emissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 567,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "emissions": 11,
+        "climate": 2,
+        "environmentally": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

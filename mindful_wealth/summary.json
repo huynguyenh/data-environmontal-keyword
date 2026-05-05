@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.mindfulwealth.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mindfulwealth.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13888,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "preserve": 3,
+    "environmental": 5,
+    "sustainable": 3,
+    "preservation": 2,
+    "environment": 2,
+    "water": 6,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://mindfulwealth.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 882,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mindfulwealth.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 894,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mindfulwealth.com/services/fund-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfulwealth.com/services/tailor-made-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 637,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://mindfulwealth.com/services/wealth-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 851,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfulwealth.com/services/fund-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfulwealth.com/services",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfulwealth.com/avenida-clo-fund-vcc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1676,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfulwealth.com/sunstream-balanced-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfulwealth.com/avenida-clo-bond-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1604,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservation": 2
+      }
+    },
+    {
+      "url": "https://mindfulwealth.com/mindful-smiles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2828,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "water": 6,
+        "natural": 2,
+        "sustainable": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://mindfulwealth.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 584,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfulwealth.com/disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1542,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfulwealth.com/services/avenida-clo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 328,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mindfulwealth.com/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

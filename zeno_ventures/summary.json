@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.zenopartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://zenopartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4036,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "air": 1,
+    "solar-based": 1,
+    "eco-friendly": 1,
+    "environments": 1,
+    "sustainable": 2,
+    "energy": 3
+  },
+  "pages": [
+    {
+      "url": "https://zenopartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zenopartners.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1615,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zenopartners.com/our-purpose",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 527,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 1,
+        "solar-based": 1,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://zenopartners.com/our-activities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://zenopartners.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1184,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://zenopartners.com/all-location",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zenopartners.com/vangest-acquires-micro-systems-and-optimold",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zenopartners.com/eloquent-ai-raises-7-4m-seed-round",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zenopartners.com/applied-intuition-launches-self-driving-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zenopartners.com/lineleap-acquires-buzzpass",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zenopartners.com/applied-intuition-announces-stellantis-partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zenopartners.com/mercury-reaches-650m-annualized-revenue",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zenopartners.com/biorender-reaches-900m-valuation",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zenopartners.com/baton-raises-10m-series-a",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zenopartners.com/tech-crunch",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

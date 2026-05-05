@@ -1,0 +1,72 @@
+{
+  "company_url": "https://www.infina.vn",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://infina.vn:443/"
+  },
+  "translated": 0,
+  "total_word_count": 20681,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://infina.vn:443/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1094,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infina.vn:443/tai-khoan-sinh-loi-doanh-nghiep",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1680,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infina.vn:443/uu-dai-khach-hang-moi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 684,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infina.vn:443/ve-chung-toi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 687,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infina.vn:443/tai-khoan-sinh-loi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1723,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infina.vn:443/chinh-sach-bao-ve-xu-ly-du-lieu-ca-nhan",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 7655,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://infina.vn:443/dieu-khoan-su-dung",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 7158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

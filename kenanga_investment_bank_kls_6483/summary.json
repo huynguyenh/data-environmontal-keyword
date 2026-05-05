@@ -1,0 +1,244 @@
+{
+  "company_url": "https://www.kenanga.com.my",
+  "crawl_status": "partial",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kenanga.com.my/"
+  },
+  "translated": 0,
+  "total_word_count": 31525,
+  "env_word_count": 787,
+  "env_orientation_raw": "2.50%",
+  "env_hits_breakdown": {
+    "sustainability": 357,
+    "sustainable": 122,
+    "environmental": 85,
+    "climate": 84,
+    "carbon": 13,
+    "environment": 30,
+    "emissions": 22,
+    "energy": 28,
+    "conserving": 1,
+    "natural": 2,
+    "conservation": 1,
+    "preserved": 1,
+    "waste": 14,
+    "water": 2,
+    "air": 4,
+    "energy-efficient": 5,
+    "solar": 2,
+    "emission": 1,
+    "environmentally": 4,
+    "eco-friendly": 2,
+    "wastage": 1,
+    "recycled": 2,
+    "recycling": 1,
+    "conserve": 1,
+    "recycle": 1,
+    "wastes": 1
+  },
+  "pages": [
+    {
+      "url": "https://kenanga.com.my/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1039,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://kenanga.com.my/who-we-are/sustainability/kenanga-sustainability-report-2025",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 4,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://kenanga.com.my/who-we-are/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1628,
+      "env_hits_count": 42,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "sustainable": 9,
+        "environmental": 7,
+        "climate": 4,
+        "carbon": 2,
+        "environment": 2,
+        "emissions": 1,
+        "energy": 1,
+        "conserving": 1,
+        "natural": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://kenanga.com.my/who-we-are/sustainability2026/bitesite",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "climate": 3,
+        "sustainable": 6,
+        "environmental": 3,
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://kenanga.com.my/market-insights/esg-thematic-reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://kenanga.com.my/ethics-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4155,
+      "env_hits_count": 36,
+      "env_hits_breakdown": {
+        "sustainability": 14,
+        "sustainable": 3,
+        "preserved": 1,
+        "environment": 6,
+        "climate": 6,
+        "environmental": 4,
+        "energy": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://kenanga.com.my/market-insights?filter=esg-thematic-reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 771,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://kenanga.com.my/who-we-are/sustainability/kenanga-sustainability-report-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7408,
+      "env_hits_count": 192,
+      "env_hits_breakdown": {
+        "sustainability": 96,
+        "environment": 11,
+        "environmental": 20,
+        "climate": 20,
+        "sustainable": 21,
+        "emissions": 14,
+        "carbon": 4,
+        "energy": 4,
+        "water": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://kenanga.com.my/who-we-are/sustainability/kenanga-sustainability-report-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7624,
+      "env_hits_count": 236,
+      "env_hits_breakdown": {
+        "sustainability": 102,
+        "environment": 5,
+        "sustainable": 29,
+        "climate": 29,
+        "environmental": 28,
+        "emissions": 4,
+        "energy": 15,
+        "water": 1,
+        "energy-efficient": 4,
+        "carbon": 3,
+        "air": 3,
+        "solar": 1,
+        "emission": 1,
+        "natural": 1,
+        "environmentally": 2,
+        "waste": 5,
+        "eco-friendly": 1,
+        "wastage": 1,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://kenanga.com.my/who-we-are/sustainability/kenanga-sustainability-report-2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7531,
+      "env_hits_count": 240,
+      "env_hits_breakdown": {
+        "sustainability": 107,
+        "sustainable": 52,
+        "climate": 22,
+        "environmental": 23,
+        "environment": 6,
+        "emissions": 2,
+        "carbon": 3,
+        "energy-efficient": 1,
+        "energy": 7,
+        "environmentally": 2,
+        "solar": 1,
+        "waste": 8,
+        "eco-friendly": 1,
+        "recycling": 1,
+        "recycled": 1,
+        "conserve": 1,
+        "recycle": 1,
+        "wastes": 1
+      }
+    },
+    {
+      "url": "https://kenanga.com.my/who-we-are/sustainability/kenanga-sustainability-report-2021",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 4,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://kenanga.com.my/who-we-are/sustainability/economic",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenanga.com.my/who-we-are/sustainability/social",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kenanga.com.my/who-we-are/sustainability/environment",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

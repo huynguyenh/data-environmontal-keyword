@@ -1,0 +1,55 @@
+{
+  "company_url": "https://www.morethancapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://morethancapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1554,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.51%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "sustainability": 7
+  },
+  "pages": [
+    {
+      "url": "https://morethancapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://morethancapital.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 727,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://morethancapital.com/sfdr-disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 7
+      }
+    },
+    {
+      "url": "https://morethancapital.com/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

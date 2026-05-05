@@ -1,0 +1,179 @@
+{
+  "company_url": "https://macventurecapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://macventurecapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11412,
+  "env_word_count": 41,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "energy": 16,
+    "wasteful": 2,
+    "natural": 2,
+    "energy-efficient": 1,
+    "carbon": 8,
+    "solar": 4,
+    "waste": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://macventurecapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://macventurecapital.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 566,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://macventurecapital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://macventurecapital.com/annual-general-meeting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://macventurecapital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4892,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "sustainable": 2,
+        "wasteful": 1,
+        "natural": 1,
+        "energy-efficient": 1,
+        "carbon": 5,
+        "solar": 3,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://macventurecapital.com/membership-login",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://macventurecapital.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://macventurecapital.com/annual-general-meeting-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 799,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://macventurecapital.com/annual-general-meeting-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 929,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://macventurecapital.com/annual-general-meeting-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 866,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 3
+      }
+    },
+    {
+      "url": "https://macventurecapital.com/portfolio?category=aerospace",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://macventurecapital.com/portfolio?category=ai-ml",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://macventurecapital.com/portfolio?category=cyber-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://macventurecapital.com/portfolio?category=deep-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 628,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "wasteful": 1,
+        "waste": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://macventurecapital.com/portfolio?category=ecommerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 438,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    }
+  ]
+}

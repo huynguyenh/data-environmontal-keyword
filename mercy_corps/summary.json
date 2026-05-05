@@ -1,0 +1,208 @@
+{
+  "company_url": "https://www.mercycorps.org",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.mercycorps.org/"
+  },
+  "translated": 0,
+  "total_word_count": 7567,
+  "env_word_count": 193,
+  "env_orientation_raw": "2.55%",
+  "env_hits_breakdown": {
+    "climate": 42,
+    "environment": 5,
+    "energy": 43,
+    "water": 50,
+    "environmental": 5,
+    "natural": 6,
+    "sustainable": 12,
+    "emissions": 6,
+    "carbon": 11,
+    "solar": 2,
+    "sustainability": 1,
+    "conservation": 6,
+    "preserve": 1,
+    "contaminated": 1,
+    "water-scarce": 1,
+    "waterborne": 1
+  },
+  "pages": [
+    {
+      "url": "https://mercycorps.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://mercycorps.org/what-we-do/climate-environment-energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 44,
+      "env_hits_breakdown": {
+        "climate": 15,
+        "environment": 2,
+        "energy": 10,
+        "water": 4,
+        "environmental": 3,
+        "natural": 3,
+        "sustainable": 1,
+        "emissions": 3,
+        "carbon": 3
+      }
+    },
+    {
+      "url": "https://mercycorps.org/who-we-are/ethics-policies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1554,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://mercycorps.org/press-room/releases/emissions2021",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 503,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "carbon": 8,
+        "emissions": 3,
+        "climate": 8,
+        "sustainable": 3,
+        "energy": 7,
+        "solar": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://mercycorps.org/code-of-ethics",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mercycorps.org/carbon-emissions-reduction-onepager",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mercycorps.org/press-room/releases/energy-4-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 637,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "energy": 25,
+        "sustainable": 4,
+        "climate": 5,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://mercycorps.org/what-we-do/emergency-response",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://mercycorps.org/research-resources/impact-evaluations-anticipatory-action",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mercycorps.org/what-we-do/food-security-nutrition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://mercycorps.org/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 452,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://mercycorps.org/who-we-are/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mercycorps.org/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 552,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "water": 5,
+        "conservation": 1,
+        "preserve": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mercycorps.org/what-we-do/focus-areas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environment": 1,
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://mercycorps.org/what-we-do/water-sanitation-hygiene",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1013,
+      "env_hits_count": 58,
+      "env_hits_breakdown": {
+        "water": 38,
+        "climate": 6,
+        "natural": 2,
+        "contaminated": 1,
+        "sustainable": 3,
+        "conservation": 5,
+        "environmental": 1,
+        "water-scarce": 1,
+        "waterborne": 1
+      }
+    }
+  ]
+}

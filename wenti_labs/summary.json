@@ -1,0 +1,84 @@
+{
+  "company_url": "https://www.wentilabs.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.wentilabs.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5123,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "environment": 4,
+    "waste": 2,
+    "environmental": 1,
+    "energy": 4,
+    "energy-efficient": 1
+  },
+  "pages": [
+    {
+      "url": "https://wentilabs.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 748,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://wentilabs.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 375,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://wentilabs.com/go-digital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wentilabs.com/utility/general-conditions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1489,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wentilabs.com/glossary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1456,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "environment": 1,
+        "environmental": 1,
+        "natural": 2,
+        "energy": 3,
+        "energy-efficient": 1
+      }
+    },
+    {
+      "url": "https://wentilabs.com/case-studies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 830,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

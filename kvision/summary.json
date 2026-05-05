@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.kasikornvision.com/en/home",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "th": "https://kasikornvision.com/en/home"
+  },
+  "translated": 0,
+  "total_word_count": 9399,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environment": 4,
+    "water": 2,
+    "phát triển bền vững": 1,
+    "nước": 1
+  },
+  "pages": [
+    {
+      "url": "https://kasikornvision.com/en/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 671,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kasikornvision.com/en/insight/KBank-invests-8-billion-Baht.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 842,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kasikornvision.com/en/insight/Beacon’s investment in Vui App.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 969,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://kasikornvision.com/en/insight/Kbank-and-LINE-Join-Force-to-Establish.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 690,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kasikornvision.com/en/insight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kasikornvision.com/id/home",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 560,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kasikornvision.com/en/insight/KVision advocate Beacon investment in Alodokter.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 795,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kasikornvision.com/en/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kasikornvision.com/en/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 966,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kasikornvision.com/vn/home",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 619,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://kasikornvision.com/cn/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kasikornvision.com/cn/insight/KBank-invests-8-billion-Baht.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 816,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kasikornvision.com/vn/insight/KBank-invests-8-billion-Baht.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 827,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kasikornvision.com/id/insight/KBank-invests-8-billion-Baht.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 824,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kasikornvision.com/en/news",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "company_url": "https://www.superkul.id",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://superkul.id/"
+  },
+  "translated": 0,
+  "total_word_count": 2916,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "air": 6
+  },
+  "pages": [
+    {
+      "url": "https://superkul.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://superkul.id/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://superkul.id/superkul-truck",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://superkul.id/dedicated",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://superkul.id/profile",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://superkul.id/sameday-delivery",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "company_url": "https://www.eurekacorporate.group",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "es": "https://eurekacorporate.group/"
+  },
+  "translated": 0,
+  "total_word_count": 472,
+  "env_word_count": 6,
+  "env_orientation_raw": "1.27%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "waste": 1,
+    "water": 1,
+    "sustainability": 1,
+    "natural": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://eurekacorporate.group/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 472,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "waste": 1,
+        "water": 1,
+        "sustainability": 1,
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://eurekacorporate.group/about-us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eurekacorporate.group/responsibility",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eurekacorporate.group/consulting",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

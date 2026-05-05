@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.anvayaventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://anvayaventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4787,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "contamination": 2,
+    "environments": 3,
+    "natural": 2,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://anvayaventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 420,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anvayaventures.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anvayaventures.com/Project/image-provision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anvayaventures.com/Project/hai-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 152,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contamination": 1
+      }
+    },
+    {
+      "url": "https://anvayaventures.com/Project/joyverse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://anvayaventures.com/Project/buoy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://anvayaventures.com/Project/filter-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anvayaventures.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 917,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://anvayaventures.com/Project/nektar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anvayaventures.com/Project/surgical-innovation-associates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anvayaventures.com/Project/spyne",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anvayaventures.com/Project/innovaccer-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anvayaventures.com/Project/thb",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://anvayaventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1414,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environments": 2,
+        "contamination": 1
+      }
+    },
+    {
+      "url": "https://anvayaventures.com/Project/healionics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

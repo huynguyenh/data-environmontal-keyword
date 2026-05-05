@@ -1,0 +1,141 @@
+{
+  "company_url": "https://www.meetstream.ai",
+  "crawl_status": "success",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://meetstream.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 17159,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "preserved": 1,
+    "environment": 3,
+    "wasted": 1
+  },
+  "pages": [
+    {
+      "url": "https://meetstream.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2539,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://meetstream.ai/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1048,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meetstream.ai/meeting-bot-api/microsoft-teams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1339,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://meetstream.ai/meeting-bot-api",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2565,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meetstream.ai/meeting-bot-api/google-meet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1411,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://meetstream.ai/meeting-bot-api/zoom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1406,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://meetstream.ai/recall-alternative",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meetstream.ai/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1010,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meetstream.ai/case-studies-2/jala-juice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 744,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meetstream.ai/case-studies-2/nova-skincare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 744,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meetstream.ai/case-studies-2/pulse-athletics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 744,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meetstream.ai/case-studies-2/wellcenter-resorts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 744,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meetstream.ai/case-studies-2/luno-wearables",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 744,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meetstream.ai/case-studies-2/caf%C3%A9-drift",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 744,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

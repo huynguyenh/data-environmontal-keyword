@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.letskrypto.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://letskrypto.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6914,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://letskrypto.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/kryptopedia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/fees",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/rewardcard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/whykyc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/links",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/hash",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 653,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/blockchainbasic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 791,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://letskrypto.com/applicationblockchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 700,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/futureofinternet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 794,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/ethereumclassic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/understandingconsensus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/ethforklondon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 805,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/understandmining",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 604,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://letskrypto.com/cryptoburning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 722,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    }
+  ]
+}

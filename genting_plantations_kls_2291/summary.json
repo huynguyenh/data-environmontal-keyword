@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.gentingplantations.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 852,
+  "env_word_count": 13,
+  "env_orientation_raw": "1.53%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "sustainability": 10,
+    "environmental": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://gentingplantations.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 852,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 10,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gentingplantations.com/sustainability/sustainability-reports",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gentingplantations.com/sustainability/sustainability-policy",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gentingplantations.com/governance/comp-dir-code-ethic",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

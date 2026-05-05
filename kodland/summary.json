@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.kodland.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.kodland.org/",
+    "es": "https://www.kodland.org/es",
+    "pt": "https://www.kodland.org/pt",
+    "id": "https://www.kodland.org/id",
+    "it": "https://www.kodland.org/it",
+    "tr": "https://www.kodland.org/tr",
+    "pl": "https://www.kodland.org/pl",
+    "ru": "https://www.kodland.org/ru",
+    "kz": "https://www.kodland.org/kz"
+  },
+  "translated": 0,
+  "total_word_count": 15322,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environment": 11,
+    "environments": 2
+  },
+  "pages": [
+    {
+      "url": "https://kodland.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2852,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://kodland.org/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kodland.org/kz/about",
+      "lang": "ru",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kodland.org/pt/about",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kodland.org/es/about",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kodland.org/id/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kodland.org/it/about",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kodland.org/tr/about",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kodland.org/pl/about",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kodland.org/ru/about",
+      "lang": "ru",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kodland.org/courses/design",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2511,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kodland.org/courses/draw",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1525,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kodland.org/courses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kodland.org/courses/math",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2450,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kodland.org/courses/coding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2631,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 5
+      }
+    }
+  ]
+}

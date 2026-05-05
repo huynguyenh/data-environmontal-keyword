@@ -1,0 +1,66 @@
+{
+  "company_url": "https://www.jsquare.co",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://jsquare.co/"
+  },
+  "translated": 0,
+  "total_word_count": 1876,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://jsquare.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jsquare.co/research-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jsquare.co/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jsquare.co/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://jsquare.co/pioneer-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "company_url": "https://soursally.co.id",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "id": "https://soursally.co.id/"
+  },
+  "translated": 0,
+  "total_word_count": 9068,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "energy": 5,
+    "natural": 6,
+    "waterfall": 1
+  },
+  "pages": [
+    {
+      "url": "https://soursally.co.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 783,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://soursally.co.id/en/sour-sally/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soursally.co.id/product",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soursally.co.id/en/sour-sally/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 707,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 6
+      }
+    },
+    {
+      "url": "https://soursally.co.id/en/detail-news/sour-sally-dance-challenge-mau-tiket-konser-atau-merchandise-k-pop-gratis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 201,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soursally.co.id/en/partnership/global",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://soursally.co.id/en/sour-sally-group/sour-sally-green",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterfall": 1
+      }
+    },
+    {
+      "url": "https://soursally.co.id/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 783,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://soursally.co.id/en/detail-news/sour-sally-big-order",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soursally.co.id/en/partnership/indonesia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soursally.co.id/en/sour-sally-group/yogulato",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soursally.co.id/en/detail-news/keseruan-booth-sour-sally-group-di-ifbc-ice-bsd-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soursally.co.id/en/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://soursally.co.id/en/merchant",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 4386,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soursally.co.id/en/detail-news/sour-sally-join-restaurant-india-2025-x-hocat-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

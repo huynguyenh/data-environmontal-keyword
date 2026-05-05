@@ -1,0 +1,78 @@
+{
+  "company_url": "https://www.oxventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 3259,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.46%",
+  "env_hits_breakdown": {
+    "sustainability": 10,
+    "energy": 1,
+    "environmental": 1,
+    "sustainable": 1,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://oxventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxventures.com/news/entrepreneur-matt-farmer-joins-v2-digital-board",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 573,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oxventures.com/news/mesh-ai-wins-aws-partner-of-the-year-award",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "energy": 1,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://oxventures.com/news/v2-digital-achieves-aws-advanced-tier-services-partner-status",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://oxventures.com/news/mesh-ai-wins-a-place-on-sunday-times-best-place-to-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://oxventures.com/news/data-and-ai-consultancy-indicium-scales-with-40-million-from-columbia-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 728,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

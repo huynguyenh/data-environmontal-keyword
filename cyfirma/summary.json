@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.cyfirma.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.cyfirma.com/",
+    "ja": "https://www.cyfirma.com/jp/"
+  },
+  "translated": 0,
+  "total_word_count": 13954,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 7,
+    "solarwinds": 1,
+    "solarwinds-hack-explained-everything-you-need-to-know": 1,
+    "natural": 2,
+    "energy": 3,
+    "environmental": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://cyfirma.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1717,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cyfirma.com/blogs/a-new-world-order-in-the-making-observations-on-the-latest-geopolitical-development-and-the-impact-on-cybersecurity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1725,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solarwinds": 1,
+        "solarwinds-hack-explained-everything-you-need-to-know": 1
+      }
+    },
+    {
+      "url": "https://cyfirma.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyfirma.com/research/breaking-the-barrier-the-impact-of-unauthorized-access-to-powerful-ai-language-models-like-chatgpt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1148,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://cyfirma.com/research/mission2025-recent-trends-report-31-05-2021",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2179,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environmental": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://cyfirma.com/research/unveiling-deltaboys-interview-about-their-past-and-motivation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1374,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://cyfirma.com/research/mini-cyber-conflict-leaving-impact-on-small-businesses-and-governments-sector",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1602,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyfirma.com/research/lumma-stealer-tactics-impact-and-defense-strategies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2716,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://cyfirma.com/research/apt-profile-mission2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1156,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://cyfirma.com/values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyfirma.com/values/multi-layered-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyfirma.com/values/cyber-awareness-culture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyfirma.com/values/quality",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyfirma.com/values/contextual",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyfirma.com/values/quality-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

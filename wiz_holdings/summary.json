@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.wiz.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wiz.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 9438,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "natural": 6,
+    "sustainable": 1,
+    "environment": 3
+  },
+  "pages": [
+    {
+      "url": "https://wiz.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 953,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 4
+      }
+    },
+    {
+      "url": "https://wiz.ai/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 491,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://wiz.ai/game-changing-communication-how-llms-are-impacting-southeast-asian-telcos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 657,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://wiz.ai/revolutionizing-hr-the-transformative-impact-of-ai-assistant-in-human-resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 820,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://wiz.ai/wiz-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 446,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wiz.ai/pldt-pioneers-ai-powered-customer-care-with-wiz-ai-voice-ai-solution-on-azure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1344,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://wiz.ai/wiz-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wiz.ai/wiz-privacy-policy-bsp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1548,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wiz.ai/join-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 993,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://wiz.ai/client-stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wiz.ai/wiz-engage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wiz.ai/insurance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wiz.ai/business-process-outsourcing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wiz.ai/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wiz.ai/fmcg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

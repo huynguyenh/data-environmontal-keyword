@@ -1,0 +1,194 @@
+{
+  "company_url": "https://www.oatside.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://oatside.com/"
+  },
+  "translated": 0,
+  "total_word_count": 15272,
+  "env_word_count": 159,
+  "env_orientation_raw": "1.04%",
+  "env_hits_breakdown": {
+    "water": 136,
+    "sustainable": 5,
+    "emissions": 4,
+    "energy": 3,
+    "watery": 1,
+    "watermelon": 1,
+    "carbon": 1,
+    "environmental": 1,
+    "sustainability": 1,
+    "preservatives": 2,
+    "preservation": 1,
+    "wateriness": 2,
+    "toxic": 1
+  },
+  "pages": [
+    {
+      "url": "https://oatside.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 981,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "water": 12
+      }
+    },
+    {
+      "url": "https://oatside.com/products/chocolate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1179,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "emissions": 1,
+        "water": 13
+      }
+    },
+    {
+      "url": "https://oatside.com/products/chocolate-malt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1118,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "water": 12
+      }
+    },
+    {
+      "url": "https://oatside.com/products/protein-vanilla-flavoured",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1144,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 12
+      }
+    },
+    {
+      "url": "https://oatside.com/products/matcha",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1120,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 12
+      }
+    },
+    {
+      "url": "https://oatside.com/products/caramel-macchiato",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1071,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "water": 12
+      }
+    },
+    {
+      "url": "https://oatside.com/products/oat-latte",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1116,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "water": 12
+      }
+    },
+    {
+      "url": "https://oatside.com/products/protein-chocolate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1139,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 12
+      }
+    },
+    {
+      "url": "https://oatside.com/products/barista-blend",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1257,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "watery": 1,
+        "sustainable": 1,
+        "emissions": 1,
+        "water": 13
+      }
+    },
+    {
+      "url": "https://oatside.com/recipes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 957,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "water": 12
+      }
+    },
+    {
+      "url": "https://oatside.com/frequently-asked-questions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2565,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "watermelon": 1,
+        "carbon": 1,
+        "emissions": 2,
+        "water": 2,
+        "environmental": 1,
+        "sustainability": 1,
+        "preservatives": 2,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://oatside.com/ourstory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 383,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wateriness": 2
+      }
+    },
+    {
+      "url": "https://oatside.com/dear-cows",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxic": 1
+      }
+    },
+    {
+      "url": "https://oatside.com/the-oatside-of-life",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oatside.com/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 981,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "water": 12
+      }
+    }
+  ]
+}

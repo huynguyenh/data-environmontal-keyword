@@ -1,0 +1,153 @@
+{
+  "company_url": "https://impa.ventures",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://impa.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 10704,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "environment": 8,
+    "natural": 14,
+    "preserves": 1
+  },
+  "pages": [
+    {
+      "url": "https://impa.ventures/",
+      "lang": "ro",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impa.ventures/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 678,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impa.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 593,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://impa.ventures/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impa.ventures/writing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 309,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://impa.ventures/404",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impa.ventures/writing/impa-family-our-investment-in-spatial-walk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 629,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impa.ventures/writing/impa-family-our-investment-in-facere",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impa.ventures/writing/impa-family-our-investment-in-aisa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 498,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impa.ventures/writing/impa-family-our-investment-in-talk-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 609,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://impa.ventures/writing/impa-family-our-investment-in-typex",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impa.ventures/writing/the-next-revolution-for-wall-street-and-crypto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2686,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impa.ventures/writing/is-openai-worth-300-billion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://impa.ventures/writing/vibe-stack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1702,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "natural": 10,
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://impa.ventures/writing/hyperliquid-mcp-the-mcp-crypto-revolution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 507,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environment": 1,
+        "preserves": 1
+      }
+    }
+  ]
+}

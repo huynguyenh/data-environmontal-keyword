@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.ogawaworld.net",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ogawaworld.net/"
+  },
+  "translated": 0,
+  "total_word_count": 4097,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.24%",
+  "env_hits_breakdown": {
+    "air": 3,
+    "purifier": 3,
+    "natural": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://ogawaworld.net/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "purifier": 1
+      }
+    },
+    {
+      "url": "https://ogawaworld.net/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ogawaworld.net/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ogawaworld.net/technology/overseer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ogawaworld.net/store/promotions/trade-in-promotion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ogawaworld.net/store-locator",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ogawaworld.net/store/shop/massage-chairs/ogawa-sornex-massage-chair",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 947,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://ogawaworld.net/user-manual",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 534,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ogawaworld.net/corporate-purchase",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ogawaworld.net/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ogawaworld.net/store",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 779,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "purifier": 1
+      }
+    },
+    {
+      "url": "https://ogawaworld.net/reviews",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ogawaworld.net/testimonials",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 232,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "purifier": 1
+      }
+    },
+    {
+      "url": "https://ogawaworld.net/store/promotions/group-buy-sornex-promotion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ogawaworld.net/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

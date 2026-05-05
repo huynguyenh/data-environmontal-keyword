@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.rds.co.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://rds.co.id/"
+  },
+  "translated": 0,
+  "total_word_count": 7238,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "preservation": 4,
+    "sustainable": 3,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://rds.co.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 500,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://rds.co.id/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 718,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rds.co.id/rds-group-csr-program-green-office-for-brighter-tomorrow-building-a-sustainable-workspace-culture",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://rds.co.id/printing-creative-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rds.co.id/pentingnya-certificate-lifecycle-management-dalam-keamanan-digital",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 761,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rds.co.id/syntech-perkuat-transformasi-digital-underwriting-dan-klaim-asuransi-di-forum-peruji-2025",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 487,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rds.co.id/rds-sponsorship-2022",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 895,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rds.co.id/healthcare-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 997,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://rds.co.id/video",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rds.co.id/system-integration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 181,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rds.co.id/transformasi-teknologi-rfid-indonesia",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 998,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rds.co.id/business-process-outsourcing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preservation": 2
+      }
+    },
+    {
+      "url": "https://rds.co.id/line-of-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://rds.co.id/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rds.co.id/insight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

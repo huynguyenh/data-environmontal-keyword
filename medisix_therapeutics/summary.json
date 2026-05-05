@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.medisixtx.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://medisixtx.com/"
+  },
+  "translated": 0,
+  "total_word_count": 24201,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "contamination": 3,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://medisixtx.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1669,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1847,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2198,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "contamination": 3,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://medisixtx.com/pipeline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1541,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1489,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1731,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/2021/10/04/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1523,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/sample-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1663,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/elementor-8",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1504,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/holding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1601,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/elementor-1573",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1486,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/elementskit-content/dynamic-content-widget-43b5545-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1501,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/elementskit-content/dynamic-content-widget-43b5545-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1472,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/elementskit-content/dynamic-content-widget-dbda983-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1467,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://medisixtx.com/elementskit-content/dynamic-content-widget-a01585c-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1509,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

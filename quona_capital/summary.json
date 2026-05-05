@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.quona.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://quona.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9955,
+  "env_word_count": 88,
+  "env_orientation_raw": "0.88%",
+  "env_hits_breakdown": {
+    "sustainable": 25,
+    "energy": 2,
+    "climate": 2,
+    "solar": 1,
+    "environment": 1,
+    "sustainability": 47,
+    "environmental": 6,
+    "emissions": 1,
+    "water": 1,
+    "waste": 1,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://quona.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quona.com/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2221,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://quona.com/can-we-measure-impact-in-impact-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quona.com/quona-selected-for-impact-assets-50-honor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quona.com/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 564,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://quona.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1028,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://quona.com/disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1931,
+      "env_hits_count": 78,
+      "env_hits_breakdown": {
+        "sustainability": 47,
+        "sustainable": 20,
+        "environmental": 6,
+        "emissions": 1,
+        "water": 1,
+        "waste": 1,
+        "carbon": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://quona.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quona.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quona.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3261,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quona.com/a-23-year-old-b2b-company-has-shown-how-keen-india-is-for-tech-ipos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quona.com/quona-leads-aryas-21m-series-b-to-provide-farmers-in-india-finance-and-post-harvest-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quona.com/wsj-quona-capital-raises-203-million-fund-for-fintech-in-emerging-markets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quona.com/south-african-sme-finance-startup-lulalend-raises-6-5m-series-a",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quona.com/sunday-the-southeast-asian-insurtech-raises-usd-11-million-series-a2-led-by-quona-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

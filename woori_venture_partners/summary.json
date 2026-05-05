@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.woorivp.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://woorivp.com/home/en/main/main.do"
+  },
+  "translated": 0,
+  "total_word_count": 10195,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.24%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environment": 2,
+    "air": 6,
+    "energy": 6,
+    "natural": 4,
+    "emission": 4
+  },
+  "pages": [
+    {
+      "url": "https://woorivp.com/home/en/main/main.do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://woorivp.com/home/en/about/about.do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1400,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://woorivp.com/home/en/watwedo/overview.do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://woorivp.com/home/en/meetourpartners/all.do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4523,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "air": 3,
+        "energy": 3,
+        "natural": 2,
+        "emission": 2
+      }
+    },
+    {
+      "url": "https://woorivp.com/home/en/watwedo/philosophy.do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://woorivp.com/home/en/whoweare/korea.do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://woorivp.com/home/main/main.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://woorivp.com/home/about/about.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://woorivp.com/home/valuesystem/valuesystem.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://woorivp.com/home/esg/esg.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://woorivp.com/home/esg/human.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://woorivp.com/home/watwedo/overview.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://woorivp.com/home/watwedo/ethic.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://woorivp.com/home/en/watwedo/history.do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://woorivp.com/home/en/meetourpartners/domestic.do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3281,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "air": 3,
+        "energy": 3,
+        "natural": 2,
+        "emission": 2
+      }
+    }
+  ]
+}

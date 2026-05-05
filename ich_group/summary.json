@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.ich-group.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ich-group.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8516,
+  "env_word_count": 29,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "energy": 9,
+    "sustainable": 5,
+    "sustainability": 1,
+    "natural": 4,
+    "erosion": 2,
+    "eroding": 1,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://ich-group.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ich-group.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 518,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ich-group.com/newsletters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1297,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ich-group.com/newsletters/businesses-have-a-responsibility-towards-the-whole-of-society",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 593,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 2,
+        "sustainability": 1,
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://ich-group.com/csr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ich-group.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ich-group.com/ich-philosophy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ich-group.com/newsletters/trump-and-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ich-group.com/newsletters/q2-2026-investment-outlook-capital-rebalancing-and-currency-regime-shift",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1238,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 6,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ich-group.com/newsletters/miraiichi-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ich-group.com/newsletters/q4-2025-investment-outlook-low-volatility-high-tension",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 677,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ich-group.com/newsletters/q3-2025-investment-outlook-from-trade-war-to-economic-war",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 620,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "erosion": 1,
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ich-group.com/newsletters/q2-2025-investment-outlook-the-waning-cycle-of-us-dominance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "erosion": 1,
+        "eroding": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://ich-group.com/newsletters/trump-2-0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 727,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ich-group.com/newsletters/313-youth-day",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    }
+  ]
+}

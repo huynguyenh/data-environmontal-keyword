@@ -1,0 +1,179 @@
+{
+  "company_url": "https://www.fintoniagroup.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.fintoniagroup.com/",
+    "zh": "https://www.fintoniagroup.com/zh"
+  },
+  "translated": 0,
+  "total_word_count": 8875,
+  "env_word_count": 77,
+  "env_orientation_raw": "0.87%",
+  "env_hits_breakdown": {
+    "environment": 11,
+    "energy": 27,
+    "preserve": 1,
+    "environments": 1,
+    "sustainability": 10,
+    "climate": 3,
+    "preserving": 1,
+    "sustainable": 2,
+    "environmental": 6,
+    "emissions": 7,
+    "carbon": 5,
+    "solar": 2,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://fintoniagroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintoniagroup.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintoniagroup.com/post/thinking-about-investing-in-bitcoin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2301,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://fintoniagroup.com/post/correlation-between-crypto-and-the-macro-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1422,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 6,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://fintoniagroup.com/post/what-investors-should-know-about-security-hacking-and-cryptocurrencies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintoniagroup.com/post/digfin-adrian-chng-of-fintonia-group-takes-questions-on-bitcoin-suitability-stability-and-esg-co",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintoniagroup.com/post/cryptocurrency-and-sustainability-the-energy-debate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "energy": 3,
+        "climate": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://fintoniagroup.com/post/news-impact-talk-is-crypto-truly-dead",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://fintoniagroup.com/post/what-investors-need-to-know-about-bitcoin-halving",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1094,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://fintoniagroup.com/post/is-bitcoin-a-sustainable-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1321,
+      "env_hits_count": 55,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environmental": 6,
+        "emissions": 7,
+        "climate": 2,
+        "sustainability": 6,
+        "environment": 1,
+        "carbon": 5,
+        "energy": 23,
+        "solar": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://fintoniagroup.com/market-insights/thinking-about-investing-in-bitcoin",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintoniagroup.com/thinking-about-investing-in-bitcoin",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintoniagroup.com/individuals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintoniagroup.com/post/two-bitcoin-funds-launched-in-singapore-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintoniagroup.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

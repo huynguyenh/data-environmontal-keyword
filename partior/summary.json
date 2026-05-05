@@ -1,0 +1,151 @@
+{
+  "company_url": "https://www.partior.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://partior.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6052,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "preserving": 1,
+    "environment": 2,
+    "environments": 3
+  },
+  "pages": [
+    {
+      "url": "https://partior.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 634,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://partior.com/about-us/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://partior.com/about-us/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://partior.com/solutions/partior-fx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 650,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://partior.com/solutions/partior-payments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 660,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://partior.com/news-and-insights/nh-nonghyup-bank-pilots-blockchain-based-cross-border-payments-with-partior",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 609,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://partior.com/news-and-insights/sbi-shinsei-bank-partior-and-decurret-dcp-agree-to-launch-full-scale-study-on-foreign-currency-transactions-using-tokenised-deposits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 638,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://partior.com/news-and-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 550,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://partior.com/news-and-insights/deutsche-bank-conducts-first-euro-transaction-via-blockchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://partior.com/news-and-insights/partior-partners-with-koreas-nonghyup-bank-to-enhance-cross-border-payments-with-blockchain-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://partior.com/team-leadership/humphrey-valenbreder",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://partior.com/team-leadership/edward-budd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://partior.com/team-leadership/chris-ashe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://partior.com/team-leadership/vivien-yao",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://partior.com/team-leadership/patrick-ellis-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    }
+  ]
+}

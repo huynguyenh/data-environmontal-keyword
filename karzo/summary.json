@@ -1,0 +1,58 @@
+{
+  "company_url": "https://www.karzo.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://karzo.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1795,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.39%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "sustainability": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://karzo.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://karzo.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://karzo.com/our-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 908,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://karzo.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

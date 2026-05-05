@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.uniwillventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://uniwillventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1800,
+  "env_word_count": 21,
+  "env_orientation_raw": "1.17%",
+  "env_hits_breakdown": {
+    "waste": 1,
+    "environmental": 2,
+    "climate": 1,
+    "water": 1,
+    "pollution": 1,
+    "environment": 1,
+    "solar": 4,
+    "solaraccess": 2,
+    "energy": 5,
+    "sustainability": 1,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://uniwillventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uniwillventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "environmental": 1,
+        "climate": 1,
+        "water": 1,
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://uniwillventures.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uniwillventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://uniwillventures.com/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://uniwillventures.com/junzi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uniwillventures.com/solaracess",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "solar": 4,
+        "solaraccess": 2,
+        "energy": 5,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://uniwillventures.com/arcus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uniwillventures.com/lafayettecoffee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://uniwillventures.com/equipmentshare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uniwillventures.com/ximalaya",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uniwillventures.com/delee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uniwillventures.com/cider",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uniwillventures.com/soar-robotics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://uniwillventures.com/supchina",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "company_url": "https://www.xinfamily.vip",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "zh": "https://xinfamily.vip/"
+  },
+  "translated": 0,
+  "total_word_count": 1800,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://xinfamily.vip/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 750,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://xinfamily.vip/list-1-1.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://xinfamily.vip/list-2-1.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 485,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://xinfamily.vip/index.php?m=member&c=index&a=login",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xinfamily.vip/index.php?m=member&c=index&a=register",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xinfamily.vip/index.php?m=link",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xinfamily.vip/index.php?m=content&c=rss&siteid=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xinfamily.vip/index.php?m=link&siteid=1",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xinfamily.vip/index.php?m=link&c=index&a=list_type&type_id=0&siteid=1",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xinfamily.vip/index.php?m=link&c=index&a=register&siteid=1",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

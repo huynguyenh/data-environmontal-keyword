@@ -1,0 +1,73 @@
+{
+  "company_url": "https://ltng.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ltng.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 4737,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://ltng.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1516,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://ltng.ventures/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ltng.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 856,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://ltng.ventures/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 732,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ltng.ventures/founders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ltng.ventures/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

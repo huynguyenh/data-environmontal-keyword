@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.rybit.io",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.rybit.io/uk",
+    "it": "https://www.rybit.io/it"
+  },
+  "translated": 0,
+  "total_word_count": 10631,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "carbon": 8,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://rybit.io/us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 505,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rybit.io/us/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rybit.io/uk/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rybit.io/it/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rybit.io/us/test-or-archive/technology",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rybit.io/us/bike-overview?types=Commute",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rybit.io/us/bike-overview?types=Delivery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rybit.io/us/for-business/corporate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 786,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://rybit.io/us/partners/ucsf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1148,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://rybit.io/us/partners/samsung",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1481,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://rybit.io/us/partners/rxr-bike-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1484,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://rybit.io/for-business/bike-rental",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rybit.io/uk/partners/salesforce-bike-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rybit.io/us/bikes/vanmoof-s4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 768,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rybit.io/uk/partners/personal-subscription",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1026,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

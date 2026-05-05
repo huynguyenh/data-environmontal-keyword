@@ -1,0 +1,171 @@
+{
+  "company_url": "https://www.elea.org",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.elea.org/en/home-en",
+    "de": "https://www.elea.org/de/home"
+  },
+  "translated": 0,
+  "total_word_count": 14194,
+  "env_word_count": 48,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "sustainable": 18,
+    "waste": 4,
+    "sustainability": 9,
+    "climate": 8,
+    "environmental": 3,
+    "environment": 3,
+    "recycling": 1,
+    "ecological": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://elea.org/en/home-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "waste": 3
+      }
+    },
+    {
+      "url": "https://elea.org/en/impact-stories/how-does-elea-create-sustainable-social-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://elea.org/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elea.org/en/impact-stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elea.org/en/about-us/what-does-elea-mean",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elea.org/en/impact-stories/can-cosmetic-services-drive-economic-inclusion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1565,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://elea.org/en/about-us/who-founded-elea",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elea.org/en/about-us/who-stands-behind-elea",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8485,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "sustainable": 8,
+        "climate": 8,
+        "sustainability": 8,
+        "environmental": 1,
+        "environment": 2,
+        "waste": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://elea.org/en/about-us/what-is-eleas-purpose",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environmental": 2,
+        "sustainable": 2,
+        "ecological": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://elea.org/en/investing/how-do-we-partner-for-impact-with-foundations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 809,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://elea.org/de/impact-stories",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elea.org/de/investieren/how-do-we-partner-for-impact-with-foundations",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 823,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elea.org/de/ueber-uns/was-ist-die-mission-von-elea",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 522,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elea.org/de/medien/communiqu%C3%A9s/annual-review-2022-over-46-million-impacted-people-since-elea-s-inception",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 416,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elea.org/en/impact-stories/en/inquiry",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

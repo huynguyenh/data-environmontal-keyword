@@ -1,0 +1,186 @@
+{
+  "company_url": "https://ev3.xyz",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ev3.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 40105,
+  "env_word_count": 50,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "energy": 13,
+    "water": 2,
+    "waters": 1,
+    "preserving": 1,
+    "emission": 1,
+    "environment": 2,
+    "wasteful": 1,
+    "air": 1,
+    "natural": 1,
+    "externality": 1,
+    "externalities": 1,
+    "solar": 6,
+    "solar-based": 1,
+    "carbon": 3,
+    "emissions": 15
+  },
+  "pages": [
+    {
+      "url": "https://ev3.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ev3.xyz/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://ev3.xyz/research/fund-2-letter.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 780,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://ev3.xyz/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ev3.xyz/research/zk-tls-insurgent-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3880,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waters": 1,
+        "water": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://ev3.xyz/frequently-asked-questions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ev3.xyz/research/dewi-2025-update",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5663,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "emission": 1,
+        "environment": 1,
+        "wasteful": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://ev3.xyz/research/memos/bittensor-ai-crypto-april-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2394,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ev3.xyz/research/memos/adrena-series-a-october-2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2172,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ev3.xyz/research/memos/”https:/www.lightreading.com/service-provider-cloud/dish-begins-publishing-apis-courting-developers-for-5g/d/d-id/781915”",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ev3.xyz/research/decentralized-computes-final-frontier",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3232,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "externality": 1,
+        "externalities": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://ev3.xyz/research/letters/investor-letter-q3-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3785,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 4,
+        "solar": 6,
+        "solar-based": 1,
+        "carbon": 3
+      }
+    },
+    {
+      "url": "https://ev3.xyz/research/depin-restaking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2232,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ev3.xyz/research/memos/bittensor-double-down-august-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2631,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "emissions": 15
+      }
+    },
+    {
+      "url": "https://ev3.xyz/research/letters/Advertising_from_First_Principles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12817,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

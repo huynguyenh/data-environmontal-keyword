@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.cottonon.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cottonon.ae",
+    "pt": "https://cottonon.com/BR/"
+  },
+  "translated": 0,
+  "total_word_count": 13027,
+  "env_word_count": 27,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "environment": 5,
+    "energy": 6,
+    "recycled": 12,
+    "waste": 1,
+    "water": 1,
+    "sustainability": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://cottonon.com/AU",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cottonon.com/AU/information-about-returns.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 655,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cottonon.com/AU/donation-for-environment-au-%245/991973-01.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://cottonon.com/AU/donation-for-environment-au-%2410/991973-02.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://cottonon.com/AU/donation-for-environment-usa-%2410/9360104841123.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cottonon.com/AU/product-recall.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cottonon.com/AU/co/women/womens-clothing/womens-jeans/womens-flare-jeans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1346,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://cottonon.com/AU/co/men/mens-clothing/mens-shorts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1993,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "recycled": 7,
+        "waste": 1,
+        "energy": 2,
+        "water": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://cottonon.com/AU/co/women/womens-clothing/womens-pants/womens-relaxed-pants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1980,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://cottonon.com/AU/co/women/womens-clothing/womens-lingerie-mobile/undies-mobile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1440,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recycled": 2
+      }
+    },
+    {
+      "url": "https://cottonon.com/AU/co/co-sale/sale-womens/sale-womens-sleepwear",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1055,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cottonon.com/AU/co/women/womens-clothing/dresses/playsuits-jumpsuits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cottonon.com/AU/co/women/gifts-mobile/womens-kids-redirect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1365,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recycled": 2
+      }
+    },
+    {
+      "url": "https://cottonon.com/AU/co/co-sale/sale-womens",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cottonon.com/AU/co/co-gifts/personalised-gifts/personalised-towels",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

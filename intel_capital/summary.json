@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.intelcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://intelcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8795,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "environments": 4,
+    "environment": 1,
+    "energy": 6,
+    "climate": 1,
+    "waste": 1,
+    "wasted": 1,
+    "air": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://intelcapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intelcapital.com/our-investment-in-fieldai-enabling-robots-to-conquer-complex-environments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 454,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://intelcapital.com/censys-raises-70-million-in-strategic-funding-to-expand-its-internet-intelligence-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intelcapital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://intelcapital.com/q-factor-emerges-from-stealth-with-24m-and-backing-from-intel-capital-to-build-million-qubit-quantum-computer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 758,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intelcapital.com/investing-in-quantware-scaling-the-future-of-superconducting-quantum-computing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intelcapital.com/story/anyscale",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intelcapital.com/oxide-closes-200m-series-c-to-scale-on-premises-cloud-computing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intelcapital.com/our-investment-in-q-factor-building-a-million-qubit-quantum-computer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intelcapital.com/powering-the-next-generation-of-ai-compute-epic-microsystems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 695,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intelcapital.com/intel-capital-at-thirty-five-building-on-a-legacy-of-innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 732,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intelcapital.com/feeding-the-leviathan-data-center-power-in-the-ai-compute-era",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1368,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "waste": 1,
+        "wasted": 1,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://intelcapital.com/figure-exceeds-1b-in-series-c-funding-at-39b-post-money-valuation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://intelcapital.com/the-c%c2%b3-context-cost-curve",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 866,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intelcapital.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 256,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

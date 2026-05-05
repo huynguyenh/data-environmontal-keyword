@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.diadata.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://diadata.org/"
+  },
+  "translated": 0,
+  "total_word_count": 11299,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://diadata.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://diadata.org/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://diadata.org/use-cases/perps-derivatives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 693,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://diadata.org/use-cases/liquid-staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 788,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://diadata.org/use-cases/vaults-lending",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 663,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://diadata.org/blog?tag=vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://diadata.org/use-cases/stablecoins",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 615,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://diadata.org/use-cases/tokenized-rwas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 828,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://diadata.org/use-cases/bitcoin-defi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 614,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://diadata.org/onchain-randomness",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://diadata.org/blog?tag=partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://diadata.org/blog?tag=partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://diadata.org/free-crypto-api",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1067,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://diadata.org/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://diadata.org/blog?tag=fundamental-feeds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

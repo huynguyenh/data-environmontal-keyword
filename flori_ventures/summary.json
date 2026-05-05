@@ -1,0 +1,174 @@
+{
+  "company_url": "https://www.floriventures.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 6823,
+  "env_word_count": 30,
+  "env_orientation_raw": "0.44%",
+  "env_hits_breakdown": {
+    "climate": 6,
+    "carbon": 8,
+    "environment": 2,
+    "environmental": 2,
+    "ecological": 3,
+    "pollution": 1,
+    "natural": 4,
+    "sustainable": 2,
+    "conservation": 2
+  },
+  "pages": [
+    {
+      "url": "https://floriventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://floriventures.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://floriventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floriventures.com/coming-soon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floriventures.com/news/barcelona-blockchain-week",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 762,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floriventures.com/news/blockchain-bridges",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 810,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://floriventures.com/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floriventures.com/news/defi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 818,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://floriventures.com/news/demo-day-1-recap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1217,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "climate": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://floriventures.com/news/end-of-year-recap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 705,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floriventures.com/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://floriventures.com/news/financial-regulation-explained-why-it-matters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floriventures.com/news/florish",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://floriventures.com/news/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "ecological": 2,
+        "carbon": 1,
+        "pollution": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://floriventures.com/news/my-next-step",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 758,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "natural": 3,
+        "ecological": 1,
+        "environmental": 1,
+        "climate": 1,
+        "conservation": 2,
+        "carbon": 1
+      }
+    }
+  ]
+}

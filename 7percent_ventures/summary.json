@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.7pc.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://7pc.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 5208,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "air": 2,
+    "climate": 3,
+    "energy": 5,
+    "environmentally": 1,
+    "water": 1,
+    "environment": 1,
+    "environmental": 1,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://7pc.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 560,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://7pc.vc/old-home-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 433,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://7pc.vc/7percent-manifesto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2069,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "energy": 3,
+        "environmentally": 1,
+        "water": 1,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://7pc.vc/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://7pc.vc/how-we-invest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 670,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://7pc.vc/investor/7evn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://7pc.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://7pc.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://7pc.vc/investmentsold",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://7pc.vc/blog?c530ae2d_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://7pc.vc/investor/andrewjscott",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://7pc.vc/investor/grant-shapps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://7pc.vc/investor/dylan-bourguignon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://7pc.vc/investor/harrymorgan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 126,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://7pc.vc/investor/josebonchristiano",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

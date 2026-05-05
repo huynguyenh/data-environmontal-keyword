@@ -1,0 +1,40 @@
+{
+  "company_url": "https://www.hat-trickcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hat-trickcapital.com/site"
+  },
+  "translated": 0,
+  "total_word_count": 5136,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://hat-trickcapital.com/site",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hat-trickcapital.com/research/trading-products-llm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1754,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hat-trickcapital.com/research/ai-agent-tam-atlas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3013,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

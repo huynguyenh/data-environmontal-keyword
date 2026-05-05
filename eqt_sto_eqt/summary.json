@@ -1,0 +1,223 @@
+{
+  "company_url": "https://www.eqtgroup.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://eqtgroup.com/en",
+    "ja": "https://eqtgroup.com/jp"
+  },
+  "translated": 0,
+  "total_word_count": 20993,
+  "env_word_count": 288,
+  "env_orientation_raw": "1.37%",
+  "env_hits_breakdown": {
+    "sustainability": 62,
+    "emissions": 26,
+    "sustainable": 24,
+    "climate": 43,
+    "natural": 4,
+    "water": 4,
+    "environments": 2,
+    "waste": 2,
+    "environmental": 39,
+    "preserve": 1,
+    "environment": 3,
+    "energy": 66,
+    "carbon": 5,
+    "solar": 1,
+    "pollutant-emitting": 1,
+    "toxic": 1,
+    "emits": 1,
+    "air": 3
+  },
+  "pages": [
+    {
+      "url": "https://eqtgroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2156,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "emissions": 4,
+        "sustainable": 6,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/about/partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 861,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 1,
+        "natural": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1450,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "sustainable": 5,
+        "environments": 2,
+        "waste": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/about/history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1088,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/about/statements-of-purpose",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 830,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "preserve": 1,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/about/eqt-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/about/playbook",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/about/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 509,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/about/clients",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/thinq/opinion/turning-avoided-emissions-into-commercial-advantage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1044,
+      "env_hits_count": 52,
+      "env_hits_breakdown": {
+        "emissions": 22,
+        "sustainability": 13,
+        "energy": 6,
+        "carbon": 2,
+        "sustainable": 1,
+        "solar": 1,
+        "pollutant-emitting": 1,
+        "toxic": 1,
+        "emits": 1,
+        "climate": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/about/digitalization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 866,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/sustainable-finance-disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 556,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "sustainability": 12,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/about/current-portfolio/integritynext",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/about/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://eqtgroup.com/about/current-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9266,
+      "env_hits_count": 158,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "climate": 37,
+        "energy": 60,
+        "environmental": 36,
+        "sustainable": 5,
+        "carbon": 3,
+        "air": 3,
+        "natural": 3,
+        "water": 3
+      }
+    }
+  ]
+}

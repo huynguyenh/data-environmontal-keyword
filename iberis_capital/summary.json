@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.iberiscapital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://iberiscapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10291,
+  "env_word_count": 48,
+  "env_orientation_raw": "0.47%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "sustainable": 17,
+    "sustainability": 4,
+    "energy": 11,
+    "environmental": 3,
+    "natural": 4,
+    "waste": 1,
+    "environments": 4,
+    "carbon": 2,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://iberiscapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://iberiscapital.com/about-iberis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 535,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://iberiscapital.com/about-iberis?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 535,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://iberiscapital.com/sustainable_investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainable": 8,
+        "sustainability": 1,
+        "energy": 3,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://iberiscapital.com/growth-and-buyout",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1007,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "natural": 2,
+        "energy": 6,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://iberiscapital.com/team?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 935,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iberiscapital.com/greentechii-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://iberiscapital.com/greytech-iii",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iberiscapital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 935,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iberiscapital.com/yielding-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iberiscapital.com/venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3651,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environments": 4,
+        "natural": 2,
+        "carbon": 2,
+        "water": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://iberiscapital.com/mid-market",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iberiscapital.com/greytech-co-investment-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iberiscapital.com/portugal-golden-visa-funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 799,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

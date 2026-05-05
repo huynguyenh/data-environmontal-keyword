@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.wemade.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "ko": "https://www.wemade.com/kr/",
+    "en": "https://www.wemade.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3065,
+  "env_word_count": 42,
+  "env_orientation_raw": "1.37%",
+  "env_hits_breakdown": {
+    "sustainable": 20,
+    "environmental": 11,
+    "sustainability": 4,
+    "energy": 4,
+    "emissions": 1,
+    "climate": 2
+  },
+  "pages": [
+    {
+      "url": "https://wemade.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://wemade.com/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 697,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "sustainable": 14,
+        "environmental": 10,
+        "sustainability": 4,
+        "energy": 4,
+        "emissions": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://wemade.com/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 560,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://wemade.com/esg/esg-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://wemade.com/esg/esg-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://wemade.com/ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 313,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wemade.com/ethics/ethics-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wemade.com/kr/aboutus",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wemade.com/kr/esg",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://wemade.com/kr/esg/esg-policy",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wemade.com/kr/esg/esg-report",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wemade.com/kr/ethics",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wemade.com/kr/ethics/ethics-report",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wemade.com/workwithus?tab=join",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wemade.com/games",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

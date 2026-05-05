@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.emles.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://emles.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6753,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "energy": 7,
+    "environmentalist": 1,
+    "sustainable": 2,
+    "sustainability": 2,
+    "water": 1,
+    "watersheds": 1,
+    "natural": 3
+  },
+  "pages": [
+    {
+      "url": "https://emles.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emles.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 571,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://emles.com/about-us/gabriel-hammond",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 240,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://emles.com/about-us/dave-saxena",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://emles.com/about-us/shawn-lin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emles.com/about-us/marlon-lipke",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmentalist": 1,
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://emles.com/about-us/vasco-varela",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emles.com/about-us/carson-wise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "water": 1,
+        "watersheds": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://emles.com/about-us/emanuel-zareh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emles.com/site-map",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emles.com/insights/investors-have-more-options-than-ever-to-diversify-investment-portfolios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2236,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://emles.com/insights",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emles.com/insights/emles-emanuel-zareh-featured-in-bloomberg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1047,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://emles.com/etf/emles-home-etf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 975,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://emles.com/funds",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

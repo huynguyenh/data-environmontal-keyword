@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.briohr.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://briohr.com/"
+  },
+  "translated": 0,
+  "total_word_count": 26898,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "wasted": 3,
+    "environments": 2,
+    "sustainable": 2,
+    "environment": 1,
+    "recharge": 1
+  },
+  "pages": [
+    {
+      "url": "https://briohr.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1117,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://briohr.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1117,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://briohr.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 869,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://briohr.com/products/leave-and-time-off",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1819,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://briohr.com/products/hr-reporting-software",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1552,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://briohr.com/products/payroll",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2373,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://briohr.com/products/onboarding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1542,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://briohr.com/products/performance-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2366,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://briohr.com/products/digital-employee-file",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1476,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://briohr.com/products/time-attendance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2335,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://briohr.com/multi-country-payroll-outsourcing-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 869,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://briohr.com/products/expense-claims",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://briohr.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://briohr.com/time-attendance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2335,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://briohr.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4535,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 1,
+        "recharge": 1
+      }
+    }
+  ]
+}

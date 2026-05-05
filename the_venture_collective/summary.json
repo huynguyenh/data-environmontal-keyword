@@ -1,0 +1,79 @@
+{
+  "company_url": "https://www.theventurecollective.com",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 4122,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "sustainable": 6,
+    "energy": 2,
+    "watershed": 1,
+    "waste": 1,
+    "climate": 1,
+    "waterline": 1,
+    "natural": 1,
+    "eco-friendly": 1,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://theventurecollective.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1198,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1,
+        "watershed": 1
+      }
+    },
+    {
+      "url": "https://theventurecollective.com/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 566,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventurecollective.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theventurecollective.com/icymi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1577,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "waste": 1,
+        "climate": 1,
+        "waterline": 1
+      }
+    },
+    {
+      "url": "https://theventurecollective.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 781,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 1,
+        "sustainable": 3,
+        "eco-friendly": 1,
+        "carbon": 1
+      }
+    }
+  ]
+}

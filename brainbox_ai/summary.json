@@ -1,0 +1,314 @@
+{
+  "company_url": "https://www.brainboxai.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://brainboxai.com/en/",
+    "fr": "https://brainboxai.com/fr/"
+  },
+  "translated": 0,
+  "total_word_count": 16223,
+  "env_word_count": 833,
+  "env_orientation_raw": "5.13%",
+  "env_hits_breakdown": {
+    "energy": 139,
+    "emissions": 251,
+    "carbon": 124,
+    "sustainability": 59,
+    "environment": 22,
+    "biogas": 7,
+    "climate": 73,
+    "air": 18,
+    "sustainable": 20,
+    "waste": 19,
+    "natural": 17,
+    "emit": 5,
+    "emitted": 9,
+    "emits": 2,
+    "environmental": 20,
+    "pollute": 2,
+    "emitting": 1,
+    "emission": 11,
+    "conservation": 1,
+    "water": 12,
+    "solar": 5,
+    "emission-intensive": 1,
+    "fertilizer": 1,
+    "wastewater": 2,
+    "pollution": 1,
+    "recycling": 1,
+    "environmentally": 2,
+    "recyclable": 1,
+    "watershed": 1,
+    "emissions-reduction": 2,
+    "emissionality": 1,
+    "wasted": 3
+  },
+  "pages": [
+    {
+      "url": "https://brainboxai.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "emissions": 2,
+        "carbon": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://brainboxai.com/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "carbon": 1,
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://brainboxai.com/en/resources/sustainability-glossary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3514,
+      "env_hits_count": 245,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "biogas": 7,
+        "carbon": 84,
+        "climate": 34,
+        "air": 5,
+        "energy": 26,
+        "sustainable": 5,
+        "emissions": 45,
+        "waste": 4,
+        "natural": 10,
+        "emit": 4,
+        "emitted": 2,
+        "emits": 2,
+        "environmental": 3,
+        "pollute": 1,
+        "emitting": 1,
+        "emission": 1,
+        "conservation": 1,
+        "water": 2,
+        "solar": 2,
+        "emission-intensive": 1
+      }
+    },
+    {
+      "url": "https://brainboxai.com/en/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 9,
+        "environment": 2,
+        "emissions": 4,
+        "climate": 5,
+        "environmental": 1,
+        "carbon": 2,
+        "energy": 2,
+        "emission": 2
+      }
+    },
+    {
+      "url": "https://brainboxai.com/en/expertise/ghg-emissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4761,
+      "env_hits_count": 299,
+      "env_hits_breakdown": {
+        "emissions": 142,
+        "sustainability": 17,
+        "carbon": 23,
+        "climate": 21,
+        "air": 7,
+        "emitted": 7,
+        "environment": 4,
+        "waste": 11,
+        "natural": 7,
+        "fertilizer": 1,
+        "wastewater": 2,
+        "water": 8,
+        "environmental": 8,
+        "pollution": 1,
+        "energy": 25,
+        "solar": 2,
+        "pollute": 1,
+        "recycling": 1,
+        "emission": 5,
+        "emit": 1,
+        "environmentally": 1,
+        "sustainable": 3,
+        "recyclable": 1
+      }
+    },
+    {
+      "url": "https://brainboxai.com/fr/presse/brainbox-ai-reduit-les-emissions-de-carbone-pour-les-detaillants",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 1064,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://brainboxai.com/en/resources/tools-and-guides/decarbonization-matchmaker-compare-emissions-reduction-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "emissions": 4,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://brainboxai.com/en/newsroom/trane-technologies-launches-brainbox-ai-lab-to-transform-energy-management-and-sustainability-in-buildings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 827,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "sustainability": 7,
+        "climate": 4,
+        "air": 1,
+        "environment": 2,
+        "sustainable": 3,
+        "emissions": 3,
+        "carbon": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://brainboxai.com/en/newsroom/brisbane-airport-corporation-expanding-use-of-artificial-intelligence-to-reduce-building-emissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 920,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "emissions": 4,
+        "air": 2,
+        "energy": 10,
+        "sustainability": 3,
+        "carbon": 3,
+        "water": 1,
+        "waste": 1,
+        "emission": 1,
+        "sustainable": 2,
+        "climate": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://brainboxai.com/fr/presse/eng-brisbane-airport-corporation-expanding-use-of-artificial-intelligence-to-reduce-building-emissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 929,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "emissions": 4,
+        "air": 2,
+        "energy": 9,
+        "sustainability": 2,
+        "carbon": 3,
+        "water": 1,
+        "waste": 1,
+        "emission": 1,
+        "sustainable": 2,
+        "climate": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://brainboxai.com/en/newsroom/brainbox-ai-and-watttime-announce-partnership-to-significantly-reduce-co2-emissions-produced-by-commercial-real-estate-properties",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 925,
+      "env_hits_count": 51,
+      "env_hits_breakdown": {
+        "emissions": 16,
+        "environmental": 6,
+        "energy": 18,
+        "watershed": 1,
+        "air": 1,
+        "carbon": 1,
+        "solar": 1,
+        "emissions-reduction": 2,
+        "climate": 2,
+        "environment": 1,
+        "emissionality": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://brainboxai.com/en/resources/tools-and-guides/15-ways-businesses-can-reduce-their-ghg-emissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "emissions": 7,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://brainboxai.com/en/resources/tools-and-guides/how-to-build-a-corporate-sustainability-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 145,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "emissions": 3
+      }
+    },
+    {
+      "url": "https://brainboxai.com/en/newsroom/brainbox-ai-automated-emissions-reduction-success-in-loyola-university-building-in-chicago",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1120,
+      "env_hits_count": 47,
+      "env_hits_breakdown": {
+        "emissions": 12,
+        "energy": 19,
+        "environment": 7,
+        "wasted": 3,
+        "waste": 2,
+        "environmental": 1,
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://brainboxai.com/en/newsroom/sustainable-development-technology-canada-invests-6.5m-in-brainbox-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 786,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 3,
+        "emissions": 5,
+        "energy": 10,
+        "environment": 3,
+        "climate": 3,
+        "environmental": 1,
+        "carbon": 1,
+        "emission": 1
+      }
+    }
+  ]
+}

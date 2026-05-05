@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.insidersecurity.co",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://insidersecurity.co/"
+  },
+  "translated": 0,
+  "total_word_count": 7726,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "environment": 1,
+    "environments": 6
+  },
+  "pages": [
+    {
+      "url": "https://insidersecurity.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insidersecurity.co/service-privacy-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1875,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://insidersecurity.co/products/CSX",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insidersecurity.co/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insidersecurity.co/google-api-services-usage-disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insidersecurity.co/products/database-activity-monitor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://insidersecurity.co/products/cloud-security-monitor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 572,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insidersecurity.co/products/automated-user-and-entity-behaviour-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 498,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insidersecurity.co/resources/product-information",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insidersecurity.co/Products/CSX",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insidersecurity.co/products/csx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insidersecurity.co/resources/news",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insidersecurity.co/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 795,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insidersecurity.co/certifications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 436,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://insidersecurity.co/mongobleed-explained",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1049,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 6
+      }
+    }
+  ]
+}

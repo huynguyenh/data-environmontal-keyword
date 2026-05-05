@@ -1,0 +1,50 @@
+{
+  "company_url": "https://paramita.vc",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 1115,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "ecological": 2
+  },
+  "pages": [
+    {
+      "url": "https://paramita.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paramita.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paramita.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "ecological": 2
+      }
+    },
+    {
+      "url": "https://paramita.vc/partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

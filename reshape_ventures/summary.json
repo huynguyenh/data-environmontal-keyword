@@ -1,0 +1,78 @@
+{
+  "company_url": "https://www.reshape.co",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://reshape.co/"
+  },
+  "translated": 0,
+  "total_word_count": 871,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "recharge": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://reshape.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reshape.co/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recharge": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://reshape.co/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reshape.co/home-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reshape.co/portfolio-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reshape.co/portfolio2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reshape.co/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

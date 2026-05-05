@@ -1,0 +1,34 @@
+{
+  "company_url": "https://www.citius.vc",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "ru": "https://citius.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1042,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.77%",
+  "env_hits_breakdown": {
+    "sustainable": 4,
+    "sustainability": 2,
+    "environmental": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://citius.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1042,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "sustainability": 2,
+        "environmental": 1,
+        "environmentally": 1
+      }
+    }
+  ]
+}

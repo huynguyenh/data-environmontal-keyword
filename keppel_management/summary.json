@@ -1,0 +1,271 @@
+{
+  "company_url": "https://www.keppelland.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.keppel.com/realestate/vn",
+    "zh": "https://www.keppel.com/realestate/cn",
+    "id": "https://www.keppel.com/realestate/id"
+  },
+  "translated": 0,
+  "total_word_count": 7915,
+  "env_word_count": 281,
+  "env_orientation_raw": "3.55%",
+  "env_hits_breakdown": {
+    "energy": 46,
+    "sustainable": 38,
+    "sustainability": 49,
+    "environment": 21,
+    "preserving": 2,
+    "carbon": 10,
+    "emissions": 13,
+    "environmental": 20,
+    "conservation": 1,
+    "recycle": 1,
+    "environmentally": 3,
+    "air": 9,
+    "natural": 3,
+    "energy-efficient": 9,
+    "solar": 4,
+    "water": 18,
+    "emission": 1,
+    "waste": 14,
+    "recycling": 4,
+    "contamination": 1,
+    "conserve": 2,
+    "water-cooled": 1,
+    "water-efficient": 2,
+    "eco-friendly": 1,
+    "waterfront": 1,
+    "climate": 6,
+    "pollution": 1
+  },
+  "pages": [
+    {
+      "url": "https://keppel.com/realestate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 584,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 6,
+        "sustainability": 1,
+        "environment": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/Special-Features-Library/Building-Sustainable-Cities---The-Benefits-of-Retrofitting-Existing-Buildings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1157,
+      "env_hits_count": 77,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "environment": 5,
+        "carbon": 6,
+        "emissions": 4,
+        "environmental": 5,
+        "energy": 20,
+        "preserving": 1,
+        "sustainability": 6,
+        "conservation": 1,
+        "recycle": 1,
+        "environmentally": 1,
+        "air": 7,
+        "natural": 1,
+        "energy-efficient": 7,
+        "solar": 1,
+        "water": 4
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/Special-Features-Library/Find-Your-Perfect-Work-Environment---The-Four-Main-Benefits-of-Coworking-Spaces",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 904,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 5
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/About-Us/Leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/About-Us/Sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "sustainability": 19,
+        "energy": 4,
+        "carbon": 3,
+        "emission": 1,
+        "emissions": 4,
+        "environmental": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/About-Us/Our-Projects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/Special-Features-Library/Green-Initiatives-in-i12-Katong---Examples-of-Sustainable-Practices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 837,
+      "env_hits_count": 51,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "waste": 13,
+        "carbon": 1,
+        "sustainability": 6,
+        "recycling": 4,
+        "contamination": 1,
+        "emissions": 2,
+        "conserve": 2,
+        "energy": 4,
+        "water": 2,
+        "environmentally": 2,
+        "water-cooled": 1,
+        "water-efficient": 2,
+        "environmental": 1,
+        "environment": 2,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/About-Us/Investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/Special-Features-Library/Keppel-South-Central---A-Sustainable-Workplace-for-the-Talents-of-Tomorrow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1103,
+      "env_hits_count": 38,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "waterfront": 1,
+        "energy-efficient": 1,
+        "air": 2,
+        "environment": 4,
+        "environmental": 1,
+        "sustainability": 4,
+        "energy": 11,
+        "waste": 1,
+        "solar": 2,
+        "water": 4,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/About-Us/Awards-and-Accolades",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/About-Us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 409,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 5,
+        "sustainability": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/Special-Features-Library/Hybrid-Work-Trends-And-Their-Impact-On-Commercial-Office-Spaces",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 705,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/About-Us/Sustainability/Environmental-Stewardship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 433,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "environmental": 8,
+        "climate": 3,
+        "sustainable": 2,
+        "pollution": 1,
+        "natural": 1,
+        "emissions": 3,
+        "sustainability": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/About-Us/Sustainability/Responsible-Business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 3,
+        "environment": 1,
+        "environmental": 2,
+        "energy-efficient": 1,
+        "water": 4,
+        "solar": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://keppel.com/realestate/About-Us/Sustainability/People-and-Community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environmental": 1,
+        "water": 4,
+        "climate": 1,
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    }
+  ]
+}

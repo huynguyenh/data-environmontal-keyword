@@ -1,0 +1,122 @@
+{
+  "company_url": "https://www.durianpay.id",
+  "crawl_status": "success",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://durianpay.id/"
+  },
+  "translated": 0,
+  "total_word_count": 5502,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "wastes": 1,
+    "natural": 3
+  },
+  "pages": [
+    {
+      "url": "https://durianpay.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 582,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://durianpay.id/financial-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 380,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wastes": 1
+      }
+    },
+    {
+      "url": "https://durianpay.id/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://durianpay.id/b2b-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 528,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://durianpay.id/subaccount",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://durianpay.id/retail-stores",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://durianpay.id/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://durianpay.id/tnc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1835,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://durianpay.id/international-psps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://durianpay.id/pay-out",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://durianpay.id/crypto-exchanges",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://durianpay.id/payment-in",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

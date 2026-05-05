@@ -1,0 +1,193 @@
+{
+  "company_url": "https://www.capitaland.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.capitaland.com/en.html"
+  },
+  "translated": 0,
+  "total_word_count": 6754,
+  "env_word_count": 96,
+  "env_orientation_raw": "1.42%",
+  "env_hits_breakdown": {
+    "sustainability": 40,
+    "environmental": 22,
+    "sustainable": 15,
+    "environment": 9,
+    "carbon": 3,
+    "emissions": 6,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://capitaland.com/en.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "environmental": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://capitaland.com/en/Navigation/about-us/who-we-are.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://capitaland.com/en/Navigation/our-impact.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "environmental": 5,
+        "sustainable": 3,
+        "environment": 3,
+        "carbon": 1,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://capitaland.com/content/capitaland/global/en/about-capitaland/sustainability/capitaland-hope-foundation/overview.",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 597,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://capitaland.com/en/about-capitaland/who-we-are.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://capitaland.com/en/Navigation/our-impact/chf.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 597,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://capitaland.com/en/Navigation/about-us/board-of-directors.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1547,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://capitaland.com/en/about-capitaland/sustainability/capitaland-hope-foundation.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 597,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://capitaland.com/en/Navigation/about-us.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://capitaland.com/en/investment/about-us.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://capitaland.com/en/about-capitaland/sustainability.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "environmental": 5,
+        "sustainable": 3,
+        "environment": 3,
+        "carbon": 1,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://capitaland.com/en/about-capitaland/newsroom.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitaland.com/en/Navigation/our-impact/sustainability.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "environmental": 5,
+        "sustainable": 3,
+        "environment": 3,
+        "carbon": 1,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://capitaland.com/en/about-capitaland/awards.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 136,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitaland.com/en/Navigation/about-us/core-values.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmental": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.vibecap.co",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vibecap.co/"
+  },
+  "translated": 0,
+  "total_word_count": 3351,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.66%",
+  "env_hits_breakdown": {
+    "climate": 14,
+    "emissions": 1,
+    "carbon": 3,
+    "water": 3,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://vibecap.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 948,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "emissions": 1,
+        "carbon": 3
+      }
+    },
+    {
+      "url": "https://vibecap.co/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1718,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "climate": 11,
+        "water": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://vibecap.co/appendix",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 685,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    }
+  ]
+}

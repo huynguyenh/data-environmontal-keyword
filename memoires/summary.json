@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.lesmemoires.fr",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "fr",
+  "languages_available": {
+    "en": "https://lesmemoires.fr/"
+  },
+  "translated": 0,
+  "total_word_count": 2729,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://lesmemoires.fr/",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 675,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/about-us",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/biography",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/blog",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/pricing",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/comment-m-assurer-que-mes-photos-sont-de-la-meilleure-qualite-possible",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://lesmemoires.fr/comment-modifier-mes-photos",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/comment-concevoir-la-couverture-de-mon-livre",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/comment-modifier-le-titre-d-une-histoire",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/quand-votre-livre-de-biographie-sera-t-il-pret",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/combien-cela-coute-t-il-puis-je-commander-des-livres-supplementaires",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/remboursement",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/puis-je-partager-mon-histoire-oralement",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 142,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/quels-types-de-questions-de-vie-offrez-vous",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lesmemoires.fr/combien-coute-l-impression-d-une-biographie",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

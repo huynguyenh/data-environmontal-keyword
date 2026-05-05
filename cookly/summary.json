@@ -1,0 +1,211 @@
+{
+  "company_url": "https://www.cookly.me",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.cookly.me/en-ca/",
+    "de": "https://www.cookly.me/de-de/",
+    "fr": "https://www.cookly.me/fr-fr/",
+    "es": "https://www.cookly.me/es-es/",
+    "nl": "https://www.cookly.me/nl-nl/",
+    "pt": "https://www.cookly.me/pt-br/",
+    "ru": "https://www.cookly.me/ru-ru/",
+    "it": "https://www.cookly.me/it-it/",
+    "zh": "https://www.cookly.me/zh-hk/",
+    "ko": "https://www.cookly.me/ko-kr/",
+    "ja": "https://www.cookly.me/ja-jp/",
+    "ms": "https://www.cookly.me/ms-my/",
+    "id": "https://www.cookly.me/id-id/"
+  },
+  "translated": 0,
+  "total_word_count": 62065,
+  "env_word_count": 89,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "preserving": 1,
+    "environment": 33,
+    "natural": 11,
+    "energy": 22,
+    "waste": 22
+  },
+  "pages": [
+    {
+      "url": "https://cookly.me/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cookly.me/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 313,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://cookly.me/by/phuketian-cooking-class-by-about-be",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4680,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "natural": 1,
+        "energy": 2,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://cookly.me/en-gb/by/phuketian-cooking-class-by-about-be",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4680,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "natural": 1,
+        "energy": 2,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://cookly.me/en-au/by/phuketian-cooking-class-by-about-be",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4680,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "natural": 1,
+        "energy": 2,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://cookly.me/en-ca/by/phuketian-cooking-class-by-about-be",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4680,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "natural": 1,
+        "energy": 2,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://cookly.me/de-de/by/phuketian-cooking-class-by-about-be",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 4964,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cookly.me/fr-fr/by/phuketian-cooking-class-by-about-be",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 5562,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cookly.me/es-es/by/phuketian-cooking-class-by-about-be",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4806,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "natural": 1,
+        "energy": 2,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://cookly.me/nl-nl/by/phuketian-cooking-class-by-about-be",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4684,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "natural": 1,
+        "energy": 2,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://cookly.me/pt-br/by/phuketian-cooking-class-by-about-be",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4730,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "natural": 1,
+        "energy": 2,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://cookly.me/ru-ru/by/phuketian-cooking-class-by-about-be",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4386,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "natural": 1,
+        "energy": 2,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://cookly.me/it-it/by/phuketian-cooking-class-by-about-be",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4765,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "natural": 1,
+        "energy": 2,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://cookly.me/zh-cn/by/phuketian-cooking-class-by-about-be",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4435,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "natural": 1,
+        "energy": 2,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://cookly.me/zh-tw/by/phuketian-cooking-class-by-about-be",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4434,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "natural": 1,
+        "energy": 2,
+        "waste": 2
+      }
+    }
+  ]
+}

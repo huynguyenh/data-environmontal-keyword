@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.smbc.co.jp",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "ca",
+  "languages_available": {
+    "ja": "https://smbc.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 557,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://smbc.co.jp/",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbc.co.jp/aboutus/adgallery",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbc.co.jp/aboutus/sustainability/employee/diversity",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbc.co.jp/aboutus/sustainability",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

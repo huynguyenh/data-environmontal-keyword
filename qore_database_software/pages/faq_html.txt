@@ -1,0 +1,47 @@
+Qore â Frequently Asked Questions Frequently Asked Questions Answers to common questions about Qore and our AI-driven solutions. What is Qore and what does it do? Qore is an enterprise agentic AI platform that builds and runs
+                AI agents for end-to-end business workflows (not just chat). Our
+                agents connect to your systems (CRM, ERP, finance tools, web
+                portals, documents), apply your rules and risk controls, execute
+                actions via APIs and RPA, and produce audit-ready logs for
+                governance and compliance. Why not use a standalone Generative AI model for the same
+                workflow? A standalone GenAI / LLM can generate useful responses, but
+                production workflows require more than prompts: system
+                integrations, deterministic rules, error handling, security
+                controls, monitoring, and audit trails. Qore provides the
+                orchestration and governance layer that makes AI-driven
+                workflows repeatable, controlled, and operational at enterprise
+                scale. Why does Qore use RPA in agentic AI workflows? Many enterprise systems and third-party portals (registries,
+                sanctions sources, internal tools) either lack APIs or require
+                UI-based access. Robotic Process Automation (RPA) allows agents
+                to securely perform real actionsâlog in, navigate screens,
+                extract records, download filesâwhile maintaining consistent
+                steps and traceability. By combining RPA + APIs + GenAI, Qore agents can pull live
+                system-of-record data at runtime, then interpret and act on
+                itârather than relying on static context or manual copy-paste. How does Qore achieve ~99% data accuracy and reliability? High accuracy comes from layered controls, not GenAI alone: Deterministic validation and matching rules Normalization and enrichment using reference datasets Human-in-the-loop review for edge cases or high-risk
+                    decisions Monitoring, QA/QC, and regression checks when prompts,
+                    models, or data sources change This combination supports consistent outcomes in data quality,
+                screening, and compliance workflows. How is Qore different from building AI agents in-house? Building agentic AI internally typically becomes a long-term
+                engineering program: you must design an agent framework,
+                integrate LLMs, RPA, ETL/data pipelines, security, monitoring,
+                and user interfacesâthen operate and maintain them. Qore provides a ready-made agent platform and proven workflow
+                patterns (e.g., restricted party screening, CRM data quality,
+                investigations) so your teams focus on business rules and
+                outcomesânot infrastructure and maintenance. What workflows is Qore best suited for? Qore is designed for data-intensive, rule-driven workflows where
+                outputs must be explainable and auditable, such as: Trade compliance and restricted party screening CRM data cleansing, deduplication, and hierarchy management Master data management (MDM) and entity resolution Finance and back-office operations (reconciliations, checks,
+                    validations) Investigations and research workflows that rely on portals,
+                    spreadsheets, and email How do Qore agents handle failures, exceptions, and edge cases? Qore agents are built with explicit exception handling,
+                including retries, fallback paths, and controlled escalation
+                when confidence is low or a system is unavailable. Every run
+                generates structured logs so teams can trace what happened,
+                which data was used, and why a decision or outcome was produced. What information does Qore need to design and deploy an AI
+                agent? You do not need to become prompt engineers. We collect
+                requirements through a structured process template covering: Triggers and inputs Steps, rules, and decision criteria Systems to access (CRM/ERP/portals/files) Outputs, audit requirements, and exception rules With sample data and acceptance criteria, Qore configures
+                  integrations, prompts, workflows, and testingâthen delivers an
+                  agent for UAT and production rollout. How does Qore ensure security, compliance, and data privacy? Qore is built on Microsoft Azure with enterprise security
+                controls such as role-based access control (RBAC), encryption,
+                and detailed audit logging. Data is isolated per customer and
+                used only to execute your approved workflows. Where required, Qore can support deployment models that align
+                with customer policies (e.g., controlled access, tenant-based
+                deployment patterns) and we work with security and compliance
+                teams to review architecture, data flows, and governance before
+                go-live. â

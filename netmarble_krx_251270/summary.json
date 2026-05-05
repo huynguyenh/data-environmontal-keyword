@@ -1,0 +1,112 @@
+{
+  "company_url": "https://company.netmarble.com",
+  "crawl_status": "partial",
+  "pages_crawled": 9,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "https://company.netmarble.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2777,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://company.netmarble.com/",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://company.netmarble.com/company/history",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 750,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://company.netmarble.com/company/explore",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://company.netmarble.com/company/vision",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://company.netmarble.com/proper/hotline",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://company.netmarble.com/etc/policy",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 1879,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://company.netmarble.com/invest/announce",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://company.netmarble.com/invest/overview",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://company.netmarble.com/etc/sitemap",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://company.netmarble.com/esg/management",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://company.netmarble.com/esg/customer",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://company.netmarble.com/esg/employee",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

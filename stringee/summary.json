@@ -1,0 +1,148 @@
+{
+  "company_url": "https://stringee.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "vi",
+  "languages_available": {
+    "en": "https://stringee.com/vi"
+  },
+  "translated": 0,
+  "total_word_count": 8962,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "hệ sinh thái": 1,
+    "nước": 2,
+    "độc hại": 1,
+    "bảo vệ": 5
+  },
+  "pages": [
+    {
+      "url": "https://stringee.com/vi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 445,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stringee.com/vi/use-cases",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stringee.com/vi/blog",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 838,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://stringee.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stringee.com/call",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stringee.com/vi/customers",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stringee.com/vi/pricing-call",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 326,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stringee.com/vi/call",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 391,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stringee.com/sms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stringee.com/vi/tos",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 5308,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "độc hại": 1,
+        "bảo vệ": 5,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://stringee.com/vi/sms",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stringee.com/video-conference",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stringee.com/en/use-cases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stringee.com/th/use-cases",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 66,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stringee.com/vi/use-cases/sms-brandname",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 379,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

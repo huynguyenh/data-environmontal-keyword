@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.investigate.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://investigate.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 6479,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "sustainability": 3,
+    "climate": 2,
+    "energy": 2,
+    "environmental": 1,
+    "water": 2
+  },
+  "pages": [
+    {
+      "url": "https://investigate.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investigate.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1785,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "climate": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://investigate.vc/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://investigate.vc/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://investigate.vc/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investigate.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 327,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investigate.vc/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investigate.vc/portfolio-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investigate.vc/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investigate.vc/entrepreneurs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investigate.vc/splash",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investigate.vc/news/from-sniper-to-system-rethinking-venture-capitalnbsp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investigate.vc/news?author=681a04dfa1828638abc20b28",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 256,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investigate.vc/insights/where-the-next-billion-dollar-startups-will-emerge-fxdt4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://investigate.vc/insights?author=5e4c1a549b6dec2c211bc8eb",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    }
+  ]
+}

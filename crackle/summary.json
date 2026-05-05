@@ -1,0 +1,168 @@
+{
+  "company_url": "https://www.crackle.tech",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://crackle.tech/"
+  },
+  "translated": 0,
+  "total_word_count": 7320,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "energy": 5,
+    "waterfall": 2,
+    "environments": 1,
+    "environment": 3,
+    "natural": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://crackle.tech/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 622,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1,
+        "waterfall": 1
+      }
+    },
+    {
+      "url": "https://crackle.tech/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://crackle.tech/demand-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 508,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://crackle.tech/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 356,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crackle.tech/publishers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 895,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://crackle.tech/minesweeper-privacy-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crackle.tech/user-level-pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 472,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterfall": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://crackle.tech/case-studies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crackle.tech/case-studies/amar-ujala-boosts-ad-revenue-ai-powered-monetisation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://crackle.tech/case-studies/crex-leverages-crackles-demand-to-drive-incremental-revenue-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crackle.tech/case-study-category/news-media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crackle.tech/blog/learnings-from-adtech-conversations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 799,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://crackle.tech/blog/adtech-conversation-guy-yogev-intentional-game-design",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 705,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://crackle.tech/blog/meet-the-expert-panel-for-the-rising-stars-awards-arcade-games",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 762,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://crackle.tech/blog/meet-the-rising-stars-of-mobile-arcade-games",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 646,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    }
+  ]
+}

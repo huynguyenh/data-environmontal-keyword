@@ -1,0 +1,95 @@
+{
+  "company_url": "https://www.angellistindia.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://angellistindia.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7565,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "preserve": 1,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://angellistindia.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angellistindia.com/angellist-india-flowmeter-ed-01",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angellistindia.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angellistindia.com/post/how-we-rebuilt-the-angellist-platform-for-india",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3094,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://angellistindia.com/post/introducing-a-new-platform-for-india",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angellistindia.com/post/gemba-capital-your-deal-memo-isnt-admin-its-the-product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1257,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angellistindia.com/post/2025-summer-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 414,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angellistindia.com/post/introducing-encase-basket-investing-for-private-markets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angellistindia.com/post/t2d3-investing-deal-by-deal-like-a-fund---without-becoming-one",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1113,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    }
+  ]
+}

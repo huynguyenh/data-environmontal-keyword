@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.numeri.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 7293,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "sustainable": 5,
+    "preservation": 2,
+    "erosion": 1,
+    "preserve": 1,
+    "sustainability": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://numeri.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 847,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://numeri.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://numeri.vc/fund/staking-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1071,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preservation": 2,
+        "sustainable": 2,
+        "erosion": 1
+      }
+    },
+    {
+      "url": "https://numeri.vc/fund/venture-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1070,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://numeri.vc/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://numeri.vc/funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 595,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://numeri.vc/fund/blockchain-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1091,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://numeri.vc/disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 587,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://numeri.vc/simulator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://numeri.vc/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://numeri.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://numeri.vc/teams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://numeri.vc/fund/defi-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1031,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://numeri.vc/articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://numeri.vc/dashboard/funds/show/staking-fund",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "company_url": "https://www.fuse.co.id",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://fuse.co.id/"
+  },
+  "translated": 0,
+  "total_word_count": 16537,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://fuse.co.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 384,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fuse.co.id/kebijakan-privasi",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 3572,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fuse.co.id/fina",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fuse.co.id/elementor-1182",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1496,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://fuse.co.id/hubungi-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fuse.co.id/tentang_kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fuse.co.id/syarat-dan-ketentuan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 6697,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fuse.co.id/syarat-dan-ketentuan-fina",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 3716,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

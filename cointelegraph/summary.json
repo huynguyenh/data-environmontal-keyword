@@ -1,0 +1,185 @@
+{
+  "company_url": "https://www.cointelegraph.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 11779,
+  "env_word_count": 52,
+  "env_orientation_raw": "0.44%",
+  "env_hits_breakdown": {
+    "sustainability": 11,
+    "environmental": 6,
+    "waste": 2,
+    "recyclers": 1,
+    "waste-management": 1,
+    "recycler": 1,
+    "recycling": 2,
+    "carbon": 3,
+    "sustainable": 5,
+    "recycled": 1,
+    "waters": 2,
+    "energy": 11,
+    "environment": 3,
+    "conservation": 1,
+    "eroded": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://cointelegraph.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 758,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cointelegraph.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cointelegraph.com/press-releases/cardano-based-infrastructure-turns-plastic-recovery-into-verifiable-esg-compliance-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 990,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "environmental": 4,
+        "waste": 2,
+        "recyclers": 1,
+        "waste-management": 1,
+        "recycler": 1,
+        "recycling": 2,
+        "carbon": 1,
+        "sustainable": 1,
+        "recycled": 1,
+        "waters": 2
+      }
+    },
+    {
+      "url": "https://cointelegraph.com/sponsored/this-blockchain-creates-a-green-intersection-between-web2-and-a-sustainable-web3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1018,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "energy": 9,
+        "carbon": 2,
+        "sustainability": 5,
+        "environment": 1,
+        "environmental": 2,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://cointelegraph.com/press-releases/trons-mission-to-create-an-internet-for-all-defining-decentralization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 893,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cointelegraph.com/research/how-market-fragmentation-impacts-otc-trading-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1098,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cointelegraph.com/press-releases/digital-sovereignty-alliance-launches-to-champion-ethical-crypto-policies-in-the-us-senate-and-house-of-representatives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 675,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cointelegraph.com/markets/hype-hits-2026-high-as-hyperliquid-volumes-soar-is-the-rally-sustainable",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 785,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cointelegraph.com/features/reality-ai-impact-employment-clashes-optimism",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1253,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "eroded": 1
+      }
+    },
+    {
+      "url": "https://cointelegraph.com/markets/rocky-us-economy-private-credit-stress-war-impact-bitcoin-s-odds-for-75k-rally",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 968,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cointelegraph.com/markets/bitcoin-dips-under-66k-oil-sparks-unsustainable-inflation-risk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 845,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cointelegraph.com/sponsored/how-shared-values-drove-ferrari-s-first-crypto-partnership-interview-with-bingx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1837,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://cointelegraph.com/tags/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cointelegraph.com/tags/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://cointelegraph.com/tags/environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    }
+  ]
+}

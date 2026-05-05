@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.lanturn.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lanturn.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10913,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "air": 2,
+    "waterfall": 1,
+    "environment": 3,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://lanturn.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 987,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lanturn.com/sg/about-us/advisers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://lanturn.com/sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1200,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://lanturn.com/hk/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 865,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://lanturn.com/hk/about-us/advisers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 660,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://lanturn.com/sg/corporate-services/entity-management/lanturn-entity-management-platform-faq/what-are-the-user-roles-permissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lanturn.com/sg/corporate-services/knowledge-hub-service-related-faqs/accounting-and-financial-services-faqs/what-about-dividend-taxation-between-singapore-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lanturn.com/sg/corporate-services/knowledge-hub-service-related-faqs/payroll-services/can-payroll-service-providers-handle-statutory-submissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lanturn.com/lanturn-knowledge-hub/about-lanturn-entity-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lanturn.com/lanturn-knowledge-hub/about-lanturn-fund-services-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lanturn.com/sg/corporate-services/accounting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lanturn.com/sg/fund-services/investment-and-fund-management-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 763,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterfall": 1
+      }
+    },
+    {
+      "url": "https://lanturn.com/sg/corporate-services/accounting-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lanturn.com/sg/corporate-services/entity-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1440,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://lanturn.com/sg/fund-services/fund-administration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1216,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

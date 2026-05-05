@@ -1,0 +1,179 @@
+{
+  "company_url": "https://www.mealsinminutes.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 15667,
+  "env_word_count": 72,
+  "env_orientation_raw": "0.46%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "water": 15,
+    "preserves": 8,
+    "energy": 42,
+    "wastage": 2,
+    "waste": 1,
+    "preservatives": 1
+  },
+  "pages": [
+    {
+      "url": "https://mealsinminutes.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 384,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://mealsinminutes.sg/products/our-favorite-bundle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mealsinminutes.sg/products/thai-lime-fish",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 1,
+        "preserves": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mealsinminutes.sg/products/butter-parsley-fish",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserves": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mealsinminutes.sg/products/joes-burger",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mealsinminutes.sg/pages/time-slots",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mealsinminutes.sg/collections/base",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 587,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "wastage": 1
+      }
+    },
+    {
+      "url": "https://mealsinminutes.sg/pages/for-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://mealsinminutes.sg/pages/longevity-kitchen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1385,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "preservatives": 1,
+        "natural": 2,
+        "energy": 5,
+        "water": 6
+      }
+    },
+    {
+      "url": "https://mealsinminutes.sg/collections/proteins",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2889,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "water": 1,
+        "preserves": 3,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://mealsinminutes.sg/collections/all",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6064,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "energy": 16,
+        "preserves": 3,
+        "wastage": 1,
+        "water": 3
+      }
+    },
+    {
+      "url": "https://mealsinminutes.sg/apps/subscriptions/bb/msniGgVh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mealsinminutes.sg/collections/sides",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1644,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 9
+      }
+    },
+    {
+      "url": "https://mealsinminutes.sg/collections/pasta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1070,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://mealsinminutes.sg/pages/how-to",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    }
+  ]
+}

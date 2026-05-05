@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.getembed.ai",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://getembed.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 15256,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "natural": 4,
+    "preserves": 2
+  },
+  "pages": [
+    {
+      "url": "https://getembed.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1276,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getembed.ai/products/notifications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1738,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getembed.ai/products/feeds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1528,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://getembed.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2254,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://getembed.ai/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getembed.ai/categories/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 845,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://getembed.ai/products/agents",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getembed.ai/categories/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 564,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getembed.ai/categories/market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 318,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getembed.ai/categories/announcement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 674,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getembed.ai/blog/foundation-models-for-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4178,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "preserves": 2
+      }
+    },
+    {
+      "url": "https://getembed.ai/blog/personalized-prediction-market-recommendations-for-every-wallet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 676,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getembed.ai/blog/how-ai-agents-can-get-smarter-with-embed",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 642,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getembed.ai/categories/guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getembed.ai/categories/case-study",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

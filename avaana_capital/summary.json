@@ -1,0 +1,202 @@
+{
+  "company_url": "https://www.avaanacapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://avaanacapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5633,
+  "env_word_count": 107,
+  "env_orientation_raw": "1.90%",
+  "env_hits_breakdown": {
+    "energy": 43,
+    "solar": 2,
+    "climate": 7,
+    "sustainable": 8,
+    "water": 2,
+    "waste": 12,
+    "environmental": 4,
+    "environments": 2,
+    "emissions": 4,
+    "carbon": 3,
+    "emission": 1,
+    "wastelink": 14,
+    "ecological": 2,
+    "waste-to-value": 2,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://avaanacapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1023,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "solar": 2,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 318,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/green-grahi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 4,
+        "water": 2,
+        "waste": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/eeki",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environments": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/kazam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 8
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/turno",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/eggoz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/sentra-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "emissions": 4,
+        "carbon": 3,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/amperhour",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 12
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/farmart",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 461,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/wastelink",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "wastelink": 14,
+        "energy": 1,
+        "waste": 8
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/agriculture-and-food-systems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 3,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/equilibrium",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 4,
+        "ecological": 2,
+        "waste-to-value": 2
+      }
+    },
+    {
+      "url": "https://avaanacapital.com/pages/advanced-materials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 1
+      }
+    }
+  ]
+}

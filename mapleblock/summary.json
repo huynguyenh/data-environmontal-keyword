@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.mapleblock.capital",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mapleblock.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 24307,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "watershed": 1,
+    "erode": 3,
+    "environment": 8,
+    "preservation": 1,
+    "natural": 2,
+    "energy": 1,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://mapleblock.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mapleblock.capital/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mapleblock.capital/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1043,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mapleblock.capital/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 656,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mapleblock.capital/blog/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mapleblock.capital/blog/fantom-foundation-and-mapleblock-capital-partnership-announcement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mapleblock.capital/blog/flash-loans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mapleblock.capital/blog/gaming-guilds-frontiers-of-the-metaverse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2998,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watershed": 1
+      }
+    },
+    {
+      "url": "https://mapleblock.capital/category/article",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mapleblock.capital/blog/particle-network-unifying-all-chains-through-universal-accounts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4839,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "erode": 2,
+        "environment": 4,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://mapleblock.capital/blog/chaingpt-ai-solutions-for-web3-ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3193,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "erode": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mapleblock.capital/blog/polyhedra-network-bringing-advanced-interoperability-and-scalability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2124,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://mapleblock.capital/blog/canza-finance-africas-gateway-to-prosperity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2231,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mapleblock.capital/blog/taiko-revolutionizing-ethereum-scaling-with-zk-rollups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1932,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://mapleblock.capital/blog/liveart-the-next-gen-art-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2626,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

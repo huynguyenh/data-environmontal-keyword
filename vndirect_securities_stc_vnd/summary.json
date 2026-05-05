@@ -1,0 +1,174 @@
+{
+  "company_url": "https://www.vndirect.com.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "en": "https://www.vndirect.com.vn/en/",
+    "vi": "https://www.vndirect.com.vn/",
+    "ja": "https://www.vndirect.com.vn/ja/",
+    "zh": "https://www.vndirect.com.vn/zh/"
+  },
+  "translated": 0,
+  "total_word_count": 11470,
+  "env_word_count": 80,
+  "env_orientation_raw": "0.70%",
+  "env_hits_breakdown": {
+    "hệ sinh thái": 1,
+    "bảo vệ": 50,
+    "solar": 2,
+    "sustainable": 12,
+    "environment": 2,
+    "nước": 12,
+    "bền vững": 1
+  },
+  "pages": [
+    {
+      "url": "https://vndirect.com.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 174,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://vndirect.com.vn/en/manufacturing-under-the-impact-of-covid-19-measures-update",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vndirect.com.vn/en/pvt-modest-impact-from-imo-2020-update",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://vndirect.com.vn/en/market-strategy-huaweis-us-ban-trembling-in-the-middle-of-the-trade-war-minimal-impact-on-vietnams-mobile-phone-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vndirect.com.vn/manufacturing-under-the-impact-of-covid-19-measures-update",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vndirect.com.vn/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 627,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://vndirect.com.vn/en/vision-mission-core-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://vndirect.com.vn/pvt-modest-impact-from-imo-2020-update",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://vndirect.com.vn/market-strategy-huaweis-us-ban-trembling-in-the-middle-of-the-trade-war-minimal-impact-on-vietnams-mobile-phone-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vndirect.com.vn/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 627,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://vndirect.com.vn/vision-mission-core-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://vndirect.com.vn/tin-vndirect",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 471,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "bảo vệ": 2
+      }
+    },
+    {
+      "url": "https://vndirect.com.vn/chinh-sach-bao-ve-du-lieu-ca-nhan-cua-vndirect",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 5252,
+      "env_hits_count": 57,
+      "env_hits_breakdown": {
+        "bảo vệ": 45,
+        "nước": 12
+      }
+    },
+    {
+      "url": "https://vndirect.com.vn/cau-hoi-thuong-gap",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 489,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://vndirect.com.vn/chung-chi-quy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 642,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "bền vững": 1,
+        "bảo vệ": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "company_url": "https://www.sg-enviro.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sg-enviro.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5375,
+  "env_word_count": 114,
+  "env_orientation_raw": "2.12%",
+  "env_hits_breakdown": {
+    "sustainable": 9,
+    "waste": 25,
+    "water": 42,
+    "environmental": 7,
+    "air": 2,
+    "wastes": 1,
+    "wastewater": 18,
+    "ecological": 2,
+    "climate": 2,
+    "environment": 2,
+    "pollutant": 1,
+    "sustainability": 3
+  },
+  "pages": [
+    {
+      "url": "https://sg-enviro.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 431,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "waste": 7,
+        "water": 7,
+        "environmental": 1,
+        "air": 1,
+        "wastes": 1,
+        "wastewater": 1
+      }
+    },
+    {
+      "url": "https://sg-enviro.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environmental": 2,
+        "wastewater": 3,
+        "ecological": 2,
+        "climate": 1,
+        "water": 1,
+        "waste": 1,
+        "environment": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://sg-enviro.com/product-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "wastewater": 4
+      }
+    },
+    {
+      "url": "https://sg-enviro.com/design-build",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "waste": 6,
+        "water": 7,
+        "wastewater": 1
+      }
+    },
+    {
+      "url": "https://sg-enviro.com/connect-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sg-enviro.com/system-equipment-supply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "water": 3,
+        "pollutant": 1
+      }
+    },
+    {
+      "url": "https://sg-enviro.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 747,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "wastewater": 6,
+        "environmental": 4,
+        "water": 9,
+        "sustainability": 3,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://sg-enviro.com/2021/08/23/cyanide-detoxification",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://sg-enviro.com/2021/08/23/cyanide-detoxification-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://sg-enviro.com/personal-data-protection-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1929,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sg-enviro.com/chemical-supply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "wastewater": 2,
+        "waste": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://sg-enviro.com/enquiry@sg-enviro.com",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sg-enviro.com/chemical-and-spare-part-supply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "wastewater": 1,
+        "waste": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://sg-enviro.com/connecting-with-us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sg-enviro.com/2021/08/23/sour-water-treatment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "water": 10,
+        "waste": 6
+      }
+    }
+  ]
+}

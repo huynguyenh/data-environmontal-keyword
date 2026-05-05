@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.cscap.ca",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 42204,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://cscap.ca/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2979,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cscap.ca/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2743,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cscap.ca/fr/about?cs_lang_switch=fr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2860,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cscap.ca/about?cs_lang_switch=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2743,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cscap.ca/fr/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2860,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cscap.ca/portfolio-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2579,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cscap.ca/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2688,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cscap.ca/fr?cs_lang_switch=fr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cscap.ca/?cs_lang_switch=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2979,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cscap.ca/investment-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3447,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://cscap.ca/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cscap.ca/team-member",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cscap.ca/portfolio-details",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2759,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cscap.ca/fr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cscap.ca/fr/investment-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4002,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

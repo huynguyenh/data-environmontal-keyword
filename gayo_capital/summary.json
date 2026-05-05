@@ -1,0 +1,196 @@
+{
+  "company_url": "https://www.gayo.capital",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gayo.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 4229,
+  "env_word_count": 65,
+  "env_orientation_raw": "1.54%",
+  "env_hits_breakdown": {
+    "sustainable": 22,
+    "sustainability": 5,
+    "waste": 12,
+    "energy": 5,
+    "climate": 2,
+    "natural": 4,
+    "environment": 6,
+    "recycling": 3,
+    "recycled": 2,
+    "environmental": 2,
+    "pollution": 1,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://gayo.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://gayo.capital/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://gayo.capital/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "energy": 2,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://gayo.capital/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gayo.capital/alatte-beauty-com",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 529,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://gayo.capital/pasarmikro-id",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gayo.capital/foom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gayo.capital/pkl",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://gayo.capital/wlabku",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 170,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "recycling": 1,
+        "waste": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://gayo.capital/sdg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 281,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "energy": 1,
+        "recycling": 1,
+        "waste": 4
+      }
+    },
+    {
+      "url": "https://gayo.capital/pangea",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 455,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "waste": 4,
+        "sustainable": 5,
+        "recycled": 2,
+        "environmental": 2,
+        "pollution": 1,
+        "sustainability": 3,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://gayo.capital/ocktolife",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gayo.capital/investree",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 433,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "recycling": 1,
+        "waste": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://gayo.capital/horology-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gayo.capital/sermorpheus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "sustainable": 1,
+        "environment": 1,
+        "natural": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "company_url": "https://www.defog.ai",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://defog.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 9964,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "natural": 5,
+    "waters": 1
+  },
+  "pages": [
+    {
+      "url": "https://defog.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://defog.ai/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://defog.ai/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://defog.ai/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://defog.ai/sqlcoder-downloads",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://defog.ai/usecases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://defog.ai/sqlcoder-demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://defog.ai/blog/open-sourcing-sqleval",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://defog.ai/blog/llm-writing-AI-assistant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2748,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://defog.ai/blog/agents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://defog.ai/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://defog.ai/blog/open-sourcing-sqlcoder-70b",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://defog.ai/blog/pilot-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 756,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://defog.ai/blog/yc-launch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://defog.ai/blog/sqlcoder2-technical-details",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 886,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

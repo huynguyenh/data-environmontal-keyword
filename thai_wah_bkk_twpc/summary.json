@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.thaiwah.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thaiwah.com/en/intro-page"
+  },
+  "translated": 0,
+  "total_word_count": 5238,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "biogas": 2,
+    "sustainability": 3,
+    "sustainable": 2,
+    "solar": 1,
+    "energy": 2,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://thaiwah.com/en/intro-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaiwah.com/en/about-thai-wah/our-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 722,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaiwah.com/th/about-thai-wah/our-business",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaiwah.com/en/about-thai-wah/vision-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaiwah.com/th/about-thai-wah/vision-mission",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaiwah.com/en/about-thai-wah/thai-wah-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 966,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "biogas": 1
+      }
+    },
+    {
+      "url": "https://thaiwah.com/th/about-thai-wah/thai-wah-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "biogas": 1
+      }
+    },
+    {
+      "url": "https://thaiwah.com/en/about-thai-wah/organization-structure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaiwah.com/th/about-thai-wah/organization-structure",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaiwah.com/en/about-thai-wah/awards-certificates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaiwah.com/th/about-thai-wah/awards-certificates",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaiwah.com/en/about-thai-wah/message-from-ceo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1157,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "sustainable": 2,
+        "solar": 1,
+        "energy": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://thaiwah.com/th/about-thai-wah/message-from-ceo",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaiwah.com/en/about-thai-wah/shareholding-structure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaiwah.com/th/about-thai-wah/shareholding-structure",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

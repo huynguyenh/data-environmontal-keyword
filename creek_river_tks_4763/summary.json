@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.cri.co.jp",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "pt",
+  "languages_available": {
+    "ja": "https://cri.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 13427,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://cri.co.jp/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/about_us",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/about_us/business_model",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1893,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/about_us/business_field",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 841,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/about_us/philosophy/logoguide",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 885,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/about_us/clients",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/sustainability/esg/environment/tcfd",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1643,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cri.co.jp/sustainability/esg/environment",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 750,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/sustainability/esg/social",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 2289,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/sustainability/esg/governance",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 982,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/sustainability/esg",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/sustainability/esg/data",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 933,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/sustainability/materialities",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1446,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/sustainability/management",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cri.co.jp/about_us/culture_office",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 435,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

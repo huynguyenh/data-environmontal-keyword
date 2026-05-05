@@ -1,0 +1,138 @@
+{
+  "company_url": "https://meaningfulpartners.com",
+  "crawl_status": "partial",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://meaningfulpartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13442,
+  "env_word_count": 39,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "environment": 7,
+    "sustainable": 9,
+    "environmental": 9,
+    "waste": 1,
+    "energy": 3,
+    "sustainability": 2,
+    "solar": 1,
+    "natural": 5,
+    "carbon": 1,
+    "environmentally-friendly": 1
+  },
+  "pages": [
+    {
+      "url": "https://meaningfulpartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meaningfulpartners.com/vision-and-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 827,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://meaningfulpartners.com/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "waste": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://meaningfulpartners.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2336,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 3,
+        "sustainability": 1,
+        "environmental": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://meaningfulpartners.com/partner-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meaningfulpartners.com/expert-community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 433,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://meaningfulpartners.com/Sitemap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meaningfulpartners.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8330,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "environmental": 7,
+        "environment": 3,
+        "natural": 5,
+        "sustainable": 6,
+        "carbon": 1,
+        "environmentally-friendly": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://meaningfulpartners.com/what-we-do-3",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meaningfulpartners.com/info@meaningfulpartners.com",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meaningfulpartners.com/leadership-team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

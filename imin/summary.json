@@ -1,0 +1,201 @@
+{
+  "company_url": "https://www.imin.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.imin.com/",
+    "es": "https://www.imin.com/es/",
+    "pt": "https://www.imin.com/pt/",
+    "th": "https://www.imin.com/th/",
+    "vi": "https://www.imin.com/vi/",
+    "ar": "https://www.imin.com/ar/",
+    "ja": "https://www.imin.com/ja/",
+    "zh": "https://www.imin.com/zh/"
+  },
+  "translated": 0,
+  "total_word_count": 13599,
+  "env_word_count": 45,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "environments": 17,
+    "emit": 2,
+    "emitted": 1,
+    "emits": 1,
+    "environment": 13,
+    "environmental": 10,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://imin.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 771,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://imin.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 693,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imin.com/nfc-pos-what-you-need-to-know-about-it",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2143,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "emit": 2,
+        "emitted": 1,
+        "emits": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://imin.com/softpos-all-you-need-to-know-about-it",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1907,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://imin.com/es/categoria/dispositivo-de-control-de-riesgos-para-empresas",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imin.com/product/swan-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 663,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://imin.com/product/heron-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 886,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "water": 1,
+        "environment": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://imin.com/product/falcon-2-max",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1199,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://imin.com/product/d1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://imin.com/product/swan-1-gen-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 708,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://imin.com/product/swan-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 964,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://imin.com/product/falcon-1-pro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 889,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://imin.com/product/swift-2-ultra",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 852,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://imin.com/product/swift-1-pro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 485,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://imin.com/product/crane-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 697,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "environment": 1,
+        "environmental": 1
+      }
+    }
+  ]
+}

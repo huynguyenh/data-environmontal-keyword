@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.playstudios.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://playstudios.com/"
+  },
+  "translated": 0,
+  "total_word_count": 18111,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "air": 4,
+    "waterfront": 1,
+    "environment": 1,
+    "recycled": 1,
+    "water": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://playstudios.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 383,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playstudios.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3417,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 2,
+        "waterfront": 1
+      }
+    },
+    {
+      "url": "https://playstudios.com/tetris",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playstudios.com/myvegas-bingo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playstudios.com/spider-solitaire",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playstudios.com/brainium",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://playstudios.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9184,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "recycled": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://playstudios.com/tetris-block-party",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playstudios.com/mgm-slots-live",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playstudios.com/games",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playstudios.com/myvegas-blackjack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playstudios.com/mykonami-slots",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playstudios.com/tetris-block-puzzle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playstudios.com/pop-slots",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://playstudios.com/las-vegas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 670,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "air": 1
+      }
+    }
+  ]
+}

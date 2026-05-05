@@ -1,0 +1,75 @@
+{
+  "company_url": "https://www.ocbcventura.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ocbcventura.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2124,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "sustainability": 1,
+    "environment": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://ocbcventura.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ocbcventura.com/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 502,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ocbcventura.com/pitchhere",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ocbcventura.com/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ocbcventura.com/partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ocbcventura.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1018,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

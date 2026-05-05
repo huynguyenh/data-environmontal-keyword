@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.emcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://emcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 17530,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "climate": 2,
+    "environment": 3,
+    "preserving": 1,
+    "natural": 3,
+    "environments": 1,
+    "energy": 2,
+    "waterfall": 1
+  },
+  "pages": [
+    {
+      "url": "https://emcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1009,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://emcap.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://emcap.com/thoughts/hiring-for-our-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 799,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emcap.com/thoughts/living-our-values-why-jake-saper-is-now-a-general-partner-and-lotti",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 952,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emcap.com/thoughts/navigating-product-market-fit-in-todays-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1863,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://emcap.com/thoughts/promoting-our-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1014,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://emcap.com/thoughts/promoting-our-values-emcap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1103,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://emcap.com/thoughts/the-10-essentials-to-building-a-values-driven-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2365,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://emcap.com/thoughts/the-death-of-mckinsey-what-enterprise-cloud-companies-can-learn-about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 918,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emcap.com/thoughts/why-were-royally-excited-about-regal-io",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 880,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emcap.com/thoughts/why-ai-native-services-and-why-now",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 839,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emcap.com/ai-native-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 794,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterfall": 1
+      }
+    },
+    {
+      "url": "https://emcap.com/thoughts/the-ai-native-services-playbook",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4021,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://emcap.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emcap.com/thoughts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "company_url": "https://erv.io",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://erv.io/"
+  },
+  "translated": 0,
+  "total_word_count": 16266,
+  "env_word_count": 424,
+  "env_orientation_raw": "2.61%",
+  "env_hits_breakdown": {
+    "energy": 250,
+    "carbon": 47,
+    "purification": 8,
+    "recycling": 13,
+    "recycled": 3,
+    "waste": 14,
+    "environmental": 9,
+    "water-based": 4,
+    "recycle": 3,
+    "climate": 23,
+    "sustainable": 17,
+    "emissions": 7,
+    "emission": 1,
+    "air": 2,
+    "water": 3,
+    "sustainability": 3,
+    "environments": 4,
+    "natural": 2,
+    "waste-to-value": 1,
+    "recyclability": 1,
+    "erode": 1,
+    "environment": 3,
+    "eroding": 1,
+    "toxic": 1,
+    "solar": 1,
+    "wastes": 1,
+    "fertilizer": 1
+  },
+  "pages": [
+    {
+      "url": "https://erv.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 906,
+      "env_hits_count": 55,
+      "env_hits_breakdown": {
+        "energy": 34,
+        "carbon": 7,
+        "purification": 2,
+        "recycling": 1,
+        "recycled": 1,
+        "waste": 2,
+        "environmental": 1,
+        "water-based": 1,
+        "recycle": 1,
+        "climate": 4,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://erv.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1271,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "energy": 18,
+        "carbon": 1,
+        "emissions": 2,
+        "emission": 1,
+        "climate": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://erv.io/knowledge_hub/metal-organic-frameworks-mofs-mofing-towards-a-sustainable-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "energy": 1,
+        "carbon": 12,
+        "climate": 1,
+        "purification": 1,
+        "air": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://erv.io/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1231,
+      "env_hits_count": 91,
+      "env_hits_breakdown": {
+        "energy": 56,
+        "carbon": 15,
+        "purification": 4,
+        "water-based": 2,
+        "recycling": 2,
+        "recycled": 2,
+        "waste": 4,
+        "environmental": 2,
+        "recycle": 2,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://erv.io/knowledge_hub/conversations-in-climate-tech-has-lfp-already-won-the-battery-race",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1701,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "energy": 16,
+        "water": 1,
+        "waste": 3,
+        "sustainability": 1,
+        "environments": 1,
+        "environmental": 1,
+        "natural": 1,
+        "carbon": 2,
+        "waste-to-value": 1,
+        "recycling": 2,
+        "recyclability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://erv.io/knowledge_hub/watt-happens-next-can-flow-batteries-still-find-their-place-in-the-energy-storage-race",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2867,
+      "env_hits_count": 59,
+      "env_hits_breakdown": {
+        "energy": 49,
+        "environmental": 2,
+        "erode": 1,
+        "environment": 1,
+        "water-based": 1,
+        "environments": 2,
+        "carbon": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://erv.io/knowledge_hub/powering-prosperity-electrifying-europes-growth-and-energy-security-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1051,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "energy": 23,
+        "climate": 3,
+        "eroding": 1,
+        "toxic": 1,
+        "solar": 1,
+        "air": 1,
+        "wastes": 1,
+        "recycling": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://erv.io/knowledge-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 901,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "energy": 14,
+        "climate": 4,
+        "sustainable": 2,
+        "purification": 1,
+        "carbon": 1,
+        "recycling": 4,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://erv.io/prosemino",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "carbon": 1,
+        "environment": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://erv.io/knowledge_hub/accelerating-the-pathway-to-scalable-cheap-clean-green-hydrogen-production",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 686,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "carbon": 1,
+        "emissions": 3,
+        "fertilizer": 1,
+        "sustainable": 3,
+        "natural": 1,
+        "water": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://erv.io/knowledge_hub/shaping-the-future-of-energy-storage-with-revolutionary-battery-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 479,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "energy": 10,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://erv.io/knowledge_hub/watt-happens-next-an-opinion-on-the-critical-role-of-diagnostics-in-li-ion-battery-production",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3251,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "waste": 4,
+        "recycling": 1,
+        "environmental": 2,
+        "environments": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://erv.io/knowledge_hub/the-age-of-electrochemical-power-energy-storage-hydrogen-carbon-capture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "carbon": 4,
+        "climate": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://erv.io/knowledge_hub/a-sound-investment-the-echo-nomics-transforming-battery-diagnostics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 864,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "sustainable": 3,
+        "waste": 1,
+        "recycling": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://erv.io/watt-happens-next-an-opinion-on-the-critical-role-of-diagnostics-in-li-ion-battery-production",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

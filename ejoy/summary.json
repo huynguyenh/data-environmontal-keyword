@@ -1,0 +1,147 @@
+{
+  "company_url": "https://ejoy-english.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ejoy-english.com/en"
+  },
+  "translated": 0,
+  "total_word_count": 6722,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "natural": 7,
+    "water": 2
+  },
+  "pages": [
+    {
+      "url": "https://ejoy-english.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 876,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ejoy-english.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ejoy-english.com/story/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ejoy-english.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 876,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ejoy-english.com/en/extension/whats-new",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ejoy-english.com/pro-voca?utm_source=homepage&utm_medium=footer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 934,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ejoy-english.com/go/pdf?tutm_source=homepage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ejoy-english.com/plans?utm_source=homepage&utm_medium=footer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 446,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ejoy-english.com/go?utm_souce=homepage&utm_medium=middle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 788,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://ejoy-english.com/story/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ejoy-english.com/0111037164 issued by DPI. Ha Noi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ejoy-english.com/pro-plus?utm_source=homepage&utm_medium=footer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ejoy-english.com/pro-dict?utm_source=homepage&utm_medium=footer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 685,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ejoy-english.com/go?source_h=homepage&medium_h=footer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 788,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://ejoy-english.com/story/en/extension/whats-new",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

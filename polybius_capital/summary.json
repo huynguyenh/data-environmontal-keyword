@@ -1,0 +1,78 @@
+{
+  "company_url": "https://www.polybiuscapital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://polybiuscapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 244,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.82%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://polybiuscapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polybiuscapital.com/previous-success",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polybiuscapital.com/home-top",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polybiuscapital.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polybiuscapital.com/home-alt-bedford",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://polybiuscapital.com/become-a-sponsor-mentor",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polybiuscapital.com/take-action",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.play.vc",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 11628,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "waste": 1,
+    "preserving": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://play.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 812,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://play.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://play.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2568,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://play.vc/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 597,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://play.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6536,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "waste": 1,
+        "preserving": 1,
+        "environments": 1
+      }
+    }
+  ]
+}

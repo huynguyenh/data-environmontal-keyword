@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.graas.ai",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.graas.ai/",
+    "id": "https://www.graas.ai/id",
+    "th": "https://www.graas.ai/th"
+  },
+  "translated": 0,
+  "total_word_count": 11558,
+  "env_word_count": 26,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "natural": 10,
+    "sustainable": 8,
+    "waste": 1,
+    "wasted": 1,
+    "environment": 5,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://graas.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://graas.ai/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://graas.ai/id/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 256,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://graas.ai/th/about-us",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://graas.ai/in-the-news/sustainable-and-profitable-growth-for-ecommerce-brands-with-predictive-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 606,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://graas.ai/th/in-the-news/sustainable-and-profitable-growth-for-ecommerce-brands-with-predictive-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://graas.ai/in-the-news/unravelling-the-impact-of-ai-and-machine-learning-on-the-future-of-ecommerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1008,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://graas.ai/th/in-the-news/unravelling-the-impact-of-ai-and-machine-learning-on-the-future-of-ecommerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 991,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://graas.ai/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1143,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "wasted": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://graas.ai/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://graas.ai/?r=0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://graas.ai/turbo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 640,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://graas.ai/ecommerce-performance-marketing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://graas.ai/chattr",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://graas.ai/data-processing-agreement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3775,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "natural": 6,
+        "environment": 5,
+        "environments": 1
+      }
+    }
+  ]
+}

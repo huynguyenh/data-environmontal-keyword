@@ -1,0 +1,161 @@
+{
+  "company_url": "https://notablecap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://notablecap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 23086,
+  "env_word_count": 30,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "environments": 7,
+    "environment": 10,
+    "energy": 6,
+    "carbon": 2,
+    "waste": 4,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://notablecap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 915,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://notablecap.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://notablecap.com/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://notablecap.com/content",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://notablecap.com/ccpa-request-form",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://notablecap.com/n1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://notablecap.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7154,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "environment": 5,
+        "energy": 2,
+        "carbon": 1,
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://notablecap.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://notablecap.com/year-in-review/2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 961,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://notablecap.com/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://notablecap.com/next-gen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://notablecap.com/2025-year-in-review",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1575,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://notablecap.com/prosumer-ai-40",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2780,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://notablecap.com/content?19eed6b1_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://notablecap.com/companies?073528e9_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7182,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "environment": 5,
+        "environments": 2,
+        "carbon": 1,
+        "waste": 2
+      }
+    }
+  ]
+}

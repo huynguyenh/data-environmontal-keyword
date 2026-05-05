@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.sumitomocorp.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sumitomocorp.com/en/global"
+  },
+  "translated": 0,
+  "total_word_count": 106,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.94%",
+  "env_hits_breakdown": {
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://sumitomocorp.com/en/global",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sumitomocorp.com/en/global/about/principles/statement",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sumitomocorp.com/en/global/about/principles/mid-term",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sumitomocorp.com/en/global/about/corporate-message",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

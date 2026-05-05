@@ -1,0 +1,201 @@
+{
+  "company_url": "https://www.motion.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://motion.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 11773,
+  "env_word_count": 112,
+  "env_orientation_raw": "0.95%",
+  "env_hits_breakdown": {
+    "energy": 42,
+    "emissions": 19,
+    "carbon": 31,
+    "emission": 3,
+    "environmental": 3,
+    "environments": 2,
+    "climate": 1,
+    "sustainable": 1,
+    "sustainability": 1,
+    "externality": 1,
+    "air": 4,
+    "waterline": 1,
+    "recyclable": 1,
+    "erode": 1,
+    "eroding": 1
+  },
+  "pages": [
+    {
+      "url": "https://motion.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 610,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://motion.vc/about",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://motion.vc/content-hub/founders-spotlight-series-everimpact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1134,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "emissions": 7,
+        "carbon": 5,
+        "emission": 2,
+        "environmental": 1,
+        "environments": 2,
+        "climate": 1,
+        "sustainable": 1,
+        "sustainability": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://motion.vc/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1396,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://motion.vc/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 679,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://motion.vc/portfolio",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://motion.vc/content-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://motion.vc/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://motion.vc/thesis-dev",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://motion.vc/content-hub/the-wind-propulsion-opportunity-could-suction-sails-dominate-the-retrofit-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2756,
+      "env_hits_count": 38,
+      "env_hits_breakdown": {
+        "emissions": 4,
+        "carbon": 19,
+        "emission": 1,
+        "externality": 1,
+        "energy": 7,
+        "air": 4,
+        "waterline": 1,
+        "recyclable": 1
+      }
+    },
+    {
+      "url": "https://motion.vc/content-hub/ceto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 865,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "emissions": 1,
+        "erode": 1,
+        "carbon": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://motion.vc/content-hub/oceanscore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 919,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "emissions": 7,
+        "carbon": 4,
+        "environmental": 2,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://motion.vc/content-hub/moddule",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 826,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "eroding": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://motion.vc/content-hub/cargo-owners-are-rebuilding-their-voyage-workflows-from-the-inside-out",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1053,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://motion.vc/content-hub/crew-logistics-is-the-next-cost-line-getting-a-software-overhaul",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1095,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    }
+  ]
+}

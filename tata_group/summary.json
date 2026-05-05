@@ -1,0 +1,204 @@
+{
+  "company_url": "https://www.tata.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tata.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11617,
+  "env_word_count": 85,
+  "env_orientation_raw": "0.73%",
+  "env_hits_breakdown": {
+    "air": 6,
+    "sustainability": 14,
+    "sustainable": 15,
+    "waste": 1,
+    "preserving": 1,
+    "natural": 8,
+    "environment": 11,
+    "environmental": 4,
+    "recyclable": 2,
+    "conservation": 4,
+    "climate": 3,
+    "pollution": 2,
+    "wastage": 2,
+    "energy": 2,
+    "conserve": 2,
+    "water": 2,
+    "preserve": 1,
+    "recharge": 2,
+    "environment-friendly": 1,
+    "environmentally": 2
+  },
+  "pages": [
+    {
+      "url": "https://tata.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 4
+      }
+    },
+    {
+      "url": "https://tata.com/about-us/books",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 944,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tata.com/about-us/tata-code-of-conduct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 453,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tata.com/about-us/tata-group-our-heritage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tata.com/about-us/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "sustainable": 4,
+        "waste": 1,
+        "preserving": 1,
+        "natural": 1,
+        "environment": 1,
+        "environmental": 2,
+        "recyclable": 2,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://tata.com/about-us/sponsorships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 774,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tata.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tata.com/newsroom/business/india-ai-impact-yuvai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3032,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "sustainability": 3,
+        "climate": 3,
+        "air": 2,
+        "pollution": 2,
+        "wastage": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://tata.com/about-us/tata-values-purpose",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://tata.com/community/environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "environment": 6,
+        "conserve": 2,
+        "sustainable": 3,
+        "water": 1,
+        "conservation": 2,
+        "preserve": 1,
+        "natural": 3,
+        "recharge": 2
+      }
+    },
+    {
+      "url": "https://tata.com/about-us/tata-group-our-heritage/timelines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tata.com/about-us/innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment-friendly": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://tata.com/newsroom/Tata-Trusts-tata-dairy-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1430,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "natural": 2,
+        "water": 1,
+        "conservation": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://tata.com/newsroom/tata-group-report-sustainable-development-goals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "environmentally": 2,
+        "sustainability": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://tata.com/newsroom/uk-maths-problem-math-mission-programme-nesta-tata",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 973,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    }
+  ]
+}

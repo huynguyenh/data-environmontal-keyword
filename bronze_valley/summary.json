@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.bronzevalley.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bronzevalley.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4369,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "water": 2,
+    "waste": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://bronzevalley.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bronzevalley.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bronzevalley.com/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 328,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://bronzevalley.com/companies/oro-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://bronzevalley.com/post/2024-in-focus-bronze-valleys-impact-and-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bronzevalley.com/post/another-year---new-opportunities-same-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bronzevalley.com/post/bringing-together-community-the-economy-innovation-2024-impact-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bronzevalley.com/post/celebrating-one-year-of-tech-row-a-year-of-growth-community-and-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 170,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bronzevalley.com/post/bronze-valley-venturelab-delaware-gbeta---spring-2026-cohort",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bronzevalley.com/companies/nicklpass",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bronzevalley.com/venturelab",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bronzevalley.com/companies/acclinate-inc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 380,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bronzevalley.com/meet-the-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bronzevalley.com/companies/turnsignl-inc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bronzevalley.com/companies/grovara-llc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.shanda.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.shanda.com/",
+    "zh": "https://www.shanda.com/cn/"
+  },
+  "translated": 0,
+  "total_word_count": 5751,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "natural": 7,
+    "environment": 2,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://shanda.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://shanda.com/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 334,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://shanda.com/shanda-group-participates-in-cordance-medicals-oversubscribed-8m-seed-financing-to-advance-focused-ultrasound-platform-for-brain-disease-treatment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shanda.com/natural-resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://shanda.com/the-twilight-of-management-and-the-dawn-of-intelligence-rewriting-the-biological-genes-of-enterprises",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1832,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://shanda.com/shanda-games",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shanda.com/shanda-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shanda.com/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 144,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shanda.com/milestones",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 600,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shanda.com/the-chen-couple-and-the-geopolitical-philanthropy-of-the-21st-century",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shanda.com/science-education-and-advocacy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 257,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shanda.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shanda.com/cn/首页",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shanda.com/shanda-literature",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 497,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shanda.com/shanda-venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 604,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1,
+        "carbon": 1
+      }
+    }
+  ]
+}

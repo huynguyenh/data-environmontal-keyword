@@ -1,0 +1,107 @@
+{
+  "company_url": "https://www.sgvector.com",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sgvector.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3881,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "purification": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://sgvector.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 662,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "purification": 1
+      }
+    },
+    {
+      "url": "https://sgvector.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1197,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sgvector.com/our-capabilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "purification": 1
+      }
+    },
+    {
+      "url": "https://sgvector.com/our-facility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgvector.com/join-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgvector.com/2023/04/25/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgvector.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1086,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sgvector.com/elementskit-content/dynamic-content-widget-faaa97c-99",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgvector.com/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sgvector.com/author/admin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

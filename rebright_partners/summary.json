@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.rebrightpartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://rebrightpartners.com/en/",
+    "ja": "https://rebrightpartners.com/ja/"
+  },
+  "translated": 0,
+  "total_word_count": 3632,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "natural": 2,
+    "sustainable": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://rebrightpartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebrightpartners.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 797,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://rebrightpartners.com/esg-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebrightpartners.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 797,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://rebrightpartners.com/ja/about-us",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebrightpartners.com/en/esg-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebrightpartners.com/ja/esg-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebrightpartners.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://rebrightpartners.com/2026/01/10/2026-impression",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebrightpartners.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebrightpartners.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebrightpartners.com/founders-forge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebrightpartners.com/ja",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebrightpartners.com/2025/03/28/introducing-instalimb-inc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 507,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rebrightpartners.com/2025/01/01/2025",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

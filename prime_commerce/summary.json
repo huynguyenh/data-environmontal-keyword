@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.primecommerce.asia",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "vi": "https://primecommerce.asia",
+    "en": "https://primecommerce.asia/en",
+    "ja": "https://primecommerce.asia/jpn",
+    "vi-vn": null
+  },
+  "translated": 0,
+  "total_word_count": 6858,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "nước": 2
+  },
+  "pages": [
+    {
+      "url": "https://primecommerce.asia/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/about",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 249,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://primecommerce.asia/jpn/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/en/services/rich-media-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/en/services/e-commerce-services-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 498,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/en/services/website-development-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/en/services/mobile-app-development-4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/en/clients",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 238,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/en/prime-influencer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/en/ecom-seller",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/en/prime-distribution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 606,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/en/certifications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/en/prime-dashboard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 739,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://primecommerce.asia/en/prime-crm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 629,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

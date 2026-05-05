@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.pulsar.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pulsar.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5332,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "sustainable": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://pulsar.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 416,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsar.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 654,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://pulsar.com/news-and-events/pulsar-speaks-at-hk-web3-festival-2024-insights-on-digital-asset-trading-and-long-term-partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsar.com/our-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 257,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsar.com/news-and-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsar.com/our-business/pulsar-ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 578,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsar.com/our-business/market-making-proprietary-trading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 433,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://pulsar.com/news-and-events/pulsar-ventures-backs-bitwaves-vision-in-series-a-funding-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsar.com/news-and-events/pulsar-ventures-invests-in-bitquery-to-support-the-blockchain-data-infrastructure-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsar.com/news-and-events/pulsar-joins-roundtable-discussion-on-token-listings-outlook",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsar.com/news-and-events/connecting-with-future-talent-graduates-recruitment-at-hkust",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsar.com/news-and-events/pulsar-shares-insights-on-the-evolution-of-derivative-markets-at-hk-web3-festival-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 332,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsar.com/news-and-events/pulsar-co-hosts-an-inspiring-fireside-chat-on-opportunities-in-digital-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://pulsar.com/news-and-events/pulsar-ventures-invests-in-intuition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 240,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pulsar.com/news-and-events/pulsar-ventures-invests-in-pendle-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

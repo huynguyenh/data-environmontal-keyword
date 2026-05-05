@@ -1,0 +1,38 @@
+{
+  "company_url": "https://dayoneventures.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dayoneventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1448,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://dayoneventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1448,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://dayoneventures.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

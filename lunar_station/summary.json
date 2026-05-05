@@ -1,0 +1,176 @@
+{
+  "company_url": "https://www.lunarstation.space",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lunarstation.space/"
+  },
+  "translated": 0,
+  "total_word_count": 5269,
+  "env_word_count": 43,
+  "env_orientation_raw": "0.82%",
+  "env_hits_breakdown": {
+    "environments": 29,
+    "preserve": 1,
+    "environmental": 3,
+    "environment": 6,
+    "energy": 1,
+    "water": 1,
+    "natural": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://lunarstation.space/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://lunarstation.space/post/every-type-of-mission-matters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lunarstation.space/post/lunar-resources-registry-has-collector-quality-map-of-the-moon-with-updated-missions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://lunarstation.space/post/lunar-station-talks-about-astropreneurism-with-soonish",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lunarstation.space/post/more-about-digital-twinning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://lunarstation.space/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 545,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://lunarstation.space/industries-use-cases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 384,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 4,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://lunarstation.space/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 849,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environments": 11,
+        "environmental": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://lunarstation.space/commercial-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://lunarstation.space/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1423,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environment": 3,
+        "environments": 4,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://lunarstation.space/government-defense",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://lunarstation.space/capabilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://lunarstation.space/post/lunar-station-participates-in-the-nasa-clps-survive-the-night-technology-workshop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lunarstation.space/post/intuitive-machines-uses-lunar-station-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lunarstation.space/post/contributing-to-the-future-vision-of-the-moon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "company_url": "https://growthcap.vc",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://growthcap.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 7856,
+  "env_word_count": 38,
+  "env_orientation_raw": "0.48%",
+  "env_hits_breakdown": {
+    "climate": 7,
+    "sustainability": 11,
+    "sustainable": 4,
+    "environments": 4,
+    "natural": 1,
+    "environment": 4,
+    "carbon": 5,
+    "environmental": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://growthcap.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4171,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "climate": 5,
+        "sustainability": 11,
+        "sustainable": 1,
+        "environments": 3,
+        "natural": 1,
+        "environment": 4,
+        "carbon": 4,
+        "environmental": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://growthcap.vc/foundation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 799,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://growthcap.vc/growthcap-investment-thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 629,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://growthcap.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 935,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://growthcap.vc/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 680,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://growthcap.vc/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://growthcap.vc/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 322,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

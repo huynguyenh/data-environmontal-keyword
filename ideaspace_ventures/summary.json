@@ -1,0 +1,151 @@
+{
+  "company_url": "https://ideaspace.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ideaspace.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 4380,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "water": 6,
+    "sustainability": 3
+  },
+  "pages": [
+    {
+      "url": "https://ideaspace.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ideaspace.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 584,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://ideaspace.vc/post/about-ideaspace-qbo-driving-innovation-and-startup-growth-in-the-philippines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ideaspace.vc/blogs/tags/mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideaspace.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1097,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "water": 4,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://ideaspace.vc/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideaspace.vc/blogs/tags/vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideaspace.vc/blogs/categories/news-and-updates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideaspace.vc/blogs/categories/investment-related",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideaspace.vc/blogs/categories/qbo-innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideaspace.vc/blogs/categories/portfolio-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideaspace.vc/post/mvp-group-s-startup-accelerator-arm-ideaspace-appoints-alwyn-rosel-as-new-executive-director-succee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 636,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideaspace.vc/projects/accelerator",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 98,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideaspace.vc/projects/legacy-fund",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideaspace.vc/projects/halo-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 332,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    }
+  ]
+}

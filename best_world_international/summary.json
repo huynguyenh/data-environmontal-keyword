@@ -1,0 +1,179 @@
+{
+  "company_url": "https://www.bestworld.com.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bestworld.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 6181,
+  "env_word_count": 40,
+  "env_orientation_raw": "0.65%",
+  "env_hits_breakdown": {
+    "sustainability": 22,
+    "environmental": 6,
+    "environments": 1,
+    "waste": 1,
+    "sustainable": 2,
+    "carbon": 2,
+    "emissions": 1,
+    "environment": 2,
+    "solar": 2,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://bestworld.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bestworld.com.sg/sustainability-reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://bestworld.com.sg/zh-hans/sustainability-reports",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bestworld.com.sg/assets/flipbooks/sustainability-reports/2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bestworld.com.sg/assets/flipbooks/sustainability-reports/2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bestworld.com.sg/assets/flipbooks/sustainability-reports/2021",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bestworld.com.sg/assets/flipbooks/sustainability-reports/2019",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bestworld.com.sg/assets/flipbooks/sustainability-reports/2018",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bestworld.com.sg/assets/flipbooks/sustainability-reports/2017",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bestworld.com.sg/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2155,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environmental": 3,
+        "environments": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://bestworld.com.sg/zh-hans",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 941,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bestworld.com.sg/latest-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2231,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "environmental": 3,
+        "sustainable": 2,
+        "carbon": 2,
+        "emissions": 1,
+        "environment": 2,
+        "solar": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://bestworld.com.sg/environmental-excellence",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bestworld.com.sg/community-impact-volunteering",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bestworld.com.sg/our-brands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

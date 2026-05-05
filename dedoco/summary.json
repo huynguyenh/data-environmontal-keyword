@@ -1,0 +1,220 @@
+{
+  "company_url": "https://www.dedoco.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "tr",
+  "languages_available": {
+    "tr": "https://www.dedoco.com/"
+  },
+  "translated": 0,
+  "total_word_count": 27609,
+  "env_word_count": 305,
+  "env_orientation_raw": "1.10%",
+  "env_hits_breakdown": {
+    "solar": 3,
+    "environment": 11,
+    "sustainability": 29,
+    "environmental": 37,
+    "sustainable": 36,
+    "climate": 12,
+    "emissions": 40,
+    "environmentally": 2,
+    "carbon": 89,
+    "energy": 30,
+    "emission": 3,
+    "natural": 2,
+    "conservation": 4,
+    "emitted": 2,
+    "externalities": 2,
+    "water": 1,
+    "water-saving": 1,
+    "water-scarce": 1
+  },
+  "pages": [
+    {
+      "url": "https://dedoco.com/",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 6079,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 3
+      }
+    },
+    {
+      "url": "https://dedoco.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dedoco.com/blog-post/environment-sustainability-governance-and-blockchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6090,
+      "env_hits_count": 130,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "sustainability": 12,
+        "environmental": 14,
+        "sustainable": 15,
+        "climate": 3,
+        "emissions": 18,
+        "environmentally": 1,
+        "carbon": 43,
+        "energy": 15,
+        "emission": 1,
+        "natural": 1,
+        "conservation": 2,
+        "emitted": 1,
+        "externalities": 1
+      }
+    },
+    {
+      "url": "https://dedoco.com/blog-post/is-it-time-to-think-differently-about-digital-trust-in-the-face-of-scams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2043,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://dedoco.com/blog-post/its-time-to-get-serious-about-impersonation-to-finally-end-consumer-scams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1097,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://dedoco.com/ja-sub/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dedoco.com/ja-sub/post/esg-for-our-society",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://dedoco.com/ja-sub/post/the-governance-factor-in-esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 515,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://dedoco.com/ja-sub/post/what-is-the-e-in-esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environmental": 4,
+        "climate": 3,
+        "carbon": 2,
+        "emissions": 3
+      }
+    },
+    {
+      "url": "https://dedoco.com/ko-sub/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dedoco.com/post/beating-the-bias-the-glass-ceiling-effect-and-its-impact-on-women-in-the-workplace",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 201,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dedoco.com/post/five-reasons-why-esg-is-critical-for-your-companys-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 896,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environmental": 2,
+        "sustainability": 2,
+        "carbon": 1,
+        "emissions": 1,
+        "sustainable": 6,
+        "water": 1,
+        "water-saving": 1,
+        "water-scarce": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://dedoco.com/zh-sub/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dedoco.com/zh-sub/blog-post/environment-sustainability-governance-and-blockchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6074,
+      "env_hits_count": 130,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "sustainability": 12,
+        "environmental": 14,
+        "sustainable": 15,
+        "climate": 3,
+        "emissions": 18,
+        "environmentally": 1,
+        "carbon": 43,
+        "energy": 15,
+        "emission": 1,
+        "natural": 1,
+        "conservation": 2,
+        "emitted": 1,
+        "externalities": 1
+      }
+    },
+    {
+      "url": "https://dedoco.com/zh-sub/blog-post/is-it-time-to-think-differently-about-digital-trust-in-the-face-of-scams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2031,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 1
+      }
+    }
+  ]
+}

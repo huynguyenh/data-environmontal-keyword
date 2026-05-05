@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.seabornecap.com",
+  "crawl_status": "partial",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://seabornecap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1343,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.67%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "water": 6,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://seabornecap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 470,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "water": 3
+      }
+    },
+    {
+      "url": "https://seabornecap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "water": 3,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://seabornecap.com/blog-posts/founders-launchpad-unveils-second-cohort-of-five-ph-startups",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seabornecap.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seabornecap.com/funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seabornecap.com/blog-posts/gushwork-ai-raises-2m-led-by-lightspeed-to-outsource-business-tasks-to-workforces-trained-in-ai",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seabornecap.com/order-confirmation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seabornecap.com/paypal-checkout",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seabornecap.com/blog-posts-categories/founders-launchpad",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seabornecap.com/blog-posts-categories/gush",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seabornecap.com/blog-posts/lightspeed-leads-pre-seed-funding-round-for-gushwork-ai",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seabornecap.com/press?857deccc_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seabornecap.com/blog-posts/startup-incubator-announced-its-first-ever-cohort",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seabornecap.com/blog-posts/founders-launchpad-to-boost-phl-startup-ecosystem-with-unparalleled-support-and-resources",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seabornecap.com/blog-posts/founders-launchpad-initiates-12-week-incubation-program-for-ph-startups",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

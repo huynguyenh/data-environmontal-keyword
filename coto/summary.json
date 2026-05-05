@@ -1,0 +1,173 @@
+{
+  "company_url": "https://www.coto.world",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://coto.world/ca",
+    "ar": "https://coto.world/ar",
+    "id": "https://coto.world/id"
+  },
+  "translated": 0,
+  "total_word_count": 12933,
+  "env_word_count": 59,
+  "env_orientation_raw": "0.46%",
+  "env_hits_breakdown": {
+    "energy": 46,
+    "toxic": 7,
+    "environment": 5,
+    "watermarks": 1
+  },
+  "pages": [
+    {
+      "url": "https://coto.world/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1069,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "toxic": 1
+      }
+    },
+    {
+      "url": "https://coto.world/community-roles-responsibilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 551,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://coto.world/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://coto.world/ar/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 332,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://coto.world/global/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://coto.world/ca/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://coto.world/user-agreement-for-service-commerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4642,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coto.world/search",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coto.world/ar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 802,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "toxic": 2
+      }
+    },
+    {
+      "url": "https://coto.world/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 333,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://coto.world/ca",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://coto.world/id",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 802,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "toxic": 2
+      }
+    },
+    {
+      "url": "https://coto.world/global",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 802,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "toxic": 2
+      }
+    },
+    {
+      "url": "https://coto.world/community-guidelines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1842,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watermarks": 1
+      }
+    },
+    {
+      "url": "https://coto.world/ar/search",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

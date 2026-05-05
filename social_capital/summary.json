@@ -1,0 +1,126 @@
+{
+  "company_url": "https://www.socialcapital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 49244,
+  "env_word_count": 88,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "sustainable": 6,
+    "energy": 20,
+    "waters": 2,
+    "climate": 20,
+    "natural": 6,
+    "solar": 6,
+    "eroded": 4,
+    "water": 4,
+    "environment": 6,
+    "wasting": 2,
+    "carbon": 2,
+    "externalities": 2,
+    "wasteful": 2,
+    "air": 2,
+    "pollution": 2,
+    "ecology": 2
+  },
+  "pages": [
+    {
+      "url": "https://socialcapital.com/",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://socialcapital.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 413,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://socialcapital.com/annual-letters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://socialcapital.com/ideas/2021-annual-letter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12346,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "waters": 2,
+        "energy": 16,
+        "climate": 6,
+        "natural": 2,
+        "solar": 6,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://socialcapital.com/ideas/2020-annual-letter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12528,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "eroded": 4,
+        "natural": 4,
+        "climate": 8,
+        "water": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://socialcapital.com/ideas/2019-annual-letter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13346,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "climate": 6,
+        "wasting": 2,
+        "energy": 2,
+        "carbon": 2,
+        "sustainable": 2,
+        "externalities": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://socialcapital.com/ideas/2018-annual-letter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10336,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "wasteful": 2,
+        "air": 2,
+        "environment": 2,
+        "pollution": 2,
+        "water": 2,
+        "ecology": 2
+      }
+    },
+    {
+      "url": "https://socialcapital.com/team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

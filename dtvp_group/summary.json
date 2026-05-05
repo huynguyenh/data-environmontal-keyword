@@ -1,0 +1,105 @@
+{
+  "company_url": "https://www.atumventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://atumventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3739,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "energy": 6,
+    "climate": 1,
+    "sustainable": 2,
+    "water": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://atumventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://atumventures.com/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 484,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://atumventures.com/raisethebar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://atumventures.com/let-s-connect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atumventures.com/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atumventures.com/collective",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 600,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://atumventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atumventures.com/build-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atumventures.com/data-protection-notice-for-customers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1511,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

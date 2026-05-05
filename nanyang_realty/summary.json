@@ -1,0 +1,30 @@
+{
+  "company_url": "https://nanyangrealty.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nanyangrealty.com/"
+  },
+  "translated": 0,
+  "total_word_count": 201,
+  "env_word_count": 2,
+  "env_orientation_raw": "1.00%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://nanyangrealty.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 201,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "natural": 1
+      }
+    }
+  ]
+}

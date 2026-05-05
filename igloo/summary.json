@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.iglooinsure.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://iglooinsure.com/ph/",
+    "id": "https://iglooinsure.com/id/",
+    "th": "https://iglooinsure.com/th/",
+    "ms": "https://iglooinsure.com/my/",
+    "vn": "https://iglooinsure.com/vn/",
+    "ph": null,
+    "vi": null
+  },
+  "translated": 0,
+  "total_word_count": 10953,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "sustainable": 21,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://iglooinsure.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 606,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iglooinsure.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1502,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iglooinsure.com/sustainable-development-goals-contribution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 7
+      }
+    },
+    {
+      "url": "https://iglooinsure.com/th/about-us",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iglooinsure.com/ph/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1502,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iglooinsure.com/ph/sustainable-development-goals-contribution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 7
+      }
+    },
+    {
+      "url": "https://iglooinsure.com/my/sustainable-development-goals-contribution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 7
+      }
+    },
+    {
+      "url": "https://iglooinsure.com/my/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iglooinsure.com/products/mobile-phone-insurance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://iglooinsure.com/our-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iglooinsure.com/tech-solutions/agency-management-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1057,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iglooinsure.com/tech-solutions/partner-sales-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 528,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iglooinsure.com/products/cyber-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iglooinsure.com/products/loan-protection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iglooinsure.com/products/automobile-insurance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

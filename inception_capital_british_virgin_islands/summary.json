@@ -1,0 +1,84 @@
+{
+  "company_url": "https://www.inception.capital",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://inception.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 9427,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "sustainable": 5
+  },
+  "pages": [
+    {
+      "url": "https://inception.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1626,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://inception.capital/ideas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1062,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://inception.capital/fund-of-funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://inception.capital/?1498704d_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1615,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://inception.capital/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1626,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://inception.capital/?1498704d_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1626,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://inception.capital/home?1498704d_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1626,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

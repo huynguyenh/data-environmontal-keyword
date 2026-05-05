@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.ntu.edu.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ntu.edu.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 8227,
+  "env_word_count": 56,
+  "env_orientation_raw": "0.68%",
+  "env_hits_breakdown": {
+    "environment": 8,
+    "climate": 3,
+    "sustainable": 6,
+    "energy": 1,
+    "environments": 1,
+    "sustainability": 7,
+    "ecology": 7,
+    "environmental": 19,
+    "conservation": 2,
+    "air": 1,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://ntu.edu.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntu.edu.sg/about-us/facts-figures/research-grants-revenue",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntu.edu.sg/about-us/global/networks-alliances",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1579,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "climate": 1,
+        "sustainable": 4,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ntu.edu.sg/admissions/undergraduate/scholarships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 318,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntu.edu.sg/admissions/graduate/frequently-asked-questions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 709,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntu.edu.sg/about-us/facts-figures/enrolment-by-college",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntu.edu.sg/admissions/undergraduate/financial-matters/tuition-fees",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntu.edu.sg/education/inspire/CTLP/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ntu.edu.sg/about-us/visiting-ntu/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntu.edu.sg/about-us/sustainability/our-commitment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ntu.edu.sg/about-us/visiting-ntu/carpark-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 740,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntu.edu.sg/about-us/visiting-ntu/services/car-sharing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntu.edu.sg/education/colleges-schools/college-of-science/the-asian-school-of-the-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 804,
+      "env_hits_count": 45,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "ecology": 7,
+        "environmental": 19,
+        "climate": 2,
+        "sustainability": 6,
+        "conservation": 2,
+        "air": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://ntu.edu.sg/admissions/undergraduate/admission-guide/adult-learners-scheme",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ntu.edu.sg/admissions/undergraduate/admission-guide/international-baccalaureate-diploma",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2415,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

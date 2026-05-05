@@ -1,0 +1,211 @@
+{
+  "company_url": "https://www.ideaspringcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ideaspringcap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7258,
+  "env_word_count": 83,
+  "env_orientation_raw": "1.14%",
+  "env_hits_breakdown": {
+    "sustainable": 8,
+    "climate": 26,
+    "environmental": 9,
+    "solar-electric": 5,
+    "natural": 2,
+    "sustainability": 14,
+    "environment": 1,
+    "energy": 5,
+    "environments": 2,
+    "air": 2,
+    "emission": 3,
+    "ecological": 1,
+    "carbon": 1,
+    "pollution": 1,
+    "water": 1,
+    "waste": 1,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://ideaspringcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1346,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "climate": 4,
+        "environmental": 1,
+        "solar-electric": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ideaspringcap.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideaspringcap.com/focus-area/sustainability-and-life-sciences",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "environment": 1,
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ideaspringcap.com/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ideaspringcap.com/industry/deep-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 570,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar-electric": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ideaspringcap.com/industry/artificial-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 529,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ideaspringcap.com/industry/biotech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 504,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ideaspringcap.com/industry/enterprise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ideaspringcap.com/industry/defence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 493,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "air": 1,
+        "solar-electric": 1
+      }
+    },
+    {
+      "url": "https://ideaspringcap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "climate": 8,
+        "environmental": 1,
+        "solar-electric": 1
+      }
+    },
+    {
+      "url": "https://ideaspringcap.com/industry/climate-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 500,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "climate": 6,
+        "environmental": 5,
+        "emission": 2,
+        "energy": 3,
+        "sustainability": 6,
+        "ecological": 1,
+        "carbon": 1,
+        "pollution": 1,
+        "water": 1,
+        "waste": 1,
+        "air": 1,
+        "emissions": 1,
+        "natural": 1,
+        "solar-electric": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ideaspringcap.com/industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "environmental": 1,
+        "emission": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ideaspringcap.com/investor-docs-copy-1773309153851",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://ideaspringcap.com/newsletters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://ideaspringcap.com/newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

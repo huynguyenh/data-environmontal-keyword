@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.metropolis.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://metropolis.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 3208,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "environmental": 1,
+    "environment": 1,
+    "wasted": 1
+  },
+  "pages": [
+    {
+      "url": "https://metropolis.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 498,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metropolis.vc/news-1/2020/8/10/arctop-launches-new-state-of-the-art-brain-decoding-technology-neuos-eureka",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metropolis.vc/news-1/2023/10/12/emerge-is-partnering-with-sony-to-bring-touch-platform-to-smart-tvs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metropolis.vc/news-1/2023/3/31/emerge-at-the-world-economic-forum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metropolis.vc/news-1/2023/3/31/frontiers-in-computational-neuroscience-uses-arctops-study",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://metropolis.vc/news-1/2020/8/11/emergeio-is-live-what-it-feels-like",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metropolis.vc/news-1/2019/6/24/harri-introduces-live-app-and-smart-scheduling-syxxs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metropolis.vc/news-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metropolis.vc/news-1/2023/3/31/emerge-is-on-the-next-big-thing-in-tech-2022s-winners-list",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metropolis.vc/news-1/2023/6/2/emerge-is-in-the-wec-top-5-emerging-tech-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://metropolis.vc/news-1/2023/3/31/traceair-joined-the-conscious-builder-show",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metropolis.vc/news-1/2023/6/2/emerge-is-partnering-with-disney",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metropolis.vc/news-1?author=5c93b1c37e697d5c2e295451",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metropolis.vc/news-1?author=5c4861277d062deb7e4df0ba",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metropolis.vc/news-1/2019/6/24/harri-introduces-live-app-and-smart-scheduling",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "wasted": 1
+      }
+    }
+  ]
+}

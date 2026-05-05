@@ -1,0 +1,68 @@
+{
+  "company_url": "https://www.ambrosiainv.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ambrosiainv.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1649,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.30%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "environmental": 1,
+    "waters": 1,
+    "waste": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://ambrosiainv.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambrosiainv.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambrosiainv.com/copy-of-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ambrosiainv.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 665,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environmental": 1,
+        "waters": 1,
+        "waste": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ambrosiainv.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "company_url": "https://untrod.inc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "jp": "https://untrod.inc/",
+    "ja": "https://untrod.inc/",
+    "en": "https://untrod.inc/en/"
+  },
+  "translated": 0,
+  "total_word_count": 6867,
+  "env_word_count": 25,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "environmental": 5,
+    "climate": 2,
+    "sustainability": 2,
+    "energy": 8,
+    "water": 1,
+    "recycling": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://untrod.inc/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://untrod.inc/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://untrod.inc/solutions/deep-social-impact",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://untrod.inc/solutions/crossover-impact-fund",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://untrod.inc/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4976,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmental": 3,
+        "climate": 2,
+        "sustainability": 2,
+        "energy": 5,
+        "water": 1,
+        "recycling": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://untrod.inc/en/solutions/deep-social-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://untrod.inc/en/solutions/crossover-impact-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 2,
+        "energy": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://untrod.inc/deep-social-impact",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://untrod.inc/crossover-impact-fund",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://untrod.inc/news?fund-type=cross-over-impact",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://untrod.inc/en/deep-social-impact",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://untrod.inc/en/crossover-impact-fund",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://untrod.inc/en/news?fund-type=cross-over-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://untrod.inc/news?category=impact-story",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://untrod.inc/en/news?category=impact-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.jio.com",
+  "crawl_status": "partial",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://jio.com/"
+  },
+  "translated": 0,
+  "total_word_count": 44050,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "recharge": 4,
+    "preserving": 1,
+    "climate": 1,
+    "environment": 1,
+    "natural": 2,
+    "air": 4,
+    "environments": 1,
+    "erode": 3
+  },
+  "pages": [
+    {
+      "url": "https://jio.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 745,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "recharge": 4,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://jio.com/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 866,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://jio.com/jcms/en-in/know-more-about-jio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jio.com/aboutus/our-brands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jio.com/aboutus/jio-effect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 789,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jio.com/aboutus/innovations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1069,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "air": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://jio.com/aboutus/awards-recognition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jio.com/business/article/everything-you-need-to-know-about-jio-cybersoc",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jio.com/fiber/en-in/broadband-plans/forbesganj",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 13732,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "erode": 1
+      }
+    },
+    {
+      "url": "https://jio.com/fiber/en-in/internet-service-provider/forbesganj",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 13113,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "erode": 1
+      }
+    },
+    {
+      "url": "https://jio.com/fiber/en-in/wifi-service-provider/forbesganj",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 13077,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "erode": 1
+      }
+    },
+    {
+      "url": "https://jio.com/business/services/connectivity",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jio.com/selfcare/dashboard/settings?tab=SERVICE_SETTINGS",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jio.com/business/services/mobility",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jio.com/business/services/iot",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

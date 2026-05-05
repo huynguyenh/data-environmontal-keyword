@@ -1,0 +1,196 @@
+{
+  "company_url": "https://www.sime.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sime.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4415,
+  "env_word_count": 81,
+  "env_orientation_raw": "1.83%",
+  "env_hits_breakdown": {
+    "sustainability": 25,
+    "environmental": 5,
+    "ecological": 1,
+    "sustainable": 18,
+    "energy": 4,
+    "waste": 3,
+    "climate": 5,
+    "carbon": 5,
+    "emissions": 8,
+    "environment": 2,
+    "water": 2,
+    "solar": 2,
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://sime.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 260,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sime.com/about/our-history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sime.com/about/bridging-opportunities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sime.com/about/futures-made-better",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sime.com/sustainability/planet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environmental": 2,
+        "ecological": 1,
+        "sustainable": 1,
+        "energy": 1,
+        "waste": 1,
+        "climate": 2,
+        "carbon": 1,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://sime.com/about/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 507,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sime.com/sustainability/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sime.com/sustainability/profit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sime.com/about/executive-leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 173,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sime.com/about/awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sime.com/about/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sime.com/sustainability/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 738,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sime.com/sustainability/blueprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "sustainable": 7,
+        "carbon": 3,
+        "emissions": 5,
+        "environmental": 1,
+        "energy": 1,
+        "climate": 2,
+        "waste": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://sime.com/about/futures-made-better/chairmans-foreword",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 574,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sime.com/sustainability/sustainable-partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "sustainable": 8,
+        "sustainability": 1,
+        "environment": 1,
+        "environmental": 2,
+        "solar": 2,
+        "water": 1,
+        "conservation": 1,
+        "waste": 1,
+        "carbon": 1,
+        "energy": 2,
+        "emissions": 1,
+        "climate": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.signum.capital",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://signum.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 16376,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "climate": 2,
+    "natural": 1,
+    "environment": 2,
+    "sustainability": 1,
+    "environments": 2,
+    "preserving": 2
+  },
+  "pages": [
+    {
+      "url": "https://signum.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://signum.capital/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4068,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://signum.capital/uncategorized/why-we-are-excited-about-pendle-finance-v2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1358,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://signum.capital/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://signum.capital/?page_id=964",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://signum.capital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://signum.capital/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://signum.capital/founder-resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://signum.capital/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://signum.capital/newsletters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4391,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 2,
+        "sustainability": 1,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://signum.capital/uncategorized/monetizing-influence-and-empowering-data-sovereignty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5834,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://signum.capital/investor-note/luna-ust-analysis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://signum.capital/investor-note/gp-letter-on-luna-and-ust-incident",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://signum.capital/investor-note/2021-annual-letter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 22,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://signum.capital/investor-note/signum-capital-sf1-fund-vcc-report-for-q1-2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

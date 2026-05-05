@@ -1,0 +1,164 @@
+{
+  "company_url": "https://emlesventure.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://emlesventure.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10934,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "natural": 7,
+    "toxic": 1,
+    "environment": 2,
+    "sustainability": 1,
+    "environmental": 1,
+    "climate": 1,
+    "sustainable": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://emlesventure.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://emlesventure.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emlesventure.com/featured",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "toxic": 1
+      }
+    },
+    {
+      "url": "https://emlesventure.com/insight/expanding-the-market-for-cannabis-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1528,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://emlesventure.com/insight/teaching-the-world-one-text-at-a-time",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emlesventure.com/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emlesventure.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emlesventure.com/insight/unlocking-the-magic-of-proteins",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 969,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environmental": 1,
+        "climate": 1,
+        "sustainable": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://emlesventure.com/insight/disrupting-the-pharmaceutical-drug-discovery-process",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emlesventure.com/insight/transforming-surgery-with-mixed-reality-and-robotics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1090,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://emlesventure.com/insight/capway-bringing-banking-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1440,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emlesventure.com/featured//page/2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 474,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emlesventure.com/featured//page/3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://emlesventure.com/insight/commons-expanding-the-market-for-cannabis-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1528,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://emlesventure.com/2021/06/07/success-requires-getting-up-every-day-and-doing-the-right-thing-consistently",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

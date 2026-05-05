@@ -1,0 +1,82 @@
+{
+  "company_url": "https://www.assetfindr.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://assetfindr.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2504,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "waste": 1,
+    "air": 2
+  },
+  "pages": [
+    {
+      "url": "https://assetfindr.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://assetfindr.com/demo-request",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://assetfindr.com/index",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://assetfindr.com/asset-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 602,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://assetfindr.com/tyre-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://assetfindr.com/digispect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://assetfindr.com/rttp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 670,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

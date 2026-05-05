@@ -1,0 +1,105 @@
+{
+  "company_url": "https://www.zelosvc.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://zelosvc.com/",
+    "zh": "https://zelosvc.com/cn/home-cn/"
+  },
+  "translated": 0,
+  "total_word_count": 3928,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "air": 3,
+    "sustainable": 5,
+    "energy": 6
+  },
+  "pages": [
+    {
+      "url": "https://zelosvc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 757,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://zelosvc.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://zelosvc.com/cn/about-cn",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zelosvc.com/cn/home-cn",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zelosvc.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 652,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://zelosvc.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 757,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://zelosvc.com/funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 775,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://zelosvc.com/cn/portfolio-cn",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zelosvc.com/cn/funds-cn",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

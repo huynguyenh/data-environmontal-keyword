@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.certik.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.certik.com",
+    "ko": "https://www.certik.com/ko",
+    "zh": "https://www.certik.com/zh-CN"
+  },
+  "translated": 0,
+  "total_word_count": 14959,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "sustainability": 6,
+    "sustainable": 3,
+    "environments": 9,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://certik.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3769,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://certik.com/company/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1488,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://certik.com/ko/company/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1376,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://certik.com/zh-CN/company/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1421,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://certik.com/company/trust-and-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://certik.com/company/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 670,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://certik.com/products/skynet-score",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://certik.com/products/skyinsights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 467,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://certik.com/products/skynode",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 946,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://certik.com/products/dlt-security-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 5
+      }
+    },
+    {
+      "url": "https://certik.com/company/worker-validation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://certik.com/products/kyc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://certik.com/products/pentest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 789,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://certik.com/products/formal-verification",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://certik.com/products/vara",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 960,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

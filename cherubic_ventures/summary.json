@@ -1,0 +1,151 @@
+{
+  "company_url": "https://www.cherubic.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en_us": "https://cherubic.com/",
+    "en": "https://cherubic.com/",
+    "zh": "https://cherubic.com/zh-tw/",
+    "ja": "https://cherubic.com/ja/"
+  },
+  "translated": 0,
+  "total_word_count": 4929,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "waterloo": 1,
+    "air": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://cherubic.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1802,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://cherubic.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 835,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterloo": 1
+      }
+    },
+    {
+      "url": "https://cherubic.com/zh-tw/about",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherubic.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherubic.com/zh-tw",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherubic.com/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherubic.com/zh-tw/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherubic.com/uncategorized/crypto-research-analyst",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherubic.com/zh-tw/newsroom",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherubic.com/media",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherubic.com/zh-tw/media",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherubic.com/category/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://cherubic.com/zh-tw/press/matthews-choice-probiotics",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherubic.com/press/hims-hers-spac-ipo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 732,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cherubic.com/zh-tw/press/kikitrade-pre-a",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

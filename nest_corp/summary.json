@@ -1,0 +1,181 @@
+{
+  "company_url": "https://www.nestcorp.co",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nestcorp.co/en"
+  },
+  "translated": 0,
+  "total_word_count": 5508,
+  "env_word_count": 39,
+  "env_orientation_raw": "0.71%",
+  "env_hits_breakdown": {
+    "preserving": 6,
+    "natural": 3,
+    "environment": 5,
+    "preservation": 2,
+    "environments": 2,
+    "energy": 17,
+    "sustainability": 1,
+    "water": 3
+  },
+  "pages": [
+    {
+      "url": "https://nestcorp.co/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 937,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "preserving": 2,
+        "natural": 1,
+        "environment": 2,
+        "preservation": 1,
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://nestcorp.co/zh",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 319,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://nestcorp.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 937,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "preserving": 2,
+        "natural": 1,
+        "environment": 2,
+        "preservation": 1,
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://nestcorp.co/articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 520,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://nestcorp.co/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nestcorp.co/articles/compute-power-bottleneck-ai-energy-investment-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 6,
+        "sustainability": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://nestcorp.co/articles/ai-infrastructure-private-market-asset-class-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://nestcorp.co/articles/private-credit-ai-capex-cycle-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://nestcorp.co/articles/enterprise-ai-governance-investment-signal-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 269,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nestcorp.co/articles/ai-productivity-operating-leverage-hype-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nestcorp.co/articles/sovereign-ai-national-compute-strategies-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://nestcorp.co/articles/ai-data-centers-real-estate-location-premium-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://nestcorp.co/articles/semiconductors-beyond-gpus-hidden-ai-supply-chain-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nestcorp.co/articles/cybersecurity-ai-enterprise-defensive-growth-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nestcorp.co/articles/ai-wealth-management-portfolio-tools-client-experience-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "preserving": 1
+      }
+    }
+  ]
+}

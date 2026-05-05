@@ -1,0 +1,231 @@
+{
+  "company_url": "https://www.hatch.blue",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://hatch.blue/",
+    "es": "https://hatch.blue/es"
+  },
+  "translated": 0,
+  "total_word_count": 17394,
+  "env_word_count": 159,
+  "env_orientation_raw": "0.91%",
+  "env_hits_breakdown": {
+    "sustainable": 55,
+    "environmental": 9,
+    "carbon": 26,
+    "sustainability": 15,
+    "environmentally": 1,
+    "climate": 16,
+    "water": 3,
+    "ecologically": 1,
+    "natural": 2,
+    "air": 1,
+    "waters": 1,
+    "energy": 6,
+    "waste": 7,
+    "fertilizer": 2,
+    "contamination": 3,
+    "conservation": 6,
+    "environments": 2,
+    "solar-powered": 3
+  },
+  "pages": [
+    {
+      "url": "https://hatch.blue/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4754,
+      "env_hits_count": 41,
+      "env_hits_breakdown": {
+        "sustainable": 17,
+        "environmental": 4,
+        "carbon": 7,
+        "sustainability": 3,
+        "environmentally": 1,
+        "climate": 1,
+        "water": 3,
+        "ecologically": 1,
+        "natural": 1,
+        "air": 1,
+        "waters": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hatch.blue/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 821,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "sustainable": 3,
+        "environmental": 1,
+        "climate": 3,
+        "waste": 2,
+        "fertilizer": 1
+      }
+    },
+    {
+      "url": "https://hatch.blue/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3726,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "sustainable": 12,
+        "energy": 2,
+        "natural": 1,
+        "waste": 1,
+        "contamination": 1,
+        "conservation": 2,
+        "environmental": 1,
+        "environments": 1,
+        "sustainability": 3,
+        "carbon": 3,
+        "climate": 3,
+        "solar-powered": 1
+      }
+    },
+    {
+      "url": "https://hatch.blue/es/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3739,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "sustainable": 12,
+        "energy": 2,
+        "waste": 1,
+        "contamination": 1,
+        "conservation": 2,
+        "environmental": 1,
+        "environments": 1,
+        "sustainability": 3,
+        "carbon": 3,
+        "climate": 3,
+        "solar-powered": 1
+      }
+    },
+    {
+      "url": "https://hatch.blue/es/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 821,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "sustainable": 3,
+        "environmental": 1,
+        "climate": 3,
+        "waste": 2,
+        "fertilizer": 1
+      }
+    },
+    {
+      "url": "https://hatch.blue/services/esg-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "carbon": 3
+      }
+    },
+    {
+      "url": "https://hatch.blue/es/services/esg-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "carbon": 3
+      }
+    },
+    {
+      "url": "https://hatch.blue/reports/blue-revolution-fund-portfolio-impact-report-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hatch.blue/es/reports/blue-revolution-fund-portfolio-impact-report-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hatch.blue/portfolio",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hatch.blue/programs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1365,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 1,
+        "conservation": 1,
+        "environmental": 1,
+        "climate": 3,
+        "solar-powered": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://hatch.blue/media-marketing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hatch.blue/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1354,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "energy": 1,
+        "waste": 1,
+        "contamination": 1,
+        "sustainability": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://hatch.blue/reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hatch.blue/reports/blue-revolution-fund-portfolio-impact-report-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

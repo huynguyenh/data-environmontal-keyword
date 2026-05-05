@@ -1,0 +1,168 @@
+{
+  "company_url": "https://www.accessventures.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://accessventures.org/"
+  },
+  "translated": 0,
+  "total_word_count": 12393,
+  "env_word_count": 45,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "environmental": 5,
+    "sustainability": 7,
+    "sustainable": 13,
+    "energy": 4,
+    "climate": 1,
+    "natural": 2,
+    "environment": 5,
+    "water": 6,
+    "ecology": 2
+  },
+  "pages": [
+    {
+      "url": "https://accessventures.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://accessventures.org/investing-your-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1579,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessventures.org/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 575,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://accessventures.org/past-projects1/ethic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessventures.org/our-portfolio/ethic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1917,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "sustainable": 13,
+        "energy": 4,
+        "climate": 1,
+        "environmental": 3,
+        "natural": 2,
+        "environment": 5,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://accessventures.org/blog?category=Defining+Mission-Aligned+Strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 735,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessventures.org/blog?category=Investing+Your+Values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2107,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 3
+      }
+    },
+    {
+      "url": "https://accessventures.org/blog?offset=1592253039908&category=Investing+Your+Values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 313,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessventures.org/blog?offset=1581443546516&reversePaginate=true&category=Investing+Your+Values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2107,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 3
+      }
+    },
+    {
+      "url": "https://accessventures.org/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessventures.org/building-systems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1206,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "ecology": 2
+      }
+    },
+    {
+      "url": "https://accessventures.org/blog?category=Designing+Mission-Aligned+Strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessventures.org/manifesto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://accessventures.org/av-foundation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accessventures.org/newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

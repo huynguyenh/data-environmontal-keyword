@@ -1,0 +1,53 @@
+{
+  "company_url": "https://www.thaioilgroup.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "vi",
+  "languages_available": {
+    "th": "https://www.thaioilgroup.com/",
+    "en": "https://www.thaioilgroup.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 49788,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://thaioilgroup.com/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 49788,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://thaioilgroup.com/sustainability/sustainability-management-sustainability-management-structure",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaioilgroup.com/sustainability/social-dimension-occupational-health-and-safety",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thaioilgroup.com/sustainability/social-dimension-corporate-social-responsibility",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

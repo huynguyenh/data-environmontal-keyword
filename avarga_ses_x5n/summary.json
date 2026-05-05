@@ -1,0 +1,174 @@
+{
+  "company_url": "https://www.avarga.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://avarga.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 5469,
+  "env_word_count": 45,
+  "env_orientation_raw": "0.82%",
+  "env_hits_breakdown": {
+    "sustainable": 6,
+    "environmental": 1,
+    "water": 1,
+    "natural": 1,
+    "sustainability": 32,
+    "environmentally": 1,
+    "environment": 2,
+    "wasting": 1
+  },
+  "pages": [
+    {
+      "url": "https://avarga.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://avarga.com.sg/about-us/corporate-social-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1156,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "water": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://avarga.com.sg/about-us/key-management-personnel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avarga.com.sg/about-us/corporate-profile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://avarga.com.sg/about-us/corporate-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avarga.com.sg/about-us/group-structure",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avarga.com.sg/investor-relations/sustainability-reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 14,
+        "environmentally": 1,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://avarga.com.sg/about-us/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1025,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avarga.com.sg/about-us/corporate-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 675,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://avarga.com.sg/sustainability_repor/sustainability-report-2025-extracted-from-annual-report-2025",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 163,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://avarga.com.sg/sustainability_repor/sustainability-report-2024-extracted-from-annual-report-2024",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 163,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://avarga.com.sg/sustainability_repor/sustainability-report-2023-extracted-from-annual-report-2023",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 163,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://avarga.com.sg/sustainability_repor/sustainability-report-2022-extracted-from-annual-report-2022",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 163,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://avarga.com.sg/sustainability_repor/sustainability-report-2021",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 158,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://avarga.com.sg/sustainability_repor/sustainability-report-2020",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 158,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    }
+  ]
+}

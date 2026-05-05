@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.lushang.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lushang.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 2157,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.65%",
+  "env_hits_breakdown": {
+    "pollution": 5,
+    "environmental": 1,
+    "environment": 1,
+    "environments": 1,
+    "emitting": 1,
+    "water": 1,
+    "emitter": 4
+  },
+  "pages": [
+    {
+      "url": "https://lushang.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "pollution": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://lushang.com.sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://lushang.com.sg/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lushang.com.sg/how-cortec-vpci-works",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "emitting": 1,
+        "water": 1,
+        "pollution": 2
+      }
+    },
+    {
+      "url": "https://lushang.com.sg/?page_id=434",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lushang.com.sg/wpfd_file/gullfaks-b-oil-gas-drilling-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lushang.com.sg/wpfd_file/vmci-307-powder",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lushang.com.sg/wpfd_file/vpci-308-pouch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lushang.com.sg/wpfd_file/vpci-649-bd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lushang.com.sg/wpfd_file/vpci-111-emitter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emitter": 2
+      }
+    },
+    {
+      "url": "https://lushang.com.sg/wpfd_file/vpci-105-emitter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emitter": 2
+      }
+    },
+    {
+      "url": "https://lushang.com.sg/wpfd_file/vpci-101-device",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lushang.com.sg/wpfd_file/vpci-146-corrosion-inhibiting-paper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lushang.com.sg/wpfd_file/vpci-705-concentrate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lushang.com.sg/wpfd_file/vpci-309-vpci-309-sf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

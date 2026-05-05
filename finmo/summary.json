@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.finmo.net",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://finmo.net/"
+  },
+  "translated": 0,
+  "total_word_count": 12223,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "waste": 1,
+    "erode": 2,
+    "preserving": 2
+  },
+  "pages": [
+    {
+      "url": "https://finmo.net/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1063,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finmo.net/about/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 383,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finmo.net/about/license-and-registrations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finmo.net/hk/about/license-and-registrations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finmo.net/hk/about/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 383,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finmo.net/product/ap-ar-automation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 781,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finmo.net/solutions/startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 748,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://finmo.net/product/working-capital-optimisation/yield",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 720,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erode": 1
+      }
+    },
+    {
+      "url": "https://finmo.net/product-disclosure-statment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2637,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finmo.net/solutions/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finmo.net/product/cash-flow-forecasting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 679,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finmo.net/solutions/financial-institutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 999,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finmo.net/product/working-capital-optimisation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 606,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "erode": 1,
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://finmo.net/product/connected-financial-dashboard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 933,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finmo.net/solutions/marketing-and-affiliate-agencies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 715,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

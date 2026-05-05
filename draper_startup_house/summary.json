@@ -1,0 +1,114 @@
+{
+  "company_url": "https://www.draperstartuphouse.com",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 8415,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "air": 6,
+    "energy": 3
+  },
+  "pages": [
+    {
+      "url": "https://draperstartuphouse.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://draperstartuphouse.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1013,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://draperstartuphouse.com/uruguay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 729,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://draperstartuphouse.com/manhattan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://draperstartuphouse.com/brazil",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 830,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://draperstartuphouse.com/chile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 907,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://draperstartuphouse.com/argentina",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1248,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://draperstartuphouse.com/bangalore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 955,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://draperstartuphouse.com/korea",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 709,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://draperstartuphouse.com/hyderabad",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1272,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "air": 1
+      }
+    }
+  ]
+}

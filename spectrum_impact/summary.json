@@ -1,0 +1,200 @@
+{
+  "company_url": "https://www.spectrum-impact.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "zxx": "https://spectrum-impact.org/"
+  },
+  "translated": 0,
+  "total_word_count": 3673,
+  "env_word_count": 92,
+  "env_orientation_raw": "2.50%",
+  "env_hits_breakdown": {
+    "climate": 19,
+    "environmental": 2,
+    "energy": 20,
+    "water": 6,
+    "carbon": 7,
+    "sustainable": 7,
+    "waste": 8,
+    "recycling": 4,
+    "environment": 3,
+    "sustainability": 4,
+    "environments": 1,
+    "air": 1,
+    "pollution": 1,
+    "solar": 3,
+    "natural": 4,
+    "ecologically": 1,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://spectrum-impact.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2257,
+      "env_hits_count": 65,
+      "env_hits_breakdown": {
+        "climate": 14,
+        "environmental": 1,
+        "energy": 15,
+        "water": 6,
+        "carbon": 7,
+        "sustainable": 4,
+        "waste": 5,
+        "recycling": 1,
+        "environment": 3,
+        "sustainability": 2,
+        "environments": 1,
+        "air": 1,
+        "pollution": 1,
+        "solar": 3,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://spectrum-impact.org/emrod.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://spectrum-impact.org/higher-orbit-agritech.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://spectrum-impact.org/climatescience.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://spectrum-impact.org/steamax.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://spectrum-impact.org/sajeevan.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 131,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainability": 1,
+        "ecologically": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://spectrum-impact.org/rmi.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spectrum-impact.org/gti.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://spectrum-impact.org/amyah.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://spectrum-impact.org/cityflo.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 90,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://spectrum-impact.org/copenhagen-atomics.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spectrum-impact.org/ipsmf.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spectrum-impact.org/binbag.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 127,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "recycling": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://spectrum-impact.org/ashaya.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://spectrum-impact.org/terra-do.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 4
+      }
+    }
+  ]
+}

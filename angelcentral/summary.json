@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.angelcentral.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://angelcentral.co/"
+  },
+  "translated": 0,
+  "total_word_count": 14444,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "natural": 4,
+    "air": 2,
+    "landscaping": 1,
+    "energy": 2,
+    "environmental": 1,
+    "recycles": 1,
+    "waste": 1,
+    "environment": 2,
+    "sustainable": 1,
+    "climate": 2
+  },
+  "pages": [
+    {
+      "url": "https://angelcentral.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelcentral.co/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelcentral.co/startups/startup-faqs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1013,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelcentral.co/events/workshops",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelcentral.co/investors/membership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1488,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://angelcentral.co/sign-up/startup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelcentral.co/syndicate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1570,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "air": 2,
+        "landscaping": 1,
+        "natural": 1,
+        "energy": 1,
+        "environmental": 1,
+        "recycles": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://angelcentral.co/introduction-to-angel-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 854,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://angelcentral.co/investors/investor-faqs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2380,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelcentral.co/startups/raise-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1779,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://angelcentral.co/investors/arc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 688,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelcentral.co/angel-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelcentral.co/events/pitch-days",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelcentral.co/events/networking/5LRNEMFGDXMOGM3/coffee-chat-with-angelcentral",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://angelcentral.co/events/past-workshops",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2561,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1,
+        "climate": 2
+      }
+    }
+  ]
+}

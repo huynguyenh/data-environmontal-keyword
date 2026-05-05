@@ -1,0 +1,112 @@
+{
+  "company_url": "https://www.smbcnikko.co.jp",
+  "crawl_status": "partial",
+  "pages_crawled": 9,
+  "language_detected": "mixed",
+  "languages_available": {
+    "ja": "https://smbcnikko.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 5897,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://smbcnikko.co.jp/",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 772,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbcnikko.co.jp/company/pr",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbcnikko.co.jp/products/bond",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbcnikko.co.jp/service/point/info.html",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 170,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbcnikko.co.jp/products/inv/tsumitate",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 1109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbcnikko.co.jp/service/online",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 684,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbcnikko.co.jp/products/zandaka_fee",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 809,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbcnikko.co.jp/company",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 450,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbcnikko.co.jp/products/comstock",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 987,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbcnikko.co.jp/products/fx",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbcnikko.co.jp/service/inheritance",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smbcnikko.co.jp/service/group",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

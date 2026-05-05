@@ -1,0 +1,64 @@
+{
+  "company_url": "https://vetechnologygroup.com",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vetechnologygroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1348,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "sustainability": 3
+  },
+  "pages": [
+    {
+      "url": "https://vetechnologygroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://vetechnologygroup.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://vetechnologygroup.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vetechnologygroup.com/our-subsidiaries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vetechnologygroup.com/journey-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 621,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

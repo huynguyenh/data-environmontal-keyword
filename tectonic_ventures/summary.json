@@ -1,0 +1,54 @@
+{
+  "company_url": "https://www.tectonicventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 20330,
+  "env_word_count": 36,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "energy": 27,
+    "waste": 6,
+    "sustainability": 3
+  },
+  "pages": [
+    {
+      "url": "https://tectonicventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6781,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 9,
+        "waste": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://tectonicventures.com/?9c2453b7_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6768,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 9,
+        "waste": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://tectonicventures.com/?9c2453b7_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6781,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 9,
+        "waste": 2,
+        "sustainability": 1
+      }
+    }
+  ]
+}

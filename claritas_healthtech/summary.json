@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.claritashealthtech.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://claritashealthtech.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6898,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "preserved": 2,
+    "emission": 5,
+    "preserve": 1,
+    "preserves": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://claritashealthtech.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 688,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://claritashealthtech.com/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claritashealthtech.com/technology-ipet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://claritashealthtech.com/our-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://claritashealthtech.com/claritas-nucmed-technologies-secures-approval-for-its-subsidiary-claritas-nucmed-tech-brazil-to-forge-ahead-the-commercialization-of-its-cutting-edge-nuclear-medicine-software-solutions-in-brazil",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "emission": 2
+      }
+    },
+    {
+      "url": "https://claritashealthtech.com/our-product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserved": 1,
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://claritashealthtech.com/ai-diagnostics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claritashealthtech.com/ipet-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claritashealthtech.com/claritas-nucmed-receives-clearance-from-brazilian-regulator-anvisa-to-market-claritas-ipet-software-enabling-reduced-scan-time-and-reduced-isotope-dosage-in-pet-ct-mri-scans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 656,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claritashealthtech.com/claritas-healthtech-furthers-its-capabilities-in-urology-with-redisys-a-computer-aided-detection-software-for-kidney-cancer-in-ct-scans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 458,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claritashealthtech.com/category/news-articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claritashealthtech.com/claritas-healthtech-announces-spin-off-of-claritas-nucmed-technologies-ltd-to-lead-global-delivery-of-its-suite-of-software-solutions-in-nuclear-medicine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 544,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emission": 2
+      }
+    },
+    {
+      "url": "https://claritashealthtech.com/intelligent-scopes-and-mayo-clinic-collaborate-to-develop-ai-diagnostic-solutions-in-urology-for-improved-patient-outcomes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claritashealthtech.com/claritas-healthtech-announces-the-spin-off-of-intelligent-scopes-corp-for-strategic-growth-and-focused-delivery-of-precision-ai-diagnostic-solutions-for-urology-and-gastroenterology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 596,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://claritashealthtech.com/claritas-healthtech-claritas-and-paragon-health-it-paragon-announce-strategic-partnership-to-deliver-ai-tools-medical-image-processing-and-data-services-to-global-medical-imaging-centers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 645,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

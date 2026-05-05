@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.crossbeam.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://crossbeam.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9971,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://crossbeam.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 737,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 734,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://crossbeam.com/what-is-crossbeam/partner-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 540,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/use-cases/lead-generation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 580,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/what-is-crossbeam/key-features",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/use-cases/deal-acceleration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/use-cases/enrichment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/use-cases/ecosystem-building",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 442,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/use-cases/account-expansion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 504,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/what-is-crossbeam/performance-dashboard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 604,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/resources/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 989,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/what-is-crossbeam/deal-navigator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crossbeam.com/what-is-crossbeam/offline-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

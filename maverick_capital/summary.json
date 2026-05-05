@@ -1,0 +1,114 @@
+{
+  "company_url": "https://www.maverickcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://maverickcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2251,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "preserving": 1,
+    "energy": 1,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://maverickcapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 472,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://maverickcapital.com/publicequity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 610,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://maverickcapital.com/team?filter=Maverick Ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://maverickcapital.com/ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1009,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://maverickcapital.com/silicon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://maverickcapital.com/team?filter=Maverick Silicon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://maverickcapital.com/team?filter=Public Equities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://maverickcapital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://maverickcapital.com/venturesportfolio",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://maverickcapital.com/team?filter=Public Equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://maverickcapital.com/venturesportfolio?tab=all",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

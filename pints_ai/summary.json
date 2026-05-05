@@ -1,0 +1,49 @@
+{
+  "company_url": "https://www.pints.ai",
+  "crawl_status": "partial",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pints.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 2979,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "environments": 3,
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://pints.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1675,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://pints.ai/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1304,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://pints.ai/old-home",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

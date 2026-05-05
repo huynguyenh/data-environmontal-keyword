@@ -1,0 +1,106 @@
+{
+  "company_url": "https://www.mih.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mih.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 6425,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "eco-friendly": 1,
+    "energy-efficient": 1,
+    "sustainability": 1,
+    "wasted": 2,
+    "wasting": 1,
+    "energy": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://mih.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mih.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mih.vc/ethereum-2-0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1901,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "eco-friendly": 1,
+        "energy-efficient": 1
+      }
+    },
+    {
+      "url": "https://mih.vc/work-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mih.vc/marlin-protocol",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1995,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://mih.vc/frontier-wallet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mih.vc/hypernet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1252,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "wasted": 2,
+        "wasting": 1,
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://mih.vc/category/market-research",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mih.vc/category/blog",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

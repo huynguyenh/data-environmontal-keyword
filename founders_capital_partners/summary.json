@@ -1,0 +1,102 @@
+{
+  "company_url": "https://www.founderscapitalpartners.com",
+  "crawl_status": "partial",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://founderscapitalpartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1919,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://founderscapitalpartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://founderscapitalpartners.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 820,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://founderscapitalpartners.com/history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 267,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://founderscapitalpartners.com/uncategorized/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://founderscapitalpartners.com/uncategorized/hello-world?replytocom=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://founderscapitalpartners.com/2017/02",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://founderscapitalpartners.com/feed",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://founderscapitalpartners.com/comments/feed",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://founderscapitalpartners.com/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://founderscapitalpartners.com/author/admin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

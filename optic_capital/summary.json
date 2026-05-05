@@ -1,0 +1,96 @@
+{
+  "company_url": "https://www.optic.capital",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://optic.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 1490,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "environment": 2,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://optic.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optic.capital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 784,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://optic.capital/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optic.capital/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optic.capital/report",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optic.capital/reports",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optic.capital/hello-world?replytocom=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optic.capital/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://optic.capital/author/blockbrands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

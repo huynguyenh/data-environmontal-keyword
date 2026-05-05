@@ -1,0 +1,195 @@
+{
+  "company_url": "https://www.fpt.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://fpt.com/"
+  },
+  "translated": 0,
+  "total_word_count": 21043,
+  "env_word_count": 61,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "phát triển bền vững": 1,
+    "hệ sinh thái": 12,
+    "môi trường": 1,
+    "mặt trời": 1,
+    "bền vững": 4,
+    "năng lượng": 1,
+    "energy": 9,
+    "sustainable": 12,
+    "environment": 12,
+    "sustainability": 1,
+    "emissions": 3,
+    "environments": 1,
+    "natural": 1,
+    "environmental": 1,
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://fpt.com/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 767,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1,
+        "hệ sinh thái": 5,
+        "môi trường": 1,
+        "mặt trời": 1,
+        "bền vững": 2
+      }
+    },
+    {
+      "url": "https://fpt.com/vi/ve-fpt/thong-diep-chu-tich",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1206,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 2,
+        "năng lượng": 1,
+        "bền vững": 1
+      }
+    },
+    {
+      "url": "https://fpt.com/en/about-us/letter-from-chairman",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1072,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://fpt.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fpt.com/en/about-us/letter-from-ceo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1349,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://fpt.com/en/about-us/core-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 260,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://fpt.com/en/about-us/history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4405,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://fpt.com/en/about-us/strategic-vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://fpt.com/en/about-us/operation-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1442,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fpt.com/en/about-us/our-leaders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7445,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://fpt.com/en/about-us/social-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1398,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "environment": 4,
+        "sustainability": 1,
+        "emissions": 3,
+        "environments": 1,
+        "energy": 4,
+        "natural": 1,
+        "environmental": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://fpt.com/en/about-us/awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://fpt.com/en/about-us/partners-and-customers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fpt.com/en/about-us/corporate-governance",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fpt.com/vi/he-sinh-thai-fpt",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 129,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 5,
+        "bền vững": 1
+      }
+    }
+  ]
+}

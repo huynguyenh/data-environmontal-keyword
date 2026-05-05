@@ -1,0 +1,189 @@
+{
+  "company_url": "https://www.smentertainment.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "https://www.smentertainment.com/",
+    "en": "https://www.smentertainment.com/en/",
+    "zh": "https://www.smentertainment.com/zh-hans/",
+    "ja": "https://www.smentertainment.com/ja/"
+  },
+  "translated": 0,
+  "total_word_count": 13113,
+  "env_word_count": 79,
+  "env_orientation_raw": "0.60%",
+  "env_hits_breakdown": {
+    "environmental": 34,
+    "sustainable": 16,
+    "sustainability": 15,
+    "environment": 7,
+    "waste": 1,
+    "emissions": 1,
+    "pollution": 1,
+    "climate": 1,
+    "natural": 1,
+    "preserve": 1,
+    "conserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://smentertainment.com/",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smentertainment.com/sustainability/environment",
+      "lang": "et",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 3
+      }
+    },
+    {
+      "url": "https://smentertainment.com/sustainability/governance",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 913,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smentertainment.com/sustainability/society",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smentertainment.com/sustainability/esg",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 7
+      }
+    },
+    {
+      "url": "https://smentertainment.com/sustainability",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://smentertainment.com/en/sustainability/environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 269,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "environmental": 19,
+        "environment": 2,
+        "sustainable": 1,
+        "waste": 1,
+        "emissions": 1,
+        "pollution": 1,
+        "climate": 1,
+        "natural": 1,
+        "preserve": 1,
+        "conserving": 1
+      }
+    },
+    {
+      "url": "https://smentertainment.com/zh-hans/sustainability/environment",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environmental": 5
+      }
+    },
+    {
+      "url": "https://smentertainment.com/ja/sustainability/environment",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 4
+      }
+    },
+    {
+      "url": "https://smentertainment.com/en/sustainability/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3725,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 4,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://smentertainment.com/zh-hans/sustainability/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3273,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 4,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://smentertainment.com/ja/sustainability/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3273,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 4,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://smentertainment.com/en/sustainability/society",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 926,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environmental": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://smentertainment.com/zh-hans/sustainability/society",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smentertainment.com/ja/sustainability/society",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

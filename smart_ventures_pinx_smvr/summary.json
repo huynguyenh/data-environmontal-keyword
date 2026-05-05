@@ -1,0 +1,72 @@
+{
+  "company_url": "https://www.smartventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "de",
+  "languages_available": {
+    "en": "https://smartventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 531,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://smartventures.com/",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smartventures.com/ventureCapital.html",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smartventures.com/ueberUns.html",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smartventures.com/portfolio.html",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smartventures.com/kontakt.html",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smartventures.com/impressum.html",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smartventures.com/index.html",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

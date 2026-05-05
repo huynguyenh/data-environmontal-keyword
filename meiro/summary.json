@@ -1,0 +1,168 @@
+{
+  "company_url": "https://www.meiro.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://meiro.io/"
+  },
+  "translated": 0,
+  "total_word_count": 14212,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environment": 8,
+    "environments": 1,
+    "natural": 1,
+    "wasting": 2,
+    "sustainable": 1,
+    "wasted": 1
+  },
+  "pages": [
+    {
+      "url": "https://meiro.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1169,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://meiro.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meiro.io/webinars/masterclass-crafting-impactful-customer-journeys",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 438,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meiro.io/product/data-collection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1149,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://meiro.io/product/smart-segmentation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 680,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://meiro.io/product/mobile-push",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1048,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://meiro.io/product/whatsapp-marketing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1006,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://meiro.io/use-cases/churn-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://meiro.io/product/email",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1080,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://meiro.io/success-story/der-touristik-leading-travel-company-in-europe-improves-marketing-roi-with-meiro-cdp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1430,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://meiro.io/industries/banking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 828,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meiro.io/industries/igaming",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1026,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "wasting": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://meiro.io/industries/health-beauty-retail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 921,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://meiro.io/product/personalization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1044,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://meiro.io/product/customer-journey-orchestration-tool",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1173,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

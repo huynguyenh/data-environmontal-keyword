@@ -1,0 +1,173 @@
+{
+  "company_url": "https://www.goodcapital.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://goodcapital.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 11422,
+  "env_word_count": 47,
+  "env_orientation_raw": "0.41%",
+  "env_hits_breakdown": {
+    "preserving": 6,
+    "eco-friendly": 1,
+    "waste": 1,
+    "solar": 30,
+    "energy": 2,
+    "air": 1,
+    "water": 1,
+    "environments": 1,
+    "natural": 1,
+    "preserve": 1,
+    "preserves": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://goodcapital.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1067,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://goodcapital.vc/gc-blog/how-to-deliver-an-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1970,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "eco-friendly": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://goodcapital.vc/gc-blog/indias-rooftop-solar-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 958,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "solar": 30,
+        "energy": 2,
+        "air": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://goodcapital.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodcapital.vc/gc-blog/marketplaces-and-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 821,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "environments": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://goodcapital.vc/gc-blog/the-semaglutide-opportunity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 901,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodcapital.vc/gc-blog/when-to-raise-an-internal-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 777,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://goodcapital.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodcapital.vc/gc-blog/why-did-we-invest-in-skillbee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 668,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodcapital.vc/pitch-to-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodcapital.vc/gc-blog/our-content-workflow-pt2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 761,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://goodcapital.vc/gc-blog/second-thesis-for-ai-in-india",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1226,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://goodcapital.vc/gc-blog/ai-thesis-for-india-pt-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodcapital.vc/portfolio",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goodcapital.vc/gc-blog/our-content-workflow-pt1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 654,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserving": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "company_url": "https://www.levit8.ai",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://levit8.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 3793,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "preserved": 2,
+    "preserving": 2
+  },
+  "pages": [
+    {
+      "url": "https://levit8.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 638,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levit8.ai/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levit8.ai/cx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1732,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "preserved": 2,
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://levit8.ai/case-studies/malaysia-tech-consulting-firm-50-percent-screening-reduction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levit8.ai/case-studies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://levit8.ai/case-studies/manila-gbs-talent-pipeline-levit8-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 661,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

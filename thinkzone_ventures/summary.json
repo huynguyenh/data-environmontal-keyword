@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.thinkzone.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://thinkzone.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 7487,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "energy": 5,
+    "climate": 2,
+    "hệ sinh thái": 1,
+    "nước": 1,
+    "sustainable": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://thinkzone.vn/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thinkzone.vn/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1789,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://thinkzone.vn/ecosystem/partner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1342,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://thinkzone.vn/blog",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 296,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://thinkzone.vn/venture/index",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thinkzone.vn/cdn-cgi/l/email-protection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thinkzone.vn/venture/index?batch=Service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thinkzone.vn/accelerator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1046,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thinkzone.vn/venture/profile/1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thinkzone.vn/ecosystem/partner?group=0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1342,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://thinkzone.vn/ecosystem/partner?group=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thinkzone.vn/ecosystem/partner?group=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 661,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thinkzone.vn/ecosystem/partner?group=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://thinkzone.vn/ecosystem/partner?group=4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://thinkzone.vn/ecosystem/partner?group=5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

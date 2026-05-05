@@ -1,0 +1,183 @@
+{
+  "company_url": "https://www.hkstp.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.hkstp.org/en/",
+    "zh": "https://www.hkstp.org/zh-hk/"
+  },
+  "translated": 0,
+  "total_word_count": 7138,
+  "env_word_count": 61,
+  "env_orientation_raw": "0.85%",
+  "env_hits_breakdown": {
+    "energy": 7,
+    "sustainability": 6,
+    "sustainable": 7,
+    "carbon": 2,
+    "climate": 6,
+    "emissions": 16,
+    "waste": 4,
+    "environment": 8,
+    "waters": 1,
+    "solar": 2,
+    "recycled": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://hkstp.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 506,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hkstp.org/en/about-us/our-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://hkstp.org/en/independent-commission-against-corruption",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hkstp.org/en/about-us/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 442,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "sustainable": 1,
+        "carbon": 2,
+        "climate": 3,
+        "emissions": 15,
+        "waste": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://hkstp.org/en/park-life/pet-friendly-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://hkstp.org/en/about-us/hkstp-i-t-powerhouse/powerhouse-talk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hkstp.org/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 889,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://hkstp.org/en/about-us/gallery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hkstp.org/en/about-us/hkstp-foundation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://hkstp.org/en/about-us/keepup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 935,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "waters": 1,
+        "solar": 2,
+        "waste": 2,
+        "recycled": 1,
+        "energy": 2,
+        "emissions": 1,
+        "sustainability": 1,
+        "sustainable": 2,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://hkstp.org/en/about-us/the-board-committees",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hkstp.org/en/about-us/hkstp-i-t-powerhouse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 485,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hkstp.org/en/about-us/our-achievement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hkstp.org/en/about-us/innopole",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 555,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://hkstp.org/en/park-life/news-and-events/events/international-built-environment-week-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 275,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 7
+      }
+    }
+  ]
+}

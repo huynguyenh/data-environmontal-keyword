@@ -1,0 +1,36 @@
+{
+  "company_url": "https://dreamboatcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "id",
+  "languages_available": {
+    "en": "https://dreamboatcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2769,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.61%",
+  "env_hits_breakdown": {
+    "water": 1,
+    "air": 13,
+    "purifier": 1,
+    "rechargeable": 1,
+    "wastafel": 1
+  },
+  "pages": [
+    {
+      "url": "https://dreamboatcapital.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2769,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "water": 1,
+        "air": 13,
+        "purifier": 1,
+        "rechargeable": 1,
+        "wastafel": 1
+      }
+    }
+  ]
+}

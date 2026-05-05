@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.wearevulcan.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wearevulcan.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8824,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "natural": 7,
+    "energy": 1,
+    "environment": 1,
+    "water": 2,
+    "wasting": 1,
+    "waterproof": 1,
+    "water-based": 1
+  },
+  "pages": [
+    {
+      "url": "https://wearevulcan.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 624,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearevulcan.com/about-us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearevulcan.com/vulcan-control-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 536,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://wearevulcan.com/product-overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearevulcan.com/upper-limb-packages",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 442,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearevulcan.com/vulcan-msk-sensor-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 677,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearevulcan.com/for-prosthetist",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearevulcan.com/our-users",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 902,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://wearevulcan.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearevulcan.com/downloads",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wearevulcan.com/vulcan-arm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://wearevulcan.com/upper-limb-prosthetic-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1051,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://wearevulcan.com/bionic-arm-solutions-in-india",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 942,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environment": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://wearevulcan.com/enjoying-meals-with-vulcan-prosthetic-arm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 924,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "water": 1,
+        "waterproof": 1,
+        "water-based": 1
+      }
+    },
+    {
+      "url": "https://wearevulcan.com/controlling-a-robotic-arm-through-phantom-limb-movements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 596,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

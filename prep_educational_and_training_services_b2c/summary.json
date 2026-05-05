@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.prepedu.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://prepedu.com/vi/",
+    "en": "https://prepedu.com/en/",
+    "ja": "https://prepedu.com/ja/",
+    "ko": "https://prepedu.com/ko/",
+    "zh": "https://prepedu.com/zh-hant/",
+    "id": "https://prepedu.com/id/",
+    "th": "https://prepedu.com/th/"
+  },
+  "translated": 0,
+  "total_word_count": 57120,
+  "env_word_count": 111,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "môi trường": 18,
+    "tự nhiên": 21,
+    "nước": 41,
+    "năng lượng": 6,
+    "độc hại": 1,
+    "bảo vệ": 24
+  },
+  "pages": [
+    {
+      "url": "https://prepedu.com/vi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 7771,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "môi trường": 6,
+        "tự nhiên": 12,
+        "nước": 13
+      }
+    },
+    {
+      "url": "https://prepedu.com/vi/toeic/free-entry-test",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 339,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prepedu.com/vi/hsk-v3",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 9799,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prepedu.com/vi/prep-talk-english",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 5573,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "môi trường": 2,
+        "tự nhiên": 2,
+        "nước": 12
+      }
+    },
+    {
+      "url": "https://prepedu.com/vi/hsk/free-entry-test",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 343,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prepedu.com/vi/toeic",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 8312,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "năng lượng": 6,
+        "môi trường": 6,
+        "tự nhiên": 6
+      }
+    },
+    {
+      "url": "https://prepedu.com/vi/ielts-junior/free-entry-test",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 342,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prepedu.com/vi/blog",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prepedu.com/vi/hsk",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 9763,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prepedu.com/vi/ielts/free-entry-test",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 339,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prepedu.com/vi/vstep/free-entry-test",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 339,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prepedu.com/vi/vstep",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 6200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://prepedu.com/vi/toeic/test-practice",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1363,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "tự nhiên": 1
+      }
+    },
+    {
+      "url": "https://prepedu.com/vi/personal-information-protection-policy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 5257,
+      "env_hits_count": 44,
+      "env_hits_breakdown": {
+        "môi trường": 3,
+        "độc hại": 1,
+        "bảo vệ": 24,
+        "nước": 16
+      }
+    },
+    {
+      "url": "https://prepedu.com/vi/hall-of-fame/tong-ket-hvdc-t8",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1011,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

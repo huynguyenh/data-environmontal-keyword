@@ -1,0 +1,52 @@
+{
+  "company_url": "https://constructor.capital",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://constructor.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 2906,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://constructor.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1906,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://constructor.capital/constructor-capital-2025-recap-team-growth-27-portfolio-companies-supported-and-a-new-series-a-investment-in-vitrealab",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://constructor.capital/future-of-computing-conference-nov-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://constructor.capital/constructor-capital-participates-in-11-million-series-a-round-of-vitrealab-to-accelerate-development-of-quantum-light-chip-for-ar-displays",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 454,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.indogencapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://indogencapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5149,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environmental": 3,
+    "climate": 3,
+    "waste": 1,
+    "recycling": 1,
+    "carbon": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://indogencapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 888,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://indogencapital.com/pentingnya-esg-dalam-investasi-startup",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 3
+      }
+    },
+    {
+      "url": "https://indogencapital.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://indogencapital.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://indogencapital.com/insight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://indogencapital.com/portfolios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "waste": 1,
+        "recycling": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://indogencapital.com/update",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://indogencapital.com/product-market-fit-startup",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 706,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://indogencapital.com/wisata-vaksin-di-as-banjir-hadiah-voucher-sampai-us1-juta",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://indogencapital.com/crazy-rich-ri-wisata-vaksin-ke-as-daftar-online-dapat-lotre",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://indogencapital.com/cerita-warga-ri-rela-terbang-ke-as-sebulan-demi-vaksin-pfizer",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://indogencapital.com/indogen-capital-akan-tarik-investasi-digital-jepang-ke-ri",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://indogencapital.com/perang-dimulai-ada-goto-cs-grab-emtek-bukalapak-seabank",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://indogencapital.com/siap-siap-bakal-ada-investor-kakap-as-lirik-bank-digital-ri",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1429,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://indogencapital.com/punya-infrastruktur-industri-4-0-jababeka-siap-jadi-pionir-silicon-valley-di-indonesia",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

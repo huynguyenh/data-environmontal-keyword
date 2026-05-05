@@ -1,0 +1,128 @@
+{
+  "company_url": "https://www.portone.io",
+  "crawl_status": "partial",
+  "pages_crawled": 11,
+  "language_detected": "vi",
+  "languages_available": {
+    "ko": "https://portone.io/"
+  },
+  "translated": 0,
+  "total_word_count": 39626,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://portone.io/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 4434,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/korea/ko/service/recon-global",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/platform",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 8316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/one-payment-infra",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 5196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/team",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1837,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/pricing",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2473,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/tax-invoice",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2697,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/settlement-calculation",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2384,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/magi",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3820,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/global/en",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/payout",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2775,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/global-payment-orchestration",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 4682,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/testforglobalap",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1012,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portone.io/korea/ko",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

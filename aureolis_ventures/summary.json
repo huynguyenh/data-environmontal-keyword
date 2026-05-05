@@ -1,0 +1,129 @@
+{
+  "company_url": "https://www.aureolis.co.in",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aureolis.co.in/"
+  },
+  "translated": 0,
+  "total_word_count": 2325,
+  "env_word_count": 50,
+  "env_orientation_raw": "2.15%",
+  "env_hits_breakdown": {
+    "climate": 13,
+    "carbon": 5,
+    "sustainable": 7,
+    "wastewater": 2,
+    "water": 13,
+    "environment": 1,
+    "waste": 1,
+    "air": 1,
+    "energy": 1,
+    "sustainability": 6
+  },
+  "pages": [
+    {
+      "url": "https://aureolis.co.in/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://aureolis.co.in/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aureolis.co.in/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 688,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "carbon": 4,
+        "sustainable": 1,
+        "wastewater": 2,
+        "water": 2,
+        "environment": 1,
+        "waste": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://aureolis.co.in/investment-philosophy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "carbon": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://aureolis.co.in/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 726,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "climate": 7,
+        "sustainability": 4,
+        "sustainable": 6,
+        "water": 11
+      }
+    },
+    {
+      "url": "https://aureolis.co.in/team/jo-pattabiraman",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aureolis.co.in/team/ruchi-jain-hanasoge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aureolis.co.in/team/arnav-gulati",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aureolis.co.in/team/paula-mariwala",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://aureolis.co.in/team/tvisha-mehta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

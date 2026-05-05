@@ -1,0 +1,81 @@
+{
+  "company_url": "https://innov8.singtel.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://innov8.singtel.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4236,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "energy": 2,
+    "carbon": 1,
+    "recycled": 1,
+    "climate": 3
+  },
+  "pages": [
+    {
+      "url": "https://innov8.singtel.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://innov8.singtel.com/about-us.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://innov8.singtel.com/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://innov8.singtel.com/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://innov8.singtel.com/our-team.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2324,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "recycled": 1,
+        "climate": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://innov8.singtel.com/network.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

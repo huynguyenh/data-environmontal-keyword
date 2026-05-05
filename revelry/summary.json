@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.revelry.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://revelry.co/"
+  },
+  "translated": 0,
+  "total_word_count": 10442,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "energy": 6,
+    "solar": 4,
+    "sustainability": 2,
+    "environmental": 1,
+    "sustainable": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://revelry.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 609,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://revelry.co/about/why-revelry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 383,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://revelry.co/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 655,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://revelry.co/about/frequently-asked-questions-faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 943,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://revelry.co/software-development-services/product-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 891,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://revelry.co/software-development-services/technical-due-diligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "solar": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://revelry.co/software-development-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 281,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://revelry.co/software-development-services/staff-augmentation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://revelry.co/software-development-services/buildiing-product-org",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 555,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "solar": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://revelry.co/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 780,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://revelry.co/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://revelry.co/lean-agile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2757,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://revelry.co/startup-studio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 664,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://revelry.co/capabilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://revelry.co/newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "company_url": "https://www.majinx.io",
+  "crawl_status": "success",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://majinx.io/"
+  },
+  "translated": 0,
+  "total_word_count": 17480,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environment": 6
+  },
+  "pages": [
+    {
+      "url": "https://majinx.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://majinx.io/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://majinx.io/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 250,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://majinx.io/blog-category/investment-stage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5885,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://majinx.io/blog-category/web3-ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 587,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://majinx.io/blog-category/web3-investors-list",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://majinx.io/blog/web3-investors-the-most-active-european-vcs-in-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1227,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://majinx.io/blog/pre-seed-vs-seed-funding-what-are-key-differences",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1305,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://majinx.io/blog/what-is-seed-funding-a-guide-you-need-to-know",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3197,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://majinx.io/blog/early-stage-investing-how-to-make-it-successful",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1453,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://majinx.io/blog/rwa-investments-in-2024-is-there-potential-and-is-it-worth-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1384,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://majinx.io/blog/ukraine-a-future-hub-for-web3-innovation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 581,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    }
+  ]
+}

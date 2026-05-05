@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.svinvest.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "http://www.svinvest.com",
+    "zh": "http://www.svinvest.com/zh-hans/",
+    "en": "http://www.svinvest.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 1046,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.38%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://svinvest.com/",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/about",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 82,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/esg",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://svinvest.com/zh-hans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/zh-hans/about",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/global",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 97,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/stewardship",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/main",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 453,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/%ec%95%88%eb%85%95%ed%95%98%ec%84%b8%ec%9a%94",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/depth1",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://svinvest.com/depth2",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

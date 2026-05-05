@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.healthzilla.ai",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://healthzilla.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 13706,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "sustainable": 7,
+    "air": 2,
+    "energy": 2,
+    "water": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://healthzilla.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://healthzilla.ai/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://healthzilla.ai/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1038,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://healthzilla.ai/organizations",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://healthzilla.ai/science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1642,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 2,
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://healthzilla.ai/fororganizations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 936,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://healthzilla.ai/homepage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://healthzilla.ai/forhealthandfitness",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1080,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://healthzilla.ai/podcast",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1971,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://healthzilla.ai/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://healthzilla.ai/zilla-blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1589,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://healthzilla.ai/for-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 936,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://healthzilla.ai/insurance-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1394,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://healthzilla.ai/support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://healthzilla.ai/zilla-blog/2020/2/2/how-to-finally-succeed-with-your-new-years-resolution-in-2020",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 909,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

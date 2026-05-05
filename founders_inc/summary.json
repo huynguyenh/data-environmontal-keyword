@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.f.inc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://f.inc/"
+  },
+  "translated": 0,
+  "total_word_count": 12042,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "energy": 5,
+    "air": 4,
+    "environments": 5,
+    "environmental": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://f.inc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://f.inc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 734,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f.inc/founders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f.inc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f.inc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4787,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "air": 3,
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://f.inc/campus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 420,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f.inc/canopy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 313,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f.inc/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f.inc/blueprint/teams/arlo-industries",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f.inc/blueprint/teams/mary-technology-inc",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f.inc/blueprint/teams/caelus-industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 23,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://f.inc/program-perks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 709,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f.inc/offseason/teams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environments": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://f.inc/shipit/directory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://f.inc/offseason",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

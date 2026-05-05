@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.go2joy.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://go2joy.vn/vi-vn",
+    "en": "https://go2joy.vn/en-vn"
+  },
+  "translated": 0,
+  "total_word_count": 17018,
+  "env_word_count": 51,
+  "env_orientation_raw": "0.30%",
+  "env_hits_breakdown": {
+    "thiên nhiên": 1,
+    "không khí": 1,
+    "bảo vệ": 19,
+    "nước": 27,
+    "môi trường": 2,
+    "làm sạch": 1
+  },
+  "pages": [
+    {
+      "url": "https://go2joy.vn/vi-vn",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://go2joy.vn/blog",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1061,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "thiên nhiên": 1,
+        "không khí": 1,
+        "bảo vệ": 2,
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://go2joy.vn/vi-vn/regulations-on-operating-website",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 12411,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "môi trường": 2,
+        "làm sạch": 1,
+        "bảo vệ": 14,
+        "nước": 16
+      }
+    },
+    {
+      "url": "https://go2joy.vn/vi-vn/complaint-handling-policy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 836,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "bảo vệ": 1,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://go2joy.vn/vi-vn/policy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://go2joy.vn/vi-vn/promotionlist",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://go2joy.vn/vi-vn/sign-up?utm_source=blog",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://go2joy.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://go2joy.vn/vi-vn/search?sort=0&longitude=106.6880955&latitude=10.7571534&bookingType=1&page=1&endTime=17:30&startTime=15:30&checkInDatePlan=2023-06-06&endDate=2023-06-06&location=nearBy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://go2joy.vn/vi-vn/search?sort=0&longitude=106.6880955&latitude=10.7571534&bookingType=2&page=1&endTime=06:00&startTime=21:00&checkInDatePlan=2023-06-06&endDate=2023-06-07&location=nearBy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://go2joy.vn/vi-vn/search?sort=0&longitude=106.6880955&latitude=10.7571534&bookingType=3&page=1&endTime=06:00&startTime=21:00&checkInDatePlan=2023-06-06&endDate=2023-06-07&location=nearBy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://go2joy.vn/vi-vn/policy?tab=terms-of-use",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://go2joy.vn/vi-vn/policy?tab=privacy-policy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://go2joy.vn/blog/10-qua-tang-giup-ban-ghi-diem-trong-ngay-8-3",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1125,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "bảo vệ": 2,
+        "nước": 5
+      }
+    },
+    {
+      "url": "https://go2joy.vn/sansale11",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 626,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    }
+  ]
+}

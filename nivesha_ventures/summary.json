@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.niveshaventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://niveshaventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2390,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.46%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "waste": 2,
+    "climate": 2,
+    "energy": 2,
+    "environments": 2,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://niveshaventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1746,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "waste": 2,
+        "climate": 2,
+        "energy": 2,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://niveshaventures.com/home-old",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 644,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

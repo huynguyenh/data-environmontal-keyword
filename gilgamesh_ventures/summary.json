@@ -1,0 +1,87 @@
+{
+  "company_url": "https://gilgamesh.wpengine.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gilgamesh.wpengine.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7391,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://gilgamesh.wpengine.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 322,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gilgamesh.wpengine.com/?page_id=602",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gilgamesh.wpengine.com/?page_id=786",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gilgamesh.wpengine.com/?page_id=362",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 747,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gilgamesh.wpengine.com/?p=834",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1038,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gilgamesh.wpengine.com/?p=822",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3044,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://gilgamesh.wpengine.com/?p=804",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1492,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://gilgamesh.wpengine.com/?p=811",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 594,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

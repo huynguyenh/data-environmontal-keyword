@@ -1,0 +1,183 @@
+{
+  "company_url": "https://www.generalatlantic.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://generalatlantic.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5193,
+  "env_word_count": 75,
+  "env_orientation_raw": "1.44%",
+  "env_hits_breakdown": {
+    "energy": 33,
+    "sustainable": 18,
+    "solar": 1,
+    "sustainability": 16,
+    "climate": 7
+  },
+  "pages": [
+    {
+      "url": "https://generalatlantic.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://generalatlantic.com/sustainable-infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "energy": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://generalatlantic.com/investments?type=Sustainable+Infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://generalatlantic.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://generalatlantic.com/our-team?group=sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://generalatlantic.com/investments?type=Financial+Services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 605,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://generalatlantic.com/investments?type=Technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 564,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://generalatlantic.com/capital-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://generalatlantic.com/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://generalatlantic.com/our-team?group=capital-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 491,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://generalatlantic.com/media-article/general-atlantic-current-portfolio-companies-named-to-fast-companys-2026-worlds-most-innovative-companies-list",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://generalatlantic.com/value-creation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://generalatlantic.com/media-article/general-atlantics-beyondnetzero-publishes-its-annual-climate-and-sustainability-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "sustainability": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://generalatlantic.com/sitemap_index.xml",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://generalatlantic.com/our-team?group=investment-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1455,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "energy": 22,
+        "sustainable": 2
+      }
+    }
+  ]
+}

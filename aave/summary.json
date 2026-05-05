@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.aave.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aave.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10389,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "environment": 1,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://aave.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 583,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aave.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aave.com/pro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 806,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aave.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1071,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aave.com/docs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aave.com/app",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 967,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aave.com/brand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 507,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aave.com/build",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 783,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://aave.com/security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 814,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aave.com/help",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aave.com/blog/aave-powers-metamask-stablecoin-earn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aave.com/blog/kinexys-jpmorgan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 693,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://aave.com/blog/cap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://aave.com/blog/ethena",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1077,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://aave.com/blog/case-studies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1071,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

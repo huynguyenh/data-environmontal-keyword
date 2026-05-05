@@ -1,0 +1,140 @@
+{
+  "company_url": "https://www.axcynsis.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://axcynsis.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6380,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "toxicity": 1
+  },
+  "pages": [
+    {
+      "url": "https://axcynsis.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/clinical-trials/expanded-access-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/pipeline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://axcynsis.com/news-media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 927,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/clinical-trials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 539,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/join-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/axcynsis-therapeutics-wins-best-antibody-conjugate-therapy-development-company-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/lorem-ipsum-dolor-sit-amet-consectetuer-adipiscing-elit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/lorem-ipsum-dolor-sit-amet-consectetuer-adipiscing-elit-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/tetris-therapeutics-raises-us15-million-in-seed-funding-to-revolutionize-targeted-cancer-treatments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 671,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/tetris-therapeutics-announces-name-change-to-axcynsis-therapeutics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/official-opening-of-axcynsis-therapeutics-office-and-research-facility-in-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axcynsis.com/axcynsis-therapeutics-selected-as-2022-top-50-health-tech-startups-in-southeast-asia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

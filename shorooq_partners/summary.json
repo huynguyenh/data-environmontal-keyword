@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.shorooq.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://shorooq.com/"
+  },
+  "translated": 0,
+  "total_word_count": 27287,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "environments": 2,
+    "water": 2,
+    "climate": 7,
+    "energy": 6,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://shorooq.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1394,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://shorooq.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shorooq.com/what-we-do/credit-debt-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1079,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://shorooq.com/overview-tr",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 727,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shorooq.com/what-we-do/equity-venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 948,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shorooq.com/overview-ar",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shorooq.com/overview-fr",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 686,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shorooq.com/overview-kr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shorooq.com/overview-de",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 705,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shorooq.com/perspectives/the-new-middle-east-regional-strategy-and-the-outlook-for-mena-with-dr-vali-r-nasr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1083,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://shorooq.com/perspectives/top-5-strategies-to-investing-in-private-companies-during-volatile-markets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shorooq.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11821,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "water": 2,
+        "climate": 4,
+        "energy": 5,
+        "sustainable": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://shorooq.com/principles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 560,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shorooq.com/perspectives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5371,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1,
+        "climate": 3,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://shorooq.com/locations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

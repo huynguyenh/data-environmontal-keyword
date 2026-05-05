@@ -1,0 +1,54 @@
+{
+  "company_url": "https://www.blue7.sg",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://blue7.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 1436,
+  "env_word_count": 21,
+  "env_orientation_raw": "1.46%",
+  "env_hits_breakdown": {
+    "environmental": 4,
+    "environment": 3,
+    "sustainable": 7,
+    "conservation": 1,
+    "energy": 1,
+    "water": 1,
+    "air": 1,
+    "environmentally": 1,
+    "waste": 1,
+    "fertilizer": 1
+  },
+  "pages": [
+    {
+      "url": "https://blue7.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1426,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "environmental": 4,
+        "environment": 3,
+        "sustainable": 7,
+        "conservation": 1,
+        "energy": 1,
+        "water": 1,
+        "air": 1,
+        "environmentally": 1,
+        "waste": 1,
+        "fertilizer": 1
+      }
+    },
+    {
+      "url": "https://blue7.sg/events-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.commonwealthcapital.asia",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://commonwealthcapital.asia/"
+  },
+  "translated": 0,
+  "total_word_count": 3194,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "preserves": 1,
+    "preservatives": 1,
+    "sustainable": 3,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://commonwealthcapital.asia/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://commonwealthcapital.asia/swissbake",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://commonwealthcapital.asia/souperfoods",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserves": 1,
+        "preservatives": 1
+      }
+    },
+    {
+      "url": "https://commonwealthcapital.asia/portopantry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://commonwealthcapital.asia/cso",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://commonwealthcapital.asia/uvaxx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://commonwealthcapital.asia/fso",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://commonwealthcapital.asia/cfs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://commonwealthcapital.asia/kct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://commonwealthcapital.asia/bro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://commonwealthcapital.asia/zacmeat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://commonwealthcapital.asia/latestnews",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1383,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://commonwealthcapital.asia/mojo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://commonwealthcapital.asia/nkn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://commonwealthcapital.asia/cwc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

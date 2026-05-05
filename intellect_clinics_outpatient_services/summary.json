@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.intellect.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://intellect.co/",
+    "ja": "http://jp.intellect.co/"
+  },
+  "translated": 0,
+  "total_word_count": 16871,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "sustainable": 1,
+    "environmental": 1,
+    "water": 1,
+    "carbon": 1,
+    "emissions": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://intellect.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 923,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intellect.co/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intellect.co/our-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 738,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intellect.co/user-rights-responsibilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 630,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://intellect.co/read/impact-of-mental-health-on-assuring-accuracy-and-precision-of-work-in-the-manufacturing-and-logistics-industry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://intellect.co/read/retain-employees-values-alignment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1522,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "water": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://intellect.co/read/juggling-responsibilities-and-work-ways-to-create-a-thriving-work-culture-for-women",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 575,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intellect.co/read/the-hard-question-how-do-i-talk-to-my-manager-about-my-mental-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1420,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intellect.co/read/talking-about-mental-health",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1356,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intellect.co/our-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 434,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intellect.co/b2b-privacy-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3949,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intellect.co/providers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2030,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://intellect.co/book-a-demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intellect.co/intellect-holistic-healthcare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intellect.co/press-centre",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1872,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

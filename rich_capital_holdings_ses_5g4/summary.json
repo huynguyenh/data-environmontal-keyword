@@ -1,0 +1,98 @@
+{
+  "company_url": "https://www.richcapital.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://richcapital.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 1577,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "environmentally": 1,
+    "sustainable": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://richcapital.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://richcapital.com.sg/about.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environmentally": 1,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://richcapital.com.sg/index.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 99,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://richcapital.com.sg/financial.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://richcapital.com.sg/director-james.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://richcapital.com.sg/director-alan.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://richcapital.com.sg/director-sean.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://richcapital.com.sg/director-ken.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://richcapital.com.sg/reports.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 256,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

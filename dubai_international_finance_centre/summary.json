@@ -1,0 +1,191 @@
+{
+  "company_url": "https://www.difc.ae",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://difc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8916,
+  "env_word_count": 152,
+  "env_orientation_raw": "1.70%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "sustainability": 57,
+    "climate": 12,
+    "environmental": 6,
+    "sustainable": 64,
+    "energy": 3,
+    "water": 1,
+    "conservation": 1,
+    "waste": 1,
+    "natural": 2,
+    "emissions": 2
+  },
+  "pages": [
+    {
+      "url": "https://difc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://difc.com/ecosystem/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 415,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "climate": 3,
+        "environment": 1,
+        "environmental": 2,
+        "sustainable": 12,
+        "energy": 2,
+        "water": 1,
+        "conservation": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://difc.com/business/registrars-and-commissioners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://difc.com/mobilehome/profile-about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://difc.com/business/registrars-and-commissioners/registrar-of-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2038,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://difc.com/business/registrars-and-commissioners/registrar-of-real-property",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://difc.com/business/registrars-and-commissioners/registrar-of-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1092,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://difc.com/business/registrars-and-commissioners/commissioner-of-data-protection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 756,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://difc.com/business/registrars-and-commissioners/commissioner-of-intellectual-property",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1568,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://difc.com/ecosystem/sustainability/our-path-to-cop28",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 624,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "climate": 7,
+        "environmental": 1,
+        "sustainable": 9
+      }
+    },
+    {
+      "url": "https://difc.com/ecosystem/sustainability/1m-sustainability-learners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainability": 12,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://difc.com/ecosystem/sustainability/1m-sustainability-learners-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainability": 9,
+        "sustainable": 1,
+        "energy": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://difc.com/ecosystem/sustainability/difc-sustainable-finance-catalyst",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "sustainable": 13,
+        "sustainability": 10
+      }
+    },
+    {
+      "url": "https://difc.com/ecosystem/sustainability/dubai-sustainable-finance-working-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 281,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainable": 12,
+        "sustainability": 5,
+        "environmental": 1,
+        "climate": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://difc.com/ecosystem/sustainability/dubai-sustainable-finance-working-group-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainable": 14,
+        "environmental": 2,
+        "emissions": 1,
+        "environment": 1,
+        "sustainability": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "company_url": "https://moveonsg.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://moveonsg.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8657,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environmental": 6,
+    "environment": 2,
+    "energy": 1,
+    "emitter": 1
+  },
+  "pages": [
+    {
+      "url": "https://moveonsg.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moveonsg.com/about/quality-and-certifications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://moveonsg.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 769,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://moveonsg.com/volume-production",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moveonsg.com/product-prototyping",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moveonsg.com/optical-design",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moveonsg.com/core-processes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1209,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://moveonsg.com/materials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 653,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moveonsg.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moveonsg.com/applications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 606,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moveonsg.com/optics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 847,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emitter": 1
+      }
+    },
+    {
+      "url": "https://moveonsg.com/why-choose-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 654,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moveonsg.com/micro-lens-array-prototyping-production",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 838,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moveonsg.com/why-liquid-silicone-rubber-lsr-is-transforming-optical-component-manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 762,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 4
+      }
+    },
+    {
+      "url": "https://moveonsg.com/what-are-freeform-optics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

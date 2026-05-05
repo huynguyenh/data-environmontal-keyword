@@ -1,0 +1,179 @@
+{
+  "company_url": "https://www.otpp.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.otpp.com/en-ca/",
+    "fr": "https://www.otpp.com/fr-ca/"
+  },
+  "translated": 0,
+  "total_word_count": 9936,
+  "env_word_count": 87,
+  "env_orientation_raw": "0.88%",
+  "env_hits_breakdown": {
+    "climate": 36,
+    "sustainability": 3,
+    "energy": 21,
+    "sustainable": 8,
+    "emissions": 9,
+    "emitters": 1,
+    "solar": 2,
+    "water": 1,
+    "carbon": 2,
+    "emissions-intensity": 1,
+    "natural": 1,
+    "emitting": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://otpp.com/en-ca",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 508,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://otpp.com/en-ca/about-us/news-and-insights/global-perspectives/a-pragmatic-real-world-approach-to-advancing-climate-action",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1817,
+      "env_hits_count": 72,
+      "env_hits_breakdown": {
+        "climate": 28,
+        "energy": 21,
+        "sustainable": 3,
+        "emissions": 9,
+        "emitters": 1,
+        "solar": 2,
+        "water": 1,
+        "sustainability": 2,
+        "carbon": 2,
+        "emissions-intensity": 1,
+        "natural": 1,
+        "emitting": 1
+      }
+    },
+    {
+      "url": "https://otpp.com/en-ca/about-us/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://otpp.com/en-ca/about-us/our-plan/our-board",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://otpp.com/en-ca/investments/sustainable-investing/corporate-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 668,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://otpp.com/en-ca/about-us/news-and-insights/2026/ontario-teachers-appoints-feifei-wu-as-senior-managing-director",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 394,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://otpp.com/en-ca/investments/sustainable-investing/reports-research-and-comments-library",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "climate": 5
+      }
+    },
+    {
+      "url": "https://otpp.com/en-ca/about-us/our-plan/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 548,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://otpp.com/en-ca/members/life-events/learning-about-the-plan/your-rights-obligations-and-appeals-process",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://otpp.com/en-ca/members/life-events/learning-about-the-plan/lifes-unexpected-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 865,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://otpp.com/en-ca/members/life-events/learning-about-the-plan/defined-benefit-pensions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1036,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://otpp.com/en-ca/about-us/our-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://otpp.com/en-ca/about-us/our-leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://otpp.com/en-ca/about-us/our-plan/funding/funding-valuations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1200,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://otpp.com/en-ca/members/preparing-to-retire/do-your-research-before-you-retire/learn-about-re-employment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 433,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

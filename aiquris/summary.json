@@ -1,0 +1,174 @@
+{
+  "company_url": "https://www.aiquris.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aiquris.com/",
+    "de": "https://aiquris.com/de/"
+  },
+  "translated": 0,
+  "total_word_count": 12544,
+  "env_word_count": 28,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "sustainability": 13,
+    "environments": 4,
+    "sustainable": 1,
+    "erode": 1,
+    "waste": 1,
+    "environmental": 3,
+    "energy": 1,
+    "environment": 3,
+    "pollute": 1
+  },
+  "pages": [
+    {
+      "url": "https://aiquris.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1776,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://aiquris.com/impact-plus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiquris.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1135,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://aiquris.com/the-6-pillars-of-ai-risk-management-future-proofing-responsible-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1066,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "erode": 1,
+        "waste": 1,
+        "environmental": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://aiquris.com/de/responsible-ai",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 1038,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://aiquris.com/de/impact-plus-de",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 415,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiquris.com/impact-plus-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 735,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://aiquris.com/training/ai-use-case-assessment-training",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 536,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiquris.com/training/ai-data-leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1000,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "pollute": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://aiquris.com/knowledge-hub/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 629,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiquris.com/newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aiquris.com/risk-plus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1460,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://aiquris.com/whitepaperfrom-rules-to-reality-the-shift-from-governance-to-ai-assurance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 595,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://aiquris.com/training",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 705,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://aiquris.com/training/iso-42001-practical-implementation-programme",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 612,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "company_url": "https://www.kronusventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kronusventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6665,
+  "env_word_count": 47,
+  "env_orientation_raw": "0.71%",
+  "env_hits_breakdown": {
+    "solar": 8,
+    "energy": 17,
+    "sustainable": 4,
+    "natural": 6,
+    "preservation": 2,
+    "environment": 1,
+    "environmental": 3,
+    "waste-to-energy": 1,
+    "waste": 1,
+    "environments": 1,
+    "sustainability": 1,
+    "energy-efficient": 1,
+    "eco-friendly": 1
+  },
+  "pages": [
+    {
+      "url": "https://kronusventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 411,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://kronusventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kronusventures.com/digital-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kronusventures.com/collateralized-lending",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1056,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "preservation": 1,
+        "environment": 1,
+        "environmental": 2,
+        "energy": 10,
+        "solar": 6
+      }
+    },
+    {
+      "url": "https://kronusventures.com/commodities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 881,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "natural": 4,
+        "waste-to-energy": 1,
+        "waste": 1,
+        "environmental": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://kronusventures.com/dealdesk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kronusventures.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 411,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://kronusventures.com/venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1261,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://kronusventures.com/real-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 965,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "preservation": 1,
+        "energy-efficient": 1,
+        "eco-friendly": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.gradient.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gradient.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11880,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "air": 3,
+    "sustainability": 1,
+    "solar": 1,
+    "natural": 2,
+    "environments": 2,
+    "environment": 1,
+    "energy": 2,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://gradient.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gradient.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6580,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "air": 2,
+        "sustainability": 1,
+        "solar": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://gradient.com/founders",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gradient.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 649,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://gradient.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gradient.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2480,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "air": 1,
+        "natural": 1,
+        "environment": 1,
+        "energy": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://gradient.com/team/andrew-brackin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gradient.com/team/darian-shirazi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gradient.com/team/zach-bratun-glennon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 353,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gradient.com/team/clayton-petty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gradient.com/team/denise-teng",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://gradient.com/team/eylul-kayin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gradient.com/team/vig",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gradient.com/team/kyle-duffy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gradient.com/team/jackie-eicholz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.rently.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://rently.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 16787,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "environment": 3,
+    "air": 2,
+    "water": 4,
+    "recharge": 1,
+    "toxic": 1
+  },
+  "pages": [
+    {
+      "url": "https://rently.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1496,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://rently.sg/stories/jm-faz-turned-their-loss-into-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1466,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rently.sg/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 452,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://rently.sg/earn-rewards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1672,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rently.sg/stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 835,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rently.sg/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 805,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://rently.sg/delay-rent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 849,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rently.sg/lower-move-in-costs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1039,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rently.sg/crescendas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rently.sg/stories/creative-cautions-cleaning-obssessed",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 895,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rently.sg/stories/from-accountant-to-agent-summers-journey-a-rental-scam-cautionary-tale",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1007,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rently.sg/stories/from-swiss-alps-to-singapore-hdbs-a-rent-tastic-journey-with-marion-and-dominic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1548,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://rently.sg/stories/habyts-jonathan-wong-on-co-living-creativity-and-missing-persons",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1325,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://rently.sg/stories/rental-horror-stories-mushrooms-cheating-exes-and-the-wild-world-of-singapore-rentals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1516,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "toxic": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://rently.sg/solutions/rently-pay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1672,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

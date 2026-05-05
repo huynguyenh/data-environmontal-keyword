@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.vietcapital.com.vn",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "vi",
+  "languages_available": {
+    "en": "https://vietcapital.com.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 14391,
+  "env_word_count": 33,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "bền vững": 7,
+    "môi trường": 5,
+    "bảo vệ": 2,
+    "nước": 17,
+    "environment": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://vietcapital.com.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 414,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bền vững": 1
+      }
+    },
+    {
+      "url": "https://vietcapital.com.vn/about-us",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2031,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "môi trường": 2,
+        "bền vững": 2,
+        "bảo vệ": 1,
+        "nước": 5
+      }
+    },
+    {
+      "url": "https://vietcapital.com.vn/about-us?locale=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2485,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://vietcapital.com.vn/about-us?locale=vi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2031,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "môi trường": 2,
+        "bền vững": 2,
+        "bảo vệ": 1,
+        "nước": 5
+      }
+    },
+    {
+      "url": "https://vietcapital.com.vn/customers/sign_in",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vietcapital.com.vn/risk-statement",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vietcapital.com.vn/purchase_orders/transactions/buy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vietcapital.com.vn/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vietcapital.com.vn/reports",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3383,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vietcapital.com.vn/funds/vietcap_fund",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 998,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "bền vững": 1,
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://vietcapital.com.vn/funds/healthcare",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 906,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "bền vững": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://vietcapital.com.vn/funds/private_wealth",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 441,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://vietcapital.com.vn/customer_surveys/new",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vietcapital.com.vn/funds/vcamdf",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 801,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://vietcapital.com.vn/what-news",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 258,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "company_url": "https://www.goldenoak.co.kr",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "https://goldenoak.co.kr/"
+  },
+  "translated": 0,
+  "total_word_count": 243,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://goldenoak.co.kr/",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/page/about02",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/page/about01",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/page/fund",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/page/portfolio",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/board/list?bd_id=news",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/page/team",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/board/list?bd_id=notice",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/board/view?bd_id=news&wr_id=21",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/board/view?bd_id=notice&wr_id=24",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/board/view?bd_id=notice&wr_id=23",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/board/view?bd_id=notice&wr_id=22",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/board/view?bd_id=notice&wr_id=20",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/board/view?bd_id=notice&wr_id=19",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://goldenoak.co.kr/board/view?bd_id=notice&wr_id=18",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

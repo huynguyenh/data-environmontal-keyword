@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.newstack.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://newstack.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7211,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "water": 1,
+    "wasting": 1,
+    "environment": 1,
+    "environments": 2,
+    "environmental": 2,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://newstack.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1264,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 1,
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://newstack.com/blog/new-stack-ventures-leads-pre-seed-investment-in-maestro-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newstack.com/blog/new-stack-ventures-leads-seed-investment-in-sparkserv",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 522,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newstack.com/blog/bioreact-raises-1-07m-pre-seed-to-bring-ai-powered-intelligence-to",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 446,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://newstack.com/blog/arizona-proptech-is-on-the-rise-new-stack-leads-1-1m-pre-seed-in-binsr-inspect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 472,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newstack.com/blog/digitt-raises-series-a-to-transform-consumer-finance-in-mexico",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newstack.com/blog/new-stack-invests-in-snug-estate-planning-made-simple",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newstack.com/blog/enclave-coworking-raises-4-2m-series-a-to-expand-suburban-workspace-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://newstack.com/blog/onecarnow-raises-86m-series-a-to-expand-mobility-access-for-gig-workers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newstack.com/blog/urban-sky-raises-30m-series-b-led-by-altos-ventures-to-unlock-the-stratosphere",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://newstack.com/blog/xilo-secures-7-2m-series-a-led-by-altos-ventures-building-on-early-support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newstack.com/blog/keebler-health-secures-6m-to-revolutionize-risk-adjustment-with-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newstack.com/blog/empowering-beauty-brands-with-ai-daash-secures-5-5m-to-revolutionize-retail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 365,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newstack.com/blog/brenna-kyper-joins-new-stack-as-operations-manager",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 459,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://newstack.com/blog/besolo-secures-1-5-million-in-pre-seed-funding-to-fix-self-employment-for",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 669,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

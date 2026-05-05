@@ -1,0 +1,44 @@
+{
+  "company_url": "https://www.crit.vc",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://crit.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 589,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://crit.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 585,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://crit.vc/ko.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crit.vc/en.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

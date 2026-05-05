@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.gv.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gv.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10393,
+  "env_word_count": 28,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "energy": 5,
+    "climate": 5,
+    "air": 4,
+    "water": 8,
+    "carbon": 4,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://gv.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gv.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 531,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://gv.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1931,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "air": 2,
+        "water": 2,
+        "carbon": 2,
+        "energy": 2,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://gv.com/portfolio?sector=ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gv.com/team?team=investing-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 154,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gv.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gv.com/ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gv.com/archive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1780,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gv.com/news-archive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1780,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gv.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gv.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gv.com/portfolio?sector=consumer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 512,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gv.com/portfolio?sector=enterprise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 705,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gv.com/portfolio?sector=frontier-tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "air": 2,
+        "water": 2,
+        "carbon": 2,
+        "energy": 2,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://gv.com/portfolio?sector=life-sciences",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 781,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

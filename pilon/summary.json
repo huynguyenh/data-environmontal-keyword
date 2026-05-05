@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.pilon.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://pilon.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 4481,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.38%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "sustainable": 4,
+    "preserving": 1,
+    "sustainability": 7,
+    "environmental": 2,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://pilon.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 575,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pilon.sg/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 452,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pilon.sg/distributor-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pilon.sg/stage",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pilon.sg/banking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pilon.sg/get-started",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pilon.sg/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 544,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pilon.sg/supply-chain-financing-interview-with-anc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pilon.sg/developer-api-login",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pilon.sg/robinsons-bank-wins-performance-award-at-jg-summit-holding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pilon.sg/banco-san-vincente-x-pilon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://pilon.sg/enterprise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 506,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://pilon.sg/green-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "environmental": 2,
+        "sustainable": 3,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://pilon.sg/reverse-supply-chain-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 353,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://pilon.sg/retailer-financing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "company_url": "https://www.xbto.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://xbto.com/"
+  },
+  "translated": 0,
+  "total_word_count": 58494,
+  "env_word_count": 62,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "natural": 30,
+    "preserve": 4,
+    "environments": 11,
+    "environment": 17
+  },
+  "pages": [
+    {
+      "url": "https://xbto.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3478,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://xbto.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3482,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://xbto.com/resources/xbtos-douglas-comin-comments-on-the-impact-of-the-recent-developments-in-bitcoin-etfs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4148,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://xbto.com/us-election-impact-digital-assets-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2946,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://xbto.com/resources/federal-reserve-expected-to-slash-rates-today-heres-how-it-may-impact-crypto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4120,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://xbto.com/resources/is-the-macro-environment-setting-the-stage-for-bitcoins-long-term-strength",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4168,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "natural": 2,
+        "preserve": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://xbto.com/resources/the-impact-of-crypto-market-makers-on-token-launch-success",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4925,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environments": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://xbto.com/resources/xbtos-douglas-comin-comments-on-the-market-impact-of-the-spot-bitcoin-etfs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4133,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://xbto.com/reports/the-evolution-of-money-understanding-digital-assets-and-their-impact-on-modern-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3065,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://xbto.com/reports/u-s-elections-impact-unpacking-the-surge-in-crypto-volatility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3084,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://xbto.com/about-us?3460769b_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3506,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://xbto.com/resources/xbtos-douglas-comin-comments-on-the-impact-of-the-recent-developments-in-bitcoin-etfs?619c498a_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4170,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://xbto.com/resources/federal-reserve-expected-to-slash-rates-today-heres-how-it-may-impact-crypto?619c498a_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4142,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://xbto.com/resources/is-the-macro-environment-setting-the-stage-for-bitcoins-long-term-strength?619c498a_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4180,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "natural": 2,
+        "preserve": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://xbto.com/resources/the-impact-of-crypto-market-makers-on-token-launch-success?619c498a_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4947,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environments": 2,
+        "environment": 2
+      }
+    }
+  ]
+}

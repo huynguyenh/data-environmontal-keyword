@@ -1,0 +1,76 @@
+{
+  "company_url": "https://cambridgecapital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cambridgecapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2576,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://cambridgecapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cambridgecapital.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cambridgecapital.com/2020/01/31/ben-gordon-supply-chain-execs-optimistic-about-growth-ready-for-ma",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 938,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cambridgecapital.com/2020/01/31/ben-gordon-supply-chain-execs-optimistic-about-growth-ready-for-ma-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1061,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cambridgecapital.com/2018/02/27/pe-impact-foodservice-distribution",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cambridgecapital.com/article/e_commerces_significant_impact_on_the_supply_chain_and_how_tech_is_changing",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cambridgecapital.com/info/about_us",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

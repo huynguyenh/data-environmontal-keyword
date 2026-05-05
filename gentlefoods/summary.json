@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.mygentlefoods.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mygentlefoods.com/",
+    "zh": "https://mygentlefoods.com/zh"
+  },
+  "translated": 0,
+  "total_word_count": 10428,
+  "env_word_count": 37,
+  "env_orientation_raw": "0.35%",
+  "env_hits_breakdown": {
+    "water": 28,
+    "natural": 5,
+    "preservative": 3,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://mygentlefoods.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1014,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mygentlefoods.com/blogs/eating-well/small-bites-big-impact-the-gentlefoods-way",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mygentlefoods.com/zh/blogs/eating-well/small-bites-big-impact-the-gentlefoods-way",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mygentlefoods.com/products/chicken-bento",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 808,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 4
+      }
+    },
+    {
+      "url": "https://mygentlefoods.com/products/green-apple-and-longan-fruit-puree",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 715,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://mygentlefoods.com/products/green-bean-soup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 712,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://mygentlefoods.com/products/mothers-day-bundle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1180,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "water": 15,
+        "natural": 2,
+        "preservative": 2
+      }
+    },
+    {
+      "url": "https://mygentlefoods.com/products/high-protein-mushroom-soup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 818,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://mygentlefoods.com/products/white-bee-hoon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 756,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 3
+      }
+    },
+    {
+      "url": "https://mygentlefoods.com/products/avocado-and-chocolate-pudding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 680,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://mygentlefoods.com/products/scrambled-egg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 776,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "preservative": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://mygentlefoods.com/products/red-bean-soup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 689,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://mygentlefoods.com/products/swallow-safe-nourish-well-dysphagia-e-book",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mygentlefoods.com/products/mango-lassi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 638,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mygentlefoods.com/products/bandung-and-longan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 660,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    }
+  ]
+}

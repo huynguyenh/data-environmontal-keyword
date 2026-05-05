@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.ddriven.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 7661,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "energy": 5,
+    "environment": 5,
+    "sustainable": 1,
+    "environmental": 6
+  },
+  "pages": [
+    {
+      "url": "https://ddriven.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 527,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ddriven.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ddriven.io/post/iiot-market-its-impacts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1185,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ddriven.io/unlsh-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 267,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ddriven.io/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ddriven.io/post/operations-digitalization-the-hydrocarbon-industry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1220,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ddriven.io/consulting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ddriven.io/connectors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environmental": 6
+      }
+    },
+    {
+      "url": "https://ddriven.io/post/digital-transformation-of-disconnected-manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 746,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ddriven.io/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 907,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ddriven.io/request-a-demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ddriven.io/request-connector",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ddriven.io/xhq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ddriven.io/post/centralized-core-data-lake",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 653,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ddriven.io/post/cutting-through-the-cloud-haze",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 802,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    }
+  ]
+}

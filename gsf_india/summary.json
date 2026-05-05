@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.gsfindia.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gsfindia.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7936,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "sustainable": 2,
+    "environment": 3,
+    "climate": 4
+  },
+  "pages": [
+    {
+      "url": "https://gsfindia.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsfindia.com/our-thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://gsfindia.com/good-soul-fella-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 926,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsfindia.com/super-angels-academy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1027,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gsfindia.com/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 564,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsfindia.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 476,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://gsfindia.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsfindia.com/get-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 504,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsfindia.com/founders-academy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1238,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gsfindia.com/good-soul-fella-capital?e02be373_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 924,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsfindia.com/super-angels-academy?72386e9d_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1026,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://gsfindia.com/events/gsf-founders--investors-retreat-goa-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 227,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsfindia.com/events/bangalore-conference",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://gsfindia.com/events/gsf-spring-mixer-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsfindia.com/events/gsf-venture-brunches-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 142,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    }
+  ]
+}

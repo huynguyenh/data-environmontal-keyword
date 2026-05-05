@@ -1,0 +1,100 @@
+{
+  "company_url": "https://www.hepmil.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.hepmil.com/",
+    "id": "https://www.hepmil.com/id",
+    "th": "https://www.hepmil.com/th",
+    "vi": "https://www.hepmil.com/vi",
+    "zh": "https://www.hepmil.com/zh"
+  },
+  "translated": 0,
+  "total_word_count": 2727,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "water": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://hepmil.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 261,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hepmil.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 678,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hepmil.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hepmil.com/creators",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 392,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hepmil.com/blank-5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://hepmil.com/limpehstudios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 356,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://hepmil.com/content",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hepmil.com/blank-4-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hepmil.com/creators-signup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

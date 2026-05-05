@@ -1,0 +1,192 @@
+{
+  "company_url": "https://www.macquarie.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.macquarie.com/li/en.html",
+    "zh": "https://www.macquarie.com/tw/zh-tw.html",
+    "ja": "https://www.macquarie.com/jp/ja.html",
+    "ko": "https://www.macquarie.com/kr/ko.html"
+  },
+  "translated": 0,
+  "total_word_count": 14039,
+  "env_word_count": 60,
+  "env_orientation_raw": "0.43%",
+  "env_hits_breakdown": {
+    "energy": 13,
+    "sustainability": 17,
+    "environmental": 7,
+    "sustainable": 7,
+    "environments": 3,
+    "air": 1,
+    "climate": 5,
+    "environment": 3,
+    "natural": 3,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://macquarie.com/sg/en.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/discover.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/company.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 686,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/company/board-of-directors.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4416,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "energy": 4,
+        "environments": 3,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/company/macquarie-asset-management.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 835,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/company/risk-management.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2233,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "environmental": 3,
+        "natural": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/company/commodities-and-global-markets.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 506,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/company/corporate-governance.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/company/executive-committee.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1417,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/company/banking-and-financial-services.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 497,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/news.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/company/macquarie-capital.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 842,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "sustainable": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/community.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 820,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://macquarie.com/sg/en/about/company/sustainability.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainability": 9,
+        "environmental": 3,
+        "climate": 3,
+        "environment": 1
+      }
+    }
+  ]
+}

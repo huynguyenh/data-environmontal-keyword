@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.kyantechnologies.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kyantechnologies.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8115,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "salvage": 5,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://kyantechnologies.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyantechnologies.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2120,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kyantechnologies.com/drug-sensitivity-platform-towards-achieving-complete-remission-refractory-t-cell-lymphoma",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "salvage": 1
+      }
+    },
+    {
+      "url": "https://kyantechnologies.com/drug-sensitivity-platform-towards-achieving-complete-remission-refractory-t-cell-lymphoma/2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "salvage": 1
+      }
+    },
+    {
+      "url": "https://kyantechnologies.com/drug-sensitivity-platform-towards-achieving-complete-remission-refractory-t-cell-lymphoma/3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "salvage": 1
+      }
+    },
+    {
+      "url": "https://kyantechnologies.com/drug-sensitivity-platform-towards-achieving-complete-remission-refractory-t-cell-lymphoma/5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "salvage": 1
+      }
+    },
+    {
+      "url": "https://kyantechnologies.com/drug-sensitivity-platform-towards-achieving-complete-remission-refractory-t-cell-lymphoma/4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "salvage": 1
+      }
+    },
+    {
+      "url": "https://kyantechnologies.com/biopharma-rd-services/drug-inventory-research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 957,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyantechnologies.com/biopharma-rd-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyantechnologies.com/optimai-clinical-decision-support/drug-inventory-clinical-testing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 842,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyantechnologies.com/specimen-requirements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyantechnologies.com/pdpa-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1327,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kyantechnologies.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyantechnologies.com/optimai-clinical-decision-support/how-to-order",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kyantechnologies.com/optimai-clinical-decision-support",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

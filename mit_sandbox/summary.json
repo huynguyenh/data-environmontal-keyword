@@ -1,0 +1,201 @@
+{
+  "company_url": "https://www.sandbox.mit.edu",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sandbox.mit.edu/"
+  },
+  "translated": 0,
+  "total_word_count": 37058,
+  "env_word_count": 98,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "solar": 3,
+    "energy": 33,
+    "sustainable": 7,
+    "environment": 6,
+    "energy-efficient": 2,
+    "water": 4,
+    "environmental": 6,
+    "climate": 10,
+    "air": 6,
+    "emissions": 4,
+    "sustainability": 5,
+    "preservation": 2,
+    "wastewater": 1,
+    "environments": 2,
+    "natural": 1,
+    "ecology": 2,
+    "recycle": 1,
+    "watertown": 1,
+    "carbon": 1,
+    "recycled": 1
+  },
+  "pages": [
+    {
+      "url": "https://sandbox.mit.edu/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sandbox.mit.edu/impact-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sandbox.mit.edu/afropup-pet-brand-on-a-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 660,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sandbox.mit.edu/what-is-sandbox",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 712,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sandbox.mit.edu/prospective-students",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1760,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sandbox.mit.edu/board-members",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12458,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "energy": 17,
+        "energy-efficient": 2,
+        "water": 1,
+        "environmental": 2,
+        "sustainable": 2,
+        "climate": 2,
+        "air": 4,
+        "emissions": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sandbox.mit.edu/info-for-mentors-mit-sandbox",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sandbox.mit.edu/dhive-talks-all",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sandbox.mit.edu/10-year-anniversary",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sandbox.mit.edu/sandbox-staff",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1735,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "sustainability": 1,
+        "air": 1,
+        "emissions": 1,
+        "environment": 1,
+        "energy": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://sandbox.mit.edu/dhive",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 911,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sandbox.mit.edu/sandbox-mentor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 850,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sandbox.mit.edu/funding-board",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sandbox.mit.edu/after-mit-sandbox-sbxi-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sandbox.mit.edu/mentors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16198,
+      "env_hits_count": 52,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 14,
+        "climate": 6,
+        "environmental": 3,
+        "water": 3,
+        "sustainable": 4,
+        "preservation": 2,
+        "sustainability": 3,
+        "wastewater": 1,
+        "solar": 2,
+        "environments": 2,
+        "natural": 1,
+        "emissions": 2,
+        "environment": 2,
+        "ecology": 2,
+        "recycle": 1,
+        "watertown": 1,
+        "carbon": 1,
+        "recycled": 1
+      }
+    }
+  ]
+}

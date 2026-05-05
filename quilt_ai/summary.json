@@ -1,0 +1,186 @@
+{
+  "company_url": "https://www.quilt.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 10637,
+  "env_word_count": 61,
+  "env_orientation_raw": "0.57%",
+  "env_hits_breakdown": {
+    "environmental": 5,
+    "climate": 15,
+    "environmentalism": 1,
+    "sustainability": 9,
+    "sustainable": 15,
+    "preserving": 1,
+    "environmentalist": 1,
+    "environment": 1,
+    "water": 2,
+    "conservation": 1,
+    "natural": 2,
+    "energy": 5,
+    "waste": 1,
+    "recycling": 1,
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://quilt.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 789,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quilt.ai/social-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1010,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "climate": 7,
+        "environmentalism": 1,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://quilt.ai/social-impact-case-studies/violence-against-woman",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quilt.ai/social-impact-case-studies/sex-positive-behavior",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quilt.ai/social-impact-case-studies/reducing-meat-consumption",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://quilt.ai/social-impact-case-studies/electric-vehicles-in-europe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://quilt.ai/social-impact-case-studies/tertiary-education-in-sub-saharan-africa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quilt.ai/social-impact-case-studies/adolescents-and-digital-learning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quilt.ai/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1649,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "environmentalist": 1,
+        "environment": 1,
+        "water": 2,
+        "climate": 4,
+        "environmental": 1,
+        "conservation": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://quilt.ai/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2245,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 5,
+        "sustainability": 5,
+        "climate": 1,
+        "waste": 1,
+        "recycling": 1,
+        "sustainable": 4
+      }
+    },
+    {
+      "url": "https://quilt.ai/consulting-case-studies/navigating-the-sustainable-fashion-consumer-landscape-with-quilt-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 958,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 9,
+        "sustainability": 1,
+        "natural": 1,
+        "environmental": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://quilt.ai/llm-equity-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 720,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quilt.ai/ai-volution-of-culture-4-0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1240,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://quilt.ai/social-meaning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quilt.ai/brand-health-tracker",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 833,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

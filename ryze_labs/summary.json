@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.ryzelabs.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ryzelabs.io/en/home"
+  },
+  "translated": 0,
+  "total_word_count": 13981,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "air": 1,
+    "environment": 4,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://ryzelabs.io/en/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryzelabs.io/en/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryzelabs.io/en/publications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3918,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://ryzelabs.io/en/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryzelabs.io/en/ryze-up/2024-09-30/OP_CAT,-sCrypt-and-the-Future-of-Bitcoin-Smart-Contracts:-An-In-Depth-Analysis-with-Xiaohui-Liu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1795,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryzelabs.io/zh/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryzelabs.io/en/founders-funnel/2023-12-20/Texture-Finance:-Beyond-a-Digital-Pawnshop---Oleg-Ravnushkin-Vision-for-NFT-Liquidity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 825,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryzelabs.io/en/founders-funnel/2023-09-28/Pyth-Network’s-Vision-for-the-Future-of-Financial-Market-Data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2559,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ryzelabs.io/en/ryze-up/2023-05-09/How-Taxir-Empowers-the-Arab-World-with-Blockchain-Technology-and-Web3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 548,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryzelabs.io/zh/founders-funnel/2023-12-20/Texture-Finance%3A-Beyond-a-Digital-Pawnshop---Oleg-Ravnushkin-Vision-for-NFT-Liquidity",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryzelabs.io/zh/founders-funnel/2023-09-28/Pyth-Network%E2%80%99s-Vision-for-the-Future-of-Financial-Market-Data",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryzelabs.io/zh/ryze-up/2023-05-09/How-Taxir-Empowers-the-Arab-World-with-Blockchain-Technology-and-Web3",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryzelabs.io/en/founders-funnel/2023-12-20/Texture-Finance%3A-Beyond-a-Digital-Pawnshop---Oleg-Ravnushkin-Vision-for-NFT-Liquidity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 825,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ryzelabs.io/en/founders-funnel/2023-09-28/Pyth-Network%E2%80%99s-Vision-for-the-Future-of-Financial-Market-Data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2559,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ryzelabs.io/zh/team",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "company_url": "https://www.powerpod.pro",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://powerpod.pro/"
+  },
+  "translated": 0,
+  "total_word_count": 345,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.29%",
+  "env_hits_breakdown": {
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://powerpod.pro/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://powerpod.pro/dashboard/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://powerpod.pro/dashboard/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://powerpod.pro/dashboard/nodes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://powerpod.pro/dashboard/token",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://powerpod.pro/dashboard/device",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

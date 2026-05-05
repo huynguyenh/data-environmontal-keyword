@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.sutd.edu.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sutd.edu.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 10093,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "sustainability": 2,
+    "environmental": 1,
+    "air": 1,
+    "environments": 1,
+    "water": 2,
+    "environment": 9,
+    "sustainable": 3
+  },
+  "pages": [
+    {
+      "url": "https://sutd.edu.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 800,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sutd.edu.sg/about/partnering-with-sutd/giving",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sutd.edu.sg/about/happenings/achievements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 666,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://sutd.edu.sg/admissions/academy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 772,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://sutd.edu.sg/about/happenings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 894,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sutd.edu.sg/Admissions/Graduate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 862,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sutd.edu.sg/Admissions/Undergraduate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 870,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sutd.edu.sg/admissions/undergraduate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 870,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sutd.edu.sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sutd.edu.sg/admissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 752,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://sutd.edu.sg/about/at-a-glance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 227,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sutd.edu.sg/about/design-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1304,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sutd.edu.sg/about/publications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sutd.edu.sg/about/happenings/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 297,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sutd.edu.sg/admissions/graduate/masters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 862,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

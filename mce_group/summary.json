@@ -1,0 +1,36 @@
+{
+  "company_url": "https://www.mceg.io",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mceg.io/"
+  },
+  "translated": 0,
+  "total_word_count": 300,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://mceg.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mceg.io/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

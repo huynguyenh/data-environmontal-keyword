@@ -1,0 +1,113 @@
+{
+  "company_url": "https://www.kaizenvest.com",
+  "crawl_status": "partial",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 8758,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "sustainable": 7,
+    "waste": 1,
+    "environmental": 1,
+    "environment": 2,
+    "waterfield": 3,
+    "sustainability": 3,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://kaizenvest.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 737,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kaizenvest.com/esg-and-impact.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 261,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kaizenvest.com/about-us.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kaizenvest.com/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://kaizenvest.com/newsroom.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 509,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kaizenvest.com/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 737,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kaizenvest.com/resources.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://kaizenvest.com/team.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5673,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 2,
+        "waterfield": 3,
+        "sustainability": 3,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://kaizenvest.com/talent.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

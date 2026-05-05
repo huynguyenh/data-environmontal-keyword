@@ -1,0 +1,130 @@
+{
+  "company_url": "https://www.crosscourt.vc",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://crosscourt.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 20000,
+  "env_word_count": 25,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "emission": 2,
+    "sustainable": 11,
+    "air": 2,
+    "environments": 2,
+    "energy": 2,
+    "natural": 3,
+    "environmental": 3
+  },
+  "pages": [
+    {
+      "url": "https://crosscourt.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 870,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "emission": 1,
+        "sustainable": 1,
+        "air": 1,
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://crosscourt.vc/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6048,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environmental": 1,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://crosscourt.vc/join-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crosscourt.vc/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 870,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "emission": 1,
+        "sustainable": 1,
+        "air": 1,
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://crosscourt.vc/blog/governing-thinking-through-epistemic-uncertainty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 862,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://crosscourt.vc/blog?author=655f756525830979bea61547",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6048,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environmental": 1,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://crosscourt.vc/blog/agi-is-now-in-sight-and-is-inevitable",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1048,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crosscourt.vc/blog/the-ai-revolution-parallels-with-the-internet-and-the-rise-of-process-power",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1616,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://crosscourt.vc/blog/tennis-and-venture-capital-parallels",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2036,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://crosscourt.vc/blog/053024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 575,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

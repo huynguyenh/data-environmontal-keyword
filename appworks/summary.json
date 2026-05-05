@@ -1,0 +1,181 @@
+{
+  "company_url": "https://www.appworks.tw",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://appworks.tw/"
+  },
+  "translated": 0,
+  "total_word_count": 28379,
+  "env_word_count": 37,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "environment": 15,
+    "natural": 1,
+    "energy": 3,
+    "climate": 1,
+    "sustainable": 2,
+    "sustainability": 2,
+    "environments": 2,
+    "waste": 4,
+    "recycled": 1,
+    "recycling": 1,
+    "waste-to-energy": 1,
+    "solari": 1,
+    "water": 3
+  },
+  "pages": [
+    {
+      "url": "https://appworks.tw/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appworks.tw/the-appworks-accelerator-faqs-what-founders-need-to-know-about-the-accelerator-application-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2789,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://appworks.tw/why-hiring-for-an-early-stage-startup-is-a-lot-like-dating-its-all-about-the-first-impression",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1671,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://appworks.tw/whyimpact-2016",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appworks.tw/impact2016",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 388,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appworks.tw/impact-lazada",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 355,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appworks.tw/works",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3186,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 6,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://appworks.tw/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4903,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "climate": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://appworks.tw/accelerator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2229,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://appworks.tw/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://appworks.tw/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://appworks.tw/wistron",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 907,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://appworks.tw/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8951,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 2,
+        "environments": 1,
+        "waste": 4,
+        "recycled": 1,
+        "recycling": 1,
+        "waste-to-energy": 1,
+        "solari": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://appworks.tw/why-we-invested-marcelo-ruiz-de-olano-the-visionary-behind-karpatkey",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1019,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://appworks.tw/ronnie-tseng-business-product-development-master",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1192,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 3
+      }
+    }
+  ]
+}

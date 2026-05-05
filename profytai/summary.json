@@ -1,0 +1,67 @@
+{
+  "company_url": "https://www.profyt.ai",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://profyt.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 6579,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "preserved": 3,
+    "preserves": 2,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://profyt.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1230,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://profyt.ai/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://profyt.ai/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1709,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://profyt.ai/infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 730,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://profyt.ai/evidence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1657,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "preserved": 3,
+        "preserves": 2,
+        "natural": 2
+      }
+    }
+  ]
+}

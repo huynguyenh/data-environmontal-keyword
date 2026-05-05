@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.newcrestimage.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://newcrestimage.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5133,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "waterways": 1,
+    "air": 1,
+    "conserve": 1,
+    "preserve": 2,
+    "preserving": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://newcrestimage.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newcrestimage.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newcrestimage.com/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newcrestimage.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newcrestimage.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newcrestimage.com/core-principles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://newcrestimage.com/newcrestimage-acquires-full-service-marriott-in-westlake-texas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newcrestimage.com/newcrestimage-sells-ac-hotel-by-marriott-in-phoenix-acquires-sinclair-hotel-in-fort-worth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newcrestimage.com/newcrestimage-opens-hilton-garden-inn-grapevine-at-silverlake-crossings-near-dfw-airport",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterways": 1
+      }
+    },
+    {
+      "url": "https://newcrestimage.com/newcrestimage-purchases-magnolia-hotel-using-new-real-estate-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 853,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 1,
+        "conserve": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://newcrestimage.com/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://newcrestimage.com/newcrestimage-sells-hyatt-place-in-amarillo-texas-to-an-affiliate-of-kamp-hotels-llc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newcrestimage.com/summit-hotel-properties-completes-acquisition-of-newcrestimage-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 289,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://newcrestimage.com/newcrestimage-becomes-minority-shareholder-and-selects-aimbridge-hospitality-for-management-of-27-hotel-portfolio-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://newcrestimage.com/newcrestimage-invests-in-tiffinlabs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 600,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

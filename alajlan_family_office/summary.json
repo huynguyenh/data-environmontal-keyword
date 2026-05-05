@@ -1,0 +1,102 @@
+{
+  "company_url": "https://www.alajlanfamilyoffice.com",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://alajlanfamilyoffice.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1567,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "carbon": 2,
+    "recycling": 2
+  },
+  "pages": [
+    {
+      "url": "https://alajlanfamilyoffice.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1203,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "recycling": 2
+      }
+    },
+    {
+      "url": "https://alajlanfamilyoffice.com/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alajlanfamilyoffice.com/duplicate-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alajlanfamilyoffice.com/blocks-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 297,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alajlanfamilyoffice.com/from-mba-to-product-manager",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alajlanfamilyoffice.com/funding-the-future-of-biotechnology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alajlanfamilyoffice.com/new-feature",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alajlanfamilyoffice.com/product-designer",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alajlanfamilyoffice.com/product-designer/design",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://alajlanfamilyoffice.com/aether-tools",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

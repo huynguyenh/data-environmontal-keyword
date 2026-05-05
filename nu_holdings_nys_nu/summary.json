@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.nubank.com.br",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "pt",
+  "languages_available": {
+    "pt": "https://nubank.com.br/"
+  },
+  "translated": 0,
+  "total_word_count": 19928,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "emitir": 1,
+    "preserva": 1,
+    "preservar": 1,
+    "preservando": 1
+  },
+  "pages": [
+    {
+      "url": "https://nubank.com.br/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nubank.com.br/etica-compliance-esg",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nubank.com.br/transparencia/espolio",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 470,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nubank.com.br/transparencia/cessao-creditos-desenrola",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nubank.com.br/scr",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1903,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nubank.com.br/fornecedores",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 944,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emitir": 1
+      }
+    },
+    {
+      "url": "https://nubank.com.br/programa-pld-cftp",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nubank.com.br/empresas",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 790,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nubank.com.br/ajuda-e-seguranca",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 2015,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nubank.com.br/transparencia/relatorios-financeiros",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 667,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nubank.com.br/transparencia/politicas-de-privacidade-e-seguranca/politica-de-privacidade",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 6828,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserva": 1,
+        "preservar": 1
+      }
+    },
+    {
+      "url": "https://nubank.com.br/ultravioleta",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1055,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nubank.com.br/ajuda-e-seguranca/contato",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nubank.com.br/sobre-investimentos",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nubank.com.br/transparencia/politicas-de-privacidade-e-seguranca/politica-de-seguranca",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1792,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservando": 1
+      }
+    }
+  ]
+}

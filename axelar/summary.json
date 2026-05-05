@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.axelar.network",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://axelar.network/"
+  },
+  "translated": 0,
+  "total_word_count": 7353,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "preserves": 2,
+    "preserving": 1,
+    "waterloo": 2
+  },
+  "pages": [
+    {
+      "url": "https://axelar.network/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axelar.network/team?utm_source=MainMenu&utm_medium=About&utm_campaign=Team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axelar.network/community?utm_source=MainMenu&utm_medium=About&utm_campaign=Community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axelar.network/ecosystem?utm_source=MainMenu&utm_medium=About&utm_campaign=Ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axelar.network/enterprise?utm_source=MainMenu&utm_medium=InstitutionalSegment&utm_campaign=TokenizationPlatform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axelar.network/mobius?utm_source=MainMenu&utm_medium=DeveloperUseCase&utm_campaign=ChainIntegration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://axelar.network/enterprise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axelar.network/enterprise?utm_source=MainMenu&utm_medium=InstitutionalUseCase&utm_campaign=AssetIssuance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axelar.network/enterprise?utm_source=MainMenu&utm_medium=InstitutionalUseCase&utm_campaign=AssetOrchestration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axelar.network/enterprise?utm_source=MainMenu&utm_medium=InstitutionalSegment&utm_campaign=AssetIssuer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axelar.network/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axelar.network/whitepaper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://axelar.network/mobius?utm_source=MainMenu&utm_medium=DeveloperSegment&utm_campaign=Protocol",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://axelar.network/its",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 487,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://axelar.network/blog?utm_source=MainMenu&utm_medium=Resources&utm_campaign=Blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1457,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterloo": 2
+      }
+    }
+  ]
+}

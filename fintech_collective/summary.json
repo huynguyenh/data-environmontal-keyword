@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.fintech.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://fintech.io/"
+  },
+  "translated": 0,
+  "total_word_count": 7648,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "sustainability": 6,
+    "environmental": 4,
+    "energy": 3,
+    "water": 1,
+    "environment": 1,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://fintech.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 763,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 313,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/portfolio?tags=1419",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/portfolio?tags=2303",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/portfolio?tags=91",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/sfdr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 950,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "environmental": 4,
+        "energy": 1,
+        "water": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://fintech.io/disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 772,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/portfolio?tags=18",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/portfolio?tags=211",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/portfolio?tags=219",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/portfolio?tags=232",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/portfolio?tags=21294",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fintech.io/ourteam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3598,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "energy": 2
+      }
+    }
+  ]
+}

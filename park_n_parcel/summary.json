@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.parknparcel.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://parknparcel.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 3455,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "carbon": 1,
+    "emissions": 2,
+    "eco-friendly": 3
+  },
+  "pages": [
+    {
+      "url": "https://parknparcel.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parknparcel.com.sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 657,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://parknparcel.com.sg/drive-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parknparcel.com.sg/last-mile-delivery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://parknparcel.com.sg/parker-point",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "eco-friendly": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://parknparcel.com.sg/parker-point-signup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parknparcel.com.sg/fulfillment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parknparcel.com.sg/track",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parknparcel.com.sg/promotions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parknparcel.com.sg/rewarding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parknparcel.com.sg/top-up",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parknparcel.com.sg/referral",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parknparcel.com.sg/guides",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parknparcel.com.sg/parker-point-order-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 392,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parknparcel.com.sg/home-delivery-order-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

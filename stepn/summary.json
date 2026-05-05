@@ -1,0 +1,77 @@
+{
+  "company_url": "https://www.stepn.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://stepn.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6132,
+  "env_word_count": 35,
+  "env_orientation_raw": "0.57%",
+  "env_hits_breakdown": {
+    "carbon": 3,
+    "energy": 30,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://stepn.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1127,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://stepn.com/data-protection-notice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2246,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://stepn.com/sneaker-giveaway",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stepn.com/how-to/play",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 910,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "energy": 17
+      }
+    },
+    {
+      "url": "https://stepn.com/how-to/setup-account",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 824,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stepn.com/how-to/leaderboards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 9
+      }
+    }
+  ]
+}

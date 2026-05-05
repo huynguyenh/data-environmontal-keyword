@@ -1,0 +1,151 @@
+{
+  "company_url": "https://token-ventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://token-ventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 25250,
+  "env_word_count": 44,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "energy": 8,
+    "environments": 4,
+    "environment": 11,
+    "sustainable": 9,
+    "emissions": 1,
+    "watershed": 1,
+    "climate": 1,
+    "natural": 3,
+    "recycling": 1,
+    "toxic": 3,
+    "air": 2
+  },
+  "pages": [
+    {
+      "url": "https://token-ventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 811,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://token-ventures.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://token-ventures.com/crypto-areas-watchlist-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1883,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 2,
+        "sustainable": 2,
+        "emissions": 1,
+        "watershed": 1
+      }
+    },
+    {
+      "url": "https://token-ventures.com/prediction-markets-market-primitive-multilayer-infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3849,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "natural": 2,
+        "recycling": 1,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://token-ventures.com/macro-outlook-2026-inflation-geopolitical-friction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2308,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://token-ventures.com/how-tokenization-transforms-passive-assets-into-productive-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2450,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainable": 1,
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://token-ventures.com/what-is-mev-and-mev-bots",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2734,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "toxic": 3
+      }
+    },
+    {
+      "url": "https://token-ventures.com/solana-internet-capital-markets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4328,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://token-ventures.com/internet-capital-markets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2705,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://token-ventures.com/rise-of-depin-new-real-world-economy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2464,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "air": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://token-ventures.com/are-blockchains-ready-for-tradfi-or-is-it-the-other-way-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1632,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    }
+  ]
+}

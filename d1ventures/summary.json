@@ -1,0 +1,116 @@
+{
+  "company_url": "https://www.d1.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://d1.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 17718,
+  "env_word_count": 26,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "preserving": 1,
+    "emissions": 2,
+    "natural": 2,
+    "sustainability": 2,
+    "energy": 12,
+    "emit": 1,
+    "preserve": 1,
+    "sustainable": 3,
+    "solarbeam": 1,
+    "water-cooler": 1
+  },
+  "pages": [
+    {
+      "url": "https://d1.ventures/",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://d1.ventures/writing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://d1.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1465,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://d1.ventures/writing/rollup-is-good-but-reddit-needs-exponential-scaling-solutions",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://d1.ventures/writing/analyzing-layer2-scaling-solutions-for-defi",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://d1.ventures/writing/adieu-mon-amour",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4751,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "emissions": 2,
+        "natural": 1,
+        "sustainability": 1,
+        "energy": 12,
+        "emit": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://d1.ventures/writing/tamara-frankel-deep-dive-into-the-polkadot-and-kusama-ecosystem-the-power-of-memes-and-defi-3-0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7337,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "solarbeam": 1,
+        "sustainability": 1,
+        "water-cooler": 1
+      }
+    },
+    {
+      "url": "https://d1.ventures/writing/incentivized-liquidity-and-yield-farming-in-defi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3428,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://d1.ventures/writing/the-layer1-landscape-look-into-near",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "company_url": "https://www.reimaginedventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "mixed",
+  "languages_available": {
+    "en": "https://bgaming-reimaginedventures.pages.dev/",
+    "id": "https://bgaming-reimaginedventures.pages.dev/"
+  },
+  "translated": 0,
+  "total_word_count": 578,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://reimaginedventures.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 289,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reimaginedventures.com/&referrer=utm_source%3Dinhd-ubapp%26utm_medium%3Dubuy-website-abroad%26utm_term%3Dbottom-icon%26utm_campaign%3Dapp-install-ubuy-abroad-web-BTM",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 289,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

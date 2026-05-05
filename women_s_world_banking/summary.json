@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.womensworldbanking.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://womensworldbanking.org/"
+  },
+  "translated": 0,
+  "total_word_count": 9483,
+  "env_word_count": 25,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "climate": 3,
+    "sustainable": 7,
+    "environment": 7,
+    "preservation": 1,
+    "air": 1,
+    "environments": 2,
+    "natural": 2,
+    "environmental": 2
+  },
+  "pages": [
+    {
+      "url": "https://womensworldbanking.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 787,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://womensworldbanking.org/about-us/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://womensworldbanking.org/about-us/our-financials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://womensworldbanking.org/about-us/our-global-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 503,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://womensworldbanking.org/about-us/our-board",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://womensworldbanking.org/about-us/our-mission/our-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://womensworldbanking.org/about-us/our-funding-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://womensworldbanking.org/about-us/our-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 379,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://womensworldbanking.org/about-us/45-years",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1668,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "climate": 1,
+        "preservation": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://womensworldbanking.org/about-us/our-funding-partners/partners-and-supporters",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://womensworldbanking.org/impact-her-economy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 405,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://womensworldbanking.org/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://womensworldbanking.org/what-we-do/womens-leadership-programs/leadership-development-program-for-regulators",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1700,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environment": 4,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://womensworldbanking.org/what-we-do/gender-lens-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1096,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://womensworldbanking.org/what-we-do/inclusive-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1269,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainable": 2,
+        "environment": 2
+      }
+    }
+  ]
+}

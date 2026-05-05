@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.chestnutstreetventures.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://av.vc/funds/chestnutstreet"
+  },
+  "translated": 0,
+  "total_word_count": 15080,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "air": 3,
+    "environmental": 2,
+    "solar": 2,
+    "energy": 9,
+    "climate": 1,
+    "waterman": 2,
+    "preserve": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://av.vc/funds/chestnutstreet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1269,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://av.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 561,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://av.vc/funds/impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 890,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "solar": 2,
+        "energy": 3,
+        "air": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://av.vc/investor-policies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 987,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://av.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://av.vc/av-funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1035,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterman": 1
+      }
+    },
+    {
+      "url": "https://av.vc/ChestnutStreetFund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://av.vc/institutional",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://av.vc/syndicates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1084,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "waterman": 1
+      }
+    },
+    {
+      "url": "https://av.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://av.vc/venture-fellow-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1326,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://av.vc/null//page/2",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://av.vc/programs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 734,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://av.vc/learn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4074,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "preserve": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://av.vc/for-founders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1024,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

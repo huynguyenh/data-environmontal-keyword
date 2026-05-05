@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.bullperks.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bullperks.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7469,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "environments": 3,
+    "sustainability": 1,
+    "preserves": 1,
+    "sustainable": 4,
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://bullperks.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bullperks.com/about-bullperks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1163,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://bullperks.com/smart-contract-audits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bullperks.com/decentralizedventure-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bullperks.com/bullperks-ido-application-form",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bullperks.com/swap-bridge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bullperks.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bullperks.com/project/radardrop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1435,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bullperks.com/project/nitrodome",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1125,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "preserves": 1,
+        "sustainable": 4,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bullperks.com/how-to-get-started-with-bullperks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 977,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bullperks.com/incubation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bullperks.com/project/pix-fun",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 941,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://bullperks.com/projects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bullperks.com/tokenomics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bullperks.com/branding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 71,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

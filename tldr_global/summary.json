@@ -1,0 +1,160 @@
+{
+  "company_url": "https://tldrgroup.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tldrgroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13310,
+  "env_word_count": 36,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "sustainable": 22,
+    "energy": 6,
+    "wasted": 3,
+    "environment": 3,
+    "eco-friendly": 2
+  },
+  "pages": [
+    {
+      "url": "https://tldrgroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1493,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://tldrgroup.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 977,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "wasted": 3,
+        "energy": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tldrgroup.com/services/ecommerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 902,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tldrgroup.com/services/strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1205,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://tldrgroup.com/services/growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1010,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 9
+      }
+    },
+    {
+      "url": "https://tldrgroup.com/services/social",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1302,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://tldrgroup.com/services/creative",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1090,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tldrgroup.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 842,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tldrgroup.com/work/batch-ldn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 645,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tldrgroup.com/venture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 728,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "eco-friendly": 2
+      }
+    },
+    {
+      "url": "https://tldrgroup.com/work/food-untethered",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 592,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tldrgroup.com/launchpad",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 860,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://tldrgroup.com/work/the-botanist-gin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 647,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tldrgroup.com/forkedup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 645,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tldrgroup.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

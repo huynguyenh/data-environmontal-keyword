@@ -1,0 +1,156 @@
+{
+  "company_url": "https://yzilabs.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://yzilabs.com/"
+  },
+  "translated": 0,
+  "total_word_count": 17327,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "solar": 7,
+    "natural": 3,
+    "environments": 5,
+    "energy": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://yzilabs.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yzilabs.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2076,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://yzilabs.com/blog/yzi-labs-doubles-down-on-predict-fun-with-susquehanna-crypto-following-easy-residency-season-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 874,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://yzilabs.com/?ref=yzi-labs.ghost.io",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yzilabs.com/blog/yzi-labs-launches-atlas-scout-program-arming-college-students-to-back-web3-ai-biotech-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 663,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yzilabs.com/blog/yzi-labs-leads-52m-round-in-roboforce-to-build-the-future-of-physical-ai-robo-labor-spotlighted-by-nvidia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1570,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "solar": 5,
+        "environments": 4,
+        "energy": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://yzilabs.com/blog/yzi-labs-uncovers-disturbing-filing-evidence-suggesting-undisclosed-10x-ownership-in-cea-industries-demands-immediate-sec-disclosures-to-bring-potential-shadow-group-into-the-light",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2091,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yzilabs.com/blog/yzi-labs-calls-on-10x-capital-and-director-hans-thomas-to-immediately-disclose-their-beneficial-ownership-of-cea-industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yzilabs.com/blog/eight-web3-frontiers-easy-residency-s3-is-hunting-for",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 722,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yzilabs.com/blog/yzi-labs-announces-strategic-investment-in-bitgos-ipo-as-digital-asset-custody-giant-debuts-on-nyse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 750,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yzilabs.com/blog/yzi-labs-easy-residency-expands-to-a-year-round-program-with-season-3-demo-day-at-token2049-dubai-april-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1312,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://yzilabs.com/blog/yzi-labs-invests-in-genius-to-build-the-private-high-velocity-terminal-for-the-on-chain-era",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 702,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yzilabs.com/blog/yzi-labs-responds-to-adoption-of-poison-pill-and-defensive-bylaw-amendments-by-cea-industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yzilabs.com/blog/meet-the-easy-residency-season-2-cohort",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2745,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://yzilabs.com/blog/yzi-labs-has-issued-formal-notice-to-10x-capital-and-cautions-shareholders-of-cea-industries-inc-regarding-the-value-destructive-actions-of-10x-capital-the-companys-asset-manager",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1357,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

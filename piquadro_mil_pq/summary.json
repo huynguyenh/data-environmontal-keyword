@@ -1,0 +1,195 @@
+{
+  "company_url": "https://www.piquadro.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "it",
+  "languages_available": {
+    "it": "https://www.piquadro.com/it-ru",
+    "en": "https://www.piquadro.com/en-my",
+    "fr": "https://www.piquadro.com/fr-be",
+    "de": "https://www.piquadro.com/de-at",
+    "es": "https://www.piquadro.com/es-es"
+  },
+  "translated": 0,
+  "total_word_count": 32730,
+  "env_word_count": 101,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "carbon": 32,
+    "emissioni": 3,
+    "sustainability": 58,
+    "salvaguardia": 3,
+    "ecologiche": 2,
+    "ecologici": 1,
+    "recycled": 2
+  },
+  "pages": [
+    {
+      "url": "https://piquadro.com/",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 1196,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 4,
+        "emissioni": 1
+      }
+    },
+    {
+      "url": "https://piquadro.com/pages/sustainabilty",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 1915,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "carbon": 2,
+        "salvaguardia": 3,
+        "ecologiche": 2,
+        "emissioni": 2,
+        "ecologici": 1,
+        "recycled": 2
+      }
+    },
+    {
+      "url": "https://piquadro.com/blogs/investor-relations/code-of-ethics",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 2362,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://piquadro.com/blogs/investor-relations/sustainability-report-2023",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 2366,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://piquadro.com/blogs/investor-relations/sustainability-report-2022",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 2366,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://piquadro.com/blogs/investor-relations/sustainability-report-2021",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 2366,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://piquadro.com/blogs/investor-relations/sustainability-report-2020",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 2366,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://piquadro.com/blogs/investor-relations/sustainability-report-2019",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 2366,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://piquadro.com/blogs/investor-relations/sustainability-report-2018",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 2366,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://piquadro.com/blogs/investor-relations/sustainability-report-2024",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 2369,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://piquadro.com/blogs/investor-relations/sustainability-report-2025",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 2372,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://piquadro.com/en/blogs/investor-relations/code-of-ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2078,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainability": 7
+      }
+    },
+    {
+      "url": "https://piquadro.com/en/blogs/investor-relations/sustainability-report-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2081,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://piquadro.com/en/blogs/investor-relations/sustainability-report-2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2079,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://piquadro.com/en/blogs/investor-relations/sustainability-report-2021",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2082,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainability": 10,
+        "carbon": 2
+      }
+    }
+  ]
+}

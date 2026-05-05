@@ -1,0 +1,171 @@
+{
+  "company_url": "https://www.novoholdings.dk",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://novoholdings.dk/"
+  },
+  "translated": 0,
+  "total_word_count": 5284,
+  "env_word_count": 31,
+  "env_orientation_raw": "0.59%",
+  "env_hits_breakdown": {
+    "sustainability": 5,
+    "sustainable": 13,
+    "environmental": 3,
+    "energy": 6,
+    "emissions": 1,
+    "climate": 1,
+    "natural": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://novoholdings.dk/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://novoholdings.dk/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 765,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://novoholdings.dk/responsible-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "sustainable": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://novoholdings.dk/responsible-investments-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 433,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://novoholdings.dk/responsible-tax",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 748,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://novoholdings.dk/societal-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://novoholdings.dk/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://novoholdings.dk/investments/capital-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://novoholdings.dk/investments/planetary-health-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 413,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "emissions": 1,
+        "climate": 1,
+        "natural": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://novoholdings.dk/investments/principal-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://novoholdings.dk/investment-regions/asia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://novoholdings.dk/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://novoholdings.dk/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 126,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://novoholdings.dk/investments/venture-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://novoholdings.dk/investment-regions/northamerica",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

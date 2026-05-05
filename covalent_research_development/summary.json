@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.covalenthq.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://covalenthq.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8065,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "preserve": 2,
+    "sustainable": 2,
+    "emissions": 3,
+    "preserving": 1,
+    "emission": 5,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://covalenthq.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 258,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://covalenthq.com/products/light-client",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 658,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://covalenthq.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1586,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "emissions": 2,
+        "preserving": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://covalenthq.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1439,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://covalenthq.com/staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://covalenthq.com/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://covalenthq.com/docs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://covalenthq.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://covalenthq.com/products/ethereum-wayback-machine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://covalenthq.com/products/light-client/rewards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://covalenthq.com/airdrops",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://covalenthq.com/docs/cxt/staking-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1114,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://covalenthq.com/docs/cxt/tokenomics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 691,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "emission": 1,
+        "sustainability": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://covalenthq.com/docs/resources/audits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://covalenthq.com/docs/nodes/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    }
+  ]
+}

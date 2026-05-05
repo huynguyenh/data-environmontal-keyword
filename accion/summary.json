@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.accion.org",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://accion.org/"
+  },
+  "translated": 0,
+  "total_word_count": 10104,
+  "env_word_count": 33,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "solar": 6,
+    "climate": 8,
+    "energy": 7,
+    "emission": 1,
+    "sustainability": 1,
+    "sustainable": 9,
+    "solar-powered": 1
+  },
+  "pages": [
+    {
+      "url": "https://accion.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "solar": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://accion.org/how-we-work/investment-strategies/accion-impact-management/accion-digital-transformation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accion.org/how-we-work/investment-strategies/accion-impact-management/accion-ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 735,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://accion.org/our-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accion.org/about-accion/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accion.org/about-accion/our-history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://accion.org/about-accion/financials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accion.org/about-accion/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4981,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "emission": 1,
+        "sustainability": 1,
+        "sustainable": 6,
+        "solar": 3,
+        "energy": 6,
+        "solar-powered": 1
+      }
+    },
+    {
+      "url": "https://accion.org/about-accion/history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://accion.org/about-accion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 963,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 4
+      }
+    },
+    {
+      "url": "https://accion.org/how-we-work/investment-strategies/accion-impact-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://accion.org/our-impact/our-approach-to-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 773,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://accion.org/how-we-work/investment-strategies/accion-impact-management/www.gangkhar.com",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accion.org/how-we-work/investment-strategies/accion-impact-management/backchannel.com.br",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accion.org/how-we-work/investment-strategies/accion-impact-management/startcoral.com",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

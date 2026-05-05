@@ -1,0 +1,244 @@
+{
+  "company_url": "https://www.seacef.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://seacef.org/"
+  },
+  "translated": 0,
+  "total_word_count": 8166,
+  "env_word_count": 300,
+  "env_orientation_raw": "3.67%",
+  "env_hits_breakdown": {
+    "energy": 159,
+    "carbon": 19,
+    "climate": 33,
+    "environmentally": 2,
+    "sustainable": 10,
+    "environmental": 10,
+    "solar": 38,
+    "emissions": 12,
+    "water": 4,
+    "air": 4,
+    "emissions-intensive": 1,
+    "environment": 2,
+    "energy-efficient": 2,
+    "energy-efficiency": 1,
+    "emission": 1,
+    "eco-friendly": 2
+  },
+  "pages": [
+    {
+      "url": "https://seacef.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 514,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "energy": 15,
+        "carbon": 3,
+        "climate": 8,
+        "environmentally": 1,
+        "sustainable": 1,
+        "environmental": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://seacef.org/about-seacef",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "energy": 9,
+        "carbon": 1,
+        "climate": 4,
+        "environmentally": 1,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://seacef.org/post/synergy-efficiency-solutions-agreement-promises-reduced-emissions-costs-for-sheraton-mustika-yogya",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1060,
+      "env_hits_count": 43,
+      "env_hits_breakdown": {
+        "emissions": 4,
+        "environmental": 2,
+        "energy": 23,
+        "carbon": 3,
+        "water": 4,
+        "climate": 2,
+        "air": 2,
+        "emissions-intensive": 1,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://seacef.org/what-we-look-for",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "climate": 6
+      }
+    },
+    {
+      "url": "https://seacef.org/investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "energy": 10,
+        "environmental": 1,
+        "climate": 4
+      }
+    },
+    {
+      "url": "https://seacef.org/latest-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://seacef.org/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1511,
+      "env_hits_count": 53,
+      "env_hits_breakdown": {
+        "energy": 30,
+        "solar": 12,
+        "carbon": 2,
+        "environmental": 2,
+        "sustainable": 1,
+        "emissions": 3,
+        "air": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://seacef.org/team-and-advisors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://seacef.org/call-for-proposals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "energy": 16,
+        "carbon": 1,
+        "emissions": 1,
+        "solar": 4
+      }
+    },
+    {
+      "url": "https://seacef.org/post/investors-boost-first-of-its-kind-electric-mobility-as-a-service-platform-in-indonesia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 847,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "energy": 10,
+        "climate": 5,
+        "environmental": 2,
+        "emissions": 1,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://seacef.org/post/sweden-s-trine-provides-debt-financing-for-vietnam-cleantech-platform-stride",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 955,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "energy": 15,
+        "solar": 10,
+        "carbon": 1,
+        "sustainable": 3,
+        "environmental": 1,
+        "environment": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://seacef.org/post/clime-capital-invests-in-vietnam-based-lighting-as-a-service-provider-veep",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "energy": 8,
+        "energy-efficient": 1,
+        "energy-efficiency": 1,
+        "emissions": 2,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://seacef.org/post/clime-capital-touchstone-partners-back-solar-cleantech-platform-stride-in-us-2m-seed-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "solar": 5,
+        "energy": 10,
+        "carbon": 4,
+        "eco-friendly": 2,
+        "energy-efficient": 1,
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://seacef.org/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 202,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "solar": 2,
+        "energy": 2,
+        "emissions": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://seacef.org/post/singapore-based-fund-manager-to-pump-us-1-million-into-electric-mobility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 593,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "sustainable": 2,
+        "solar": 1
+      }
+    }
+  ]
+}

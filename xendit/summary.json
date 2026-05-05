@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.xendit.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.xendit.co/en-sg/",
+    "id": "https://www.xendit.co/id/",
+    "zh": "https://www.xendit.co/zh-h5/",
+    "th": "https://www.xendit.co/th/"
+  },
+  "translated": 0,
+  "total_word_count": 28708,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "water": 1,
+    "erode": 1,
+    "environment": 2,
+    "natural": 2,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://xendit.co/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1584,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xendit.co/en/products/cross-border-payments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xendit.co/en/products/subscriptions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1226,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://xendit.co/en/investment-services-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1009,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xendit.co/en/insurance-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1346,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "erode": 1
+      }
+    },
+    {
+      "url": "https://xendit.co/en/products/xenplatform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xendit.co/en/products/early-settlement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 817,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xendit.co/en/products/all-payment-methods",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1712,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xendit.co/en/products/expense-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 725,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xendit.co/en/company/xendit-licenses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xendit.co/en/products/fraud-detection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 898,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://xendit.co/en/products/e-money-as-a-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 796,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xendit.co/en/outsourcing-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 923,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xendit.co/en/xendit-service-agreement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14184,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://xendit.co/en/products/xenpayout",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 975,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "company_url": "https://www.moonlanding.ventures",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://moonlanding.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 9068,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "toxic": 1,
+    "water": 1,
+    "environment": 1,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://moonlanding.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonlanding.ventures/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonlanding.ventures/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://moonlanding.ventures/blog/q1-2026-review-volatility-on-the-outside-strength-underneath-it-all",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 858,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://moonlanding.ventures/blog/how-real-is-the-quantum-threat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1515,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonlanding.ventures/blog/2026-crypto-predictions-but-the-other-way-around-what-wont-happen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2757,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "toxic": 1
+      }
+    },
+    {
+      "url": "https://moonlanding.ventures/blog/q4-2025-closing-the-year-reassessing-the-cycle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonlanding.ventures/blog/moonlandings-christmas-list-what-degens-actually-want",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 644,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://moonlanding.ventures/blog/micropayments-how-we-might-go-from-expensive-3-card-fees-to-virtually-free-micropayments-online-usin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2354,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserving": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.jinderman.se",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "sv",
+  "languages_available": {
+    "en": "https://jinderman.se/"
+  },
+  "translated": 0,
+  "total_word_count": 5438,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.39%",
+  "env_hits_breakdown": {
+    "emissionsmodell": 4,
+    "emission": 7,
+    "emissionsinstitut": 1,
+    "sustainable": 2,
+    "emissioner": 3,
+    "emittera": 1,
+    "emissionen": 3
+  },
+  "pages": [
+    {
+      "url": "https://jinderman.se/",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 256,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissionsmodell": 1
+      }
+    },
+    {
+      "url": "https://jinderman.se/about-us",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissionsmodell": 1
+      }
+    },
+    {
+      "url": "https://jinderman.se/ordbok/riktad-emission",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://jinderman.se/ordbok/emissionsinstitut",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissionsinstitut": 1
+      }
+    },
+    {
+      "url": "https://jinderman.se/ordbok/eu-kommissionen",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jinderman.se/portfoljbolag",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 1215,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jinderman.se/ordbok",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissionsmodell": 1
+      }
+    },
+    {
+      "url": "https://jinderman.se/in-english",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 1174,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jinderman.se/pr",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 1917,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "emissioner": 3,
+        "emission": 6,
+        "emittera": 1,
+        "emissionen": 3
+      }
+    },
+    {
+      "url": "https://jinderman.se/kontakt",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 298,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissionsmodell": 1
+      }
+    },
+    {
+      "url": "https://jinderman.se/ordbok/vad-ar-en-revisionsberattelse",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jinderman.se/ordbok/kassaflodesanalys",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jinderman.se/ordbok/affarsanglar",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jinderman.se/ordbok/aktiehandel",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jinderman.se/ordbok/associationsratt",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

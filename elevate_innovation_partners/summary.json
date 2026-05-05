@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.eipfund.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://eipfund.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11577,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "natural": 2,
+    "energy": 11,
+    "air": 4,
+    "carbon": 1,
+    "sustainable": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://eipfund.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1038,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://eipfund.com/shreyas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://eipfund.com/thomas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://eipfund.com/direct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://eipfund.com/portfolio-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://eipfund.com/sridhar",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eipfund.com/jiaxu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eipfund.com/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eipfund.com/blog-index",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 260,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eipfund.com/news-index",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7750,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "air": 3,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://eipfund.com/zachary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eipfund.com/keith",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eipfund.com/rishi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://eipfund.com/partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 539,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "air": 1,
+        "natural": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://eipfund.com/portfolio",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

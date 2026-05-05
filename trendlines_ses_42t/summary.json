@@ -1,0 +1,187 @@
+{
+  "company_url": "https://www.trendlines.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://trendlines.com/"
+  },
+  "translated": 0,
+  "total_word_count": 15755,
+  "env_word_count": 33,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "natural": 6,
+    "environment": 2,
+    "air": 3,
+    "sustainability": 3,
+    "sustainable": 8,
+    "energy": 5,
+    "environmental": 1,
+    "recycling": 1,
+    "solar": 1,
+    "environmentally-friendly": 1,
+    "waste": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://trendlines.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1004,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1,
+        "air": 1,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://trendlines.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 659,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://trendlines.com/investor-relations?_sft_investor-relations-categories=presentations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1215,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://trendlines.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3805,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmental": 1,
+        "air": 1,
+        "recycling": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://trendlines.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 881,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmentally-friendly": 1,
+        "waste": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://trendlines.com/investor-relations?_sft_investor-relations-categories=announcements&_sfm_year=2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 886,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trendlines.com/accessibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 518,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trendlines.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 824,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://trendlines.com/investor-relations?_sft_investor-relations-categories=financial-results",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 855,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trendlines.com/status/exited",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 570,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trendlines.com/investor-relations?_sft_investor-relations-categories=announcements&_sfm_year=2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trendlines.com/how-we-do-it",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 659,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://trendlines.com/home-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1004,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1,
+        "air": 1,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://trendlines.com/news?sf_paged=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 850,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://trendlines.com/news?sf_paged=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 863,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1,
+        "natural": 2
+      }
+    }
+  ]
+}

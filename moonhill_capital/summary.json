@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.moonhill.capital",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://moonhill.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 5737,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "preservation": 1,
+    "energy": 10,
+    "environment": 1,
+    "recycled": 1
+  },
+  "pages": [
+    {
+      "url": "https://moonhill.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://moonhill.capital/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonhill.capital/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 943,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://moonhill.capital/job-board",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonhill.capital/investor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonhill.capital/news?category=trips",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://moonhill.capital/news?category=investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 452,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonhill.capital/news?category=partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonhill.capital/news?category=spaces",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonhill.capital/news?category=articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonhill.capital/news/moonhill-capital-x-one-piece-labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonhill.capital/news/dubai-token-2049",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 674,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://moonhill.capital/news/web3-festival-hong-kong-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 6
+      }
+    },
+    {
+      "url": "https://moonhill.capital/news/eth-denver",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 527,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://moonhill.capital/news/consensus-hong-kong",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 576,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

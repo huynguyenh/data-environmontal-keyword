@@ -1,0 +1,46 @@
+{
+  "company_url": "https://sqbventures.uz",
+  "crawl_status": "partial",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sqbventures.uz/"
+  },
+  "translated": 0,
+  "total_word_count": 1203,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://sqbventures.uz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sqbventures.uz/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sqbventures.uz/hackathon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 880,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "company_url": "https://foresightnews.pro",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "vi",
+  "languages_available": {
+    "zh": "https://foresightnews.pro/"
+  },
+  "translated": 0,
+  "total_word_count": 8886,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "emissions": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://foresightnews.pro/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 586,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/event",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 228,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/mix",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/article/detail/96796",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 256,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/wiki",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 266,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/article/detail/96801",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/news",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1882,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/Notification",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 586,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/block/sol",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/mint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/article/detail/96813",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/cma",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/povs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2904,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "emissions": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://foresightnews.pro/airdropnews",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 858,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foresightnews.pro/block/hk",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

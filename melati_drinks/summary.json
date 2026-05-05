@@ -1,0 +1,193 @@
+{
+  "company_url": "https://www.melatidrinks.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://melatidrinks.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9744,
+  "env_word_count": 74,
+  "env_orientation_raw": "0.76%",
+  "env_hits_breakdown": {
+    "water": 15,
+    "air": 2,
+    "energy": 16,
+    "natural": 15,
+    "preservative-free": 10,
+    "preservatives": 10,
+    "waters": 1,
+    "environmental": 1,
+    "emitting": 1,
+    "preserved": 2,
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://melatidrinks.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 777,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://melatidrinks.com/products/the-gut-home-detox-bundle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1355,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "air": 2,
+        "energy": 6,
+        "natural": 2,
+        "water": 2,
+        "preservative-free": 2,
+        "preservatives": 1
+      }
+    },
+    {
+      "url": "https://melatidrinks.com/products/melati-collection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1140,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "preservatives": 2,
+        "natural": 4,
+        "energy": 3,
+        "water": 3,
+        "preservative-free": 2
+      }
+    },
+    {
+      "url": "https://melatidrinks.com/products/melati-fresh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1140,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "preservatives": 3,
+        "natural": 3,
+        "water": 2,
+        "energy": 1,
+        "preservative-free": 2
+      }
+    },
+    {
+      "url": "https://melatidrinks.com/pages/product-info",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://melatidrinks.com/products/melati-classic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1138,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "preservatives": 3,
+        "natural": 2,
+        "water": 2,
+        "energy": 1,
+        "preservative-free": 2
+      }
+    },
+    {
+      "url": "https://melatidrinks.com/products/1-month-detox-welcome-gift",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1496,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "energy": 5,
+        "water": 2,
+        "preservative-free": 2,
+        "preservatives": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://melatidrinks.com/products/candle-collection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emitting": 1
+      }
+    },
+    {
+      "url": "https://melatidrinks.com/blogs/all-articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://melatidrinks.com/pages/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://melatidrinks.com/customer_authentication/redirect?locale=en&region_country=US",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://melatidrinks.com/collections/drinks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://melatidrinks.com/blogs/recipes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://melatidrinks.com/sitemap_products_1.xml?from=8162641576234&amp;to=9929787638058",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://melatidrinks.com/blogs/health-wellness/exploring-the-origins-and-production-methods-of-tonic-drinks-from-asia-to-your-glass",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 489,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preserved": 1,
+        "preservation": 1,
+        "water": 3
+      }
+    }
+  ]
+}

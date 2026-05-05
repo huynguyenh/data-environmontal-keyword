@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.ally-bridge.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ally-bridge.com/"
+  },
+  "translated": 0,
+  "total_word_count": 26820,
+  "env_word_count": 25,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "natural": 3,
+    "environmental": 1,
+    "water": 1,
+    "contamination": 9,
+    "contaminated": 1,
+    "toxic": 9
+  },
+  "pages": [
+    {
+      "url": "https://ally-bridge.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11504,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 2,
+        "environmental": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://ally-bridge.com/ally-bridge-portfolio-news-ally-bridge-group-expands-early-stage-cancer-solution-portfolio-investment-quantum-surgical",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 606,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ally-bridge.com/ally-bridge-portfolio-news-rapid-micro-biosystems-raises-81m-continue-global-expansion-automated-pharmaceutical-qc-platform-improve-data-integrity-safety-biologics-vaccines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 771,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "contamination": 4
+      }
+    },
+    {
+      "url": "https://ally-bridge.com/cmr-surgical-raises-600-million-series-d-financing-led-softbank-vision-fund-2-co-led-ally-bridge-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ally-bridge.com/ally-bridge-portfolio-news-next-gen-proteomics-company-nautilus-biotechnology-list-nasdaq-merger-arya-sciences-acquisition-corp-iii",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2601,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ally-bridge.com/ally-bridge-portfolio-news-rapid-micro-biosystems-raises-120-million-accelerate-global-expansion-contaminant-testing-platform-pharmaceutical-vaccine-manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1212,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "contamination": 5,
+        "contaminated": 1
+      }
+    },
+    {
+      "url": "https://ally-bridge.com/ally-bridge-portfolio-news-miragen-therapeutics-inc-announces-acquisition-viridian-therapeutics-inc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1521,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ally-bridge.com/promis-neurosciences-strengthens-board-with-appointment-of-slanix-paul-alex-pharm-d-president-and-portfolio-manager-public-equity-of-ally-bridge-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1747,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "toxic": 9
+      }
+    },
+    {
+      "url": "https://ally-bridge.com/aerpio-pharmaceuticals-raises-40-million",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 731,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ally-bridge.com/wuxi-pharmatech-enters-into-definitive-merger-agreement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1322,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ally-bridge.com/solomon-r-guggenheim-foundation-elects-frank-yu-to-the-board-of-trustees",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 597,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ally-bridge.com/ally-bridge-group-announces-key-promotions-and-new-appointment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 703,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ally-bridge.com/ally-bridge-group-leads-pulmonxs-66m-financing-support-commercial-acceleration-zephyr-valve-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 911,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ally-bridge.com/ally-bridge-group-lifetech-scientific-form-china-global-medtech-investment-operating-partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 660,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ally-bridge.com/syapse-announces-68-million-strategic-investment-ally-bridge-group-northpond-ventures-expand-delivery-real-world-evidence-syapses-learning-health-network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 807,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

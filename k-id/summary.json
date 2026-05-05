@@ -1,0 +1,153 @@
+{
+  "company_url": "https://www.k-id.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://k-id.com/",
+    "zh": "https://k-id.com/zh-cn",
+    "ko": "https://k-id.com/ko-kr",
+    "ja": "https://k-id.com/ja-jp"
+  },
+  "translated": 0,
+  "total_word_count": 10459,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "preserving": 1,
+    "preserve": 1,
+    "environments": 1,
+    "waterfall": 4
+  },
+  "pages": [
+    {
+      "url": "https://k-id.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1410,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k-id.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k-id.com/zh-cn/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k-id.com/ko-kr/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 573,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k-id.com/ja-jp/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 577,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k-id.com/zh-cn/about-v2",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k-id.com/ko-kr/about-v2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k-id.com/ja-jp/about-v2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 361,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k-id.com/about-v2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 407,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k-id.com/products/neimo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1008,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://k-id.com/products/agekit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 953,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://k-id.com/products/agekit-plus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 943,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "environments": 1,
+        "waterfall": 4
+      }
+    },
+    {
+      "url": "https://k-id.com/products/agekey",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 963,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k-id.com/products/cdk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1498,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k-id.com/family-connect",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 227,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

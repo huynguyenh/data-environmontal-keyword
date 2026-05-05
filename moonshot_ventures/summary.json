@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.moonshotventures.org",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://moonshotventures.org/"
+  },
+  "translated": 0,
+  "total_word_count": 2551,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.24%",
+  "env_hits_breakdown": {
+    "environmental": 4,
+    "climate": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://moonshotventures.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonshotventures.org/old-home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2175,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environmental": 4,
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://moonshotventures.org/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://moonshotventures.org/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.vemp.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vemp.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 1951,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://vemp.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://vemp.xyz/incubation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vemp.xyz/announcements/node-bootstrapping-event",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 754,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://vemp.xyz/announcements/token-migration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 617,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

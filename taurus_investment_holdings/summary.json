@@ -1,0 +1,152 @@
+{
+  "company_url": "https://www.tiholdings.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.tiholdings.com/"
+  },
+  "translated": 0,
+  "total_word_count": 147,
+  "env_word_count": 6,
+  "env_orientation_raw": "4.08%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "sustainability": 3,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://tiholdings.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tiholdings.com/about-2",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tiholdings.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tiholdings.com/esg",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tiholdings.com/about/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tiholdings.com/whisper-valley-named-sustainable-community-of-the-year-by-green-builder-magazine",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tiholdings.com/austin-eco-development-whisper-valley-bets-big-on-sustainable-suburbs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tiholdings.com/about-the-currency-psychology-of-investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tiholdings.com/when-sustainability-starts-underground",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://tiholdings.com/taurus-taps-industry-veteran-eric-bradley-to-oversee-the-firms-sustainability-initiatives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://tiholdings.com/traditional-developers-shift-focus-to-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://tiholdings.com/building-retrofits-the-key-to-commercial-real-estate-achieving-net-zero-emissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://tiholdings.com/taurus-investment-holdings-and-aegon-asset-management-announce-esg-centric-decarbonization-venture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tiholdings.com/tpg-real-estate-and-taurus-announce-esg-centric-joint-venture-for-development-within-avian-pointe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tiholdings.com/net-zero-isnt-just-good-for-the-environment-its-also-a-value-add-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

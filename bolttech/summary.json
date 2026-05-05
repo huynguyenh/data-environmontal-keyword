@@ -1,0 +1,170 @@
+{
+  "company_url": "https://www.bolttech.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bolttech.io/",
+    "fr": "https://bolttech.io/fr/",
+    "ja": "https://bolttech.io/ja/",
+    "ko": "https://bolttech.io/ko/",
+    "pl": "https://bolttech.io/pl/",
+    "zh": "https://bolttech.io/zh-hant/",
+    "id": "https://bolttech.io/id/",
+    "th": "https://bolttech.io/th/",
+    "vi": "https://bolttech.io/vi/",
+    "pt": "https://bolttech.io/pt-pt/",
+    "es": "https://bolttech.io/es/"
+  },
+  "translated": 0,
+  "total_word_count": 14626,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "sustainability": 5,
+    "eco-friendly": 1,
+    "recycling": 1,
+    "environmental": 2,
+    "sustainable": 2,
+    "waste": 1,
+    "environment": 3
+  },
+  "pages": [
+    {
+      "url": "https://bolttech.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1582,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "eco-friendly": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://bolttech.io/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 805,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "sustainable": 1,
+        "waste": 1,
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bolttech.io/digital-insurance-platform/servicing-ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1204,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bolttech.io/use-cases/insurance-software-for-agents/bolt-essential",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bolttech.io/digital-insurance-platform/claims-portal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1142,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bolttech.io/use-cases/embedded-insurance-mobility-oem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1060,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bolttech.io/use-cases/insurance-software-for-agents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bolttech.io/insurance-enterprise-solutions/product-manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1068,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bolttech.io/digital-insurance-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bolttech.io/use-cases/everyone-else",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 739,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bolttech.io/digital-insurance-platform/customer-engagement-platform-for-insurance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bolttech.io/use-cases/embedded-insurance-device-oem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1004,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bolttech.io/insurance-enterprise-solutions/integrations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 958,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bolttech.io/insurance-enterprise-solutions/insurer-advisory-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1078,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bolttech.io/use-cases/embedded-insurance-for-retailers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1177,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

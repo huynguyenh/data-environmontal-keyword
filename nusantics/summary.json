@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.nusantics.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nusantics.com:443/en"
+  },
+  "translated": 0,
+  "total_word_count": 8786,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "purified": 6,
+    "contaminating": 1,
+    "contaminated": 1,
+    "water": 4,
+    "environment": 1,
+    "contamination": 2,
+    "purification": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://nusantics.com:443/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1382,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nusantics.com:443/products/human-diagnostics/reproductive-health/pathoscan-hrhpv",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 898,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "purified": 2
+      }
+    },
+    {
+      "url": "https://nusantics.com:443/products/human-diagnostics/microbiome",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nusantics.com:443/products/animal-diagnostics/shrimp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "contaminating": 1,
+        "contaminated": 1,
+        "water": 1,
+        "environment": 1,
+        "contamination": 1,
+        "purification": 1
+      }
+    },
+    {
+      "url": "https://nusantics.com:443/products/animal-diagnostics/shrimp/shrimprotect-ahpndems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 716,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "purified": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://nusantics.com:443/products/human-diagnostics/reproductive-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 420,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contamination": 1
+      }
+    },
+    {
+      "url": "https://nusantics.com:443/products/human-diagnostics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nusantics.com:443/products/animal-diagnostics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://nusantics.com:443/products/human-diagnostics/respiratory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 407,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nusantics.com:443/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1382,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nusantics.com:443/paper-publication",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1175,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://nusantics.com:443/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nusantics.com:443/media-coverage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nusantics.com:443/blog",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nusantics.com:443/en/products/human-diagnostics/reproductive-health/pathoscan-hrhpv-lite",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 795,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "purified": 2
+      }
+    }
+  ]
+}

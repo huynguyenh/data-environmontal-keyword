@@ -1,0 +1,140 @@
+{
+  "company_url": "https://koreaomega.co.kr/en",
+  "crawl_status": "success",
+  "pages_crawled": 14,
+  "language_detected": "ko",
+  "languages_available": {
+    "kr": "https://koreaomega.co.kr/en"
+  },
+  "translated": 0,
+  "total_word_count": 6764,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "energy": 2,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://koreaomega.co.kr/en",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koreaomega.co.kr/en/company",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 667,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koreaomega.co.kr/company",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koreaomega.co.kr/kr",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 260,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koreaomega.co.kr/portfolio",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koreaomega.co.kr/en/value",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 1887,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://koreaomega.co.kr/value",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koreaomega.co.kr/en/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1015,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koreaomega.co.kr/en/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 889,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://koreaomega.co.kr/team",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koreaomega.co.kr/kr/company",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koreaomega.co.kr/kr/value",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koreaomega.co.kr/kr/team",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://koreaomega.co.kr/kr/portfolio",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 550,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

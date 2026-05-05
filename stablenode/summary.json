@@ -1,0 +1,81 @@
+{
+  "company_url": "https://www.stablenode.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://stablenode.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 4622,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "energy": 3
+  },
+  "pages": [
+    {
+      "url": "https://stablenode.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://stablenode.xyz/glossary",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stablenode.xyz/post/what-is-polygon-crypto-matic",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 686,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://stablenode.xyz/post/what-is-klaytn",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stablenode.xyz/post/what-is-instadapp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://stablenode.xyz/post/what-is-a-dex",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 727,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stablenode.xyz/post/what-is-an-nft",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.rafflesgroup.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.rafflesgroup.co/",
+    "zh": "https://www.rafflesgroup.co/zh-cn/"
+  },
+  "translated": 0,
+  "total_word_count": 10327,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "preserving": 2,
+    "preservation": 8,
+    "natural": 1,
+    "energy": 1,
+    "environment": 3,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://rafflesgroup.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1177,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "preservation": 2
+      }
+    },
+    {
+      "url": "https://rafflesgroup.co/media-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1553,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://rafflesgroup.co/zh",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesgroup.co/about-rfo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3559,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "preservation": 5
+      }
+    },
+    {
+      "url": "https://rafflesgroup.co/our-capabilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://rafflesgroup.co/rfo-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1307,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://rafflesgroup.co/zh-cn",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesgroup.co/rfo-10th-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 710,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesgroup.co/zh/%e8%90%ac%e6%96%b9%e5%ae%b6%e6%97%8f%e8%be%a6%e5%85%ac%e5%ae%a4%e5%b9%b4%e5%ba%a6%e8%ab%96%e5%a3%87-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://rafflesgroup.co/zh/%e8%90%ac%e6%96%b9%e5%ae%b6%e6%97%8f%e8%be%a6%e5%85%ac%e5%ae%a4%e5%b9%b4%e5%ba%a6%e8%ab%96%e5%a3%87-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 719,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://rafflesgroup.co/zh/annual-forum-2025-the-decade-before-a-century-beyond",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesgroup.co/zh/investment-roundup-jul-22",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesgroup.co/zh/investment-roundup-aug-19",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesgroup.co/zh/investment-roundup-aug-5",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rafflesgroup.co/zh/investment-roundup-jun-24",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

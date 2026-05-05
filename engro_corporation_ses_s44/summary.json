@@ -1,0 +1,186 @@
+{
+  "company_url": "https://www.engro-global.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://engro-global.com/",
+    "zh": "https://engro-global.com/zh/%e9%a6%96%e9%a1%b5/"
+  },
+  "translated": 0,
+  "total_word_count": 3142,
+  "env_word_count": 67,
+  "env_orientation_raw": "2.13%",
+  "env_hits_breakdown": {
+    "sustainability": 22,
+    "environment": 11,
+    "carbon": 8,
+    "emission": 2,
+    "sustainable": 3,
+    "preservation": 1,
+    "eco-friendly": 7,
+    "environmentally-friendly": 1,
+    "energy": 1,
+    "preserving": 1,
+    "water": 10
+  },
+  "pages": [
+    {
+      "url": "https://engro-global.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://engro-global.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emission": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://engro-global.com/vision-mission-and-core-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 2,
+        "preservation": 1,
+        "eco-friendly": 1,
+        "environmentally-friendly": 1
+      }
+    },
+    {
+      "url": "https://engro-global.com/sustainability-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 10
+      }
+    },
+    {
+      "url": "https://engro-global.com/engros-jinan-luang-joint-venture-jv-commissions-its-second-ggbs-production-line",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://engro-global.com/engros-tangshan-tanglong-joint-venture-jv-commissions-its-second-ggbs-production-line",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://engro-global.com/engro-leads-as-the-first-local-cement-player-to-meet-carbon-footprint-standards-of-singapore-environment-councils-green-labelling-scheme",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 138,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://engro-global.com/article-about-engro-published-on-nextinsight-titled-engros-specialty-cement-rides-on-chinas-infrastructure-boom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://engro-global.com/article-about-engro-featured-in-the-edge-magazine-titled-engro-builds-a-green-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://engro-global.com/engro-initiates-the-inaugural-friends-of-building-sustainability-fbs-community-event",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://engro-global.com/friends-of-building-sustainability-fbs-community-goes-green-with-the-carbonneutral-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "carbon": 2,
+        "sustainable": 1,
+        "energy": 1,
+        "emission": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://engro-global.com/about-engro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://engro-global.com/products/specialty-cement-ggbs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "water": 1,
+        "carbon": 2,
+        "eco-friendly": 5,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://engro-global.com/products/microfine-cement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "water": 9,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://engro-global.com/products/portland-cement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

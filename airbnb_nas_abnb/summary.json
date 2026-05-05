@@ -1,0 +1,192 @@
+{
+  "company_url": "https://www.airbnb.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.airbnb.co.za/",
+    "es": "https://es-l.airbnb.com/",
+    "zh": "https://zh.airbnb.com/",
+    "de": "https://de.airbnb.lu/",
+    "it": "https://it.airbnb.ch/",
+    "fr": "https://www.airbnb.lu/",
+    "pt": "https://www.airbnb.pt/",
+    "da": "https://www.airbnb.dk/",
+    "ru": "https://www.airbnb.ru/",
+    "pl": "https://www.airbnb.pl/",
+    "ko": "https://www.airbnb.co.kr/",
+    "cs": "https://www.airbnb.cz/",
+    "hu": "https://www.airbnb.hu/",
+    "el": "https://www.airbnb.gr/",
+    "tr": "https://www.airbnb.com.tr/",
+    "nl": "https://www.airbnb.be/",
+    "sv": "https://www.airbnb.se/",
+    "id": "https://www.airbnb.co.id/",
+    "ms": "https://www.airbnb.com.my/",
+    "ja": "https://www.airbnb.jp/",
+    "is": "https://www.airbnb.is/",
+    "no": "https://www.airbnb.no/",
+    "fi": "https://www.airbnb.fi/",
+    "ga": "https://ga.airbnb.ie/",
+    "ca": "https://www.airbnb.cat/",
+    "hi": "https://hi.airbnb.co.in/",
+    "mr": "https://mr.airbnb.co.in/",
+    "kn": "https://kn.airbnb.co.in/",
+    "mt": "https://mt.airbnb.com.mt/",
+    "tl": "https://www.airbnb.com.ph/",
+    "vi": "https://www.airbnb.com.vn/",
+    "xh": "https://xh.airbnb.co.za/",
+    "zu": "https://zu.airbnb.co.za/",
+    "uk": "https://www.airbnb.com.ua/",
+    "hy": "https://www.airbnb.am/",
+    "az": "https://www.airbnb.az/",
+    "bs": "https://www.airbnb.ba/",
+    "et": "https://www.airbnb.com.ee/",
+    "ro": "https://www.airbnb.com.ro/",
+    "lt": "https://www.airbnb.lt/",
+    "lv": "https://www.airbnb.lv/",
+    "sr": "https://www.airbnb.rs/",
+    "sl": "https://www.airbnb.si/",
+    "ar": "https://ar.airbnb.com/",
+    "bg": "https://bg.airbnb.com/",
+    "he": "https://he.airbnb.com/",
+    "hr": "https://hr.airbnb.com/",
+    "ka": "https://ka.airbnb.com/",
+    "mk": "https://mk.airbnb.com/",
+    "sk": "https://sk.airbnb.com/",
+    "sq": "https://sq.airbnb.com/",
+    "sw": "https://sw.airbnb.com/",
+    "th": "https://th.airbnb.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3703,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://airbnb.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/homes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/co-hosts/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/giftcards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 455,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/experiences",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/host/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 772,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/setup/services/create",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/resources/hosting-services/a/services-standards-requirements-744",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 665,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/resources/hosting-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/resources/hosting-services/t/get-started-as-a-host-90",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/resources/hosting-services/t/make-business-easier-91",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/resources/hosting-services/t/deliver-5-star-hospitality-92",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://airbnb.com/resources/hosting-services/a/how-to-select-and-add-high-quality-photos-715",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 611,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://airbnb.com/resources/hosting-services/a/how-to-create-offerings-that-stand-out-717",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

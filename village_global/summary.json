@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.villageglobal.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://villageglobal.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9175,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "recharge": 1,
+    "carbon": 2,
+    "environment": 2,
+    "air": 1,
+    "natural": 1,
+    "environments": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://villageglobal.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1792,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://villageglobal.com/investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 748,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://villageglobal.com/velocity/village-velocity-x-wes-mckinney",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1202,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://villageglobal.com/brand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://villageglobal.com/code-of-conduct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 502,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://villageglobal.com/network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://villageglobal.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1583,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "natural": 1,
+        "environments": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://villageglobal.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://villageglobal.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://villageglobal.com/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 948,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://villageglobal.com/photo-attribution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://villageglobal.com/submit-startup",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://villageglobal.com/nexus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://villageglobal.com/disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://villageglobal.com/companies/opencover",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

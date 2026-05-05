@@ -1,0 +1,177 @@
+{
+  "company_url": "https://www.nimbushomes.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nimbushomes.com/"
+  },
+  "translated": 0,
+  "total_word_count": 18907,
+  "env_word_count": 25,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "climate": 2,
+    "air": 4,
+    "environment": 7,
+    "environments": 1,
+    "water-based": 2,
+    "environmentally": 1,
+    "water": 2,
+    "environmental": 1,
+    "contamination": 1,
+    "eco-friendly": 1,
+    "preserving": 1,
+    "recycle": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://nimbushomes.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nimbushomes.com/sg/supporting-pages/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 983,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nimbushomes.com/au/supporting-pages-au/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 879,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nimbushomes.com/sg/service-page/steaming-upholstery-cleaning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1393,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://nimbushomes.com/sg/service-page/all-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 752,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://nimbushomes.com/sg/service-page/deep-cleaning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2811,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nimbushomes.com/sg/service-page/house-cleaning-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1957,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "climate": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://nimbushomes.com/sg/service-page/moving-in-and-moving-out-cleaning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2625,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://nimbushomes.com/sg/service-page/house-moving-services",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nimbushomes.com/sg/service-page/mould-removal-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1805,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 2,
+        "water-based": 2,
+        "environmentally": 1,
+        "water": 1,
+        "environmental": 1,
+        "contamination": 1
+      }
+    },
+    {
+      "url": "https://nimbushomes.com/au/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 728,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nimbushomes.com/sg/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1544,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://nimbushomes.com/sg/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1973,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "preserving": 1,
+        "recycle": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://nimbushomes.com/sg/supporting-pages/whatsapp-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nimbushomes.com/au/service-pages-au/airbnb-cleaning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1006,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "company_url": "https://www.2degrees.nz",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://2degrees.nz/"
+  },
+  "translated": 0,
+  "total_word_count": 12535,
+  "env_word_count": 57,
+  "env_orientation_raw": "0.45%",
+  "env_hits_breakdown": {
+    "air": 6,
+    "energy": 6,
+    "sustainability": 10,
+    "environment": 6,
+    "environmental": 3,
+    "sustainable": 7,
+    "carbon": 2,
+    "environmentally": 2,
+    "climate": 3,
+    "eco-friendly": 1,
+    "recycling": 1,
+    "energy-efficient": 3,
+    "waste": 1,
+    "emissions": 6
+  },
+  "pages": [
+    {
+      "url": "https://2degrees.nz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5183,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://2degrees.nz/business/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://2degrees.nz/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 414,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 1,
+        "environmental": 1,
+        "sustainable": 1,
+        "carbon": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://2degrees.nz/media-releases/2degrees-thanks-customers-impacted-by-system-upgrade-with-data-credits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2degrees.nz/media-releases/2degrees-launches-mission-to-replace-wallet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2degrees.nz/media-releases/teaming-up-to-teach-kiwi-kids-about-smartphone-safety",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 941,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2degrees.nz/about-us/sponsorship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2degrees.nz/about-us/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2degrees.nz/about-us/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "climate": 2,
+        "environment": 2,
+        "environmental": 2,
+        "eco-friendly": 1,
+        "environmentally": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://2degrees.nz/about-us/sponsorship/aupiki-super-rugby",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2degrees.nz/about-us/sponsorship/super-network-super-fans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://2degrees.nz/business/about-network-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 587,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://2degrees.nz/business/about/sponsorship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://2degrees.nz/business/about/why-2degrees-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 550,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 3,
+        "recycling": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://2degrees.nz/about-us/care-for-the-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "energy-efficient": 3,
+        "waste": 1,
+        "sustainable": 1,
+        "climate": 1,
+        "carbon": 1,
+        "emissions": 6,
+        "energy": 5,
+        "sustainability": 1
+      }
+    }
+  ]
+}

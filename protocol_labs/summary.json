@@ -1,0 +1,174 @@
+{
+  "company_url": "https://www.protocol.ai",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://protocol.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 27382,
+  "env_word_count": 33,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "solaris": 1,
+    "preserve": 2,
+    "environment": 13,
+    "environments": 4,
+    "climate": 2,
+    "preserving": 2,
+    "energy": 5,
+    "natural": 1,
+    "solar": 1,
+    "emission": 1,
+    "preservative": 1
+  },
+  "pages": [
+    {
+      "url": "https://protocol.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 281,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://protocol.ai/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 941,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solaris": 1
+      }
+    },
+    {
+      "url": "https://protocol.ai/blog",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 579,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://protocol.ai/join",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://protocol.ai/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://protocol.ai/work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 359,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://protocol.ai/404",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://protocol.ai/rss.xml",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://protocol.ai/blog/announcing-juan-benet-podcast-max-hodak",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://protocol.ai/blog/pl-genesis-hackathon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 800,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://protocol.ai/blog/labweek-web3-returns",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://protocol.ai/blog/the-transformative-power-of-neurotechnology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5644,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "preserving": 1,
+        "energy": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://protocol.ai/blog/introducing-protocol-labs-venture-studio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1761,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://protocol.ai/blog/bit-robot-and-the-future-of-embodied-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8441,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "environment": 11,
+        "energy": 2,
+        "solar": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://protocol.ai/blog/data-sovereignty-in-a-privacy-first-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7084,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "preservative": 1,
+        "preserving": 1,
+        "energy": 1
+      }
+    }
+  ]
+}

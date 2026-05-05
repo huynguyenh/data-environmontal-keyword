@@ -1,0 +1,207 @@
+{
+  "company_url": "https://www.urbanetic.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://urbanetic.io/"
+  },
+  "translated": 0,
+  "total_word_count": 5590,
+  "env_word_count": 95,
+  "env_orientation_raw": "1.70%",
+  "env_hits_breakdown": {
+    "sustainable": 22,
+    "environmental": 17,
+    "sustainability": 14,
+    "environment": 18,
+    "energy": 6,
+    "pollution": 2,
+    "waste": 2,
+    "environmentally": 1,
+    "environments": 2,
+    "carbon": 5,
+    "natural": 1,
+    "ecologies": 1,
+    "conservation": 2,
+    "emission": 2
+  },
+  "pages": [
+    {
+      "url": "https://urbanetic.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 461,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 1,
+        "sustainability": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://urbanetic.io/mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 607,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environment": 6,
+        "sustainable": 5,
+        "environmental": 1,
+        "sustainability": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://urbanetic.io/post/urban-sustainability-and-the-city-as-a-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 698,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "environmental": 3,
+        "pollution": 1,
+        "waste": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://urbanetic.io/post/simulation-driven-planning-for-development-of-economically-feasible-sustainable-cities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1180,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 10,
+        "sustainability": 3,
+        "pollution": 1,
+        "waste": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://urbanetic.io/post/urbanetic-shares-its-technology-to-shape-phnom-penh-as-a-sustainable-city-by-2030",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "environments": 1,
+        "environment": 5,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://urbanetic.io/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://urbanetic.io/exploring-camden",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://urbanetic.io/news-and-views",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 151,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://urbanetic.io/infrafab",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://urbanetic.io/koh-pich-walkthrough",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://urbanetic.io/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainability": 1,
+        "environmental": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://urbanetic.io/north-melbourne-preview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environments": 1,
+        "environment": 1,
+        "sustainability": 1,
+        "ecologies": 1
+      }
+    },
+    {
+      "url": "https://urbanetic.io/petaling-jaya",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://urbanetic.io/putrajaya-green-city",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "conservation": 2,
+        "carbon": 3,
+        "emission": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://urbanetic.io/parametric-visualisation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 228,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

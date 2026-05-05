@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.lysto.gg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lysto.gg:443/"
+  },
+  "translated": 0,
+  "total_word_count": 18860,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environment": 8,
+    "natural": 6,
+    "environments": 3
+  },
+  "pages": [
+    {
+      "url": "https://lysto.gg:443/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1532,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://lysto.gg:443/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 111,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lysto.gg:443/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 964,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://lysto.gg:443/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1132,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lysto.gg:443/self-hosted-px-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1571,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lysto.gg:443/mobile-playtesting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2022,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 5,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://lysto.gg:443/switch-to-lysto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 914,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://lysto.gg:443/concept-testing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1260,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://lysto.gg:443/lysto-care",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lysto.gg:443/player-interviews-fgd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1813,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lysto.gg:443/security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1298,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://lysto.gg:443/game-surveys",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1689,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lysto.gg:443/longitudinal-playtesting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1220,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lysto.gg:443/pc-playtesting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1527,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://lysto.gg:443/ai-playtest-analysis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1364,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

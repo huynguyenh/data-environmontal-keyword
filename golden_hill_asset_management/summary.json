@@ -1,0 +1,79 @@
+{
+  "company_url": "https://gham.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gham.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 1812,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "preservation": 1,
+    "sustainable": 2,
+    "environment": 1,
+    "climate": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://gham.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gham.com.sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://gham.com.sg/our-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gham.com.sg/market-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gham.com.sg/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://gham.com.sg/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

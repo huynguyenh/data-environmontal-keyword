@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.enlightvc.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://en.enlightvc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12129,
+  "env_word_count": 76,
+  "env_orientation_raw": "0.63%",
+  "env_hits_breakdown": {
+    "water": 12,
+    "sustainability": 12,
+    "climate": 18,
+    "carbon": 4,
+    "emissions": 6,
+    "energy": 10,
+    "recycled": 4,
+    "energy-efficient": 2,
+    "waste": 2,
+    "eco-friendly": 2,
+    "purification": 2,
+    "pollution": 2
+  },
+  "pages": [
+    {
+      "url": "https://en.enlightvc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1574,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 3
+      }
+    },
+    {
+      "url": "https://en.enlightvc.com/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1370,
+      "env_hits_count": 70,
+      "env_hits_breakdown": {
+        "sustainability": 12,
+        "climate": 18,
+        "carbon": 4,
+        "emissions": 6,
+        "energy": 10,
+        "recycled": 4,
+        "energy-efficient": 2,
+        "waste": 2,
+        "eco-friendly": 2,
+        "water": 6,
+        "purification": 2,
+        "pollution": 2
+      }
+    },
+    {
+      "url": "https://en.enlightvc.com/v1about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6016,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://en.enlightvc.com/34",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://en.enlightvc.com/logout.cm?back_url=Lw%3D%3D",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://en.enlightvc.com/notice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://en.enlightvc.com/people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://en.enlightvc.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://en.enlightvc.com/?redirect=no",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1574,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 3
+      }
+    },
+    {
+      "url": "https://en.enlightvc.com/vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://en.enlightvc.com/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://en.enlightvc.com/v1index",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://en.enlightvc.com/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://en.enlightvc.com/v1contact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://en.enlightvc.com/v1fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

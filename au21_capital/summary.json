@@ -1,0 +1,84 @@
+{
+  "company_url": "https://www.au21.capital",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://au21.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 984,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://au21.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://au21.capital/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://au21.capital/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://au21.capital/portfolio-999",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://au21.capital/what-we-do-bedford",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://au21.capital/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://au21.capital/new-gallery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 653,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://au21.capital/landing-bedford",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

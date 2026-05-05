@@ -1,0 +1,237 @@
+{
+  "company_url": "https://www.japanenergyfund-ventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.japanenergyfund-ventures.com/",
+    "ja": "https://www.japanenergyfund-ventures.com/ja"
+  },
+  "translated": 0,
+  "total_word_count": 7672,
+  "env_word_count": 334,
+  "env_orientation_raw": "4.35%",
+  "env_hits_breakdown": {
+    "energy": 229,
+    "climate": 27,
+    "sustainability": 5,
+    "solar": 5,
+    "carbon": 29,
+    "sustainable": 13,
+    "environment": 4,
+    "natural": 4,
+    "emissions": 9,
+    "emission-intensive": 2,
+    "environmentally": 2,
+    "environmental": 1,
+    "conservation": 1,
+    "ecological": 1,
+    "energy-efficient": 1,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://japanenergyfund-ventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 411,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "energy": 12,
+        "climate": 5
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/jcc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "energy": 19,
+        "sustainability": 2,
+        "solar": 1,
+        "carbon": 2,
+        "sustainable": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "energy": 15,
+        "environment": 1,
+        "carbon": 2,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 417,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 5,
+        "carbon": 2,
+        "solar": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 413,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "energy": 26,
+        "carbon": 3,
+        "sustainable": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "energy": 22,
+        "sustainability": 1,
+        "emission-intensive": 1,
+        "emissions": 2,
+        "environmentally": 1,
+        "sustainable": 2,
+        "carbon": 2,
+        "climate": 1,
+        "environmental": 1,
+        "conservation": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/fellowship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "climate": 7
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/compliance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/revalue-press-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 875,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "energy": 13,
+        "carbon": 13,
+        "climate": 4,
+        "emissions": 4,
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/sense-press-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 420,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "energy": 12,
+        "solar": 1,
+        "sustainability": 1,
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/cleantech-press-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 876,
+      "env_hits_count": 45,
+      "env_hits_breakdown": {
+        "energy": 31,
+        "sustainable": 3,
+        "environment": 1,
+        "natural": 1,
+        "solar": 1,
+        "carbon": 4,
+        "emission-intensive": 1,
+        "emissions": 1,
+        "environmentally": 1,
+        "energy-efficient": 1
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/equilibrium-press-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 880,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "energy": 32,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/ambri-press-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 517,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "energy": 16,
+        "air": 1,
+        "solar": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/leap-press-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 553,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "energy": 19,
+        "climate": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://japanenergyfund-ventures.com/smtb-press-release",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "sustainable": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "company_url": "https://www.spurcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.bowrivercapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11664,
+  "env_word_count": 57,
+  "env_orientation_raw": "0.49%",
+  "env_hits_breakdown": {
+    "environmental": 3,
+    "air": 2,
+    "wastewater": 5,
+    "energy": 27,
+    "solar": 4,
+    "environments": 3,
+    "watershed": 2,
+    "natural": 1,
+    "sustainability": 4,
+    "sustainable": 2,
+    "eco-friendly": 2,
+    "environment": 1,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://bowrivercapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 326,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bowrivercapital.com/private-credit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 555,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bowrivercapital.com/private-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2598,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "air": 2,
+        "wastewater": 5,
+        "energy": 9,
+        "solar": 1,
+        "environments": 1,
+        "watershed": 1
+      }
+    },
+    {
+      "url": "https://bowrivercapital.com/rodeo-region",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 306,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://bowrivercapital.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bowrivercapital.com/asset-based-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bowrivercapital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 520,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bowrivercapital.com/venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bowrivercapital.com/csr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 790,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bowrivercapital.com/software-growth-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1675,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bowrivercapital.com/real-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bowrivercapital.com/news-article/bow-river-capital-expands-nextedge-its-telecommunications-services-platform-with-acquisitions-of-tachyon-and-spectrum-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 901,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://bowrivercapital.com/news-article/bow-river-capital-completes-sale-of-veregy-an-award-winning-energy-efficiency-solutions-provider",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 502,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "solar": 1,
+        "eco-friendly": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bowrivercapital.com/news-article/titan-grove-completes-sale-of-modus-a-leading-provider-of-5g-infrastructure-services-to-bow-river-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1002,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "watershed": 1,
+        "environmental": 1,
+        "sustainability": 1,
+        "environments": 1,
+        "sustainable": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://bowrivercapital.com/news-article/veregy-bow-river-capitals-national-energy-services-company-expands-services-and-geographic-reach-with-additional-acquisitions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "water": 1,
+        "eco-friendly": 1,
+        "solar": 1
+      }
+    }
+  ]
+}

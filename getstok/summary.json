@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.getstok.com",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "id",
+  "languages_available": {
+    "en": "https://getstok.com/"
+  },
+  "translated": 0,
+  "total_word_count": 923,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://getstok.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getstok.com/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getstok.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getstok.com/financing",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 586,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getstok.com/faq",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://getstok.com/faq?open=registration",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

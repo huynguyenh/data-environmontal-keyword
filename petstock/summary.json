@@ -1,0 +1,205 @@
+{
+  "company_url": "https://www.petstock.com.au",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://petstock.com.au/"
+  },
+  "translated": 0,
+  "total_word_count": 7328,
+  "env_word_count": 77,
+  "env_orientation_raw": "1.05%",
+  "env_hits_breakdown": {
+    "water": 9,
+    "sustainability": 7,
+    "recyclability": 1,
+    "environmental": 12,
+    "emissions": 3,
+    "energy": 6,
+    "sustainable": 5,
+    "solar": 3,
+    "recycling": 5,
+    "environment": 5,
+    "recycled": 3,
+    "recycle": 1,
+    "recyclable": 1,
+    "waste": 3,
+    "environmentally": 1,
+    "air": 2,
+    "climate": 1,
+    "carbon": 1,
+    "environments": 1,
+    "natural": 7
+  },
+  "pages": [
+    {
+      "url": "https://petstock.com.au/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://petstock.com.au/pages/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 912,
+      "env_hits_count": 51,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "recyclability": 1,
+        "environmental": 3,
+        "emissions": 3,
+        "energy": 6,
+        "sustainable": 5,
+        "solar": 3,
+        "recycling": 5,
+        "environment": 1,
+        "recycled": 3,
+        "recycle": 1,
+        "recyclable": 1,
+        "waste": 3,
+        "environmentally": 1,
+        "air": 1,
+        "climate": 1,
+        "carbon": 1,
+        "water": 5
+      }
+    },
+    {
+      "url": "https://petstock.com.au/pages/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://petstock.com.au/pages/about-petstock-vet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 942,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "water": 1,
+        "air": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://petstock.com.au/pages/about-adoption-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://petstock.com.au/pages/buddy-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://petstock.com.au/products/hills-prescription-diet-derm-complete-environmental-food-sensitivities-dry-dog-food-10-8-kg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://petstock.com.au/products/hills-prescription-diet-derm-complete-environmental-food-sensitivities-dry-dog-food-10-8-kg-variant-100000053496",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://petstock.com.au/products/hills-prescription-diet-derm-complete-environmental-food-sensitivities-dry-dog-food-10-8-kg-variant-100000053495",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://petstock.com.au/products/hills-prescription-diet-derm-complete-environmental-food-sensitivities-wet-dog-food-370g",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://petstock.com.au/products/hills-prescription-diet-derm-complete-environmental-food-sensitivities-wet-dog-food-370g-variant-100000053493",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://petstock.com.au/products/wombaroo-impact-colostrum-100g",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://petstock.com.au/products/wombaroo-impact-colostrum-100g-variant-100000025261",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://petstock.com.au/products/black-dog-cow-ears-dog-treats-variant-122916000016",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://petstock.com.au/collections/fish",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    }
+  ]
+}

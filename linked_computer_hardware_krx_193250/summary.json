@@ -1,0 +1,144 @@
+{
+  "company_url": "https://www.linkedseoul.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "ko": "https://www.linkedseoul.com",
+    "zh": "https://www.linkedseoul.com/?lang=zh-hans",
+    "en": "https://www.linkedseoul.com/?lang=en"
+  },
+  "translated": 0,
+  "total_word_count": 4734,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://linkedseoul.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 207,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/ethic",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/about",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/ethic?lang=zh-hans",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 207,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/ethic?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://linkedseoul.com/about?lang=zh-hans",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/about?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 872,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/?lang=en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/mobile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/?lang=zh-hans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 207,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/pr?uid=331&mod=document",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/vr",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 247,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/notice?uid=340&mod=document",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/pr",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 549,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linkedseoul.com/pr?uid=335&mod=document",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

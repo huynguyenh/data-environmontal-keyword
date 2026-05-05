@@ -1,0 +1,244 @@
+{
+  "company_url": "https://www.wohhup.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wohhup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 21209,
+  "env_word_count": 176,
+  "env_orientation_raw": "0.83%",
+  "env_hits_breakdown": {
+    "environment": 27,
+    "air": 3,
+    "waterplace": 1,
+    "water": 19,
+    "environmental": 29,
+    "sustainable": 12,
+    "energy": 24,
+    "sustainability": 13,
+    "conservation": 7,
+    "conserve": 1,
+    "carbon": 11,
+    "emissions": 3,
+    "natural": 3,
+    "pollution": 5,
+    "environmentally": 3,
+    "recycle": 2,
+    "solar": 6,
+    "pollutants": 2,
+    "wastes": 1,
+    "waterways": 1,
+    "waste": 1,
+    "wastage": 1,
+    "preserved": 1
+  },
+  "pages": [
+    {
+      "url": "https://wohhup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3886,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "air": 1,
+        "waterplace": 1,
+        "water": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://wohhup.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 657,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 4,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://wohhup.com/about/awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10901,
+      "env_hits_count": 39,
+      "env_hits_breakdown": {
+        "water": 12,
+        "energy": 12,
+        "sustainability": 1,
+        "environmental": 9,
+        "sustainable": 1,
+        "conservation": 1,
+        "environment": 2,
+        "conserve": 1
+      }
+    },
+    {
+      "url": "https://wohhup.com/about/group-structure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wohhup.com/environmental",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 41,
+      "env_hits_breakdown": {
+        "environmental": 4,
+        "carbon": 5,
+        "sustainable": 4,
+        "sustainability": 4,
+        "environment": 3,
+        "emissions": 1,
+        "conservation": 3,
+        "natural": 1,
+        "pollution": 2,
+        "environmentally": 1,
+        "recycle": 1,
+        "energy": 6,
+        "solar": 3,
+        "water": 1,
+        "air": 1,
+        "pollutants": 1
+      }
+    },
+    {
+      "url": "https://wohhup.com/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "sustainable": 2,
+        "sustainability": 1,
+        "environment": 1,
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://wohhup.com/about/corporate-structure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 145,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wohhup.com/woh-hups-commitment-to-corporate-social-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://wohhup.com/lta-annual-safety-health-and-environmental-award-convention-asac-2021",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "environment": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://wohhup.com/bca-built-environment-transformation-award-2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "sustainability": 1,
+        "wastes": 1
+      }
+    },
+    {
+      "url": "https://wohhup.com/redefining-woh-hup-core-values-that-inspire",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wohhup.com/esg/social",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1989,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "environmental": 2,
+        "water": 2,
+        "sustainability": 2,
+        "waterways": 1
+      }
+    },
+    {
+      "url": "https://wohhup.com/esg/environmental",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 41,
+      "env_hits_breakdown": {
+        "environmental": 4,
+        "carbon": 5,
+        "sustainable": 4,
+        "sustainability": 4,
+        "environment": 3,
+        "emissions": 1,
+        "conservation": 3,
+        "natural": 1,
+        "pollution": 2,
+        "environmentally": 1,
+        "recycle": 1,
+        "energy": 6,
+        "solar": 3,
+        "water": 1,
+        "air": 1,
+        "pollutants": 1
+      }
+    },
+    {
+      "url": "https://wohhup.com/project/shangri-la-service-apartments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wohhup.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 933,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "environmental": 3,
+        "pollution": 1,
+        "wastage": 1,
+        "natural": 1,
+        "environment": 1,
+        "preserved": 1
+      }
+    }
+  ]
+}

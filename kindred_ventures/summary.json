@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.kindredventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kindredventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8008,
+  "env_word_count": 33,
+  "env_orientation_raw": "0.41%",
+  "env_hits_breakdown": {
+    "climate": 12,
+    "sustainable": 1,
+    "environment": 13,
+    "recycled": 1,
+    "recycling": 1,
+    "environmental": 1,
+    "watershed": 1,
+    "air": 2,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://kindredventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1737,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "climate": 8,
+        "sustainable": 1,
+        "environment": 6,
+        "recycled": 1,
+        "recycling": 1,
+        "environmental": 1,
+        "watershed": 1,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://kindredventures.com/mission/advancing-human-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kindredventures.com/mission/ai-new-computing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kindredventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kindredventures.com/mission/securing-life-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://kindredventures.com/mission/productivity-efficiency",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kindredventures.com/mission/creativity-expression",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kindredventures.com/mission/collaboration-commerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 263,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kindredventures.com/about/steve-jang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kindredventures.com/about/kanyi-maqubela",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kindredventures.com/research?_sft_mission=advancing-human-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kindredventures.com/portfolio?_sft_mission=advancing-human-health",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1294,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://kindredventures.com/research?_sft_mission=ai-new-computing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kindredventures.com/portfolio?_sft_mission=productivity-efficiency",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1259,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environment": 3,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://kindredventures.com/research?_sft_mission=collaboration-commerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 77,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

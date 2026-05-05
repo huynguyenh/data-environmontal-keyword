@@ -1,0 +1,183 @@
+{
+  "company_url": "https://www.aquanow.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aquanow.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10757,
+  "env_word_count": 35,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "sustainability": 2,
+    "environmental": 6,
+    "ecological": 2,
+    "energy": 4,
+    "carbon": 1,
+    "emitted": 1,
+    "emissions": 3,
+    "climate": 1,
+    "environment": 2,
+    "environmentally": 1,
+    "sustainable": 3,
+    "natural": 1,
+    "externalities": 2,
+    "watershed": 1,
+    "environments": 2,
+    "preserving": 1,
+    "eco-friendly": 1,
+    "waters": 1
+  },
+  "pages": [
+    {
+      "url": "https://aquanow.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 414,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aquanow.com/company/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aquanow.com/news-insights/crypto-and-esg-lets-make-a-splash",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2130,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environmental": 3,
+        "ecological": 2,
+        "energy": 2,
+        "carbon": 1,
+        "emitted": 1,
+        "emissions": 3,
+        "climate": 1,
+        "environment": 1,
+        "environmentally": 1,
+        "sustainable": 3,
+        "natural": 1,
+        "externalities": 2
+      }
+    },
+    {
+      "url": "https://aquanow.com/news-insights/decoding-the-genius-act-the-impact-on-digital-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1013,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "watershed": 1,
+        "environments": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://aquanow.com/news-insights/digitaldives-lets-talk-about-n-f-ts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1985,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environmental": 3,
+        "sustainability": 1,
+        "eco-friendly": 1,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://aquanow.com/news-insights/how-should-investors-think-about-risk-and-return-in-digital-asset-markets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 219,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aquanow.com/infrastructure/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://aquanow.com/products/hold",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 438,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aquanow.com/products/pay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aquanow.com/products/trade",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 454,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aquanow.com/products/send",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 446,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aquanow.com/company/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aquanow.com/aquanow-ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 318,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aquanow.com/developer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://aquanow.com/news-insights/emirates-nbd-enters-the-digital-asset-space-offering-crypto-on-the-liv-x-app",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 664,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "company_url": "https://www.agrocorp.com.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://agrocorp.com.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 10683,
+  "env_word_count": 256,
+  "env_orientation_raw": "2.40%",
+  "env_hits_breakdown": {
+    "sustainable": 59,
+    "fertilisers": 5,
+    "sustainability": 56,
+    "environmental": 26,
+    "conserve": 1,
+    "environment": 23,
+    "environmentally": 7,
+    "preservation": 4,
+    "environmentally-conscious": 2,
+    "water": 14,
+    "conservation": 11,
+    "waterways": 1,
+    "climate": 7,
+    "emission": 2,
+    "emissions": 5,
+    "carbon": 7,
+    "erosion": 2,
+    "landscaping": 1,
+    "fertiliser": 1,
+    "natural": 1,
+    "energy": 10,
+    "eco-friendly": 2,
+    "solar": 5,
+    "conserving": 1,
+    "watershed": 1,
+    "watersurplusdelta": 1,
+    "eroded": 1
+  },
+  "pages": [
+    {
+      "url": "https://agrocorp.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 805,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 5
+      }
+    },
+    {
+      "url": "https://agrocorp.com.sg/about-us-agrocorp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 569,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "fertilisers": 1
+      }
+    },
+    {
+      "url": "https://agrocorp.com.sg/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1408,
+      "env_hits_count": 61,
+      "env_hits_breakdown": {
+        "sustainability": 20,
+        "environmental": 9,
+        "conserve": 1,
+        "environment": 3,
+        "sustainable": 22,
+        "fertilisers": 2,
+        "environmentally": 2,
+        "preservation": 2
+      }
+    },
+    {
+      "url": "https://agrocorp.com.sg/corporate-social-responsibility-csr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 888,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environmentally-conscious": 2,
+        "water": 3,
+        "preservation": 2,
+        "conservation": 3,
+        "waterways": 1,
+        "environment": 4,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://agrocorp.com.sg/sustainability/sustainable-business-practices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 926,
+      "env_hits_count": 47,
+      "env_hits_breakdown": {
+        "sustainable": 9,
+        "environmental": 9,
+        "sustainability": 23,
+        "emission": 2,
+        "emissions": 2,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://agrocorp.com.sg/csr-agrocorp-celebrates-world-environment-day",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "environment": 8,
+        "erosion": 1,
+        "landscaping": 1,
+        "carbon": 1,
+        "climate": 2,
+        "sustainability": 3,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://agrocorp.com.sg/sustainable-pulse-farming-on-the-canadian-prairie",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 754,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "sustainable": 10,
+        "carbon": 4,
+        "emissions": 3,
+        "environmentally": 2,
+        "climate": 3,
+        "fertilisers": 2,
+        "sustainability": 1,
+        "fertiliser": 1,
+        "environmental": 1,
+        "water": 5,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://agrocorp.com.sg/agrocorp-receives-usd-50m-sustainable-borrowing-base-facility-from-fmo-and-rabobank-to-enhance-food-supply-chains-in-developing-markets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1348,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "sustainable": 8,
+        "sustainability": 4,
+        "natural": 1,
+        "environmentally": 1,
+        "energy": 1,
+        "water": 1,
+        "environmental": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://agrocorp.com.sg/corporate-social-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2146,
+      "env_hits_count": 47,
+      "env_hits_breakdown": {
+        "eco-friendly": 2,
+        "environmental": 4,
+        "environmentally": 2,
+        "solar": 5,
+        "energy": 7,
+        "sustainable": 2,
+        "conservation": 8,
+        "environment": 2,
+        "sustainability": 4,
+        "conserving": 1,
+        "climate": 1,
+        "water": 5,
+        "watershed": 1,
+        "watersurplusdelta": 1,
+        "erosion": 1,
+        "eroded": 1
+      }
+    },
+    {
+      "url": "https://agrocorp.com.sg/products",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://agrocorp.com.sg/hr-agrocorp-international",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1329,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 4,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://agrocorp.com.sg/2f535c2ba19b5be2",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://agrocorp.com.sg/united-states-of-america",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://agrocorp.com.sg/our-locations/australia",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

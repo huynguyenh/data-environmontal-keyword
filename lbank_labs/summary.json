@@ -1,0 +1,112 @@
+{
+  "company_url": "https://www.lbanklabs.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lbanklabs.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10402,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "sustainable": 4,
+    "sustainability": 1,
+    "preserve": 1,
+    "ecological": 1,
+    "water": 1,
+    "environments": 1,
+    "environmental": 1,
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://lbanklabs.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbanklabs.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 507,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://lbanklabs.com/submit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbanklabs.com/fof",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbanklabs.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbanklabs.com/talent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://lbanklabs.com/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lbanklabs.com/blogs/renaissance-of-bitcoin-scaling-v-runes-protocol",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4786,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://lbanklabs.com/blogs/top-10-trending-memecoins-of-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3777,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "ecological": 1,
+        "water": 1,
+        "environments": 1,
+        "environmental": 1,
+        "conservation": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

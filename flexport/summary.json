@@ -1,0 +1,183 @@
+{
+  "company_url": "https://www.flexport.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.flexport.com/",
+    "zh": "https://tw.flexport.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3250,
+  "env_word_count": 56,
+  "env_orientation_raw": "1.72%",
+  "env_hits_breakdown": {
+    "air": 8,
+    "environment": 3,
+    "climate": 3,
+    "waste": 1,
+    "sustainability": 9,
+    "emissions": 21,
+    "environmental": 1,
+    "carbon": 6,
+    "energy": 2,
+    "sustainable": 1,
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://flexport.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 746,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "air": 5,
+        "environment": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://flexport.com/company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 923,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "air": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://flexport.com/emissions-calculator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 219,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "emissions": 12,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://flexport.com/resources/product-tutorials/emissions-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexport.com/webinars/supply-chain-emissions-and-cost-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://flexport.com/webinars/liberation-day-tariffs-and-trade-impacts-what-we-know-and-where-we-go-from",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexport.com/webinars/measuring-sustainability-efforts-in-global-supply-chains",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://flexport.com/webinars/flexport-platform-sustainability-demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://flexport.com/webinars/scenario-planning-the-political-and-economical-impact-on-global-supply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexport.com/webinars/the-state-of-trade-global-trade-and-the-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://flexport.com/glossary/federal-maritime-commission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 181,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://flexport.com/glossary/responsible-supervision-and-control",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 420,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexport.com/logistics/demo-emissions-analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexport.com/eguides/dlc-2022-09-ebook-sustainability-download1c",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "emissions": 2,
+        "climate": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://flexport.com/logistics/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "emissions": 6,
+        "carbon": 5,
+        "sustainability": 1,
+        "air": 1,
+        "sustainable": 1,
+        "conservation": 1
+      }
+    }
+  ]
+}

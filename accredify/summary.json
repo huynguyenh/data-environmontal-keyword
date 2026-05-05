@@ -1,0 +1,168 @@
+{
+  "company_url": "https://www.accredify.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://accredify.io/"
+  },
+  "translated": 0,
+  "total_word_count": 17750,
+  "env_word_count": 153,
+  "env_orientation_raw": "0.86%",
+  "env_hits_breakdown": {
+    "environment": 20,
+    "water": 119,
+    "preserve": 1,
+    "preserves": 1,
+    "sustainability": 1,
+    "waste": 1,
+    "wastage": 1,
+    "environments": 7,
+    "air": 1,
+    "wasting": 1
+  },
+  "pages": [
+    {
+      "url": "https://accredify.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accredify.io/about-accredify",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 696,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://accredify.io/press-release/press-release-thalassa-consulting-and-accredify-assisting-nsw-department-of-planning-and-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2948,
+      "env_hits_count": 134,
+      "env_hits_breakdown": {
+        "environment": 15,
+        "water": 119
+      }
+    },
+    {
+      "url": "https://accredify.io/other-industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 726,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accredify.io/accredify-aws",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accredify.io/verify",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accredify.io/document-generation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1210,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "preserves": 1,
+        "sustainability": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://accredify.io/education",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1357,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accredify.io/partner-programme",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2060,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accredify.io/multi-standard-flexibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 774,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "wastage": 1,
+        "environments": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://accredify.io/public-sector",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1912,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://accredify.io/security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1319,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environments": 4,
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://accredify.io/analytics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 703,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accredify.io/verifiable-documents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accredify.io/pilot-programme",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1801,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wasting": 1
+      }
+    }
+  ]
+}

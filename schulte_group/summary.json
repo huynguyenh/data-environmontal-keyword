@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.schultegroup.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.schultegroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7285,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "eco-friendly": 2,
+    "emissions": 4,
+    "environment": 1,
+    "waterway": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://schultegroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1343,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "eco-friendly": 2,
+        "emissions": 4
+      }
+    },
+    {
+      "url": "https://schultegroup.com/bs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 414,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://schultegroup.com/?page_id=75",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://schultegroup.com/bs/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://schultegroup.com/bs/company/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 500,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://schultegroup.com/bs/company/structure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://schultegroup.com/bs/company/history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1534,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterway": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://schultegroup.com/registration-five-star-event-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 478,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://schultegroup.com/fmemailverification/email-verification",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://schultegroup.com/form-maker/preview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 250,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://schultegroup.com/bs/business-lines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://schultegroup.com/bs/business-lines/ship-owning",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://schultegroup.com/bs/business-lines/bs-offshore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://schultegroup.com/bs/business-lines/pools",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://schultegroup.com/bs/our-fleet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

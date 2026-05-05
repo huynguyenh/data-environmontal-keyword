@@ -1,0 +1,191 @@
+{
+  "company_url": "https://www.abelco.se",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "sv",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 7240,
+  "env_word_count": 71,
+  "env_orientation_raw": "0.98%",
+  "env_hits_breakdown": {
+    "emissionen": 27,
+    "emissionsvolymen": 4,
+    "emission": 22,
+    "emissionsgaranter": 1,
+    "emissionsvolym": 1,
+    "emissions": 2,
+    "emissionsinstitut": 3,
+    "emissioner": 1,
+    "emissionsvillkor": 2,
+    "emitteras": 5,
+    "emissionskostnader": 2,
+    "emissionskursen": 1
+  },
+  "pages": [
+    {
+      "url": "https://abelco.se/",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://abelco.se/mission-vision",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-garanterar-30-av-nyemissionen-i-quickbit-eu-ab-publ-ersatts-med-15-miljoner-to",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 544,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "emissionen": 3,
+        "emissionsvolymen": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-investment-group-ab-publ-beslut-om-sakerstalld-foretradesemission-om-cirka-122-msek",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 700,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "emissionsgaranter": 1,
+        "emissionsvolym": 1,
+        "emissions": 1,
+        "emissionsvolymen": 1,
+        "emissionsinstitut": 1,
+        "emissioner": 1
+      }
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-investment-group-ab-publ-foretradesemission-overtecknad-med-teckningsgrad-om-124",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 459,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "emissionen": 1,
+        "emissionsvolymen": 2,
+        "emissions": 1,
+        "emissionsinstitut": 2
+      }
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-investment-group-ab-publ-genomfor-kvittningsemission-och-ger-ut-vederlagsfria-teckningsoptioner-till-samtliga-aktieagare",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 939,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "emission": 6,
+        "emissionsvillkor": 1,
+        "emitteras": 2,
+        "emissionen": 5
+      }
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-investment-group-ab-publ-genomfor-kvittningsemission-och-ger-ut-vederlagsfria-teckningsoptioner-till-samtliga-aktieagare-2",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 859,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "emission": 5,
+        "emissionsvillkor": 1,
+        "emitteras": 2,
+        "emissionen": 4
+      }
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-investment-group-ab-publ-genomfor-riktad-nyemission",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 454,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "emissionen": 6
+      }
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-investment-group-ab-publ-genomfor-riktad-nyemission-2",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "emissionskostnader": 2,
+        "emissionen": 6
+      }
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-investment-group-ab-publ-offentliggorande-av-memorandum-infor-foretradesemission",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-investment-group-ab-publ-starker-kassan-genom-riktad-nyemission",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "emitteras": 1,
+        "emissionskursen": 1,
+        "emissionen": 2,
+        "emission": 2
+      }
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-investment-group-abs-publ-dotterbolag-tbs-group-ab-kvittar-reversfordringar-om-153-msek-mot-aktier-i-real-holdings-nyemission",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 746,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-investment-group-abs-publ-kvittningsemission-avseende-ytterligare-forvarv-i-quickbit-eu-ab-publ-registrerad",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-investment-group-abs-publ-portfoljbolag-hotel-insider-plc-starker-forsaljningsteamet-och-erhaller-ytterligare-500-000-kr-i-pagaende-emission",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 669,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "emission": 3
+      }
+    },
+    {
+      "url": "https://abelco.se/artiklar/abelco-investment-groups-portfoljbolag-rightbridge-ventures-genomfor-en-riktad-emission-mot-strategisk-e-sports-investerare",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "emission": 3
+      }
+    }
+  ]
+}

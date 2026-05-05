@@ -1,0 +1,48 @@
+{
+  "company_url": "https://www.jbfg.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "ko",
+  "languages_available": {
+    "ko": "https://jbfg.com/ko/main.do"
+  },
+  "translated": 0,
+  "total_word_count": 103,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://jbfg.com/ko/main.do",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jbfg.com/ko/about/campus.do",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jbfg.com/ko/esg/achievements/evaluation.do",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jbfg.com/ko/about/ceo.do",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

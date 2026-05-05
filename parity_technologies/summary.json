@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.parity.io",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://parity.io/"
+  },
+  "translated": 0,
+  "total_word_count": 17182,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "natural": 4,
+    "environments": 2,
+    "environment": 6,
+    "energy": 1,
+    "emissions": 2,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://parity.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 683,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://parity.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 683,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://parity.io/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 762,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://parity.io/culture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://parity.io/bug-bounty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2620,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parity.io/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parity.io/applicant-notice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1544,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parity.io/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parity.io/blog/js-blockdeep",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 458,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://parity.io/blog/refining-polkadots-economic-architecture-issuance-DOT-DAP-and-network-adjustments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 819,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "emissions": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://parity.io/blog/decentralization-and-the-evolution-of-financial-systems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1796,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://parity.io/blog/polkadot-protocol-builders-program-advanced-developer-training-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 808,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parity.io/blog/JAM-demystified-explainer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2835,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://parity.io/blog/JAM-experience",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1190,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://parity.io/blog/agile-coretime-pricing-model",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1919,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

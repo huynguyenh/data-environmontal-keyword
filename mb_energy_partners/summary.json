@@ -1,0 +1,121 @@
+{
+  "company_url": "https://www.mbenergypartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mbenergypartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2710,
+  "env_word_count": 83,
+  "env_orientation_raw": "3.06%",
+  "env_hits_breakdown": {
+    "energy": 69,
+    "solar": 7,
+    "sustainable": 2,
+    "environmentally": 1,
+    "environmental": 2,
+    "recycling": 2
+  },
+  "pages": [
+    {
+      "url": "https://mbenergypartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "energy": 12,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://mbenergypartners.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 678,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "energy": 28,
+        "sustainable": 2,
+        "environmentally": 1,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://mbenergypartners.com/our-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://mbenergypartners.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 174,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "recycling": 2,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://mbenergypartners.com/criteria",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 690,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 9,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://mbenergypartners.com/partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 13
+      }
+    },
+    {
+      "url": "https://mbenergypartners.com/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mbenergypartners.com/hello-world?replytocom=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mbenergypartners.com/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

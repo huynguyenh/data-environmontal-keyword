@@ -1,0 +1,177 @@
+{
+  "company_url": "https://www.scb.co.th",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "th",
+  "languages_available": {
+    "th": "https://scb.co.th/th/home"
+  },
+  "translated": 0,
+  "total_word_count": 9289,
+  "env_word_count": 34,
+  "env_orientation_raw": "0.37%",
+  "env_hits_breakdown": {
+    "sustainability": 18,
+    "environmental": 3,
+    "energy": 4,
+    "waste": 3,
+    "sustainable": 6
+  },
+  "pages": [
+    {
+      "url": "https://scb.co.th/th/home",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/board-of-director/dr-lackana-leelayouthayotin",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/awards-rankings",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 3890,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "sustainability": 3,
+        "energy": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/board-of-director/apisak-tantivorawong",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/affiliates-financial-business-group",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scb.co.th/th/about-us",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 4170,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "energy": 2,
+        "waste": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/board-of-director/dr-pasu-decharin",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/board-of-director/dr-thaweesak-koanantakool",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/board-of-director/kris-chantanotoke",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/board-of-director/kullaya-t",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/board-of-director/mr-arthid-nanthawithaya",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/board-of-director/mr-chakkrit-parapuntakul",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/board-of-director/mr-chaovalit-ekabut",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/board-of-director/mr-kan-trakulhoon",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://scb.co.th/th/about-us/board-of-director/mr-prasan-chuaphanich",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 154,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    }
+  ]
+}

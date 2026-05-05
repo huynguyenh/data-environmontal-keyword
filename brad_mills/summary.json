@@ -1,0 +1,181 @@
+{
+  "company_url": "https://www.bradmills.ca",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bradmills.ca/"
+  },
+  "translated": 0,
+  "total_word_count": 64514,
+  "env_word_count": 42,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "environment": 5,
+    "energy": 12,
+    "natural": 8,
+    "toxic": 8,
+    "erode": 1,
+    "emissions": 1,
+    "wasting": 1,
+    "wasteful": 1,
+    "toxicity": 1,
+    "waste": 1,
+    "wasted": 1,
+    "air": 1,
+    "waters": 1
+  },
+  "pages": [
+    {
+      "url": "https://bradmills.ca/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 974,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bradmills.ca/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bradmills.ca/podcast/the-ethical-dilemmas-of-ai-and-crypto-a-critical-examination-with-liron-shapira",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bradmills.ca/podcast/thinking-clearly-about-the-banking-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 999,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bradmills.ca/podcast/how-much-does-the-public-know-about-bitcoin-with-esther-vlessing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 498,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bradmills.ca/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bradmills.ca/podcast",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2105,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bradmills.ca/podcast/jameson-lopp-adam-back-austin-alexander-on-bitcoins-evolution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17027,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "environment": 1,
+        "energy": 2,
+        "toxic": 6,
+        "erode": 1,
+        "emissions": 1,
+        "wasting": 1
+      }
+    },
+    {
+      "url": "https://bradmills.ca/podcast/fear-of-the-fed-is-bitcoin-threatened-by-policy-with-lyn-alden-and-joseph-wang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20263,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "wasteful": 1,
+        "energy": 3,
+        "natural": 1,
+        "toxic": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bradmills.ca/podcast/bank-failures-crypto-contagion-bitcoin-culture-with-david-bailey",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 494,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://bradmills.ca/podcast/bitcoin-is-the-perfect-and-only-money-with-alex-stanczyk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19510,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "waste": 1,
+        "wasted": 1,
+        "natural": 4,
+        "toxic": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://bradmills.ca/podcast/the-mechanics-of-qe-and-banking-solvency-with-former-fed-employee-joseph-wang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://bradmills.ca/podcast/john-carvalho-on-bitcoins-role-in-web-decentralization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 726,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bradmills.ca/investment-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bradmills.ca/podcast/can-bitcoin-thrive-in-the-ai-centric-future-with-nic-gregory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

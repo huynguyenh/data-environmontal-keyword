@@ -1,0 +1,58 @@
+{
+  "company_url": "https://www.enablingfuture.com",
+  "crawl_status": "partial",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://enablingfuture.com/"
+  },
+  "translated": 0,
+  "total_word_count": 457,
+  "env_word_count": 5,
+  "env_orientation_raw": "1.09%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "sustainable": 2,
+    "waste": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://enablingfuture.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 417,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainable": 2,
+        "waste": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://enablingfuture.com/sitemap_pages_1.xml?from=104984346897&amp;to=104984346897",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://enablingfuture.com/sitemap_collections_1.xml?from=427211030801&amp;to=427211030801",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://enablingfuture.com/blogs/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

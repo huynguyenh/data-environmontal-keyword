@@ -1,0 +1,94 @@
+{
+  "company_url": "https://www.brevanhoward.com",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://brevanhoward.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12946,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "sustainable": 4,
+    "sustainability": 2,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://brevanhoward.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 596,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brevanhoward.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1162,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://brevanhoward.com/notices",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8532,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 3,
+        "sustainability": 2,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://brevanhoward.com/culture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 523,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://brevanhoward.com/bh-digital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brevanhoward.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brevanhoward.com/documents/RTS28_BH_2017.csv",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brevanhoward.com/documents/BHAM-RTS-28-Annual-Disclosure-Report-2018-CSV-Format.csv",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "company_url": "https://oup.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://oup.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 19036,
+  "env_word_count": 9,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "climate": 2,
+    "environment": 3,
+    "environments": 1,
+    "energy": 1,
+    "natural": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://oup.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 890,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://oup.vc/founders-blog-about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 812,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oup.vc/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 962,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://oup.vc/partner-institutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 597,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oup.vc/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 808,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oup.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 575,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oup.vc/team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oup.vc/founders-blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oup.vc/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oup.vc/page-not-found",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 522,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oup.vc/newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 514,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oup.vc/founders-blog/interview-with-janelle-molloy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3036,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oup.vc/founders-blog/interview-with-ka-yee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2738,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oup.vc/founders-blog/interview-with-ramille-shah-caralynn-nowinski-collens",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3648,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 2,
+        "energy": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://oup.vc/founders-blog/interview-with-lyndsey-linke",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2862,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

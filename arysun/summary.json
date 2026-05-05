@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.arysun.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://www.arysun.com/",
+    "en": "https://www.arysun.com/en"
+  },
+  "translated": 0,
+  "total_word_count": 2000,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "solar": 2,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://arysun.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://arysun.com/daftar",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arysun.com/karir",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://arysun.com/sertifikasi",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arysun.com/promo",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arysun.com/program-referral",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arysun.com/promospesial",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arysun.com/uob",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arysun.com/promokhusus",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 163,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arysun.com/copy-of-form-leads",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arysun.com/cimbniaga",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arysun.com/cicilan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arysun.com/voucher",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arysun.com/bca",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://arysun.com/bni",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

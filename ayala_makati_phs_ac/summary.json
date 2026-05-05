@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.ayala.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ayala.com/"
+  },
+  "translated": 0,
+  "total_word_count": 988,
+  "env_word_count": 19,
+  "env_orientation_raw": "1.92%",
+  "env_hits_breakdown": {
+    "sustainable": 4,
+    "sustainability": 11,
+    "environment": 1,
+    "environmental": 1,
+    "waste": 2
+  },
+  "pages": [
+    {
+      "url": "https://ayala.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 816,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 6,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://ayala.com/sustainability",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 2,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ayala.com/ayala-corporation-is-asias-most-sustainable-company-of-the-year",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ayala.com/ayala-signs-landmark-sustainability-linked-credit-facilities-with-mufg-sun-life",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ayala.com/ayala-joins-global-alliance-for-sustainability-standards-and-integrated-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ayala.com/ayalas-new-sustainability-chief-energized-by-esgs-role-in-propelling-philippine-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ayala.com/ayala-businesses-top-performers-in-environmental-action",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://ayala.com/ayala-led-logistics-group-ramps-up-sustainable-waste-management-across-the-country",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://ayala.com/ayalas-health-and-logistics-arms-partner-for-responsible-medical-waste-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://ayala.com/ayala-supports-global-call-to-align-sustainability-disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ayala.com/ayala-core-businesses-consistently-cited-in-london-based-index-series-for-strong-esg-practice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ayala.com/ayala-group-commits-to-a-climate-resilient-future-via-sustainable-businesses",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 10,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ayala.com/ayala-ceo-on-the-heightened-responsibility-of-businesses-in-the-covid-19-crisis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ayala.com/the-silver-lining-to-a-global-crisis-ayala-weighs-in-on-positive-impacts-of-covid-19-pandemic-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ayala.com/ayala-corporation-bags-the-silver-at-the-2019-asia-sustainability-reporting-awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "company_url": "https://strive.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://strive.com/"
+  },
+  "translated": 0,
+  "total_word_count": 19310,
+  "env_word_count": 175,
+  "env_orientation_raw": "0.91%",
+  "env_hits_breakdown": {
+    "emissions": 18,
+    "environmental": 7,
+    "eroded": 1,
+    "natural": 6,
+    "energy": 62,
+    "conservation": 1,
+    "climate": 63,
+    "waters": 1,
+    "sustainability": 2,
+    "carbon": 5,
+    "sustainable": 3,
+    "water": 1,
+    "solar": 1,
+    "environment": 1,
+    "environmentalists": 2,
+    "salvage": 1
+  },
+  "pages": [
+    {
+      "url": "https://strive.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 867,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://strive.com/401k",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 926,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://strive.com/corporate-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1582,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://strive.com/story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 707,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "eroded": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://strive.com/article/strive_merger_resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1705,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://strive.com/direct-indexing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://strive.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://strive.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1918,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://strive.com/article/smart_money._simplified_podcast_episode_45__stakeholders_vs_shareholders_the_politicalization_within_esg_with_matt_cole",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 433,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "conservation": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://strive.com/article/common_sense_with_dr._ben_carson_the_trouble_with_esg__investing_with_justin_danhof",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://strive.com/article/positive_alternative_to_esg_investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://strive.com/article/the_esg_backlash",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://strive.com/social-media-disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://strive.com/resource-center",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7086,
+      "env_hits_count": 100,
+      "env_hits_breakdown": {
+        "emissions": 2,
+        "climate": 26,
+        "waters": 1,
+        "energy": 56,
+        "sustainability": 2,
+        "carbon": 3,
+        "sustainable": 1,
+        "natural": 5,
+        "water": 1,
+        "solar": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://strive.com/article/shareholder_proposals_targeting_net_zero_emissions__white_paper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2438,
+      "env_hits_count": 62,
+      "env_hits_breakdown": {
+        "emissions": 14,
+        "climate": 37,
+        "environmental": 2,
+        "environment": 1,
+        "carbon": 2,
+        "environmentalists": 2,
+        "salvage": 1,
+        "energy": 1,
+        "sustainable": 2
+      }
+    }
+  ]
+}

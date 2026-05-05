@@ -1,0 +1,4 @@
+ReadyVentures INVESTED COMPANIES Warning :  mysqli::__construct(): (HY000/1045): Access denied for user 'readyventuresadm'@'sitea-web516.eigbox.net' (using password: YES) in /hermes/bosnacweb06/bosnacweb06az/b93/nf.readyventurescomsg/public_html/ready_ventures/invested_companies.php on line 17 Warning :  mysqli::prepare(): Couldn't fetch mysqli in /hermes/bosnacweb06/bosnacweb06az/b93/nf.readyventurescomsg/public_html/ready_ventures/invested_companies.php on line 19 Fatal error :  Uncaught Error: Call to a member function execute() on bool in /hermes/bosnacweb06/bosnacweb06az/b93/nf.readyventurescomsg/public_html/ready_ventures/invested_companies.php:20
+Stack trace:
+#0 {main}
+  thrown in /hermes/bosnacweb06/bosnacweb06az/b93/nf.readyventurescomsg/public_html/ready_ventures/invested_companies.php on line 20

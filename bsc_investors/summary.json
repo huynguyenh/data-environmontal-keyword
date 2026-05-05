@@ -1,0 +1,53 @@
+{
+  "company_url": "https://bscinvestors.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 2386,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "preservation": 2,
+    "landscaping": 1,
+    "sustainability": 1,
+    "environment": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://bscinvestors.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://bscinvestors.com/projects.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1612,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "landscaping": 1,
+        "sustainability": 1,
+        "environment": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://bscinvestors.com/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preservation": 1
+      }
+    }
+  ]
+}

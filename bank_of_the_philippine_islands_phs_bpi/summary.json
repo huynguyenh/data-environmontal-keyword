@@ -1,0 +1,267 @@
+{
+  "company_url": "https://www.bpi.com.ph",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bpi.com.ph/"
+  },
+  "translated": 0,
+  "total_word_count": 40061,
+  "env_word_count": 692,
+  "env_orientation_raw": "1.73%",
+  "env_hits_breakdown": {
+    "sustainability": 316,
+    "sustainable": 208,
+    "environmental": 41,
+    "environment": 22,
+    "climate": 12,
+    "preservation": 3,
+    "carbon": 6,
+    "solar": 6,
+    "recycled": 1,
+    "energy": 44,
+    "environmentally": 2,
+    "eco-friendly": 4,
+    "water": 8,
+    "recyclable": 2,
+    "waste": 3,
+    "recycling": 4,
+    "wastewater": 2,
+    "pollution": 4,
+    "natural": 1,
+    "emissions": 1,
+    "emission": 1,
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://bpi.com.ph/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 700,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "sustainable": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3444,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "sustainable": 5,
+        "environment": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/content/bpi/ph/en/about-bpi/governance/data-privacy.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3295,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "sustainable": 4,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/sustainability/agenda",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3134,
+      "env_hits_count": 128,
+      "env_hits_breakdown": {
+        "sustainability": 74,
+        "sustainable": 26,
+        "environment": 3,
+        "environmental": 12,
+        "preservation": 1,
+        "carbon": 4,
+        "solar": 1,
+        "recycled": 1,
+        "energy": 1,
+        "environmentally": 1,
+        "climate": 4
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2101,
+      "env_hits_count": 37,
+      "env_hits_breakdown": {
+        "sustainability": 16,
+        "sustainable": 7,
+        "environment": 1,
+        "energy": 4,
+        "eco-friendly": 1,
+        "water": 1,
+        "recyclable": 1,
+        "waste": 1,
+        "recycling": 2,
+        "carbon": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/sustainability/funding-framework",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1138,
+      "env_hits_count": 40,
+      "env_hits_breakdown": {
+        "sustainable": 16,
+        "sustainability": 20,
+        "environment": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/branch-atm-and-cam-locator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1032,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "sustainable": 4,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/news?tab=Press_releases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2101,
+      "env_hits_count": 37,
+      "env_hits_breakdown": {
+        "sustainability": 16,
+        "sustainable": 7,
+        "environment": 1,
+        "energy": 4,
+        "eco-friendly": 1,
+        "water": 1,
+        "recyclable": 1,
+        "waste": 1,
+        "recycling": 2,
+        "carbon": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/sustainability/products-and-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3883,
+      "env_hits_count": 117,
+      "env_hits_breakdown": {
+        "sustainability": 22,
+        "sustainable": 42,
+        "environment": 2,
+        "energy": 19,
+        "environmental": 8,
+        "water": 4,
+        "wastewater": 2,
+        "pollution": 4,
+        "climate": 4,
+        "waste": 1,
+        "natural": 1,
+        "eco-friendly": 2,
+        "solar": 5,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/governance/financial-consumer-protection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1180,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "sustainable": 4,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/overview/awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8955,
+      "env_hits_count": 130,
+      "env_hits_breakdown": {
+        "sustainability": 40,
+        "sustainable": 62,
+        "environment": 2,
+        "emission": 1,
+        "climate": 2,
+        "environmental": 5,
+        "energy": 15,
+        "conservation": 1,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1310,
+      "env_hits_count": 61,
+      "env_hits_breakdown": {
+        "sustainability": 29,
+        "sustainable": 14,
+        "environment": 3,
+        "environmental": 10,
+        "preservation": 2,
+        "climate": 1,
+        "environmentally": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "sustainable": 4,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/subsidiaries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 705,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "sustainable": 4,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bpi.com.ph/about-bpi/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6334,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "sustainability": 23,
+        "sustainable": 6,
+        "environment": 1
+      }
+    }
+  ]
+}

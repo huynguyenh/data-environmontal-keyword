@@ -1,0 +1,213 @@
+{
+  "company_url": "https://www.swatmobility.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.swatmobility.com/",
+    "ja": "https://www.swatmobility.com/jp",
+    "th": "https://www.swatmobility.com/th"
+  },
+  "translated": 0,
+  "total_word_count": 8305,
+  "env_word_count": 183,
+  "env_orientation_raw": "2.20%",
+  "env_hits_breakdown": {
+    "sustainability": 77,
+    "sustainable": 27,
+    "environmental": 20,
+    "carbon": 12,
+    "emissions": 28,
+    "environment": 3,
+    "preserving": 2,
+    "air": 2,
+    "pollution": 2,
+    "preservation": 2,
+    "climate": 2,
+    "emission": 2,
+    "environmentally": 4
+  },
+  "pages": [
+    {
+      "url": "https://swatmobility.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2497,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 5
+      }
+    },
+    {
+      "url": "https://swatmobility.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 729,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environmental": 2,
+        "sustainability": 3,
+        "carbon": 2,
+        "emissions": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://swatmobility.com/jp/about-us",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swatmobility.com/th/about-us",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swatmobility.com/jp/jp/about-us",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swatmobility.com/th/jp/about-us",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swatmobility.com/jp/jp/solutions/sustainability",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://swatmobility.com/th/jp/solutions/sustainability",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://swatmobility.com/jp/solutions/sustainability",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://swatmobility.com/jp/blogs/mobility-the-next-driver-of-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1174,
+      "env_hits_count": 37,
+      "env_hits_breakdown": {
+        "sustainability": 12,
+        "environmental": 2,
+        "sustainable": 9,
+        "emissions": 7,
+        "preserving": 1,
+        "air": 1,
+        "pollution": 1,
+        "preservation": 1,
+        "climate": 1,
+        "carbon": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://swatmobility.com/th/blogs/mobility-the-next-driver-of-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1184,
+      "env_hits_count": 37,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "environmental": 2,
+        "sustainable": 10,
+        "emissions": 7,
+        "preserving": 1,
+        "air": 1,
+        "pollution": 1,
+        "preservation": 1,
+        "climate": 1,
+        "carbon": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://swatmobility.com/jp/blogs/navigating-logistics-sustainability-the-role-of-route-and-load-optimisation-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 680,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "emissions": 6,
+        "environmental": 6,
+        "sustainable": 1,
+        "carbon": 4,
+        "environmentally": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://swatmobility.com/th/blogs/navigating-logistics-sustainability-the-role-of-route-and-load-optimisation-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 692,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "sustainability": 12,
+        "emissions": 6,
+        "environmental": 6,
+        "sustainable": 2,
+        "carbon": 4,
+        "environmentally": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://swatmobility.com/categories/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainability": 14,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://swatmobility.com/jp/categories/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 5
+      }
+    }
+  ]
+}

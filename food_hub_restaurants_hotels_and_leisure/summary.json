@@ -1,0 +1,182 @@
+{
+  "company_url": "https://www.foodhub.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://foodhub.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 13986,
+  "env_word_count": 42,
+  "env_orientation_raw": "0.30%",
+  "env_hits_breakdown": {
+    "nước": 24,
+    "thiên nhiên": 1,
+    "tự nhiên": 5,
+    "phân bón": 5,
+    "bảo vệ": 3,
+    "môi trường": 1,
+    "khí hậu": 2,
+    "năng lượng": 1
+  },
+  "pages": [
+    {
+      "url": "https://foodhub.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1740,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://foodhub.vn/gio-lua-lon-que-300gr",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 750,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "thiên nhiên": 1,
+        "tự nhiên": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://foodhub.vn/ga-xao-nam-350gr-4-nguoi-an",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1024,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "phân bón": 1
+      }
+    },
+    {
+      "url": "https://foodhub.vn/san-hap-dua-vibafood-450g",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 660,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foodhub.vn/ga-kho-gung-nghe-4-nguoi-an-500gr",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1001,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "phân bón": 1,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://foodhub.vn/be-xao-can-toi-3-4-nguoi-an",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 975,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "phân bón": 1,
+        "tự nhiên": 1,
+        "nước": 4
+      }
+    },
+    {
+      "url": "https://foodhub.vn/dui-ga-nuong-xa-xiu-350g",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1007,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "tự nhiên": 2,
+        "bảo vệ": 2
+      }
+    },
+    {
+      "url": "https://foodhub.vn/collection/ram-le",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foodhub.vn/thit-bo-cuon-la-lot-1012-chiec-4-nguoi-an",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1287,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "phân bón": 1,
+        "tự nhiên": 1,
+        "khí hậu": 2,
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://foodhub.vn/dua-hau-sai-gon-qua-3kg",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 713,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "năng lượng": 1,
+        "nước": 4
+      }
+    },
+    {
+      "url": "https://foodhub.vn/rau-muong-thai-eco-tui-400gr",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 892,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "phân bón": 1,
+        "bảo vệ": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://foodhub.vn/tin-tuc/loai-thit-nao-co-ham-luong-cholesterol-thap",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 689,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://foodhub.vn/trung-tam-tro-giup",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 938,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://foodhub.vn/suon-heo-sot-me-set-nguyen-lieu-500g",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 981,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://foodhub.vn/thit-ba-chi-lon-rang-chay-canh-350gr",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 998,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    }
+  ]
+}

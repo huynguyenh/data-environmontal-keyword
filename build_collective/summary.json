@@ -1,0 +1,196 @@
+{
+  "company_url": "https://www.buildc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://buildc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 19847,
+  "env_word_count": 93,
+  "env_orientation_raw": "0.47%",
+  "env_hits_breakdown": {
+    "carbon": 16,
+    "energy": 19,
+    "waste": 3,
+    "preserve": 3,
+    "emissions": 4,
+    "water-cooling": 1,
+    "climate": 20,
+    "solarcity": 1,
+    "recycled": 1,
+    "sustainability": 7,
+    "solar": 3,
+    "natural": 3,
+    "sustainable": 6,
+    "solar-powered": 6
+  },
+  "pages": [
+    {
+      "url": "https://buildc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1457,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "carbon": 9,
+        "energy": 3,
+        "waste": 3,
+        "preserve": 3,
+        "emissions": 3
+      }
+    },
+    {
+      "url": "https://buildc.com/the-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1183,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://buildc.com/newsroom/mantle-is-3d-printing-manufacturing-tooling",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water-cooling": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://buildc.com/newsroom/the-lightship-l1-is-a-caravan-built-for-evs-that-can-also-power-your-home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://buildc.com/the-builders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solarcity": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://buildc.com/newsroom/former-iphone-leader-joins-arm-to-bring-more-chips-into-your-life",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://buildc.com/newsroom/tony-fadell-is-trying-to-build-the-ipod-of-crypto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://buildc.com/newsroom/lex-and-tony-talk",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://buildc.com/newsroom/tony-fadell-wants-to-disrupt-silicon-valley",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 322,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://buildc.com/newsroom/menlo-micro-switches-on-an-opportunity-for-its-tech-to-be-in-every-device-you-touch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://buildc.com/newsroom/impossible-foods-has-a-big-new-offering-in-the-works-filet-mignon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://buildc.com/newsroom/lumafield-raises-35m-announces-speedy-updates-to-its-affordable-desktop-ct-scanner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://buildc.com/the-book",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2169,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "climate": 1,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://buildc.com/newsroom/in-one-fell-swoop-sweep-bristles-up-73-million-in-coatue-led-series-b-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainability": 1,
+        "emissions": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://buildc.com/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11835,
+      "env_hits_count": 51,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "climate": 9,
+        "solar": 3,
+        "energy": 12,
+        "natural": 3,
+        "sustainable": 6,
+        "solar-powered": 6,
+        "carbon": 6
+      }
+    }
+  ]
+}

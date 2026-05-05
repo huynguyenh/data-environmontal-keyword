@@ -1,0 +1,200 @@
+{
+  "company_url": "https://www.eifo.dk",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "da",
+  "languages_available": {
+    "da": "https://eifo.dk/",
+    "en": "https://eifo.dk/en"
+  },
+  "translated": 0,
+  "total_word_count": 11391,
+  "env_word_count": 176,
+  "env_orientation_raw": "1.55%",
+  "env_hits_breakdown": {
+    "environmental": 84,
+    "energy": 11,
+    "sustainable": 21,
+    "emissions": 2,
+    "water": 1,
+    "solarlab": 7,
+    "solar": 1,
+    "climate": 10,
+    "sustainability": 11,
+    "emission": 1,
+    "environment": 4,
+    "carbon": 12,
+    "air": 2,
+    "erosion": 1,
+    "natural": 6,
+    "fertiliser": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://eifo.dk/",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eifo.dk/vores-arbejde/esg",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eifo.dk/vores-arbejde/esg/eifos-tilgang-til-esg",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 691,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eifo.dk/vores-arbejde/esg/esg-proces-for-eksportforretninger-i-kategori-a-og-b",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 502,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eifo.dk/vores-arbejde/esg/esg-rapportering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2035,
+      "env_hits_count": 36,
+      "env_hits_breakdown": {
+        "environmental": 31,
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://eifo.dk/videnshub/give-steel-bringer-staal-og-social-impact-ud-paa-markederne",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 811,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eifo.dk/en/our-work/special-schemes/green-accelerator-grants-for-sustainable-export-projects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "emissions": 1,
+        "energy": 1,
+        "water": 1,
+        "solarlab": 7,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://eifo.dk/en/our-work/transparency-about-eifos-activities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eifo.dk/en/our-work/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://eifo.dk/en/our-work/esg/eifo-s-approach-to-esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 768,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "sustainable": 3,
+        "climate": 2,
+        "sustainability": 3,
+        "emission": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://eifo.dk/en/our-work/esg/esg-process-for-category-a-and-b-export-transactions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 544,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environmental": 9
+      }
+    },
+    {
+      "url": "https://eifo.dk/en/our-work/esg/esg-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2028,
+      "env_hits_count": 39,
+      "env_hits_breakdown": {
+        "environmental": 33,
+        "sustainability": 1,
+        "energy": 5
+      }
+    },
+    {
+      "url": "https://eifo.dk/en/knowledge-hub/rock-flour-company-raises-61m-seed-round-to-accelerate-global-carbon-removal-and-sustainable-agriculture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1264,
+      "env_hits_count": 36,
+      "env_hits_breakdown": {
+        "carbon": 11,
+        "climate": 5,
+        "air": 2,
+        "sustainable": 6,
+        "sustainability": 3,
+        "erosion": 1,
+        "natural": 6,
+        "fertiliser": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://eifo.dk/en/knowledge-hub/startup-to-address-sustainability-and-supply-issues-in-the-chocolate-industry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1210,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "sustainable": 8,
+        "environment": 1,
+        "waste": 1,
+        "environmental": 5,
+        "climate": 3,
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://eifo.dk/en/about-us/the-organisation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

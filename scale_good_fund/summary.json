@@ -1,0 +1,86 @@
+{
+  "company_url": "https://www.scalegood.ca",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://scalegood.ca/"
+  },
+  "translated": 0,
+  "total_word_count": 3475,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.60%",
+  "env_hits_breakdown": {
+    "environmental": 5,
+    "energy": 4,
+    "waste": 2,
+    "recycling": 2,
+    "environment": 6,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://scalegood.ca/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalegood.ca/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1139,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "energy": 2,
+        "waste": 1,
+        "recycling": 1,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://scalegood.ca/about-us-social-impact-venture-capital-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1139,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "energy": 2,
+        "waste": 1,
+        "recycling": 1,
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://scalegood.ca/why-choose-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalegood.ca/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://scalegood.ca/fundamentals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environmental": 1
+      }
+    }
+  ]
+}

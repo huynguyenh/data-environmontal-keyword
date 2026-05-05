@@ -1,0 +1,151 @@
+{
+  "company_url": "https://www.aretecapital.xyz",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aretecapital.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 14253,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "natural": 2,
+    "environments": 2,
+    "preserving": 1,
+    "environment": 5
+  },
+  "pages": [
+    {
+      "url": "https://aretecapital.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aretecapital.xyz/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aretecapital.xyz/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aretecapital.xyz/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aretecapital.xyz/blog",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aretecapital.xyz/posts?author=659e3d3ca404d02800c34ff4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aretecapital.xyz/posts?author=659e4aacfb03562bebc62a88",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aretecapital.xyz/posts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aretecapital.xyz/home-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aretecapital.xyz/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aretecapital.xyz/portfolio-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 214,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aretecapital.xyz/home-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aretecapital.xyz/posts/intents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3686,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://aretecapital.xyz/posts/realworld-asset-thesis-tradmarkets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3977,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "natural": 1,
+        "preserving": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://aretecapital.xyz/posts/optimistic-rollups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3735,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 4
+      }
+    }
+  ]
+}

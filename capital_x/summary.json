@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.capitalx.com.mx",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "es",
+  "languages_available": {
+    "es": "https://capitalx.com.mx/"
+  },
+  "translated": 0,
+  "total_word_count": 1686,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://capitalx.com.mx/",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 865,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalx.com.mx/onboarding",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalx.com.mx/information-security-policy",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalx.com.mx/une",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalx.com.mx/info@capitalx.com.mx",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capitalx.com.mx/aplicable-regulations",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

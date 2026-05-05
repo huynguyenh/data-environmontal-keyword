@@ -1,0 +1,182 @@
+{
+  "company_url": "https://www.beex.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://beex.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 6703,
+  "env_word_count": 33,
+  "env_orientation_raw": "0.49%",
+  "env_hits_breakdown": {
+    "emissions": 1,
+    "ecologist": 1,
+    "climate": 1,
+    "energy": 4,
+    "environments": 7,
+    "solar": 3,
+    "water": 5,
+    "environmental": 3,
+    "environment": 6,
+    "waters": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://beex.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emissions": 1,
+        "ecologist": 1
+      }
+    },
+    {
+      "url": "https://beex.sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://beex.sg/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environments": 1,
+        "solar": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://beex.sg/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beex.sg/sambal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beex.sg/betta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beex.sg/a-ikanbilis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environmental": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://beex.sg/in-the-press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "solar": 2,
+        "water": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://beex.sg/software-terms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beex.sg/blogs/levels-of-autonomy-in-uuvs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1797,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "environment": 2,
+        "environmental": 2,
+        "water": 3
+      }
+    },
+    {
+      "url": "https://beex.sg/in-the-press/beex-and-elwave-strategic-partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 540,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "waters": 1,
+        "environment": 2,
+        "natural": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://beex.sg/in-the-press/beex-raises-the-tide-8-figure-series-a-fuels-global-push-in-autonomous-underwater-vehicles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 435,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beex.sg/in-the-press/singapores-beex-secures-landmark-defense-acquisition-contract-signaling-strong-growth-ahead",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://beex.sg/in-the-press/singapores-beex-secures-landmark-defense-acquisition-contract-signaling-strong-growth-ahead/%20",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 343,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://beex.sg/in-the-press/BeeX-Raises-the-Tide-8-Figure-Series-A-Fuels-Global-Push-in-Autonomous-Underwater-Vehicles%20",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 435,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

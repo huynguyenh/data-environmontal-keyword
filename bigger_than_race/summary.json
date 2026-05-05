@@ -1,0 +1,108 @@
+{
+  "company_url": "https://biggerthanrace.com",
+  "crawl_status": "success",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://biggerthanrace.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13062,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://biggerthanrace.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1065,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biggerthanrace.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1048,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://biggerthanrace.com/crypto-consulting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1064,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biggerthanrace.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biggerthanrace.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1726,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biggerthanrace.com/youtube",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4604,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biggerthanrace.com/btr-dao",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biggerthanrace.com/btr-vc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 907,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biggerthanrace.com/mid-week-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biggerthanrace.com/do-you-ever-feel-like-a-mess-as-if-you-dont-have-it-all-together",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 748,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biggerthanrace.com/regulation-can-be-misunderstood-as-approval",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

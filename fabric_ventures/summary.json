@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.fabric.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://fabric.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 25757,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "natural": 6,
+    "environment": 3,
+    "preserve": 2,
+    "solaris": 1,
+    "environments": 5,
+    "energy": 5,
+    "preserved": 1,
+    "wasted": 1
+  },
+  "pages": [
+    {
+      "url": "https://fabric.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabric.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabric.vc/styleguide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 227,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabric.vc/investor-privacy-notice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1794,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://fabric.vc/writing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3672,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserve": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://fabric.vc/writing/the-hidden-truth-about-em-ts-why-we-invested-in-quantoz-payments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2752,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "solaris": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://fabric.vc/writing/the-machine-economy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7144,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "energy": 5,
+        "natural": 1,
+        "environments": 3,
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://fabric.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabric.vc/writing/token-market-retrospective-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabric.vc/community",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabric.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1021,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabric.vc/investment-thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabric.vc/writing/the-sovereign-intelligence-payment-chain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4799,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "preserve": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://fabric.vc/writing/flowdesk-market-making-as-a-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fabric.vc/writing/an-overview-of-relevant-metrics-in-web-3-0",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1821,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    }
+  ]
+}

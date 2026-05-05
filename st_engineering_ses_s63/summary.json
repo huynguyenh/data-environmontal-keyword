@@ -1,0 +1,223 @@
+{
+  "company_url": "https://www.stengg.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://stengg.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3775,
+  "env_word_count": 139,
+  "env_orientation_raw": "3.68%",
+  "env_hits_breakdown": {
+    "sustainable": 27,
+    "environmental": 22,
+    "energy": 5,
+    "water": 10,
+    "environment": 8,
+    "emissions": 7,
+    "waste": 8,
+    "waste-to-energy": 3,
+    "sustainability": 22,
+    "climate": 12,
+    "wastewater": 6,
+    "recycle": 2,
+    "pollution": 1,
+    "eco-friendly": 1,
+    "air": 4,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://stengg.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 1,
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://stengg.com/En/Smart-City/Urban-Solutions/Urban-Environment-Solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "sustainable": 6,
+        "environmental": 4,
+        "emissions": 1,
+        "water": 1,
+        "waste": 1,
+        "waste-to-energy": 1
+      }
+    },
+    {
+      "url": "https://stengg.com/En/Sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "environmental": 1,
+        "climate": 6,
+        "sustainable": 2,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://stengg.com/en/about-us/leadership-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 111,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://stengg.com/en/about-us/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://stengg.com/En/Smart-City/Environmental-Engineering",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 167,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "environmental": 5,
+        "sustainable": 1,
+        "water": 7,
+        "waste": 6,
+        "waste-to-energy": 1,
+        "wastewater": 6,
+        "recycle": 2,
+        "pollution": 1,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://stengg.com/en/about-us/code-of-business-conduct-and-ethics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://stengg.com/en/about-us/corporate-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stengg.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://stengg.com/en/sustainability/sustainability-reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "environmental": 4,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://stengg.com/en/smart-city/urban-solutions/urban-environment-solutions/sustainable-cooling",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 209,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environment": 1,
+        "emissions": 1,
+        "environments": 1,
+        "energy": 3,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://stengg.com/en/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "environmental": 1,
+        "climate": 6,
+        "sustainable": 2,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://stengg.com/en/smart-city/urban-solutions/urban-environment-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 223,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "sustainable": 6,
+        "environmental": 4,
+        "emissions": 1,
+        "water": 1,
+        "waste": 1,
+        "waste-to-energy": 1
+      }
+    },
+    {
+      "url": "https://stengg.com/En/About-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://stengg.com/en/sustainability/policies-and-frameworks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environmental": 2
+      }
+    }
+  ]
+}

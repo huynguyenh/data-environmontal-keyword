@@ -1,0 +1,141 @@
+{
+  "company_url": "https://www.reku.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://reku.id/",
+    "en": "https://reku.id/en/"
+  },
+  "translated": 0,
+  "total_word_count": 12278,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "recycling": 1
+  },
+  "pages": [
+    {
+      "url": "https://reku.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 915,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/information/about-movr",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 853,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/information/about-kat",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 825,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://reku.id/information/about-swarms",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 865,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/information/about-rai",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 848,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/information/about-nom",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 830,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/information/about-br",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 837,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/information/about-super",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 842,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/information/about-robo",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 885,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/information/about-xny",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 857,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/information/about-xan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 814,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/information/about-aria",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 845,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/information/about-coai",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 833,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://reku.id/information/about-shell",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 855,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

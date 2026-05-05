@@ -1,0 +1,45 @@
+{
+  "company_url": "https://www.cognitiveblockchain.capital",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "zh": "https://cognitiveblockchain.capital/",
+    "en": "https://cognitiveblockchain.capital/en/"
+  },
+  "translated": 0,
+  "total_word_count": 1438,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.70%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "energy": 6,
+    "environmental": 2
+  },
+  "pages": [
+    {
+      "url": "https://cognitiveblockchain.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 719,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 3,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://cognitiveblockchain.capital/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 719,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 3,
+        "environmental": 1
+      }
+    }
+  ]
+}

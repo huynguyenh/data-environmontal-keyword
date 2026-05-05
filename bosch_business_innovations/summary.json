@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.bosch-business-innovations.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bosch-business-innovations.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10305,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "environments": 4,
+    "sustainable": 3,
+    "recycled": 1,
+    "waste-free": 1,
+    "carbon": 4,
+    "natural": 1,
+    "energy": 2,
+    "emissions": 1,
+    "sustainability": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://bosch-business-innovations.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bosch-business-innovations.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 498,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://bosch-business-innovations.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "recycled": 1,
+        "waste-free": 1
+      }
+    },
+    {
+      "url": "https://bosch-business-innovations.com/stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bosch-business-innovations.com/corporate-information?prevent-auto-open-privacy-settings=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bosch-business-innovations.com/stories/200-million-euro-investment-for-deep-tech-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://bosch-business-innovations.com/data-protection-policy?prevent-auto-open-privacy-settings=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4388,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://bosch-business-innovations.com/meet-our-teams-at-hannover-messe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 431,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://bosch-business-innovations.com/build-with-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 865,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "emissions": 1,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://bosch-business-innovations.com/meet-us-at-deep-tech-momentum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bosch-business-innovations.com/stories/exit-story-bosch-intelligent-solutions-for-rentals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 675,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bosch-business-innovations.com/stories/headshot-of-albert-pescheck-bosch-digital-twin-industries-bdti",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bosch-business-innovations.com/stories/1team1dream/how-to-lead-through-change",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 781,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bosch-business-innovations.com/stories/award-winner-digital-twin-iapm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 971,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bosch-business-innovations.com/stories/axel-deniz-appointed-as-new-ceo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 456,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

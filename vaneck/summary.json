@@ -1,0 +1,190 @@
+{
+  "company_url": "https://www.vaneck.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vaneck.com/corp/en"
+  },
+  "translated": 0,
+  "total_word_count": 8463,
+  "env_word_count": 74,
+  "env_orientation_raw": "0.87%",
+  "env_hits_breakdown": {
+    "environmental": 4,
+    "energy": 2,
+    "climate": 4,
+    "emissions": 8,
+    "waste": 1,
+    "pollution": 1,
+    "natural": 10,
+    "conservation": 5,
+    "environmentally": 1,
+    "sustainable": 18,
+    "water": 1,
+    "carbon": 13,
+    "air": 1,
+    "environment": 4,
+    "watersheds": 1
+  },
+  "pages": [
+    {
+      "url": "https://vaneck.com/corp/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vaneck.com/corp/en/news-and-insights/sustainability/esg-at-vaneck",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environmental": 4,
+        "energy": 1,
+        "climate": 1,
+        "emissions": 1,
+        "waste": 1,
+        "pollution": 1,
+        "natural": 1,
+        "conservation": 1,
+        "environmentally": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://vaneck.com/corp/en/our-firm/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1092,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://vaneck.com/corp/en/news-and-insights/sustainability/the-forest-project",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "conservation": 1,
+        "water": 1,
+        "carbon": 2,
+        "emissions": 4
+      }
+    },
+    {
+      "url": "https://vaneck.com/corp/en/news-and-insights/blogs/investment-outlook/jan-van-eck-visit-to-a-sustainable-redwood-forest",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1973,
+      "env_hits_count": 36,
+      "env_hits_breakdown": {
+        "sustainable": 12,
+        "conservation": 3,
+        "air": 1,
+        "climate": 3,
+        "emissions": 3,
+        "carbon": 11,
+        "environment": 1,
+        "natural": 1,
+        "watersheds": 1
+      }
+    },
+    {
+      "url": "https://vaneck.com/corp/en/investment-strategies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://vaneck.com/corp/en/investment-strategies/etfs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vaneck.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vaneck.com/corp/en/investment-strategies/model-portfolios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vaneck.com/corp/en/news-and-insights/blogs/investment-outlook/jan-van-eck-q2-2026-outlook-the-reset-is-your-entry-point",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1486,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://vaneck.com/corp/en/investment-strategies/us-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://vaneck.com/corp/en/news-and-insights/media-coverage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vaneck.com/corp/en/our-firm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vaneck.com/link/47a93a6c37dd4e85ae24ad3de06bc5da.aspx?epiprojects=229&latest=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://vaneck.com/corp/en/investment-strategies/us-fixed-income",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

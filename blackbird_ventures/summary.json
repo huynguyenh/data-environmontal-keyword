@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.blackbird.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://blackbird.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 18404,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "energy": 6,
+    "sustainable": 7,
+    "air": 1,
+    "environment": 2,
+    "watermelon": 1,
+    "water": 2,
+    "climate": 2
+  },
+  "pages": [
+    {
+      "url": "https://blackbird.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 257,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackbird.vc/about-blackbird",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 728,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackbird.vc/home-hub",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackbird.vc/get-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2553,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://blackbird.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 987,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://blackbird.vc/code-of-conduct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1058,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://blackbird.vc/brand-media-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 546,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "watermelon": 1
+      }
+    },
+    {
+      "url": "https://blackbird.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1816,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://blackbird.vc/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5811,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "sustainable": 4,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://blackbird.vc/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackbird.vc/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 750,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackbird.vc/media-tags/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 834,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackbird.vc/foundry-projects/redtail-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://blackbird.vc/foundry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1632,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://blackbird.vc/perks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.venturesouq.com",
+  "crawl_status": "success",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 17445,
+  "env_word_count": 45,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "carbon": 11,
+    "wastetech": 1,
+    "energy": 1,
+    "climate": 3,
+    "environmentaltech": 1,
+    "environment": 6,
+    "emissions": 5,
+    "sustainability": 5,
+    "water": 5,
+    "preservation": 5,
+    "natural": 1,
+    "recycle": 1
+  },
+  "pages": [
+    {
+      "url": "https://venturesouq.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "wastetech": 1,
+        "energy": 1,
+        "climate": 2,
+        "environmentaltech": 1
+      }
+    },
+    {
+      "url": "https://venturesouq.com/talent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venturesouq.com/portfolio?fund=Global+Seed",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2106,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 2,
+        "emissions": 1,
+        "sustainability": 1,
+        "water": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://venturesouq.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1627,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venturesouq.com/portfolio?fund=ClimateTech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2106,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 2,
+        "emissions": 1,
+        "sustainability": 1,
+        "water": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://venturesouq.com/portfolio?sector=FinTech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2106,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 2,
+        "emissions": 1,
+        "sustainability": 1,
+        "water": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://venturesouq.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2106,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 2,
+        "emissions": 1,
+        "sustainability": 1,
+        "water": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://venturesouq.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1039,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://venturesouq.com/portfolio?cc1f65e4_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://venturesouq.com/portfolio?cc1f65e4_page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2106,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "carbon": 2,
+        "emissions": 1,
+        "sustainability": 1,
+        "water": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://venturesouq.com/portfolio?cc1f65e4_page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1560,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 1,
+        "recycle": 1
+      }
+    }
+  ]
+}

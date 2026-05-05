@@ -1,0 +1,97 @@
+{
+  "company_url": "https://www.promotechfi.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://promotechfi.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3849,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "natural": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://promotechfi.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://promotechfi.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 993,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://promotechfi.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://promotechfi.com/venture-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 136,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://promotechfi.com/institutional",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://promotechfi.com/hedge-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://promotechfi.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 816,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://promotechfi.com/post/promontory-alpha-fund-launch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://promotechfi.com/post/portfolio-allocation-202402",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 411,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

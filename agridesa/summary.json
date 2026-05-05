@@ -1,0 +1,47 @@
+{
+  "company_url": "https://www.agridesa.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://agridesa.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1780,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.79%",
+  "env_hits_breakdown": {
+    "sustainable": 8,
+    "environmentally": 2,
+    "environment": 2,
+    "environmental": 2
+  },
+  "pages": [
+    {
+      "url": "https://agridesa.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 890,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environmentally": 1,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://agridesa.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 890,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environmentally": 1,
+        "environment": 1,
+        "environmental": 1
+      }
+    }
+  ]
+}

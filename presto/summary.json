@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.presto.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://presto.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8855,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "energy": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://presto.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 528,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://presto.com/the-improvement-and-impact-of-voice-ai-in-the-drive-thru",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 665,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://presto.com/how-confident-are-restaurants-guests-about-dining-out-again",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 607,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://presto.com/an-important-update-about-the-coronavirus-from-presto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 645,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://presto.com/qsr-productivity-surge-a-new-era-of-efficiency",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 809,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://presto.com/data-privacy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://presto.com/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 478,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://presto.com/voice-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 788,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://presto.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 947,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://presto.com/presto-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 205,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://presto.com/the-drive-thru-is-an-american-invention-and-infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://presto.com/the-return-of-co-founder-krishna-gupta-as-ceo-marking-a-successful-q1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 553,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://presto.com/presto-announces-nationwide-expansion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 688,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://presto.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 478,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://presto.com/dairy-queen-partners-with-presto-on-voice-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 507,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

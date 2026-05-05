@@ -1,0 +1,177 @@
+{
+  "company_url": "https://www.china-asean-fund.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 3747,
+  "env_word_count": 36,
+  "env_orientation_raw": "0.96%",
+  "env_hits_breakdown": {
+    "energy": 12,
+    "natural": 11,
+    "sustainable": 5,
+    "environmentally": 2,
+    "environmental": 2,
+    "water": 2,
+    "wastewater": 2
+  },
+  "pages": [
+    {
+      "url": "https://china-asean-fund.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://china-asean-fund.com/about-caf.php?slider1=4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "natural": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://china-asean-fund.com/about-caf.php?slider1=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "natural": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://china-asean-fund.com/about-caf.php?slider1=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "natural": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://china-asean-fund.com/about-caf.php?slider1=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "natural": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://china-asean-fund.com/responsible-investing.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environmentally": 2,
+        "environmental": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://china-asean-fund.com/sc/about-caf.php?slider1=4",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://china-asean-fund.com/sc/about-caf.php?slider1=3",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://china-asean-fund.com/sc/about-caf.php?slider1=1",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://china-asean-fund.com/sc/about-caf.php?slider1=2",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://china-asean-fund.com/sc/responsible-investing.php",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://china-asean-fund.com/news.php?slider1=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://china-asean-fund.com/investment.php?slider1=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "wastewater": 1,
+        "energy": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://china-asean-fund.com/team.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://china-asean-fund.com/investment.php?slider1=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "wastewater": 1,
+        "energy": 1,
+        "natural": 1
+      }
+    }
+  ]
+}

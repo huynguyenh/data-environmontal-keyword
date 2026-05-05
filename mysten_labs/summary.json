@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.mystenlabs.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mystenlabs.com/"
+  },
+  "translated": 0,
+  "total_word_count": 19110,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "preserving": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://mystenlabs.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mystenlabs.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1536,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 5
+      }
+    },
+    {
+      "url": "https://mystenlabs.com/platforms-and-protocols",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1524,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mystenlabs.com/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mystenlabs.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1067,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mystenlabs.com/bug-bounty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2417,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mystenlabs.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mystenlabs.com/research-and-presentations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1079,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mystenlabs.com/blog/mysten-labs-appoints-ex-goldman-sachs-digital-assets-leader",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mystenlabs.com/blog/interoperability-autonomy-agentic-web",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1814,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://mystenlabs.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mystenlabs.com/blog/seal-mainnet-launch-privacy-access-control",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1592,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://mystenlabs.com/blog/sui-wallet-and-stashed-are-now-slush",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1084,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mystenlabs.com/blog/mysten-labs-launches-seal-decentralized-secrets-management-on-testnet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1123,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://mystenlabs.com/blog/mysten-labs-acquires-web3-gaming-infrastructure-startup-parasol",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 845,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

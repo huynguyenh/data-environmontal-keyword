@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.biznetnetworks.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://biznetnetworks.com/"
+  },
+  "translated": 0,
+  "total_word_count": 16306,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "air": 3,
+    "recycling": 1,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://biznetnetworks.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 739,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biznetnetworks.com/company/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 3630,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biznetnetworks.com/id-all-news/id-learn/the-impact-of-internet-speed-on-a-countrys-development",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 731,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://biznetnetworks.com/id-en/company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3767,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biznetnetworks.com/id-en/id-en-all-news/id-en-learn/the-impact-of-internet-speed-on-a-countrys-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 672,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biznetnetworks.com/company/technovillage",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recycling": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://biznetnetworks.com/solution/cyber-city",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 598,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biznetnetworks.com/solution/retailnet",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biznetnetworks.com/solution/financenet",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biznetnetworks.com/company/foundation",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 546,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biznetnetworks.com/company/studio",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 696,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biznetnetworks.com/solution/educationnet",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 871,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biznetnetworks.com/solution/internet-service-solution-tool",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biznetnetworks.com/solution/telconet",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 448,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://biznetnetworks.com/solution/medianet",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1015,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    }
+  ]
+}

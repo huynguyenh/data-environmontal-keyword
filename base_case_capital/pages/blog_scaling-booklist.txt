@@ -1,0 +1,109 @@
+scaling booklist | basecase [b] back to all posts scaling booklist June 20, 2025 • 10 min read 0:00 1 x 1.25 x 1.5 x 2 x 0:00 1 x 1.25 x 1.5 x 2 x I used to hate reading. In fact, I probably didn't read a single book between 2019 and 2024. But
+  when a good friend gifted me a copy of Setting the Table by Danny Meyer in December of 2023, I decided to pick it up. I ended up devouring it in a weekend. I realized I actually liked reading, but hated wasting my time on the wrong books. After that
+  experience, I started making a point to ask the people I admired for their book recommendations. A
+  year later, I'd made it through 30+ books and loved every single one. The internet has no shortage of book recommendations. In fact, there are dozens of websites that
+  consolidate expert book recommendations, but most of them are painfully slow, impossible to search,
+  cluttered with intrusive ads, and overall pretty janky. Booklist started as a weekend project to
+  solve this problem. A few months later, it's turned into one of the largest collections of expert
+  book recommendations on the internet and the hardest performance problem I've ever tackled. How it works Booklist is a curated collection of the most frequently recommended
+  books on the internet. It can be used to help you discover what to read next or to explore the
+  relationships hidden in the data (e.g. who has the most similar reading tastes? what are the most
+  popular books or genres? etc.). Data collection I started by gathering a list of websites to scrape. I ended up with over a dozen - all with
+  different structures and layouts. I wrote one massive Stagehand script that takes in a website as a command
+  line argument, identifies all of the recommenders on the page, visits each of their pages, and
+  scrapes all of their book recommendations. I also included a number of personal sources from friends
+  and founders. Here's what the Stagehand code looks like: // extract book recommendations from the page async function extractBookRecommendations ( page: Page, personName?: string ) { const instruction = `Look for a list or collection of book recommendations on the page. For each book found:
+      1. The title should be a proper book title
+      2. The author should be the actual writer of the book (not ${personName} )
+      3. Skip items without both title and author
+      4. Skip items where the author name matches ${personName} ` const schema = z. object ({ books : z. array (
+          z. object ({ title : z. string (), author : z. string (),
+          })
+        ),
+      }) const result = await page. extract ({
+    instruction,
+    schema, useTextExtract : true ,
+  }); return result. books ;
+} Data processing Once a person or book is scraped, I kick off a set of enrichment steps to add metadata and context. For each person: A Stagehand script that finds the most relevant website for them (often Wikipedia or Twitter/X) A Braintrust function to generate a brief description and classify their type (investor,
+    journalist, etc.) A function to generate an embedding for the description using OpenAI And for each book: A Stagehand script that finds the book on Amazon A Braintrust function to generate a description and classify the genre (fiction, non-fiction,
+    etc.) A function to generate embeddings for the title, author, and description using OpenAI Data storage Everything is stored in Supabase ( books , people , recommendations ). create table "public"."books" (
+    "id" uuid not null default uuid_generate_v4(),
+    "title" text not null ,
+    "author" text not null ,
+    "description" text,
+    "genre" text[] not null ,
+    "created_at" timestamp ,
+    "updated_at" timestamp ,
+    "amazon_url" text,
+    "title_embedding" vector( 1536 ),
+    "author_embedding" vector( 1536 ),
+    "description_embedding" vector( 1536 ),
+    "similar_books" jsonb,
+    "recommendation_percentile" numeric ); create table "public"."people" (
+    "id" uuid not null default uuid_generate_v4(),
+    "full_name" text not null ,
+    "created_at" timestamp ,
+    "updated_at" timestamp ,
+    "url" text,
+    "type" text,
+    "description" text,
+    "description_embedding" vector,
+    "similar_people" jsonb,
+    "recommendation_percentile" numeric ); create table "public"."recommendations" (
+    "id" uuid not null default uuid_generate_v4(),
+    "person_id" uuid not null ,
+    "book_id" uuid not null ,
+    "source" text not null ,
+    "source_link" text,
+    "created_at" timestamp ,
+    "updated_at" timestamp ); When inserting new books, I check for potential duplicates by comparing the embeddings in an RPC
+  function. If the book is already found, I skip the book and just add the new recommender to the
+  people table and add a new row to the recommendations table. If not, I insert all three. Making it fast After scraping hundreds, then thousands, then tens of thousands of books, I found myself running
+  into some serious performance issues. Data fetching My first instinct was to make the site fully static. With force-static , the data would be fetched
+  from Supabase once at build time, meaning the same cached content would be served to all users.
+  However, I eventually reached Vercel's ISR page size limit when the recommendations table grew too
+  large. I was trying to pre-load 40MB, but the limit is ~19MB. v0 and Windsurf recommended switching to dynamic rendering or implementing pagination to reduce the
+  page size. However, I was determined to keep the site static without pagination or lazy loading. My
+  solution was slightly unconventional but straightforward: Single dump at build time : At next build , I query all three Supabase tables and dump the
+    results into multiple JSON files under /public/data/ . Initial load : On page load, the app immediately fetches just the first 50 books and
+    recommenders, allowing the page to render instantly. Immediate SWR fetch for remaining data : Once the first 50 records load, SWR quickly fetches
+    the full dataset in the background, followed by extended book details like descriptions and
+    related titles. // load first 50 books and recommenders immediately const { data : initialBooks } = useSWR< EssentialBook []>( "/booklist/data/books-initial.json" ,
+  fetcher,
+); const { data : initialRecommenders } = useSWR< FormattedRecommender []>( "/booklist/data/recommenders-initial.json" ,
+  fetcher,
+); // quickly load remaining books and recommenders after initial render const { data : allEssentialBooks } = useSWR< EssentialBook []>(
+  initialBooks ? "/booklist/data/books-essential.json" : null ,
+  fetcher,
+); const { data : allRecommenders } = useSWR< FormattedRecommender []>(
+  initialRecommenders ? "/booklist/data/recommenders.json" : null ,
+  fetcher,
+); // load extended details once essential data is available const { data : extendedData } = useSWR< ExtendedBook []>(
+  initialBooks ? "/booklist/data/books-extended.json" : null ,
+  fetcher,
+); // merge essential and extended data const essentialBooks = allEssentialBooks || initialBooks; const recommenders = allRecommenders || initialRecommenders; const books = essentialBooks?. map ( ( book ) => { const extended = extendedData?. find ( ( e ) => e. id === book. id ); return {
+    ...book,
+    ...(extended || { related_books : [], similar_books : [] }),
+  };
+}); // skeleton loader until initial data arrives if (!initialBooks || !initialRecommenders) { return < GridSkeleton /> ;
+} // render the full grid return < BookList initialBooks = {books || []} initialRecommenders = {recommenders || []} /> ; Grid To render tens of thousands of rows without overloading the main thread, I used fast-grid , an open-source, DOM-based table built for large
+  datasets by my friend Gabriel . Fast-grid works as follows: Multi-threaded sort/filter : Row ordering and filtering run in a web-worker on a shared-array
+    buffer, so the UI thread stays free for rendering. Custom virtualization : A small pool of row elements is reused while scrolling, making it
+    possible to "show" millions of rows with only a few dozen in the DOM. Pre-loaded rows : Rows are prepared before they enter the viewport, avoiding visible pop-ins. Mobile support : Custom touch scrolling bypasses the browser's 15 million-pixel height limit
+    and delivers a consistent 60 FPS on older phones. Search, sort, & filter The combination of semantic search, column filtering, and dynamic sorting proved to be another
+  challenge. The system had to feel instant despite handling complex state updates and large datasets: Semantic search caching : Search results (matching row ID from semantic vector searches in
+    supabase) are cached in localStorage . Repeated queries pull directly from cache, preventing
+    unnecessary network requests. Debounced inputs : Both search queries and column-filter inputs are debounced (150ms), limiting
+    the number of renders triggered by rapid input. URL-synced state : Search queries, filter states, and sort parameters are synced to the URL
+    after debounced input settles, enabling persistent and shareable views without excessive updates. Efficient state management : Search results are stored as sets of IDs in memory, allowing
+    immediate client-side filtering and sorting without additional data fetching. Closing thoughts As the cost and effort of building continues to approach zero, I'm trying to be more intentional
+  with what I build and put out into the world. Anyone with a good idea can use tools like v0 , Windsurf , or Cursor to build it.
+  I think this is awesome and have no doubt that we'll benefit greatly from having a more diverse set
+  of creators at the helm. However, we'll likely see a lot more slop. In many ways, booklist forced me to go back to basics. The interface very likely could have been
+  one-shotted, but most of the real work happened behind the scenes: building and cleaning the
+  dataset, architecting for scale, and making it fast. If the database were half the size, I probably
+  wouldn't have had to think through any of it. But dealing with scale pushed me to understand the
+  mechanics more deeply and come up with a more thoughtful solution. Which, in the end, was my main
+  goal. You can find the code for the scraper and the site on my GitHub. Feel free to clone it to build your own
+  or submit a PR if you have any suggestions! Thanks to Ankur , Eden , Gabriel , Ishaan , Rishab , Shreyas , Soham , and the Stagehand team for their help and support with this
+  project.

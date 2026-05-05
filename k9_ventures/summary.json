@@ -1,0 +1,119 @@
+{
+  "company_url": "https://www.k9ventures.com",
+  "crawl_status": "partial",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://k9ventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8048,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "energy": 3,
+    "wastage": 1,
+    "carbon": 1,
+    "recycled": 1,
+    "recycling": 2
+  },
+  "pages": [
+    {
+      "url": "https://k9ventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k9ventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 573,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k9ventures.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1623,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://k9ventures.com/feed",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k9ventures.com/startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2686,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "wastage": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://k9ventures.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 48,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k9ventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 720,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k9ventures.com/criteria",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 847,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k9ventures.com/directions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://k9ventures.com/keeper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 669,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "recycled": 1,
+        "recycling": 2
+      }
+    },
+    {
+      "url": "https://k9ventures.com/thekennel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

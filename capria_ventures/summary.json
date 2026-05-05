@@ -1,0 +1,166 @@
+{
+  "company_url": "https://capria.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://capria.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 9533,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "climate": 10,
+    "energy": 4,
+    "waste": 2,
+    "carbon": 2,
+    "sustainability": 2,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://capria.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 830,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capria.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 544,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capria.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1051,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capria.vc/regions/india",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 822,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://capria.vc/investing-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 384,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://capria.vc/founders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1284,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://capria.vc/regions/se-asia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 537,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://capria.vc/portfolio-exits",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 833,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capria.vc/entire-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1119,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "carbon": 1,
+        "energy": 1,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://capria.vc/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capria.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capria.vc/regions/latam",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://capria.vc/investor-portal%20",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://capria.vc/full-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1119,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "carbon": 1,
+        "energy": 1,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://capria.vc/registration-details",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

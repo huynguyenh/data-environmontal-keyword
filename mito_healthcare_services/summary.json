@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.mitohealth.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mitohealth.com/"
+  },
+  "translated": 0,
+  "total_word_count": 24728,
+  "env_word_count": 28,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "energy": 13,
+    "sustainable": 2,
+    "environmental": 9,
+    "watery": 1,
+    "preserve": 1,
+    "carbon": 1,
+    "toxicity": 1
+  },
+  "pages": [
+    {
+      "url": "https://mitohealth.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3815,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 6,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://mitohealth.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mitohealth.com/products/environmental-allergy-profile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1974,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environmental": 4,
+        "watery": 1
+      }
+    },
+    {
+      "url": "https://mitohealth.com/products/igf-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2068,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://mitohealth.com/products/cholesterol-particle-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2080,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mitohealth.com/products/autoimmune-disease-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2026,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://mitohealth.com/products/gut-microbiome-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2061,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://mitohealth.com/products/galleri-cancer-screening-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mitohealth.com/products/mthfr-genetic-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1977,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mitohealth.com/products/food-allergy-profile",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mitohealth.com/products/mito-core-panel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2682,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://mitohealth.com/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1617,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "energy": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mitohealth.com/products/heavy-metals-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1968,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "toxicity": 1,
+        "energy": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://mitohealth.com/build-your-own",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mitohealth.com/gift",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

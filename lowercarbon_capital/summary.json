@@ -1,0 +1,246 @@
+{
+  "company_url": "https://lowercarbon.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lowercarbon.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7141,
+  "env_word_count": 211,
+  "env_orientation_raw": "2.95%",
+  "env_hits_breakdown": {
+    "emissions": 16,
+    "carbon": 29,
+    "solar": 35,
+    "emissions-slashing": 5,
+    "solarizing": 6,
+    "energy": 62,
+    "pollution": 3,
+    "climate": 24,
+    "toxic": 2,
+    "waste": 8,
+    "air": 5,
+    "wasted": 1,
+    "solarsquare": 3,
+    "environments": 1,
+    "fertilizer": 3,
+    "recycling": 1,
+    "sustainable": 1,
+    "watershed": 3,
+    "water": 1,
+    "recycled": 1,
+    "waste-2-value": 1
+  },
+  "pages": [
+    {
+      "url": "https://lowercarbon.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 746,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "emissions": 3,
+        "carbon": 6,
+        "solar": 2,
+        "emissions-slashing": 1,
+        "solarizing": 1,
+        "energy": 2,
+        "pollution": 1,
+        "climate": 4
+      }
+    },
+    {
+      "url": "https://lowercarbon.com/company/solugen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 311,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "emissions": 1,
+        "pollution": 1,
+        "toxic": 2,
+        "solar": 1,
+        "solarizing": 1
+      }
+    },
+    {
+      "url": "https://lowercarbon.com/company/commonwealth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "waste": 1,
+        "solar": 1,
+        "solarizing": 1
+      }
+    },
+    {
+      "url": "https://lowercarbon.com/company/heart",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "emissions": 5,
+        "carbon": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://lowercarbon.com/company/crusoe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "emissions-slashing": 1,
+        "energy": 14,
+        "emissions": 3,
+        "solar": 2,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://lowercarbon.com/company/solarsquare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 366,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "solar": 15,
+        "solarsquare": 2,
+        "solarizing": 1,
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://lowercarbon.com/company/antora",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "solar": 2,
+        "climate": 1,
+        "emissions": 1,
+        "energy": 9,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://lowercarbon.com/company/crux",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 347,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "climate": 3,
+        "solar": 1,
+        "emissions-slashing": 1
+      }
+    },
+    {
+      "url": "https://lowercarbon.com/company/panthalassa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 361,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "solar": 1,
+        "air": 2,
+        "energy": 8,
+        "environments": 1,
+        "emissions-slashing": 1
+      }
+    },
+    {
+      "url": "https://lowercarbon.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 724,
+      "env_hits_count": 50,
+      "env_hits_breakdown": {
+        "emissions": 2,
+        "carbon": 17,
+        "solar": 5,
+        "emissions-slashing": 1,
+        "solarizing": 1,
+        "waste": 6,
+        "fertilizer": 2,
+        "climate": 3,
+        "energy": 7,
+        "air": 2,
+        "recycling": 1,
+        "sustainable": 1,
+        "watershed": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://lowercarbon.com/building",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lowercarbon.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lowercarbon.com/preach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1910,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "carbon": 4,
+        "waste": 1,
+        "climate": 10,
+        "pollution": 1,
+        "emissions": 1,
+        "solar": 2,
+        "fertilizer": 1,
+        "solarsquare": 1,
+        "solarizing": 1,
+        "energy": 2,
+        "watershed": 2,
+        "recycled": 1
+      }
+    },
+    {
+      "url": "https://lowercarbon.com/drop-us-a-line",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://lowercarbon.com/climate-scoops",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 798,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "solar": 3,
+        "waste-2-value": 1,
+        "energy": 1,
+        "climate": 1
+      }
+    }
+  ]
+}

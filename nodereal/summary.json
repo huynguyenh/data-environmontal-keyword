@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.nodereal.io",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 5976,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "wasting": 2,
+    "sustainable": 2,
+    "sustainability": 3
+  },
+  "pages": [
+    {
+      "url": "https://nodereal.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 551,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://nodereal.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nodereal.io/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 805,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://nodereal.io/solutions/game-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nodereal.io/api-marketplace",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nodereal.io/bnb-chain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 437,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nodereal.io/semita",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 551,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://nodereal.io/blog",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nodereal.io/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 505,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://nodereal.io/AWS",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nodereal.io/meganode",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nodereal.io/tracereal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nodereal.io/enterprise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 647,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://nodereal.io/the-merge",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nodereal.io/aptos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 605,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

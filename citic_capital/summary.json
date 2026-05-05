@@ -1,0 +1,195 @@
+{
+  "company_url": "https://www.citiccapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.citiccapital.com/",
+    "zh": "https://www.citiccapital.com/zh/"
+  },
+  "translated": 0,
+  "total_word_count": 5960,
+  "env_word_count": 78,
+  "env_orientation_raw": "1.31%",
+  "env_hits_breakdown": {
+    "sustainable": 18,
+    "sustainability": 12,
+    "energy": 6,
+    "water": 4,
+    "climate": 5,
+    "waste": 11,
+    "environmental": 6,
+    "wastewater": 1,
+    "environment": 5,
+    "recycling": 4,
+    "eco-friendly": 2,
+    "environmentally": 2,
+    "carbon": 2
+  },
+  "pages": [
+    {
+      "url": "https://citiccapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citiccapital.com/business/esg-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 683,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 1,
+        "energy": 5,
+        "water": 4,
+        "climate": 4,
+        "waste": 1,
+        "environmental": 2,
+        "wastewater": 1
+      }
+    },
+    {
+      "url": "https://citiccapital.com/about-us",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citiccapital.com/about-us-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environment": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://citiccapital.com/sustainability-linked-loan-kg-holdings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "sustainability": 5,
+        "waste": 5,
+        "recycling": 2,
+        "eco-friendly": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://citiccapital.com/zh/implementation-of-sustainability-linked-loan-at-kg-holdings-co-ltd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 570,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "sustainability": 5,
+        "waste": 5,
+        "recycling": 2,
+        "eco-friendly": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://citiccapital.com/zh/corporate-social-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmentally": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://citiccapital.com/corporate-social-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmentally": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://citiccapital.com/zh/business/esg-investing",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://citiccapital.com/zh/about-us",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citiccapital.com/business/asset-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 508,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://citiccapital.com/trustar-capital-closes-new-rmb-buyout-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://citiccapital.com/trustlink-group-chinas-leading-zero-carbon-ifm-provider-advances-asset-restructuring-with-new-dazheng-property-group",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1003,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://citiccapital.com/business/structured-investment-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://citiccapital.com/business/special-situations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "company_url": "https://www.unabiz.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.unabiz.com/",
+    "zh": "https://www.unabiz.com/zh/%e9%a6%96%e9%a0%81/",
+    "ja": "https://www.unabiz.com/ja/%e3%83%9b%e3%83%bc%e3%83%a0/",
+    "fr": "https://www.unabiz.com/fr/accueil/"
+  },
+  "translated": 0,
+  "total_word_count": 17230,
+  "env_word_count": 224,
+  "env_orientation_raw": "1.30%",
+  "env_hits_breakdown": {
+    "water": 13,
+    "conserve": 1,
+    "environmental": 16,
+    "waste": 6,
+    "sustainability": 33,
+    "sustainable": 52,
+    "air": 20,
+    "energy": 30,
+    "watermeter": 1,
+    "environments": 5,
+    "conservation": 8,
+    "energy-efficient": 10,
+    "emissions": 4,
+    "carbon": 3,
+    "wastage": 4,
+    "wasted": 1,
+    "solar-powered": 1,
+    "recycling": 2,
+    "pollution": 1,
+    "emits": 1,
+    "wasteful": 1,
+    "solar": 1,
+    "environment": 4,
+    "natural": 1,
+    "ecological": 2,
+    "eco-friendly": 1,
+    "recyclable": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://unabiz.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1268,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "water": 3,
+        "conserve": 1,
+        "environmental": 1,
+        "waste": 1,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://unabiz.com/about-us/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2087,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "water": 9,
+        "sustainable": 4,
+        "air": 5,
+        "sustainability": 1,
+        "energy": 4,
+        "watermeter": 1,
+        "environments": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://unabiz.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 919,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://unabiz.com/about-us/enabling-sustainable-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1827,
+      "env_hits_count": 54,
+      "env_hits_breakdown": {
+        "sustainable": 11,
+        "environmental": 5,
+        "energy-efficient": 2,
+        "waste": 5,
+        "emissions": 3,
+        "conservation": 7,
+        "carbon": 2,
+        "wastage": 1,
+        "energy": 5,
+        "water": 1,
+        "wasted": 1,
+        "air": 1,
+        "solar-powered": 1,
+        "environments": 1,
+        "sustainability": 4,
+        "recycling": 1,
+        "pollution": 1,
+        "emits": 1,
+        "wasteful": 1
+      }
+    },
+    {
+      "url": "https://unabiz.com/about-us/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 903,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://unabiz.com/about-us/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1443,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "sustainable": 3,
+        "environmental": 1,
+        "sustainability": 2,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://unabiz.com/thkmc-partners-unabiz-for-healthier-safer-environments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1169,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "air": 4,
+        "environment": 3,
+        "energy-efficient": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://unabiz.com/milesight-unabiz-strategic-partnership-sustainable-transformation-green-buildings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 930,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainable": 8,
+        "energy-efficient": 2,
+        "air": 1,
+        "environmental": 1,
+        "sustainability": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://unabiz.com/the-3g-network-shutdown-its-impact-on-iot",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1178,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "energy-efficient": 1,
+        "energy": 2,
+        "ecological": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://unabiz.com/unabiz-launches-suite-of-smart-building-solutions-to-streamline-facilities-management-and-advance-sustainability-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 918,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "wastage": 1,
+        "energy": 4,
+        "air": 2,
+        "sustainable": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://unabiz.com/unabiz-wins-inaugural-2024-milesight-impact-award-for-suntec-city-iaq-project",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1044,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "air": 4,
+        "sustainability": 5,
+        "environments": 1,
+        "sustainable": 3,
+        "environmental": 2,
+        "energy-efficient": 1,
+        "wastage": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://unabiz.com/xperanti-and-unabiz-join-forces-to-drive-esg-led-digital-transformation-at-smart-nation-expo-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1099,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy-efficient": 1,
+        "sustainable": 5,
+        "sustainability": 4,
+        "energy": 1,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://unabiz.com/linxens-iot-solutions-to-launch-sustainable-smart-labels-powered-by-sigfox-0g-technology-at-ces-2025-las-vegas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 831,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "sustainability": 7,
+        "environmental": 3,
+        "emissions": 1,
+        "eco-friendly": 1,
+        "recyclable": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://unabiz.com/unabiz-launches-sub0g-ultra-cost-efficient-sustainable-iot-applications-with-sigfox-0g-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1171,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "sustainability": 3,
+        "recycling": 1,
+        "energy": 2,
+        "environmentally": 1,
+        "energy-efficient": 2,
+        "wastage": 1,
+        "environmental": 2,
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://unabiz.com/products/environmental-monitoring",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "air": 1
+      }
+    }
+  ]
+}

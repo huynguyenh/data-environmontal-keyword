@@ -1,0 +1,181 @@
+{
+  "company_url": "https://www.w3.fund",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 22656,
+  "env_word_count": 45,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "water": 2,
+    "sustainability": 3,
+    "environmental": 8,
+    "sustainable": 9,
+    "environments": 6,
+    "carbon": 1,
+    "environment": 3,
+    "natural": 3,
+    "energy": 4,
+    "solar": 2,
+    "preserving": 3,
+    "preservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://w3.fund/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1675,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w3.fund/liquid",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://w3.fund/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 116,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w3.fund/sfdr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 760,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environmental": 8,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://w3.fund/publications",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w3.fund/ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 878,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://w3.fund/imprint",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 749,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://w3.fund/post/web3-investor-briefing-august-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2571,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://w3.fund/post/web3-investor-briefing-july-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2598,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "energy": 3,
+        "solar": 2
+      }
+    },
+    {
+      "url": "https://w3.fund/post/web3-investor-briefing-june-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2548,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "energy": 1,
+        "preserving": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://w3.fund/post/web3-investor-briefing-may-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2469,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1,
+        "environments": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://w3.fund/post/web3-investor-briefing-april-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2217,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://w3.fund/post/web3-investor-briefing-february-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1890,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://w3.fund/post/investor-briefing-march25",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1727,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://w3.fund/?utm_source=w3briefing.beehiiv.com&utm_medium=referral&utm_campaign=web3-investor-briefing-apr-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1675,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.mesh.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mesh.xyz/"
+  },
+  "translated": 0,
+  "total_word_count": 7653,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "climate": 5,
+    "environmental": 2,
+    "sustainability": 1,
+    "energy": 3,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://mesh.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mesh.xyz/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 409,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mesh.xyz/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3074,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environmental": 2,
+        "sustainability": 1,
+        "energy": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://mesh.xyz/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1212,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mesh.xyz/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 695,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mesh.xyz/post/incubated-company-spotlight-decrypt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mesh.xyz/post/tachyon-10-jack-spallone",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 846,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://mesh.xyz/post/tachyon-10-anjali-young",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 414,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://mesh.xyz/post/tachyon-10-with-sami-start",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mesh.xyz/portfolio-categories/token",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mesh.xyz/portfolio-categories/tachyon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mesh.xyz/portfolio-categories/nft",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mesh.xyz/portfolio-categories/metaverse-ar-xr-vr-3d",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mesh.xyz/portfolio-categories/infrastructure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mesh.xyz/portfolio-categories/incubator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

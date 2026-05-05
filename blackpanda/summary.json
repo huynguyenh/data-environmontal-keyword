@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.blackpanda.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.blackpanda.com/",
+    "ja": "https://www.blackpanda.com/jp"
+  },
+  "translated": 0,
+  "total_word_count": 11762,
+  "env_word_count": 30,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "environmental": 1,
+    "environment": 26,
+    "preservation": 2,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://blackpanda.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3130,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://blackpanda.com/about-us/the-blackpanda-tribe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 418,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://blackpanda.com/about-us/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 644,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackpanda.com/about-us/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackpanda.com/jp/about-us/our-team",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackpanda.com/jp/about-us/the-blackpanda-tribe",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackpanda.com/jp/about-us/who-we-are",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackpanda.com/ir1-resources/securing-work-from-home-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1297,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://blackpanda.com/jp/ir1-resources/securing-work-from-home-environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1291,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://blackpanda.com/solutions/emergency-incident-response",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 685,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackpanda.com/solutions/asr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 873,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 9
+      }
+    },
+    {
+      "url": "https://blackpanda.com/solutions/blackpanda-asm-security-scans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 873,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 9
+      }
+    },
+    {
+      "url": "https://blackpanda.com/solutions/cyber-insurance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 366,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blackpanda.com/solutions/digital-forensics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 567,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preservation": 2,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://blackpanda.com/solutions/incident-response-preparation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 673,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.transtrack.co",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://transtrack.co/en"
+  },
+  "translated": 0,
+  "total_word_count": 13122,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "environmental": 1,
+    "sustainability": 1,
+    "environments": 1,
+    "water": 2,
+    "solar": 1,
+    "energy": 5,
+    "waste": 4,
+    "wastage": 1,
+    "rechargeable": 1
+  },
+  "pages": [
+    {
+      "url": "https://transtrack.co/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1084,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainability": 1,
+        "environments": 1,
+        "water": 2,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://transtrack.co/en/solution/truck-appointment-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1455,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://transtrack.co/en/solution/vessel-monitoring-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1151,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://transtrack.co/en/solution/vehice-maintenance-system",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://transtrack.co/en/solution/vehicle-maintenance-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1065,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://transtrack.co/en/solution/port-transportation-system",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://transtrack.co/en/solution/electronic-seal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 669,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://transtrack.co/en/solution/port-transport-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 527,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://transtrack.co/en/solution/mirroring-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 917,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://transtrack.co/en/solution/order-planning-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1216,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "wastage": 1
+      }
+    },
+    {
+      "url": "https://transtrack.co/en/solution/vehicle-surveillance-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1328,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://transtrack.co/en/solution/fleet-command-center-dashboard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1079,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://transtrack.co/en/solution/transportation-management-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1416,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://transtrack.co/en/solution/car-rally",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 664,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "rechargeable": 1
+      }
+    },
+    {
+      "url": "https://transtrack.co/en/solution/driver-monitoring-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 551,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

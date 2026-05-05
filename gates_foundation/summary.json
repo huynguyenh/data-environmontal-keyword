@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.gatesfoundation.org",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gatesfoundation.org/"
+  },
+  "translated": 0,
+  "total_word_count": 13940,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "climate": 5,
+    "waterless": 1,
+    "waste": 1,
+    "water": 4,
+    "energy": 1,
+    "sustainable": 4
+  },
+  "pages": [
+    {
+      "url": "https://gatesfoundation.org/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1048,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://gatesfoundation.org/about/how-we-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1618,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gatesfoundation.org/about/our-role",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 646,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waterless": 1,
+        "waste": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://gatesfoundation.org/about/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3267,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 3,
+        "sustainable": 3,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://gatesfoundation.org/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 709,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gatesfoundation.org/about/our-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 860,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gatesfoundation.org/about/foundation-fact-sheet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1208,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://gatesfoundation.org/about/foundation-faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1938,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gatesfoundation.org/about/how-we-work/our-commitment-to-grantees",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gatesfoundation.org/about/how-we-work/grant-opportunities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gatesfoundation.org/about/how-we-work/grant-applicant-faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gatesfoundation.org/about/how-we-work/what-we-do-not-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 860,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gatesfoundation.org/about/how-we-work/strategic-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gatesfoundation.org/about/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 950,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://gatesfoundation.org/about/leadership/ami-juel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

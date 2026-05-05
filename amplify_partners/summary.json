@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.amplifypartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://amplifypartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 44406,
+  "env_word_count": 38,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environment": 14,
+    "toxicity": 1,
+    "environments": 5,
+    "waste": 6,
+    "preserving": 2,
+    "natural": 4,
+    "wasted": 2,
+    "energy": 4
+  },
+  "pages": [
+    {
+      "url": "https://amplifypartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 885,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplifypartners.com/how?mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2143,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplifypartners.com/about-amplify?how",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2143,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplifypartners.com/about-amplify",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2143,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplifypartners.com/mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2143,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplifypartners.com/blog-posts/how-to-hire-a-marketer-when-you-know-nothing-about-marketing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1335,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://amplifypartners.com/blog-posts/how-to-actually-build-ai-into-your-product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2840,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://amplifypartners.com/amplify-bio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 509,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "toxicity": 1
+      }
+    },
+    {
+      "url": "https://amplifypartners.com/blog-posts/one-ish-year-later-the-agent-first-developer-toolchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1636,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 4
+      }
+    },
+    {
+      "url": "https://amplifypartners.com/blog-posts/introducing-amplify-bios-new-advisors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplifypartners.com/blog-posts/the-fastest-database-youve-never-heard-of",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3517,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://amplifypartners.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplifypartners.com/blog-posts/git-with-it-founding-pm-panel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://amplifypartners.com/blog-posts/the-technical-founders-guide-to-pilots-and-pocs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19949,
+      "env_hits_count": 26,
+      "env_hits_breakdown": {
+        "environment": 8,
+        "waste": 6,
+        "preserving": 2,
+        "natural": 4,
+        "wasted": 2,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://amplifypartners.com/blog-posts/how-hightouch-built-their-long-running-agent-harness",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2971,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "company_url": "https://www.dfc.gov",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dfc.gov/"
+  },
+  "translated": 0,
+  "total_word_count": 8019,
+  "env_word_count": 93,
+  "env_orientation_raw": "1.16%",
+  "env_hits_breakdown": {
+    "energy": 15,
+    "environmental": 67,
+    "environmentally": 1,
+    "sustainable": 2,
+    "fertilizer": 3,
+    "environments": 1,
+    "environment": 3,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://dfc.gov/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 231,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://dfc.gov/our-impact/transparency",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1056,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 4
+      }
+    },
+    {
+      "url": "https://dfc.gov/our-impact/reports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dfc.gov/our-impact/our-work",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 7
+      }
+    },
+    {
+      "url": "https://dfc.gov/our-impact/approach-to-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://dfc.gov/who-we-are/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dfc.gov/our-impact/transparency/independent-accountability-mechanism",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1127,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environmental": 4,
+        "environmentally": 1,
+        "sustainable": 1,
+        "fertilizer": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://dfc.gov/our-impact/dfc-transaction-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://dfc.gov/our-impact/transaction-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://dfc.gov/our-impact-transparency-independent-accountability-mechanism/accountability-resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy": 2,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://dfc.gov/our-impact-transparency-independent-accountability-mechanism-accountability-resources/compliance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environmental": 4
+      }
+    },
+    {
+      "url": "https://dfc.gov/our-impact-transparency-independent-accountability-mechanism-accountability-resources/problem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 566,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dfc.gov/who-we-are-office-accountability-public-registry-cases/assessment-opics-environmental-and-social",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://dfc.gov/what-we-offer-eligibility-our-investment-policies/environmental-and-social-impact-assessments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 979,
+      "env_hits_count": 56,
+      "env_hits_breakdown": {
+        "environmental": 50,
+        "energy": 1,
+        "water": 1,
+        "fertilizer": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://dfc.gov/our-impact-transparency/information-quality-guidelines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1801,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "company_url": "https://www.esinvestor.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "ko",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 543,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://esinvestor.com/kor/main/main.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 80,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/kor/esg/esg.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/kor/policy/term.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/kor/policy/email-security.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/policy/term.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/kor/main.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/kor/stewardship/stewardship.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/eng/main/main.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/eng/esg/esg.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://esinvestor.com/pop/fund-pop.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/kor/history/history.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/policy/email-security.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/pop/stewardship-pop.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/eng/main.html",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 1,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://esinvestor.com/eng/history/history.html",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

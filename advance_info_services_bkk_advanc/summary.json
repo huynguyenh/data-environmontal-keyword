@@ -1,0 +1,194 @@
+{
+  "company_url": "https://www.ais.th",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "th",
+  "languages_available": {
+    "th": "https://ais.th/consumers"
+  },
+  "translated": 0,
+  "total_word_count": 33407,
+  "env_word_count": 74,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "air": 31,
+    "energy": 5,
+    "carbon": 2,
+    "solar": 2,
+    "sustainable": 12,
+    "waste": 2,
+    "sustainability": 14,
+    "environment": 2,
+    "environmental": 3,
+    "emissions": 1
+  },
+  "pages": [
+    {
+      "url": "https://ais.th/consumers",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 2045,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://ais.th/about-us",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 1940,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://ais.th/business/enterprise/sustainability-business",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 2046,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "air": 2,
+        "energy": 2,
+        "carbon": 1,
+        "solar": 1,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://ais.th/about-us/pr-news",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 2635,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://ais.th/about-us/network-technology",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 1943,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://ais.th/about-us/infinite-smes/knowledge",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 2040,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://ais.th/about-us/network-technology/5g-for-consumer/connectivity",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 2218,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://ais.th/about-us/aunjai",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 1948,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://ais.th/about-us/infinite-smes",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 2190,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 2,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://ais.th/about-us/network-technology/5g-for-industry",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 2004,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 3
+      }
+    },
+    {
+      "url": "https://ais.th/about-us/network-technology/5g-for-consumer/living-network",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 1941,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://ais.th/about-us/network-technology/5g-for-consumer",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 1943,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://ais.th/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3160,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "air": 2,
+        "sustainability": 5
+      }
+    },
+    {
+      "url": "https://ais.th/about-us/network-technology/5g-for-consumer/coverage",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 1943,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://ais.th/en/business/enterprise/sustainability-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3411,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "sustainability": 6,
+        "air": 2,
+        "sustainable": 9,
+        "environment": 2,
+        "environmental": 3,
+        "energy": 3,
+        "emissions": 1,
+        "waste": 1,
+        "carbon": 1,
+        "solar": 1
+      }
+    }
+  ]
+}

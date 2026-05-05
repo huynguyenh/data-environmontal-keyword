@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.rockpoolcap.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://rockpoolcap.com/en"
+  },
+  "translated": 0,
+  "total_word_count": 41298,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "contaminating": 13
+  },
+  "pages": [
+    {
+      "url": "https://rockpoolcap.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3152,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    },
+    {
+      "url": "https://rockpoolcap.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3441,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    },
+    {
+      "url": "https://rockpoolcap.com/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3441,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    },
+    {
+      "url": "https://rockpoolcap.com/zh-Hant/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3098,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    },
+    {
+      "url": "https://rockpoolcap.com/zh-Hans/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3098,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    },
+    {
+      "url": "https://rockpoolcap.com/zh-Hant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3098,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    },
+    {
+      "url": "https://rockpoolcap.com/zh-Hans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3098,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    },
+    {
+      "url": "https://rockpoolcap.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3169,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    },
+    {
+      "url": "https://rockpoolcap.com/splash/agreeDisclaimer",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockpoolcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3152,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    },
+    {
+      "url": "https://rockpoolcap.com/splash/disagreeDisclaimer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rockpoolcap.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3125,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    },
+    {
+      "url": "https://rockpoolcap.com/en/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3169,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    },
+    {
+      "url": "https://rockpoolcap.com/zh-Hant/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3109,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    },
+    {
+      "url": "https://rockpoolcap.com/zh-Hans/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3109,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "contaminating": 1
+      }
+    }
+  ]
+}

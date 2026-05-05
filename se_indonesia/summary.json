@@ -1,0 +1,40 @@
+{
+  "company_url": "https://www.seindonesia.co.id",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "id",
+  "languages_available": {
+    "en": "https://seindonesia.co.id/"
+  },
+  "translated": 0,
+  "total_word_count": 12230,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://seindonesia.co.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 6107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seindonesia.co.id/tnc.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://seindonesia.co.id/index.html",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 6107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

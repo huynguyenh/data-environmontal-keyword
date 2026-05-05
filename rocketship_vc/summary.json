@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.rocketship.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://rocketship.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 11236,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "energy": 2,
+    "water": 6,
+    "air": 2,
+    "sustainable": 2,
+    "wastewater": 1,
+    "climate": 3,
+    "waste": 1,
+    "waterhouse": 1,
+    "emit": 1
+  },
+  "pages": [
+    {
+      "url": "https://rocketship.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rocketship.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 180,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://rocketship.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 741,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rocketship.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7674,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 6,
+        "air": 2,
+        "sustainable": 2,
+        "wastewater": 1,
+        "climate": 3,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://rocketship.vc/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rocketship.vc/partners/venky-harinarayan.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 274,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rocketship.vc/partners/anand-rajaraman.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 492,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rocketship.vc/partners/madhu-iyer.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rocketship.vc/partners/sailesh-ramakrishnan.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rocketship.vc/partners/shivam-patel.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 161,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rocketship.vc/partners/wang-lam.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rocketship.vc/partners/rob-harries.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rocketship.vc/partners/paul-baird-smith.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rocketship.vc/partners/greg-lahann.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "waterhouse": 1
+      }
+    },
+    {
+      "url": "https://rocketship.vc/2025/10/06/ai-operable-saas-the-next-frontier.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 546,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "emit": 1
+      }
+    }
+  ]
+}

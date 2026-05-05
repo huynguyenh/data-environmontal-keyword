@@ -1,0 +1,31 @@
+{
+  "company_url": "https://www.talkme.ai",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "zh": "https://talkme.ai/zh-tw",
+    "en": "https://talkme.ai/en",
+    "ja": "https://talkme.ai/ja",
+    "ko": "https://talkme.ai/ko",
+    "es": "https://talkme.ai/es",
+    "fr": "https://talkme.ai/fr",
+    "de": "https://talkme.ai/de",
+    "pt": "https://talkme.ai/pt"
+  },
+  "translated": 0,
+  "total_word_count": 7,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://talkme.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

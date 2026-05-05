@@ -1,0 +1,171 @@
+{
+  "company_url": "https://www.prefer.coffee",
+  "crawl_status": "success",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://prefer.coffee/"
+  },
+  "translated": 0,
+  "total_word_count": 3484,
+  "env_word_count": 94,
+  "env_orientation_raw": "2.70%",
+  "env_hits_breakdown": {
+    "sustainable": 49,
+    "sustainability": 12,
+    "climate": 4,
+    "eroding": 1,
+    "carbon": 8,
+    "water": 10,
+    "polluting": 1,
+    "emissions": 1,
+    "environment": 1,
+    "environmental-impacts-of-food": 1,
+    "environmental": 1,
+    "energy": 3,
+    "waste": 2
+  },
+  "pages": [
+    {
+      "url": "https://prefer.coffee/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "sustainability": 1,
+        "climate": 3,
+        "eroding": 1,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://prefer.coffee/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 276,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "climate": 1,
+        "water": 1,
+        "polluting": 1,
+        "emissions": 1,
+        "environment": 1,
+        "environmental-impacts-of-food": 1,
+        "sustainable": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://prefer.coffee/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 467,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "carbon": 2,
+        "sustainable": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://prefer.coffee/product/iced-oat-latte",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 8,
+        "sustainability": 1,
+        "energy": 1,
+        "water": 3
+      }
+    },
+    {
+      "url": "https://prefer.coffee/buy-online",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 145,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://prefer.coffee/preferchoc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 357,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 9,
+        "sustainability": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://prefer.coffee/buy-irl",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://prefer.coffee/preferroast",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 400,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainable": 9,
+        "sustainability": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://prefer.coffee/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "waste": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://prefer.coffee/product/iced-black",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 8,
+        "sustainability": 1,
+        "energy": 1,
+        "water": 3
+      }
+    },
+    {
+      "url": "https://prefer.coffee/product/iced-white",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainable": 8,
+        "sustainability": 1,
+        "energy": 1,
+        "water": 3
+      }
+    }
+  ]
+}

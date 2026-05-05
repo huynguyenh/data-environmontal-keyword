@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.cermati.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://cermati.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9371,
+  "env_word_count": 28,
+  "env_orientation_raw": "0.30%",
+  "env_hits_breakdown": {
+    "sustainable": 11,
+    "environmental": 4,
+    "energy": 2,
+    "emiten": 1,
+    "environment": 5,
+    "carbon": 1,
+    "air": 2,
+    "sustainability": 2
+  },
+  "pages": [
+    {
+      "url": "https://cermati.com/",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cermati.com/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cermati.com/reksadana/saham/batavia-global-esg-sharia-equity-usd-bz002gfsd0bv9800",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 566,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cermati.com/reksadana/saham/uobam-sustainable-equity-indonesia-pg003eqc01sei004",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 539,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 8
+      }
+    },
+    {
+      "url": "https://cermati.com/artikel/bei-luncurkan-idx-esg-leaders-ini-daftar-30-saham-yang-terpilih",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1362,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "energy": 2,
+        "emiten": 1
+      }
+    },
+    {
+      "url": "https://cermati.com/artikel/bank-bjb-raih-leadership-aa-dalam-esg-disclosure-awards-2021",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 863,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "carbon": 1,
+        "air": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://cermati.com/artikel/esg",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2011,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "environmental": 3,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://cermati.com/voucher-game-online/genshin-impact-powered-by-google-play",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2289,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://cermati.com/app/gabung?target=%2Fpages%2Fabout-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cermati.com/pages/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cermati.com/app/gabung?target=%2Freksadana%2Fsaham%2Fbatavia-global-esg-sharia-equity-usd-bz002gfsd0bv9800",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cermati.com/app/gabung?target=%2Freksadana%2Fsaham%2Fuobam-sustainable-equity-indonesia-pg003eqc01sei004",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cermati.com/reksadana/pasar-uang/uobam-esg-pasar-uang-indonesia-pg003mmcuobpui00",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 530,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cermati.com/app/gabung?target=%2Fartikel%2Fbei-luncurkan-idx-esg-leaders-ini-daftar-30-saham-yang-terpilih",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cermati.com/promo/reksa-dana-brimi50k?utm_content=bei-luncurkan-idx-esg-leaders-ini-daftar-30-saham-yang-terpilih-ads",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

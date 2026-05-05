@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.smilie.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://smilie.io/"
+  },
+  "translated": 0,
+  "total_word_count": 3126,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.58%",
+  "env_hits_breakdown": {
+    "sustainable": 7,
+    "environment": 1,
+    "sustainability": 3,
+    "wasteful": 1,
+    "environmental": 2,
+    "eco-friendly": 2,
+    "environmentally": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://smilie.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 613,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://smilie.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 640,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "wasteful": 1,
+        "sustainable": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://smilie.io/gift-catalog/brands/impact-aware",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://smilie.io/services/gift-curation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "eco-friendly": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://smilie.io/services/gift-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1019,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://smilie.io/gift-catalog?intent=quote",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smilie.io/gift-catalog/lifestyle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smilie.io/gift-catalog/drinkware",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smilie.io/gift-catalog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smilie.io/partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smilie.io/gift-catalog/office",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smilie.io/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "eco-friendly": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://smilie.io/gift-catalog/t-shirts-and-jackets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smilie.io/network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smilie.io/gift-catalog/tech",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "company_url": "https://iie.smu.edu.sg",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://iie.smu.edu.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 16090,
+  "env_word_count": 48,
+  "env_orientation_raw": "0.30%",
+  "env_hits_breakdown": {
+    "environment": 8,
+    "environments": 3,
+    "natural": 2,
+    "air": 2,
+    "sustainable": 6,
+    "eco-friendly": 1,
+    "climate": 3,
+    "emissions": 1,
+    "sustainability": 7,
+    "environmental": 1,
+    "watershed": 1,
+    "waste": 6,
+    "recycled": 1,
+    "water": 4,
+    "recycling": 1,
+    "wastage": 1
+  },
+  "pages": [
+    {
+      "url": "https://iie.smu.edu.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 967,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://iie.smu.edu.sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 427,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iie.smu.edu.sg/ktc/technology-offers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 958,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "natural": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://iie.smu.edu.sg/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 282,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iie.smu.edu.sg/gii/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 781,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://iie.smu.edu.sg/non-academic-programmes/student-entrepreneur-internship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iie.smu.edu.sg/node/13546",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 971,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://iie.smu.edu.sg/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9725,
+      "env_hits_count": 36,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "eco-friendly": 1,
+        "climate": 3,
+        "emissions": 1,
+        "air": 1,
+        "sustainability": 6,
+        "environmental": 1,
+        "environment": 4,
+        "watershed": 1,
+        "waste": 6,
+        "recycled": 1,
+        "water": 4,
+        "recycling": 1,
+        "natural": 1,
+        "wastage": 1
+      }
+    },
+    {
+      "url": "https://iie.smu.edu.sg/businessstudymission_siliconvalley",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iie.smu.edu.sg/businessstudymission2016_atlanta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iie.smu.edu.sg/offerings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://iie.smu.edu.sg/non-academic-programmes/protege-vc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iie.smu.edu.sg/resources/research",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://iie.smu.edu.sg/node/13651",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://iie.smu.edu.sg/node/12471",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    }
+  ]
+}

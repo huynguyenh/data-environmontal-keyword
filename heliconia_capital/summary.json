@@ -1,0 +1,100 @@
+{
+  "company_url": "https://www.heliconiacapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://heliconiacapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3509,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environmental": 2,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://heliconiacapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 332,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://heliconiacapital.com/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://heliconiacapital.com/investment-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 220,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://heliconiacapital.com/impersonation-of-heliconia-capital-management-pte-ltd-heliconia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://heliconiacapital.com/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1245,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://heliconiacapital.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 170,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://heliconiacapital.com/investment-portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://heliconiacapital.com/investment-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 595,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://heliconiacapital.com/sme-ceo-connection",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    }
+  ]
+}

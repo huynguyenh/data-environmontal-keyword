@@ -1,0 +1,176 @@
+{
+  "company_url": "https://www.bca.co.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://www.bca.co.id/id",
+    "en": "https://www.bca.co.id/en"
+  },
+  "translated": 0,
+  "total_word_count": 3150,
+  "env_word_count": 54,
+  "env_orientation_raw": "1.71%",
+  "env_hits_breakdown": {
+    "sustainability": 19,
+    "environment": 8,
+    "climate": 5,
+    "sustainable": 14,
+    "environmental": 1,
+    "environment-friendly": 1,
+    "waste": 1,
+    "recycled": 1,
+    "solar": 1,
+    "environmentally": 1,
+    "emission": 2
+  },
+  "pages": [
+    {
+      "url": "https://bca.co.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 128,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bca.co.id/banggalokal?utm_source=website&utm_medium=bca%20web&utm_campaign=sac_bca-dtb-akm_multiproduct_info-kita%20bangga%20lokal_website_dec_cps_bca%20web%7C23120101921&utm_content=bca.co.id-web%20home%20banner-brand%20lokal%20jadi%20fenomenal&utm_term=unknown",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bca.co.id/id/informasi/news-and-features",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bca.co.id/id/bisnis",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bca.co.id/id/tentang-bca/media-riset/Social-Media",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bca.co.id/id/tentang-bca/sustainability/sustainability",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bca.co.id/id/tentang-bca/sustainability/environment",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://bca.co.id/id/tentang-bca/sustainability/social",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bca.co.id/id/tentang-bca/sustainability/governance",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bca.co.id/id/tentang-bca/sustainability/laporan-dan-kebijakan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bca.co.id/id/tentang-bca/sustainability",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bca.co.id/en/tentang-bca/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 574,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "sustainable": 14,
+        "environment": 1,
+        "environmental": 1,
+        "environment-friendly": 1,
+        "waste": 1,
+        "recycled": 1,
+        "solar": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://bca.co.id/tentang-bca/sustainability/laporan-dan-kebijakan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bca.co.id/en/tentang-bca/sustainability/environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "environment": 4,
+        "sustainability": 1,
+        "emission": 2
+      }
+    },
+    {
+      "url": "https://bca.co.id/id/tentang-bca/sustainability/environment/green-financing",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "company_url": "https://btfv.vc",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://btfv.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1302,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.46%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "environment": 1,
+    "climate": 2,
+    "sustainability": 1,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://btfv.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 442,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://btfv.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://btfv.vc/vf3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://btfv.vc/vf12",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "carbon": 1
+      }
+    }
+  ]
+}

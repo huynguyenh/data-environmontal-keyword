@@ -1,0 +1,62 @@
+{
+  "company_url": "https://www.wefoundercircle.com",
+  "crawl_status": "partial",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wefoundercircle.com/"
+  },
+  "translated": 0,
+  "total_word_count": 511,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.39%",
+  "env_hits_breakdown": {
+    "sustainability": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://wefoundercircle.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://wefoundercircle.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 260,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wefoundercircle.com/www.invstt.com/public/company/qpiai",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wefoundercircle.com/www.invstt.com/public/company/ecoratings",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wefoundercircle.com/www.invstt.com/public/company/rareplanet",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

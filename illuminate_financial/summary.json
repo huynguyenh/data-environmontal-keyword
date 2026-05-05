@@ -1,0 +1,160 @@
+{
+  "company_url": "https://www.illuminatefinancial.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://illuminatefinancial.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7247,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "environment": 6,
+    "energy": 1,
+    "carbon": 1,
+    "climate": 1,
+    "natural": 1,
+    "air": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://illuminatefinancial.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1734,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "energy": 1,
+        "carbon": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://illuminatefinancial.com/insights-post/illuminate-financial-closes-135m-early-growth-fund-to-back-the-next-generation-of-ai-fintech-for-financial-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 684,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://illuminatefinancial.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://illuminatefinancial.com/insights-post/our-investment-in-notch-the-operating-system-for-regulated-customer-ops",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 647,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://illuminatefinancial.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://illuminatefinancial.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://illuminatefinancial.com/insights-post/beyond-the-poc-trap-why-the-context-layer-is-the-missing-link-for-ai-agents",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 732,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://illuminatefinancial.com/blog-topics/illuminate-news",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://illuminatefinancial.com/insights-post/our-investment-in-turnstile-the-new-system-of-record-for-modern-revenue-teams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 617,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://illuminatefinancial.com/insights-post/our-investment-in-fundamental-unlocking-the-gpt-moment-for-structured-data",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 520,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://illuminatefinancial.com/insights-post/our-investment-in-waffo-building-the-global-monetisation-layer-for-digital-first-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1055,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://illuminatefinancial.com/insights-post/beyond-dashboards-how-ai-is-redefining-the-sre-playbook",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 766,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://illuminatefinancial.com/insights?c53894f7_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://illuminatefinancial.com/insights?a579f666_page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://illuminatefinancial.com/blog-topics/portfolio-news",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

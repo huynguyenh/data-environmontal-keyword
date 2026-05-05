@@ -1,0 +1,214 @@
+{
+  "company_url": "https://www.satoshilabs.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 61653,
+  "env_word_count": 69,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "environment": 23,
+    "energy": 12,
+    "environments": 12,
+    "sustainable": 11,
+    "preserve": 2,
+    "natural": 2,
+    "air": 1,
+    "sustainability": 1,
+    "water": 3,
+    "solar": 1,
+    "watertight": 1
+  },
+  "pages": [
+    {
+      "url": "https://satoshilabs.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3657,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1,
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://satoshilabs.com/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18902,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "environment": 10,
+        "energy": 2,
+        "environments": 2,
+        "sustainable": 1,
+        "preserve": 1,
+        "natural": 1,
+        "air": 1,
+        "sustainability": 1,
+        "water": 3,
+        "solar": 1,
+        "watertight": 1
+      }
+    },
+    {
+      "url": "https://satoshilabs.com/manifesto",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 909,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://satoshilabs.com/our-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 670,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://satoshilabs.com/presskit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2492,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://satoshilabs.com/reach-out",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 52,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://satoshilabs.com/news/the-czech-national-bank-grants-the-first-crypto-licence-invity-receives-it",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3949,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1,
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://satoshilabs.com/news/trezor-launches-trezor-safe-7-first-hardware-wallet-with-transparent-secure-element",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3950,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environments": 1,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://satoshilabs.com/news/tropic-squares-secure-element-deployed-in-the-latest-trezor-crypto-hardware-wallet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3950,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1,
+        "energy": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://satoshilabs.com/news/vexl-appoints-new-ceo-viliam-klamarcik-to-lead-global-expansion-and-grow-the-peer-to-peer-ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3953,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1,
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://satoshilabs.com/news/tropic01-the-future-proof-secure-element-now-in-full-production-and-available-worldwide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3950,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1,
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://satoshilabs.com/news/vexl-foundation-launches-freedom-store---its-own-mobile-app-marketplace",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3823,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "environment": 2,
+        "natural": 1,
+        "energy": 1,
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://satoshilabs.com/news/jan-pleskac-steps-back-into-leadership-at-tropic-square",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3662,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1,
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://satoshilabs.com/news/tropic-square-secures-double-win-at-embedded-world-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3678,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1,
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://satoshilabs.com/news/tropic-square-announces-official-launch-general-availability-of-tropic01",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4056,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1,
+        "environments": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "company_url": "https://www.milemark.capital",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 2450,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.65%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "energy": 7,
+    "recyclable": 1,
+    "natural": 1,
+    "carbon": 2,
+    "emissions": 2,
+    "water": 1,
+    "toxicity": 1
+  },
+  "pages": [
+    {
+      "url": "https://milemark.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2450,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 7,
+        "recyclable": 1,
+        "natural": 1,
+        "carbon": 2,
+        "emissions": 2,
+        "water": 1,
+        "toxicity": 1
+      }
+    }
+  ]
+}

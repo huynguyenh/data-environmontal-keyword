@@ -1,0 +1,146 @@
+{
+  "company_url": "https://theoryvc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://theoryvc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 16476,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "natural": 1,
+    "water": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://theoryvc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 26,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theoryvc.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theoryvc.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theoryvc.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theoryvc.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theoryvc.com/blog-posts/degrading-changes-what-do-you-do-when-a-better-model-is-worse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1479,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theoryvc.com/blog-posts/does-venture-care-about-developers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 990,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://theoryvc.com/blog-posts/an-agent-skills-platform-for-the-real-world-our-investment-in-backops",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1276,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://theoryvc.com/blog-posts/security-giants-data-platforms-are-not-built-for-ai-what-will-happen-to-them",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1442,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theoryvc.com/blog-posts/from-context-engineering-to-context-platforms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1353,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theoryvc.com/blog-posts/composable-software-platforms-in-practice",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1862,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theoryvc.com/blog-posts/every-llm-company-is-a-search-company-and-search-is-hard-the-future-of-llm-retrieval-systems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1670,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theoryvc.com/blog-posts/taste-driven-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2531,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theoryvc.com/blog-posts/a-proactive-system-of-intelligence-for-security-our-investment-in-artemis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1316,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://theoryvc.com/blog-posts/saas-might-be-dead-but-primitives-arent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1933,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

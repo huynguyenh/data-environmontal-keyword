@@ -1,0 +1,224 @@
+{
+  "company_url": "https://www.theradicalfund.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://theradicalfund.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6739,
+  "env_word_count": 180,
+  "env_orientation_raw": "2.67%",
+  "env_hits_breakdown": {
+    "climate": 64,
+    "sustainable": 15,
+    "emissions": 13,
+    "energy": 22,
+    "waste": 10,
+    "environment": 9,
+    "water": 5,
+    "solar": 3,
+    "waterhub": 1,
+    "carbon": 17,
+    "recycling": 2,
+    "environmental": 2,
+    "sustainability": 12,
+    "natural": 2,
+    "pollutes": 1,
+    "air": 1,
+    "ecology": 1
+  },
+  "pages": [
+    {
+      "url": "https://theradicalfund.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 229,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "climate": 14,
+        "sustainable": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://theradicalfund.com/connect@radical-asia.com",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theradicalfund.com/investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "climate": 5,
+        "energy": 1,
+        "waste": 1,
+        "environment": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://theradicalfund.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theradicalfund.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 5,
+        "solar": 2,
+        "emissions": 2,
+        "sustainable": 2,
+        "waste": 6,
+        "waterhub": 1,
+        "water": 3,
+        "carbon": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://theradicalfund.com/news/the-radical-fund-collaborates-with-keppel-on-sourc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 693,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "climate": 7,
+        "environment": 6,
+        "energy": 4,
+        "sustainable": 4,
+        "environmental": 1,
+        "waste": 1,
+        "water": 1,
+        "sustainability": 1,
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://theradicalfund.com/news",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theradicalfund.com/news/minds-behind-radical-tharani-prakash",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 978,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "climate": 9,
+        "sustainability": 5,
+        "natural": 1,
+        "sustainable": 1,
+        "waste": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://theradicalfund.com/news/keeping-current-on-climate-antarctic-sea-ice-is-at",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 133,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 5
+      }
+    },
+    {
+      "url": "https://theradicalfund.com/news/event-insights-superreturn-asia-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://theradicalfund.com/news/event-insights-ciacs-venture-into-sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 295,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://theradicalfund.com/news/minds-behind-radical-paul-ark",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1411,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 5
+      }
+    },
+    {
+      "url": "https://theradicalfund.com/news/market-insights-indonesia-july-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "waste": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://theradicalfund.com/news/award-winning-innovative-sand-battery-startup-secu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1042,
+      "env_hits_count": 40,
+      "env_hits_breakdown": {
+        "carbon": 6,
+        "emissions": 7,
+        "climate": 5,
+        "energy": 11,
+        "sustainable": 4,
+        "solar": 1,
+        "environment": 2,
+        "pollutes": 1,
+        "air": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://theradicalfund.com/news/arkadiah-technology-closes-seed-funding-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 812,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "climate": 8,
+        "carbon": 9,
+        "ecology": 1,
+        "sustainability": 1,
+        "emissions": 2,
+        "natural": 1,
+        "sustainable": 3
+      }
+    }
+  ]
+}

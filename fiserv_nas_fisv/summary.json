@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.fiserv.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.fiserv.com/en-uk.html"
+  },
+  "translated": 0,
+  "total_word_count": 13948,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environment": 5,
+    "eco-friendly": 1,
+    "recyclers": 1,
+    "sustainable": 1,
+    "sustainability": 2,
+    "recycling": 1,
+    "emissions": 1,
+    "recycled": 1,
+    "energy": 1,
+    "environmental": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://fiserv.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/equal-opportunity.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 407,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/resource-center.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9511,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "eco-friendly": 1,
+        "recyclers": 1
+      }
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/corporate-social-responsibility.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 554,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1,
+        "sustainability": 2,
+        "recycling": 1,
+        "emissions": 1,
+        "recycled": 1,
+        "energy": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/executive-leadership.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/about.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/equal-opportunity/fiserv-salutes.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 539,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/newsroom.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/newsroom/news.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/events.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/the-point.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/the-point/battling-botnets-protect-against-relentless-foes.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 725,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/the-point/time-to-outsource-item-processing-.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://fiserv.com/en/about-fiserv/the-point/whats-your-plan-to-grow-mobile-check-deposits.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 799,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

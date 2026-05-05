@@ -1,0 +1,41 @@
+{
+  "company_url": "https://www.gxe.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gxe.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1756,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.17%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "natural": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://gxe.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://gxe.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1416,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

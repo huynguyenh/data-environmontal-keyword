@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.zetachain.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.zetachain.com/",
+    "es": "https://www.zetachain.com/es-MX/",
+    "hi": "https://www.zetachain.com/hi-IN/",
+    "ja": "https://www.zetachain.com/ja-JP/",
+    "ko": "https://www.zetachain.com/ko-KR/",
+    "ru": "https://www.zetachain.com/ru-RU/",
+    "zh": "https://www.zetachain.com/zh-TW/",
+    "vi": "https://www.zetachain.com/vi-VN/",
+    "id": "https://www.zetachain.com/id-ID/",
+    "tr": "https://www.zetachain.com/tr-TR/"
+  },
+  "translated": 0,
+  "total_word_count": 6661,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "environment": 1,
+    "preserving": 1,
+    "preserva": 1
+  },
+  "pages": [
+    {
+      "url": "https://zetachain.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zetachain.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 833,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://zetachain.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zetachain.com/campaign/ai-memory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 686,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zetachain.com/grants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 879,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zetachain.com/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zetachain.com/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zetachain.com/docs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 695,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zetachain.com/es-MX/company",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 987,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserva": 1
+      }
+    },
+    {
+      "url": "https://zetachain.com/hi-IN/company",
+      "lang": "hi",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zetachain.com/ja-JP/company",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zetachain.com/ko-KR/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 289,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zetachain.com/ru-RU/company",
+      "lang": "ru",
+      "dict_used": "en",
+      "tokens": 290,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zetachain.com/zh-CN/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zetachain.com/zh-TW/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

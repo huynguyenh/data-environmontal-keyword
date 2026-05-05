@@ -1,0 +1,59 @@
+{
+  "company_url": "https://www.elev8.vc",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://elev8.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1630,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.61%",
+  "env_hits_breakdown": {
+    "climate": 2,
+    "air": 1,
+    "carbon": 1,
+    "toxic": 1,
+    "sustainability": 1,
+    "environment": 2,
+    "energy-efficient": 1,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://elev8.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 724,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "air": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://elev8.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://elev8.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 811,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "toxic": 1,
+        "sustainability": 1,
+        "environment": 2,
+        "energy-efficient": 1,
+        "waste": 1
+      }
+    }
+  ]
+}

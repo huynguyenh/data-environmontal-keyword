@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.halodoc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://halodoc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 17648,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "air": 18
+  },
+  "pages": [
+    {
+      "url": "https://halodoc.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://halodoc.com/kesehatan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://halodoc.com/artikel",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://halodoc.com/kesehatan/abdominal-migrain",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1310,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://halodoc.com/kesehatan/abilify",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1615,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://halodoc.com/kesehatan/ablasi-retina",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1437,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://halodoc.com/kesehatan/abses",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2397,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://halodoc.com/kesehatan/abses-gigi",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1754,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://halodoc.com/kesehatan/abses-hati",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://halodoc.com/kesehatan/abses-otak",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1019,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://halodoc.com/kesehatan/abses-paru",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1673,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://halodoc.com/kesehatan/abses-payudara",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 951,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://halodoc.com/kesehatan/abses-perianal",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1451,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "air": 6
+      }
+    },
+    {
+      "url": "https://halodoc.com/kesehatan/abses-peritonsil",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1284,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 4
+      }
+    },
+    {
+      "url": "https://halodoc.com/kesehatan/acarbose",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 972,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    }
+  ]
+}

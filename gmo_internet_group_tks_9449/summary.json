@@ -1,0 +1,197 @@
+{
+  "company_url": "https://www.group.gmo",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://group.gmo/"
+  },
+  "translated": 0,
+  "total_word_count": 7059,
+  "env_word_count": 166,
+  "env_orientation_raw": "2.35%",
+  "env_hits_breakdown": {
+    "water": 27,
+    "environment": 16,
+    "sustainability": 20,
+    "environmental": 18,
+    "climate": 19,
+    "pollution": 3,
+    "sustainable": 5,
+    "preserving": 1,
+    "natural": 3,
+    "waste": 9,
+    "conservation": 3,
+    "environmentally": 1,
+    "emissions": 9,
+    "carbon": 3,
+    "energy": 9,
+    "air": 8,
+    "eco-friendly": 1,
+    "conserve": 3,
+    "emission": 1,
+    "conserving": 1,
+    "recycle": 1,
+    "recycling": 1,
+    "water-saving": 2,
+    "wasteful": 1,
+    "wastewater": 1
+  },
+  "pages": [
+    {
+      "url": "https://group.gmo/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://group.gmo/csr/environment",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 125,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://group.gmo/csr/social/customer-responsibility",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://group.gmo/en/csr/environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2137,
+      "env_hits_count": 152,
+      "env_hits_breakdown": {
+        "environment": 12,
+        "sustainability": 15,
+        "environmental": 17,
+        "climate": 18,
+        "pollution": 3,
+        "sustainable": 5,
+        "preserving": 1,
+        "natural": 3,
+        "waste": 9,
+        "water": 26,
+        "conservation": 3,
+        "environmentally": 1,
+        "emissions": 9,
+        "carbon": 3,
+        "energy": 9,
+        "air": 6,
+        "eco-friendly": 1,
+        "conserve": 3,
+        "emission": 1,
+        "conserving": 1,
+        "recycle": 1,
+        "recycling": 1,
+        "water-saving": 2,
+        "wasteful": 1,
+        "wastewater": 1
+      }
+    },
+    {
+      "url": "https://group.gmo/en/csr/social/customer-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 409,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "environment": 4,
+        "environmental": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://group.gmo/service/search/4",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://group.gmo/company-profile",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://group.gmo/company-profile/history",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 1348,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://group.gmo/service/search/6",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 610,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://group.gmo/company-profile/top-message",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://group.gmo/company-profile/library/group",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://group.gmo/company-profile/business",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://group.gmo/company-profile/groupinfo",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 1667,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://group.gmo/company-profile/access-map/day",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://group.gmo/company-profile/profile",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

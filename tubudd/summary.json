@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.tubudd.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.tubudd.com",
+    "ko": "https://www.tubudd.com/ko",
+    "vi": "https://www.tubudd.com/vi"
+  },
+  "translated": 0,
+  "total_word_count": 12491,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "air": 1,
+    "energy": 5,
+    "environment": 1,
+    "water": 2,
+    "preserved": 1,
+    "nước": 2,
+    "thiên nhiên": 1
+  },
+  "pages": [
+    {
+      "url": "https://tubudd.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 480,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tubudd.com/about-tubudd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tubudd.com/others-term-and-conditions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2134,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://tubudd.com/buddy-guideline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tubudd.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tubudd.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 397,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tubudd.com/traveller-guideline",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 643,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tubudd.com/locations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tubudd.com/affiliate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tubudd.com/locations/hanoi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2949,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 1,
+        "environment": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://tubudd.com/locations/hcmc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2481,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://tubudd.com/locations/france",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 699,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://tubudd.com/locations/da-nang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 668,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://tubudd.com/locations/italy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 460,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tubudd.com/locations/germany",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 305,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "thiên nhiên": 1
+      }
+    }
+  ]
+}

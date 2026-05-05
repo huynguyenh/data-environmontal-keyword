@@ -1,0 +1,191 @@
+{
+  "company_url": "https://www.tikehaucapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tikehaucapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11384,
+  "env_word_count": 158,
+  "env_orientation_raw": "1.39%",
+  "env_hits_breakdown": {
+    "climate": 21,
+    "sustainable": 36,
+    "sustainability": 92,
+    "environment": 1,
+    "environmental": 2,
+    "ecological": 2,
+    "energy": 1,
+    "externalities": 1,
+    "emission": 1,
+    "externalit": 1
+  },
+  "pages": [
+    {
+      "url": "https://tikehaucapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 534,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://tikehaucapital.com/en/the-company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 616,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "climate": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://tikehaucapital.com/en/the-company/mission-and-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 410,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 5
+      }
+    },
+    {
+      "url": "https://tikehaucapital.com/en/sustainability-impact/esg-publication",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 883,
+      "env_hits_count": 50,
+      "env_hits_breakdown": {
+        "sustainability": 39,
+        "sustainable": 4,
+        "climate": 7
+      }
+    },
+    {
+      "url": "https://tikehaucapital.com/en/sustainability-impact/our-approach-to-corporate-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 973,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://tikehaucapital.com/en/sustainability-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "sustainability": 17,
+        "sustainable": 11,
+        "climate": 5,
+        "environmental": 1,
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://tikehaucapital.com/en/sustainability-impact/our-sustainability-themed-and-impact-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 484,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "climate": 2,
+        "energy": 1,
+        "sustainable": 1,
+        "externalities": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://tikehaucapital.com/en/sustainability-impact/our-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "sustainability": 17,
+        "sustainable": 11,
+        "climate": 5,
+        "environmental": 1,
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://tikehaucapital.com/fr/the-company/about-us",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 807,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://tikehaucapital.com/fr/the-company/mission-and-values",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 533,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tikehaucapital.com/fr/sustainability-impact/esg-publication",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 1237,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tikehaucapital.com/fr/sustainability-impact/our-approach-to-corporate-responsibility",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 1142,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tikehaucapital.com/fr/sustainability-impact/our-responsibility",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 891,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 5
+      }
+    },
+    {
+      "url": "https://tikehaucapital.com/fr/sustainability-impact/our-sustainability-themed-and-impact-platform",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 609,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "externalit": 1
+      }
+    },
+    {
+      "url": "https://tikehaucapital.com/fr/sustainability-impact",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 891,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.paypal.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "en": "https://paypal.com/vn/home"
+  },
+  "translated": 0,
+  "total_word_count": 5762,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "bảo vệ": 2,
+    "nước": 1
+  },
+  "pages": [
+    {
+      "url": "https://paypal.com/vn/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paypal.com/vn/webapps/mpp/about?locale.x=en_VN",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paypal.com/vn/webapps/mpp/about?locale.x=vi_VN",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paypal.com/vn/business/solutions?locale.x=en_VN",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 414,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paypal.com/vn/enterprise/platform?locale.x=en_VN",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://paypal.com/vn/webapps/mpp/paypal-buyer-protection?locale.x=en_VN",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paypal.com/vn/business/streamline-operations?locale.x=en_VN",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 336,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paypal.com/vn/enterprise/manage-risk?locale.x=en_VN",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://paypal.com/vn/business/getting-started?locale.x=en_VN",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paypal.com/vn/webapps/mpp/automatic-payments?locale.x=en_VN",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 556,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paypal.com/vn/business/accept-payments?locale.x=en_VN",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 467,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paypal.com/vn/brc?locale.x=en_VN",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paypal.com/vn/webapps/mpp/dropshipper?locale.x=en_VN",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1167,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paypal.com/vn/webapps/mpp/send-payments-online?locale.x=en_VN",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 308,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://paypal.com/vn/home?locale.x=vi_VN",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 361,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "bảo vệ": 2,
+        "nước": 1
+      }
+    }
+  ]
+}

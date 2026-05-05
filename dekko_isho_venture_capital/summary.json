@@ -1,0 +1,186 @@
+{
+  "company_url": "https://di.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://di.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 4593,
+  "env_word_count": 64,
+  "env_orientation_raw": "1.39%",
+  "env_hits_breakdown": {
+    "sustainable": 7,
+    "waste": 34,
+    "climate": 2,
+    "fertilizer": 3,
+    "energy": 1,
+    "polluting": 1,
+    "sustainability": 3,
+    "wasted": 1,
+    "pollute": 1,
+    "waterways": 1,
+    "carbon": 2,
+    "emissions": 2,
+    "water": 1,
+    "environment": 1,
+    "waste-to-value": 2,
+    "pollution": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://di.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 887,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://di.vc/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://di.vc/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://di.vc/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "waste": 3,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://di.vc/portfolios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1106,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "waste": 4,
+        "fertilizer": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://di.vc/what-we-offer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 245,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://di.vc/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waste": 2
+      }
+    },
+    {
+      "url": "https://di.vc/paypal-checkout",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://di.vc/order-confirmation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://di.vc/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://di.vc/portfolios-final/zatiq",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://di.vc/portfolios-final/inkam",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://di.vc/portfolios-final/delivery-hobe",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://di.vc/blog/2-founders-better-than-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://di.vc/blog/circular-by-design-how-waste-is-becoming-the-hottest-category-in-venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 635,
+      "env_hits_count": 46,
+      "env_hits_breakdown": {
+        "waste": 23,
+        "sustainable": 5,
+        "polluting": 1,
+        "sustainability": 3,
+        "wasted": 1,
+        "pollute": 1,
+        "waterways": 1,
+        "carbon": 2,
+        "emissions": 2,
+        "fertilizer": 1,
+        "water": 1,
+        "environment": 1,
+        "waste-to-value": 2,
+        "pollution": 1,
+        "natural": 1
+      }
+    }
+  ]
+}

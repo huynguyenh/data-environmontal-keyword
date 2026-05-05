@@ -1,0 +1,164 @@
+{
+  "company_url": "https://www.consoliads.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://consoliads.com/",
+    "ar": "https://consoliads.com/ar/",
+    "cn": "https://consoliads.com/zh-hans/",
+    "ru": "https://consoliads.com/ru/"
+  },
+  "translated": 0,
+  "total_word_count": 10227,
+  "env_word_count": 26,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "waterfalls": 2,
+    "waterfall": 3,
+    "environments": 3,
+    "natural": 1,
+    "environment": 16,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://consoliads.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1116,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "waterfalls": 2,
+        "waterfall": 2
+      }
+    },
+    {
+      "url": "https://consoliads.com/embrace-valuable-blended-in-game-advertising-with-the-immersive-adstm",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1044,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "natural": 1,
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://consoliads.com/gdpr-regulations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consoliads.com/ar",
+      "lang": "ar",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consoliads.com/partner-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 375,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consoliads.com/advertisers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 521,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consoliads.com/ru",
+      "lang": "ru",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consoliads.com/knowledge-base",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consoliads.com/publishers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 598,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://consoliads.com/media-centre",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 535,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consoliads.com/zh-hans",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://consoliads.com/in-game-advertising-in-vr-2022-how-things-might-be",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1519,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "environments": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://consoliads.com/accelerate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2099,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "waterfall": 1
+      }
+    },
+    {
+      "url": "https://consoliads.com/what-will-advertising-in-metaverse-be-like",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1741,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://consoliads.com/mobile-game-monetization-platform",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

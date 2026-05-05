@@ -1,0 +1,150 @@
+{
+  "company_url": "https://www.liminalcustody.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.liminalcustody.com/tw/"
+  },
+  "translated": 0,
+  "total_word_count": 13225,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.05%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "natural": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://liminalcustody.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1291,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://liminalcustody.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liminalcustody.com/tw/about-us-taiwan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 182,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liminalcustody.com/knowledge-center/everything-you-need-to-know-about-custody-wallet-services-for-digital-assets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2487,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liminalcustody.com/knowledge-center/learn-about-blockchain-layer-1-vs-layer-2-scaling-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2250,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liminalcustody.com/knowledge-center/everything-you-should-know-about-decentralized-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1098,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liminalcustody.com/staking-terms-of-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1870,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://liminalcustody.com/web3-platforms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://liminalcustody.com/hedge-funds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liminalcustody.com/private-equity-venture-capital-firms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 413,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://liminalcustody.com/digital-asset-custody",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 556,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liminalcustody.com/liminal-turns-5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liminalcustody.com/exchanges",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 685,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://liminalcustody.com/trust-center",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://liminalcustody.com/whitelabel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 380,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

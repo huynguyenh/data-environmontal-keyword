@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.edmicro.vn",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://edmicro.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 16479,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "nước": 9,
+    "độc hại": 1,
+    "environments": 1,
+    "emission": 2,
+    "môi trường": 5,
+    "tự nhiên": 1,
+    "phát triển bền vững": 2
+  },
+  "pages": [
+    {
+      "url": "https://edmicro.vn/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 779,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edmicro.vn/quality-policy",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edmicro.vn/blog",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 679,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://edmicro.vn/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edmicro.vn/2020/02/26/bo-giao-duc-se-nghien-cuu-cong-nhan-ket-qua-hoc-tap-truc-tuyen-bac-pho-thong",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 481,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://edmicro.vn/2020/02/13/day-va-hoc-thoi-covid-19-o-hai-phong",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1168,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://edmicro.vn/2020/02/09/co-hoi-khoi-nghiep-voi-ung-dung-hoc-tap-truc-tuyen",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1372,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "độc hại": 1,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://edmicro.vn/2020/01/20/the-top-5-tech-trends-that-will-disrupt-education-in-2020-the-edtech-innovations-everyone-should-watch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1468,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edmicro.vn/2019/12/07/vietnams-emerging-edtech-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edmicro.vn/2019/12/01/machine-learning-for-student-knowledge-tracing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2557,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "emission": 2
+      }
+    },
+    {
+      "url": "https://edmicro.vn/2019/11/20/giai-phap-tu-hoc-de-bat-nhip-yeu-cau-kiem-tra-danh-gia-thoi-4-0",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1016,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "môi trường": 5
+      }
+    },
+    {
+      "url": "https://edmicro.vn/2019/10/01/thi-thpt-quoc-gia-2021-tren-may-tinh-phai-chuan-bi-ngay-tu-bay-gio",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 869,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://edmicro.vn/2019/10/01/ung-dung-ly-thuyet-irt-trong-viec-danh-gia-de-thi-va-nang-luc-hoc-sinh",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2565,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://edmicro.vn/2019/09/26/se-thi-thpt-quoc-gia-tren-may-tinh",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1479,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "tự nhiên": 1,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://edmicro.vn/2019/09/19/le-ra-mat-cong-giao-duc-truc-tuyen-hocsinh-edu-vn",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 632,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 2,
+        "nước": 1
+      }
+    }
+  ]
+}

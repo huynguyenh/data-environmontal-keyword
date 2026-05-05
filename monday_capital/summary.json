@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.monday.capital",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://monday.capital/"
+  },
+  "translated": 0,
+  "total_word_count": 2165,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "fertilization": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://monday.capital/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monday.capital/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monday.capital/ourstartups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monday.capital/bio-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monday.capital/bio-startups/https/wwwwsjcom/tech/biotech/ai-wearable-computers-brain-interfaces-ab07366b",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monday.capital/bio-startups/2023/11/3/decode-bi-quantum-dots-for-drug-discovery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 149,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monday.capital/bio-startups/2023/8/26/dandelion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 47,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monday.capital/bio-startups/2023/8/19/pgfqjv1audofuf624y1s2nv0plwdjx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 736,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "fertilization": 2
+      }
+    },
+    {
+      "url": "https://monday.capital/blockchain-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 534,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://monday.capital/blockchain-startups/glyph",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monday.capital/blockchain-startups/ordibank",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monday.capital/blockchain-startups/ordiswap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monday.capital/blockchain-startups/qcp-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monday.capital/blockchain-startups/portal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://monday.capital/blockchain-startups/ggx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

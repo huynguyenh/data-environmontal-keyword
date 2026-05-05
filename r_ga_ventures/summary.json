@@ -1,0 +1,118 @@
+{
+  "company_url": "https://ventures.rga.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ventures.rga.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12416,
+  "env_word_count": 80,
+  "env_orientation_raw": "0.64%",
+  "env_hits_breakdown": {
+    "climate": 15,
+    "energy": 15,
+    "waste": 9,
+    "sustainable": 9,
+    "emissions": 1,
+    "environments": 1,
+    "recycles": 1,
+    "carbon": 1,
+    "sustainability": 1,
+    "natural": 2,
+    "environmentally-friendly": 1,
+    "recycled": 1,
+    "environmental": 2,
+    "water": 7,
+    "solar": 3,
+    "environment": 1,
+    "wasted": 1,
+    "energy-efficiency": 2,
+    "air": 6,
+    "solar-powered": 1
+  },
+  "pages": [
+    {
+      "url": "https://ventures.rga.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.rga.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4954,
+      "env_hits_count": 41,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "energy": 8,
+        "waste": 5,
+        "sustainable": 8,
+        "emissions": 1,
+        "environments": 1,
+        "recycles": 1,
+        "carbon": 1,
+        "sustainability": 1,
+        "natural": 2,
+        "environmentally-friendly": 1,
+        "recycled": 1,
+        "environmental": 2,
+        "water": 1,
+        "solar": 2,
+        "environment": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://ventures.rga.com/studios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1670,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "climate": 6,
+        "energy": 6
+      }
+    },
+    {
+      "url": "https://ventures.rga.com/press",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ventures.rga.com/press/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3780,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "energy-efficiency": 2,
+        "water": 6,
+        "waste": 4,
+        "air": 6,
+        "solar": 1,
+        "solar-powered": 1,
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://ventures.rga.com/press/ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1768,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    }
+  ]
+}

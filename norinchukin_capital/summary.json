@@ -1,0 +1,163 @@
+{
+  "company_url": "https://www.nc-cap.co.jp",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://nc-cap.co.jp/"
+  },
+  "translated": 0,
+  "total_word_count": 3393,
+  "env_word_count": 16,
+  "env_orientation_raw": "0.47%",
+  "env_hits_breakdown": {
+    "sustainable": 5,
+    "climate": 1,
+    "environmental": 2,
+    "natural": 3,
+    "carbon": 2,
+    "sustainability": 1,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://nc-cap.co.jp/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nc-cap.co.jp/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nc-cap.co.jp/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 797,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "climate": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://nc-cap.co.jp/news",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nc-cap.co.jp/investmentperformance",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 182,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://nc-cap.co.jp/investmentpolicy",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nc-cap.co.jp/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://nc-cap.co.jp/sitepolicy",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nc-cap.co.jp/en/investmentperformance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 545,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "natural": 1,
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://nc-cap.co.jp/en/investmentpolicy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://nc-cap.co.jp/en/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 195,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nc-cap.co.jp/en/sitepolicy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://nc-cap.co.jp/news?per_page=5",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nc-cap.co.jp/news?per_page=10",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nc-cap.co.jp/news?per_page=20",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

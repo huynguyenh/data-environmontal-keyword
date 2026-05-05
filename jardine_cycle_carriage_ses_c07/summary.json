@@ -1,0 +1,182 @@
+{
+  "company_url": "https://www.jcclgroup.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.jcclgroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7488,
+  "env_word_count": 83,
+  "env_orientation_raw": "1.11%",
+  "env_hits_breakdown": {
+    "sustainability": 40,
+    "energy": 5,
+    "environmental": 7,
+    "conservation": 6,
+    "preservation": 1,
+    "environment": 1,
+    "carbon": 1,
+    "climate": 10,
+    "sustainable": 7,
+    "emissions": 4,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://jcclgroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 265,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://jcclgroup.com/about-us/board-of-directors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1827,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://jcclgroup.com/sustainability/biodiversity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "conservation": 6,
+        "preservation": 1,
+        "environment": 1,
+        "carbon": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://jcclgroup.com/sustainability/policies-statements",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://jcclgroup.com/about-us/awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jcclgroup.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jcclgroup.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainability": 16,
+        "environmental": 1,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://jcclgroup.com/sustainability/social-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 196,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://jcclgroup.com/sustainability/climate-action",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 22,
+      "env_hits_breakdown": {
+        "climate": 9,
+        "sustainability": 2,
+        "environmental": 2,
+        "energy": 4,
+        "emissions": 4,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jcclgroup.com/sustainability/jcc-scholarship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jcclgroup.com/sustainability/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jcclgroup.com/about-us/our-history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1329,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://jcclgroup.com/about-us/southeast-asia-opportunity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 85,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jcclgroup.com/sustainability/mindset",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 631,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jcclgroup.com/sustainability/environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainability": 16,
+        "environmental": 1,
+        "sustainable": 3
+      }
+    }
+  ]
+}

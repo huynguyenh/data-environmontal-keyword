@@ -1,0 +1,173 @@
+{
+  "company_url": "https://www.rock.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://rock.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13633,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "rechargeable": 1,
+    "solar": 1,
+    "environment": 2,
+    "sustainability": 1,
+    "environments": 1,
+    "environmental": 2,
+    "energy": 11,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://rock.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rock.com/our-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 309,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rock.com/rock-family-of-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3098,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "rechargeable": 1,
+        "solar": 1,
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://rock.com/connect-with-rock",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rock.com/story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 737,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rock.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rock.com/blog/for-more-than-profit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1066,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1,
+        "environmental": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://rock.com/blog/integrity-innovation-detroit-rocket",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1517,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://rock.com/blog/it-takes-a-village",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1364,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://rock.com/blog/national-volunteer-month",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 909,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://rock.com/blog/building-connections",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1034,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://rock.com/blog/reindustrialize-2-0-coming-to-detroit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 684,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://rock.com/blog/tigers-home-opener-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 648,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://rock.com/blog/how-hum-struck-a-chord-in-connectivity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1273,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://rock.com/blog/black-tech-saturdays",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

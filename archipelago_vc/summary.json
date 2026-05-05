@@ -1,0 +1,107 @@
+{
+  "company_url": "https://archipelagovc.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://archipelagovc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4637,
+  "env_word_count": 121,
+  "env_orientation_raw": "2.61%",
+  "env_hits_breakdown": {
+    "waste": 38,
+    "emitter": 3,
+    "emissions": 10,
+    "carbon": 8,
+    "water": 12,
+    "sustainability": 7,
+    "waterhub": 7,
+    "sustainable": 5,
+    "eco-friendly": 1,
+    "recycling": 11,
+    "energy": 2,
+    "pollutive": 1,
+    "air": 3,
+    "environments": 1,
+    "environment": 3,
+    "recycled": 2,
+    "environmentally-responsible": 1,
+    "climate": 1,
+    "environmental": 3,
+    "preservation": 1,
+    "emission": 1
+  },
+  "pages": [
+    {
+      "url": "https://archipelagovc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2355,
+      "env_hits_count": 109,
+      "env_hits_breakdown": {
+        "waste": 33,
+        "emitter": 3,
+        "emissions": 7,
+        "carbon": 6,
+        "water": 12,
+        "sustainability": 7,
+        "waterhub": 7,
+        "sustainable": 4,
+        "eco-friendly": 1,
+        "recycling": 11,
+        "energy": 1,
+        "pollutive": 1,
+        "air": 3,
+        "environments": 1,
+        "environment": 3,
+        "recycled": 2,
+        "environmentally-responsible": 1,
+        "climate": 1,
+        "environmental": 3,
+        "preservation": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://archipelagovc.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1726,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://archipelagovc.com/strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 458,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "waste": 5,
+        "emissions": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://archipelagovc.com/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 64,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://archipelagovc.com/category/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

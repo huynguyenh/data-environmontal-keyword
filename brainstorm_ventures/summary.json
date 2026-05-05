@@ -1,0 +1,91 @@
+{
+  "company_url": "https://www.brainstorm.vc",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://brainstorm.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 1472,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "energy": 2,
+    "solara": 1,
+    "solar": 1
+  },
+  "pages": [
+    {
+      "url": "https://brainstorm.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brainstorm.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 415,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://brainstorm.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 619,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "solara": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://brainstorm.vc/2020/10/08/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 21,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brainstorm.vc/home-slide/zappos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brainstorm.vc/home-slide/opentable",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brainstorm.vc/home-slide/kio-networks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brainstorm.vc/home-slide/turing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

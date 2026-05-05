@@ -1,0 +1,162 @@
+{
+  "company_url": "https://www.tirta.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://tirta.io/"
+  },
+  "translated": 0,
+  "total_word_count": 16727,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environments": 7,
+    "eroding": 1,
+    "natural": 6,
+    "water": 1,
+    "conserve": 1,
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://tirta.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 551,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://tirta.io/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tirta.io/post/ben-feder-speaking-at-la-games-conference",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tirta.io/post/ben-feder-on-deconstructor-of-fun",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tirta.io/post/why-disruption-innovation-and-creativity-still-lead-the-way-in-gaming",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 718,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "eroding": 1
+      }
+    },
+    {
+      "url": "https://tirta.io/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1095,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://tirta.io/news-and-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 763,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://tirta.io/post/hadean-raises-15m",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tirta.io/post/storeel-raises-34m-for-short-dramas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 31,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tirta.io/tos-privacy-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tirta.io/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2398,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environments": 4,
+        "natural": 4
+      }
+    },
+    {
+      "url": "https://tirta.io/post/ai-startup-cartwheel-raises-10-million-releases-its-first-character-animation-tools",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tirta.io/post/looking-for-love-in-all-the-wrong-places",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2055,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 1,
+        "conserve": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://tirta.io/post/creativitys-big-bang-moment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 757,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://tirta.io/post/this-is-me-avatars-and-the-future-of-digital-identities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3188,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    }
+  ]
+}

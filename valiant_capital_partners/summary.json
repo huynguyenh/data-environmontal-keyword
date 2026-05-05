@@ -1,0 +1,80 @@
+{
+  "company_url": "https://www.valiantcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "mixed",
+  "languages_available": {
+    "en": "https://valiantcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 55,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://valiantcapital.com/",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://valiantcapital.com/team",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://valiantcapital.com/insights",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://valiantcapital.com/india-fund",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://valiantcapital.com/hedge-fund",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://valiantcapital.com/ValiantCCPAPrivacyPolicy",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://valiantcapital.com/ValiantCCPANoticeforEmployeesandContractors",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://valiantcapital.com/ccpa-privacy-policy-copy-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

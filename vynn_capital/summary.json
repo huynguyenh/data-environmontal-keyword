@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.vynncapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vynncapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9450,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "sustainable": 7,
+    "environment": 4,
+    "environments": 1,
+    "climate": 1,
+    "conservation": 1,
+    "sustainability": 2,
+    "air": 1,
+    "emissions": 2,
+    "carbon": 3
+  },
+  "pages": [
+    {
+      "url": "https://vynncapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 567,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://vynncapital.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 199,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vynncapital.com/creating-a-better-investing-environment-for-malaysia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 764,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://vynncapital.com/about/dhl-partnership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vynncapital.com/impersonation-alert",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vynncapital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vynncapital.com/sushi-tech-tokyo-vynn-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://vynncapital.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vynncapital.com/the-vynn-ing-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2245,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "environment": 1,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://vynncapital.com/vynn-capital-dhl-express-renew-mou-to-empower-malaysias-startup-and-sme-community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 525,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "air": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://vynncapital.com/news-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://vynncapital.com/how-building-their-platform-from-scratch-helped-dropee-secure-rm1-4-mil-in-seed-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 798,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vynncapital.com/gogovan-ceo-says-whoever-adopts-autonomous-vehicle-technology-first-will-dominate-logistics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 448,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vynncapital.com/governments-and-investors-share-knowledge-on-tourism-technology-at-unwto-wtm-ministers-summit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 977,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://vynncapital.com/bits-bytes-a-miscellany-of-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1597,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 2
+      }
+    }
+  ]
+}

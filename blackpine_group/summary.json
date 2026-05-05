@@ -1,0 +1,196 @@
+{
+  "company_url": "https://www.bppe.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bppe.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9440,
+  "env_word_count": 43,
+  "env_orientation_raw": "0.46%",
+  "env_hits_breakdown": {
+    "sustainable": 13,
+    "carbon": 5,
+    "energy": 7,
+    "environment": 4,
+    "preserve": 1,
+    "natural": 3,
+    "environmental": 2,
+    "solar": 2,
+    "water": 1,
+    "sustainability": 1,
+    "preservation": 1,
+    "climate": 1,
+    "watershed": 2
+  },
+  "pages": [
+    {
+      "url": "https://bppe.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 246,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bppe.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://bppe.com/community?web3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 491,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bppe.com/perspectives/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1480,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://bppe.com/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 491,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bppe.com/community?ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 491,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bppe.com/community?altprotein",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 491,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "sustainable": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bppe.com/perspectives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bppe.com/perspectives?visionaries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bppe.com/perspectives/sensetime-launches-senserobot-smart-lamp-modernize-family-life-with-advanced-ai-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1101,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "environment": 3,
+        "environmental": 2,
+        "solar": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bppe.com/perspectives/metahuman-monoc-conjures-ai-creativity-surrealist-vision-for-landmark-debut-at-the-hong-kong-digital-art-fair",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bppe.com/iwa-sake",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 651,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bppe.com/alternative-protein",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 647,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "preservation": 1,
+        "natural": 1,
+        "climate": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bppe.com/esports",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 658,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "watershed": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bppe.com/esports-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 658,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "watershed": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

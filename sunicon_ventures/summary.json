@@ -1,0 +1,80 @@
+{
+  "company_url": "https://www.sunicon.vc",
+  "crawl_status": "success",
+  "pages_crawled": 7,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 1425,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.42%",
+  "env_hits_breakdown": {
+    "waste": 3,
+    "recycling": 1,
+    "recycled": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://sunicon.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunicon.vc/our-portfolio-Fund-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunicon.vc/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 60,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunicon.vc/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 891,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "waste": 3,
+        "recycling": 1,
+        "recycled": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sunicon.vc/our-portfolio-family-office",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunicon.vc/our-team-gp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunicon.vc/our-team-at",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

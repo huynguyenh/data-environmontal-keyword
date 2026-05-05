@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.linear.vc",
+  "crawl_status": "success",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://linear.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 14324,
+  "env_word_count": 55,
+  "env_orientation_raw": "0.38%",
+  "env_hits_breakdown": {
+    "energy": 21,
+    "environment": 4,
+    "air": 6,
+    "eco-friendly": 1,
+    "natural": 4,
+    "sustainable": 4,
+    "water": 1,
+    "environmental": 1,
+    "solar": 2,
+    "recycling": 1,
+    "waste": 3,
+    "biogas": 1,
+    "carbon": 3,
+    "sustainability": 1,
+    "climate": 2
+  },
+  "pages": [
+    {
+      "url": "https://linear.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1287,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://linear.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 509,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://linear.vc/about-cn",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linear.vc/newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 181,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linear.vc/home-cn",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linear.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7254,
+      "env_hits_count": 42,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "air": 6,
+        "eco-friendly": 1,
+        "natural": 2,
+        "energy": 14,
+        "sustainable": 4,
+        "water": 1,
+        "environmental": 1,
+        "solar": 2,
+        "recycling": 1,
+        "waste": 3,
+        "biogas": 1,
+        "carbon": 3
+      }
+    },
+    {
+      "url": "https://linear.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1532,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "sustainability": 1,
+        "energy": 2,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://linear.vc/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1905,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://linear.vc/team-cn",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 164,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linear.vc/news-cn",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linear.vc/portfolio-cn",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 892,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://linear.vc/team/harry-wang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.twoplusfertility.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://twoplusfertility.com/en-my"
+  },
+  "translated": 0,
+  "total_word_count": 15236,
+  "env_word_count": 28,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "natural": 3,
+    "fertilization": 4,
+    "fertilisaton": 1,
+    "waste": 1,
+    "energy": 2,
+    "water": 5,
+    "fertilize": 2,
+    "preservatives": 2,
+    "fertilisation": 2,
+    "environment": 6
+  },
+  "pages": [
+    {
+      "url": "https://twoplusfertility.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twoplusfertility.com/pages/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 758,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "fertilization": 2
+      }
+    },
+    {
+      "url": "https://twoplusfertility.com/products/ovulation-test-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twoplusfertility.com/products/applicator",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1709,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "fertilisaton": 1,
+        "waste": 1,
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://twoplusfertility.com/products/fertility-complete-for-her",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1907,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "fertilization": 1,
+        "fertilize": 1,
+        "preservatives": 1
+      }
+    },
+    {
+      "url": "https://twoplusfertility.com/products/pregnancy-test-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1143,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "fertilisation": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://twoplusfertility.com/products/applicator-malaysia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twoplusfertility.com/products/conceiveplus-fertility-lubricant",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1000,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "water": 3,
+        "natural": 1,
+        "fertilisation": 1
+      }
+    },
+    {
+      "url": "https://twoplusfertility.com/products/fertility-complete-for-him",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1225,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "preservatives": 1
+      }
+    },
+    {
+      "url": "https://twoplusfertility.com/products/sperm-guide",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2704,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "fertilization": 1,
+        "fertilize": 1
+      }
+    },
+    {
+      "url": "https://twoplusfertility.com/collections/fertility-essentials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 208,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twoplusfertility.com/collections/fertility-aid",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 166,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twoplusfertility.com/collections/all",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twoplusfertility.com/account",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://twoplusfertility.com/pages/loyalty-program",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 667,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "company_url": "https://www.shipper.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://shipper.id/",
+    "en": "https://shipper.id/en/"
+  },
+  "translated": 0,
+  "total_word_count": 13038,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://shipper.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 447,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/industries/fashion-lifestyle",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 738,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/services/logistics-aggregator",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1275,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/services/enabler",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1459,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/industries/industrial-goods",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 680,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/services/fulfillment",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1342,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/industries/automotive",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 683,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/industries/household",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 697,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/industries/hobby-sport",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 759,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/services/contract-logistics",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1151,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/industries/electronics",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 696,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/industries/pharmaceutical",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 640,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://shipper.id/industries/fmcg",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 746,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

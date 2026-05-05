@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.xyz.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://xyz.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 7393,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "energy": 6,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://xyz.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xyz.vc/values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 409,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xyz.vc/theorems/nominal-a-dual-use-love-story-accelerating-american-mission-critical-industrial-systems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 622,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://xyz.vc/theorems/manifest-sbomsoftware-bill-of-materials-security-for-the-worlds-mission-critical-organizations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 576,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xyz.vc/theorems/sanishlegioninterview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 782,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xyz.vc/theorems/annoucingxyz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 941,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://xyz.vc/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 41,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xyz.vc/connect",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xyz.vc/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 83,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xyz.vc/theorems",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 887,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://xyz.vc/theorems/venn-finally-a-modern-banking-platform-for-canadian-businesses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 543,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xyz.vc/theorems/cavela-making-any-product-possible-amp-remaking-e-commerce",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 702,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xyz.vc/theorems/radiant-graph-leveraging-patient-data-for-better-health-care-services-and-outcomes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xyz.vc/theorems/apex-revolutionizing-the-space-economy-with-the-fastest-delivery-of-transparently-priced-and-reliable-spacecraft-platforms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 589,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://xyz.vc/theorems/dust-leveraging-llms-for-internal-company-knowledge-to-make-work-work-better-for-smart-teams",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 577,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    }
+  ]
+}

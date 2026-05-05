@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.main.ph",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://main.ph/"
+  },
+  "translated": 0,
+  "total_word_count": 8394,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "environment": 8,
+    "environments": 1,
+    "environmental": 1,
+    "water": 2,
+    "waste": 1,
+    "externalities": 1,
+    "air": 1,
+    "sustainable": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://main.ph/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://main.ph/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2639,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "environments": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://main.ph/previous-events/impactandgli101",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://main.ph/about-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2862,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "water": 2,
+        "waste": 1,
+        "externalities": 1,
+        "air": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://main.ph/main-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://main.ph/articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://main.ph/events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://main.ph/previous-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 543,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://main.ph/memberships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://main.ph/upcoming-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 133,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://main.ph/selected-invested-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 598,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://main.ph/previous-events/q1-2025-pitch-night",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://main.ph/previous-events/q2-2025-pitch-night",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://main.ph/previous-events/q2-pitch-night",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 142,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://main.ph/previous-events/q3pitchnight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

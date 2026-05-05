@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.octaynegreen.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://octaynegreen.com/"
+  },
+  "translated": 0,
+  "total_word_count": 794,
+  "env_word_count": 45,
+  "env_orientation_raw": "5.67%",
+  "env_hits_breakdown": {
+    "sustainable": 16,
+    "energy": 18,
+    "waste": 3,
+    "eco-friendly": 2,
+    "carbon": 1,
+    "emissions": 1,
+    "sustainability": 3,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://octaynegreen.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "sustainable": 11,
+        "energy": 15,
+        "waste": 1,
+        "eco-friendly": 1,
+        "carbon": 1,
+        "emissions": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://octaynegreen.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 297,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "waste": 2,
+        "energy": 3,
+        "sustainable": 5,
+        "sustainability": 1,
+        "eco-friendly": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://octaynegreen.com/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

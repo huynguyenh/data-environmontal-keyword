@@ -1,0 +1,66 @@
+TON dev stack: building dApps, wallets and AI agents Back to Insights Copy Link 14 Apr 2026 Articles 7 min read TON dev stack: building dApps, wallets and AI agents Andrew Grekov Head of TON Tech As TON ecosystem evolves, developer tooling spans multiple layers, from wallet connectivity to dApp frameworks and AI integrations. In this overview, Andrew Grekov, Head of TON Tech, outlines TON Developer Kits, including TON Connect, AppKit, WalletKit, AgentKit, and what functionality is available to developers today. TON Connect TON Connect is the standard protocol for communication between wallets and applications in TON ecosystem. The protocol defines how applications interact with wallets and handles: establishing secure sessions requesting transaction signatures authenticating users via cryptographic proofs managing connections across mobile, web and browser extension wallets The protocol is supported by 34 wallets, including @wallet, Tonkeeper, MyTonWallet, Bitget, OKX, Bybit and Binance. TON Connect is used by most dApps on TON for wallet interaction. TON Connect SDK ( @tonconnect/sdk , @tonconnect/ui , @tonconnect/ui-react ) has over 200,000 npm downloads per month. AppKit — For dApp builders @ton/appkit-react is a dApp development kit for TON. It provides functionality for viewing token balances, sending transactions, swapping tokens, interacting with NFTs and working across mainnet and testnet. AppKit is built around the tools and patterns frontend developers already use — React hooks, TanStack Query, TypeScript. Building on TON follows the same patterns as modern web development. import { SendTonButton, useAddress, useBalance } from '@ton/appkit-react';
+
+function SendTon() {
+  const address = useAddress();
+  const { data: balance } = useBalance();
+  
+  return (<>
+	  <p>{address} — {balance ?? '0'} TON</p>
+		<SendTonButton
+		    recipientAddress="EQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAM9c"
+		    amount="1" // 1 TON (human-readable format)
+		    comment="Hello from AppKit"
+		/>
+	</>)
+} What it provides: Wallet connection management — TON Connect integration, connect/disconnect Balances and assets — TON balance, jetton balances, NFTs, with TanStack Query for caching and reactivity Transactions — send TON and jettons, transfer NFTs, track transaction status Token swaps — quotes and execution through Omniston (STON.fi) and DeDust aggregators Multi-network — mainnet and testnet with the ability to switch networks And provides 32+ React hooks — every blockchain action has a corresponding hook: Category Capabilities Hooks Wallets Connect/disconnect wallets, get active address, list connected wallets useAddress , useConnect , useDisconnect , useSelectedWallet , useConnectedWallets Balances TON balance for connected wallet or any address useBalance , useBalanceByAddress Jettons List, inspect, transfer Jettons; resolve wallet addresses and balances useJettons , useJettonInfo , useTransferJetton , useJettonWalletAddress , useJettonBalanceByAddress , useJettonsByAddress NFTs List, inspect, and transfer NFTs by wallet or address useNfts , useNft , useNftsByAddress , useTransferNft Network Switch networks, query configuration, track latest block number useDefaultNetwork , useNetworks , useNetwork , useBlockNumber Transactions Send TON, submit raw transactions, poll confirmation status useTransferTon , useSendTransaction , useTransactionStatus Signing Sign text, Cells, or binary data for off-chain verification useSignText , useSignCell , useSignBinary Swaps Fetch swap quotes and build swap transaction payloads useSwapQuote , useBuildSwapTransaction Also available as @ton/appkit — vanilla TypeScript, no React dependency. npm install @ton/appkit-react @tanstack/react-query @tonconnect/ui-react @ton/core @ton/crypto Getting Started · GitHub WalletKit — For wallet builders WalletKit can be used in wallet applications or in products that include wallet functionality for users. @ton/walletkit is a toolkit for integrating TON and TON Connect across iOS, Android, React Native and Web. It implements the wallet side of TON Connect and provides functionality for: handling connection and session lifecycle processing transaction and signing requests emulating transactions before user approval managing TON, jettons and NFTs import { TonWalletKit, Signer, WalletV5R1Adapter, Network } from '@ton/walletkit';
+
+// Init — configure once
+const kit = new TonWalletKit({
+  networks: {
+    [Network.mainnet().chainId]: {
+      apiClient: { url: 'https://toncenter.com' },
+    },
+  },
+  bridge: { bridgeUrl: 'https://connect.ton.org/bridge' },
+});
+
+await kit.waitForReady();
+
+// Add wallets — any version, any network
+const signer = await Signer.fromMnemonic(mnemonic, { type: 'ton' });
+const adapter = await WalletV5R1Adapter.create(signer, {
+  client: kit.getApiClient(Network.mainnet()),
+  network: Network.mainnet(),
+});
+const wallet = await kit.addWallet(adapter);
+
+// Listen — WalletKit handles the protocol, you handle the UI
+kit.onConnectRequest((event) => {
+  // event.preview — dApp name, icon, permissions
+  event.walletId = wallet.getWalletId();
+  kit.approveConnectRequest(event);
+});
+
+kit.onTransactionRequest((event) => {
+  // event.preview.moneyFlow — exactly what goes in and out
+  kit.approveTransactionRequest(event);
+});
+
+// Wallet operations — clean, direct
+await wallet.getBalance();
+await wallet.getJettons();
+await wallet.getNfts({ offset: 0, limit: 50 }); What it handles: TON Connect protocol — connect, disconnect, transaction requests, sign-data requests Multi-wallet management — V4R2, V5R1 across mainnet and testnet Transaction emulation — emulates transactions before user approval and reports exact asset flows: what TON and jettons move in and out, and in what amounts Bridge communication — TON Connect Bridge for mobile wallets, JS Bridge for browser extensions and embedded browsers Asset operations — send TON, jettons and NFTs; retrieve balances and metadata Platform support: Web / ReactNative • iOS • Android npm install @ton/walletkit Getting Started · GitHub · GitHub iOS · GitHub Android AgentKit — For AI agent builders @ton/mcp integrates TON into AI systems via the Model Context Protocol (MCP) and CLI. It enables Claude, GPT, Cursor and other MCP-compatible clients to interact with TON, including: checking balances sending transactions swapping tokens managing NFTs operating agentic wallets You:    Create an agentic wallet
+
+Agent:  Generating operator keys...
+        Please open this link to deploy the wallet:
+        → [Dashboard Create Link] You:    What's my balance?
+
+Agent:  Your wallet EQC...a3f holds 12.5 TON
+        and 1,500 USDT. What the agent gets (38+ tools): Category Capabilities Tools Balances TON and Jetton balances, token metadata, known tokens directory, transaction history and transaction status get_balance , get_balance_by_address , get_jetton_balance , get_jettons , get_jettons_by_address , get_jetton_info , get_known_jettons , get_transactions , get_transaction_status Transfers Send TON, Jettons, and raw multi-message transactions send_ton , send_jetton , send_nft , send_raw_transaction Swaps Token swap quotes via DEX aggregators get_swap_quote NFTs List, inspect, and transfer NFTs get_nfts , get_nfts_by_address , get_nft DNS Resolve TON DNS domains and reverse-lookup addresses resolve_dns , back_resolve_dns Wallets List, switch, and manage wallets in the local registry get_wallet , list_wallets , get_current_wallet , set_active_wallet , remove_wallet Agentic Deploy, import, validate, and manage agentic sub-wallets agentic_start_root_wallet_setup , agentic_complete_root_wallet_setup , agentic_cancel_root_wallet_setup , agentic_validate_wallet , agentic_import_wallet , agentic_list_wallets_by_owner , agentic_list_pending_root_wallet_setups , agentic_get_root_wallet_setup Development timeline WalletKit development started in August 2025, becoming the foundation for AppKit and AgentKit in January and March 2026. Current state: 1,600+ commits 15+ releases 32+ React hooks 38+ MCP tools 3,000+ npm downloads per month across packages Key milestones: Aug 2025 — WalletKit initial commit; monorepo setup and core architecture Sep 2025 — WalletKit JS SDK with TON Connect, NFT and jetton support; demo wallet Oct 2025 — iOS and Android implementations Nov 2025 (v0.0.1) — First public release; browser extension support; React Native demo wallet Dec 2025 (v0.0.2–v0.0.3) — Ledger support; multi-network groundwork; model refactoring for SDK generation Jan 2026 (v0.0.4–v0.0.6) — AppKit development; API refactoring; new Network object; reduced bundle size; TON Connect analytics Feb 2026 (v0.0.7–v0.0.9) — AppKit alpha; DeFi swaps via Omniston and DeDust; initial MCP development Mar 2026 (v0.0.10) — Multi-network support; TonAPI provider; MCP with agentic wallet support; skills for agents What's next TON Tech continue to evolve across TON Connect, WalletKit, AppKit and AgentKit. The goal is to align TON development with standard application development patterns: building dApps using familiar tools and frontend patterns supporting wallet implementations across iOS, Android and web without duplicating protocol logic enabling AI agents to interact with TON through structured interfaces Start building with us # dApp builders
+npm install @ton/appkit-react
+
+# Wallet builders
+npm install @ton/walletkit
+
+# AI agent builders
+npx skills add ton-connect/kit/packages/mcp We're building this in the open. Jump in. GitHub · AppKit Docs · WalletKit Docs · MCP Docs Related Posts 25 Feb 2026 News 2 min read AppKit launches in alpha to simplify development on TON Subscribe to our newsletter for the most important updates

@@ -1,0 +1,255 @@
+Algebraic Attacks on ZK-Friendly Hash Functions | Zellic — Research Skip to main content Table of contents Asterisk Introduction Asterisk Algebraic Attacks Asterisk Attack Examples Asterisk Conclusion Asterisk About us Introduction  In our last post , we discussed the
+design rationale and performance of various ZK-friendly hash functions.
+These include MiMC, Poseidon, Vision, and Rescue. Although the
+structures may differ slightly, the underlying concept remains the same:
+representing the circuit as simple expressions in a large field, it
+allows efficient proof in terms of both prover execution time and proof
+size. However, the question remains: Are they truly secure enough to be
+entrusted with billions of dollars? Let’s dive into the attacks that are
+particularly effective against ZK-friendly hash functions. ZK-Friendly Hash Functions  From a high-level perspective, ZK-friendly hash functions are
+constructed using algebraically simple keyed permutations, called arithmetization-oriented ciphers (AOCs) . AOCs are based on either SPN ↗ or Feistel ↗ networks.
+Then the permutations are transformed into hash functions using the
+sponge framework. (In addition, new permutations have been proposed recently, such as this ↗ and this ↗ . Both were accepted to CRYPTO
+2023. We recommend checking out these papers because they offer
+significant performance benefits.) As keyed permutations are structured as multiple rounds of linear and
+nonlinear operations, the higher the round count, the more secure the
+hash function but the worse the performance. The designers must consider
+every possible attack and determine the lower bounds of the round count
+required to mitigate them. Maturation Takes Time, Including AOCs  Unfortunately, although the designers carefully consider every possible
+attack and even add security margins, this is not strong evidence that
+the structure is safe. As we will see in the examples presented in this
+post, even if the designer has done their best, there may be new attacks
+that the designer has not considered. Even peer-reviewed papers
+published in top conferences can be vulnerable to attacks. For instance,
+a cipher targeting homomorphic encryption named Chaghri ↗ was published in ACM CCS
+2022, but an attack ↗ was discovered
+only three months after its publication. New primitives often become adopted by industry after enough time has
+passed since their publication. This is independent of the claims made
+in the original paper and is instead based on the fact that enough
+people have analyzed them to determine that they are mature enough for
+practical use. And from a designer’s perspective, it is important to consider a variety
+of attacks, including those we will discuss as well as those evolving,
+to create a robust security design. In this post, we will discuss algebraic attacks that are particularly
+efficient against ZK-friendly hash functions and should be taken into
+consideration, including attacks on the actual proposed primitive.
+Although you do not extensive ZK knowledge to understand this article,
+you may check out our latest ZK related blog post if you are a beginner to ZK. Algebraic Attacks  Before starting to introduce algebraic attacks, we should clarify
+targets of attacks. The basic secure properties of hash functions are
+preimage resistance, second-preimage resistance, and collision
+resistance. Therefore, the attacker’s primary goal is to recover
+preimages or find collision pairs. However, from the point of view of
+designers, it is hard to convince someone that a their hash function
+satisfies security properties. Meanwhile, ZK hash functions are usually based on the block ciphers.
+Once the key is fixed, the block cipher becomes a permutation, and these
+permutations are transformed into hash functions using the sponge
+framework. It is mathmetically proven that the hash function derived
+from sponge construction is secure if the permutation is secure.
+Therefore, instead of demonstrating security for the hash function
+directly, designers show that a block cipher used inside the sponge
+construction is secure. Conversely, an attacker would like to show that
+the block cipher is insecure. For example, if attacker is given
+plaintext-ciphertext pairs ( P i , C i ) (P_i, C_i) ( P i  , C i  ) and enable to recover key K K K faster than testing all the possible key candidates, it is called
+key-recovery attack. If the block cipher is insecure, it weakens the
+designer’s claim that the hash function created from the block cipher is
+secure. ZK-friendly hash functions are represented by simple expressions in a
+large field. In traditional cipher design, the strongest attacks are
+considered to be statistical attacks called differential ↗ and linear ↗ cryptanalysis. However, when the field is large, these attacks are not
+suitable even for a small number of rounds. On the other hand, targeting
+low arithmetic complexity in attacks is effective. Interpolation Attack  An interpolation attack is an attack that constructs a polynomial
+corresponding to the encryption function without knowing the key. Let E k : F q → F q E_k : \mathbb F_q \rightarrow \mathbb F_q E k  : F q  → F q  be an encryption function.
+For a fixed key k k k , the polynomial E k ( x ) E_k(x) E k  ( x ) can be constructed using
+Lagrange interpolation — for example, when we consider two rounds of
+MiMC, E k ( x ) = ( ( x + k ) 3 + k + c 1 ) 3 + k E_k(x) = ((x+k)^3 + k + c_1)^3 + k E k  ( x ) = (( x + k ) 3 + k + c 1  ) 3 + k . This is a polynomial with
+degree 9 9 9 in terms of x x x . Once the attacker constructs the polynomial E k ( x ) E_k(x) E k  ( x ) , then can obatin
+ciphertext of any plaintext, which has the same effect as knowing the
+key. Moreover, the attacker may extract key k k k from E k ( x ) E_k(x) E k  ( x ) because
+the coefficients of x 8 x^8 x 8 is 9 k 9k 9 k . When a polynomial has a degree of d d d , the complexity of constructing a
+Lagrange interpolation polynomial is O ( d log ⁡ d ) O(d\log d) O ( d lo g d ) . Therefore, the degree
+of the polynomial used to represent the encryption function should be
+high enough. For instance, in the MiMC, the round number r r r is
+determined as r = ⌈ log ⁡ 3 q ⌉ r = \lceil \log_3 q \rceil r = ⌈ lo g 3  q ⌉ to ensure that the degree d d d attains the maximum degree of q − 1 q-1 q − 1 . An interpolation attack targets a univariate equation in terms of
+plaintext. If the plaintext is F q m \mathbb F_q^m F q m  instead of F q \mathbb F_q F q  ,
+then this attack cannot be applied directly. GCD Attack  The GCD attack is a key recovery attack that involves computing the GCD.
+In the GCD attack, the variable is the key K K K . We denote the encryption
+function as E ( K , x ) E(K, x) E ( K , x ) . For the plaintext-ciphertext pair ( x , y ) (x, y) ( x , y ) , we
+have E ( K , x ) − y = 0 E(K, x) - y = 0 E ( K , x ) − y = 0 for K = k K = k K = k . Now, let’s consider two polynomials
+derived from the two pairs ( x 1 , y 1 ) (x_1, y_1) ( x 1  , y 1  ) and ( x 2 , y 2 ) (x_2, y_2) ( x 2  , y 2  ) . Both E ( K , x 1 ) − y 1 E(K,
+x_1) - y_1 E ( K , x 1  ) − y 1  and E ( K , x 2 ) − y 2 E(K, x_2) - y_2 E ( K , x 2  ) − y 2  have a common factor of ( K − k ) (K-k) ( K − k ) ,
+because E ( k , x 1 ) − y 1 = E ( k , x 2 ) − y 2 = 0 E(k, x_1) - y_1 = E(k, x_2) - y_2 = 0 E ( k , x 1  ) − y 1  = E ( k , x 2  ) − y 2  = 0 . ( K K K denotes the
+variable of the key, and k k k is the actual value of the key.) This
+common factor can be determined by computing the GCD. The complexity of finding the GCD of two polynomials with a degree of d d d is O ( d log ⁡ 2 d ) O(d\log^2d) O ( d lo g 2 d ) . Therefore, keeping the maximum degree also thwarts
+this attack. Fortunately, degree grows exponentially as the number of
+rounds increases, so designers can build defenses against interpolation
+attacks and GCD attacks without much difficulty. The GCD attack targets a univariate equation in terms of a key. If the
+key is in F q m \mathbb F_q^m F q m  instead of F q \mathbb F_q F q  , then this attack
+cannot be applied directly. Invariant Subfields Attack  If the round constants or linear layers are poorly chosen, the
+ciphertext range may be limited to the subfields. For instance, consider
+the case where the field is F _ 2 n \mathbb F\_{2^n} F _ 2 n and F _ 2 m \mathbb F\_{2^m} F _ 2 m is
+a subfield of F _ 2 n \mathbb{F}\_{2^n} F _ 2 n . This implies that m m m divides n n n . If
+all the round constants c i c_i c i  and the key k k k in MiMC are in the
+subfield F _ 2 m \mathbb F\_{2^m} F _ 2 m , an adversary can ensure that E k ( x ) ∈ F _ 2 m E_k(x) \in \mathbb F\_{2^m} E k  ( x ) ∈ F _ 2 m by selecting a plaintext x ∈ F _ 2 m x \in \mathbb F\_{2^m} x ∈ F _ 2 m , and
+this reduces the possible key space 2 n 2^n 2 n to 2 m 2^m 2 m for an attacker —
+for example, in MiMC, if the field is F _ 2 128 \mathbb F\_{2^{128}} F _ 2 128 and all
+round constants c i c_i c i  and the key k k k are in the F _ 2 64 \mathbb F\_{2^{64}} F _ 2 64 .
+Then, if the attack setting is chosen as a plaintext attack, an attacker
+may notice that the ciphertext is always in F _ 2 64 \mathbb F\_{2^{64}} F _ 2 64 if the
+plaintext is in F _ 2 64 \mathbb F\_{2^{64}} F _ 2 64 . Therefore, an attacker is trying
+to test only 2 64 2^{64} 2 64 key candidates instead of 2 128 2^{128} 2 128 . This attack can be easily prevented by selecting a random round
+constant, such as a nothing-up-my-sleeve number. In other words, if an
+implementation utilizes custom round constants and the rationale behind
+their selection is undisclosed, there may be vulnerabilities to an
+invariant subfield attack. Please note that the invariant subfield
+attack is only effective on binary fields, as prime fields do not have
+subfields. Linearization  Linearization is a technique that represents multivariate equations as
+linear equations by transforming every monomial as new variables.
+Consider below the multivariate equations in F _ 11 \mathbb F\_{11} F _ 11 : x 1 + x 2 x 3 = 6 x 1 x 2 + x 1 x 3 + x 1 = 3 x 2 x 3 + x 2 = 2 x 1 x 2 + x 1 + x 3 = 8 x 1 x 2 + x 1 x 3 + x 3 = 7 x 2 x 3 + x 1 + x 2 = 2 . \begin{aligned} x_1 + x_2x_3 = 6\\ x_1x_2 + x_1x_3 + x_1 = 3\\
+x_2x_3 + x_2 = 2\\ x_1x_2 + x_1 + x_3 = 8\\ x_1x_2 + x_1x_3 + x_3 = 7\\
+x_2x_3 + x_1 + x_2 = 2 \end{aligned}. x 1  + x 2  x 3  = 6 x 1  x 2  + x 1  x 3  + x 1  = 3 x 2  x 3  + x 2  = 2 x 1  x 2  + x 1  + x 3  = 8 x 1  x 2  + x 1  x 3  + x 3  = 7 x 2  x 3  + x 1  + x 2  = 2  . Then, by replacing every monomial to new variables like so, x 1 = y 1 x 2 = y 2 x 3 = y 3 x 1 x 2 = y 4 x 1 x 3 = y 5 x 2 x 3 = y 6 , \begin{aligned} x_1 = y_1\\ x_2 = y_2\\ x_3 = y_3\\ x_1x_2 = y_4\\
+x_1x_3 = y_5\\ x_2x_3 = y_6 \end{aligned}, x 1  = y 1  x 2  = y 2  x 3  = y 3  x 1  x 2  = y 4  x 1  x 3  = y 5  x 2  x 3  = y 6   , the equations become a system of linear equations, and they can be
+easily solvable by Gaussian elimination. Let n n n be a number of unique monomials and m m m be a number of
+equations. To solve given equations using linearization, n ≤ m n \leq m n ≤ m must
+be hold, and the time complexity is O ( n ω ) O(n^\omega) O ( n ω ) , where ω \omega ω is the
+minimum exponent for the complexity of matrix multiplication. At least
+every element in the matrix should be checked before multiplication,
+lower bounds of ω = 2 \omega = 2 ω = 2 . And the current state-of-the-art ↗ algorithm is ω = 2.371866 \omega = 2.371866 ω = 2.371866 . To show a resistance on the linearization, the
+designer should claim the number of monomials n n n is enough that attack
+complexity is higher than expected security parameters. For example, for F q \mathbb F_q F q  with q ≈ 2 128 q \approx 2^{128} q ≈ 2 128 , let key be k = ( k 0 , k 1 , k 2 ) ∈ F q 3 k =
+(k_0, k_1, k_2) \in \mathbb F_q^3 k = ( k 0  , k 1  , k 2  ) ∈ F q 3  . The designer wants to show this
+primitive has 128-bits security. If E ( k , x ) E(k, x) E ( k , x ) has a max degree 2 48 − 1 2^{48}-1 2 48 − 1 , then the number of monomials that can be constructed from
+the equation is approximately 2 48 × 3 = 2 144 2^{48 \times 3} = 2^{144} 2 48 × 3 = 2 144 , since the
+degrees of k 1 , k 2 , k 3 k_1, k_2, k_3 k 1  , k 2  , k 3  vary 0 0 0 to 2 48 2^{48} 2 48 . Then the linearization
+time complexity is O ( ( 2 144 ) ω ) ≥ O ( 2 288 ) O((2^{144})^\omega) \geq O(2^{288}) O (( 2 144 ) ω ) ≥ O ( 2 288 ) , even if we
+assume that ω = 2 \omega = 2 ω = 2 . Therefore, this primitive is secure against
+linearization. Meanwhile, the important question is of whether all the monomials can
+actually appear. If the expression is sparse and most of the monomials
+don’t actually occur, then the attack may be possible. Therefore, the
+designer should claim that most of monomials have appeared
+theoretically, or experimentally shown using toy parameters. Gröbner Basis Attack  The Gröbner basis attack is a method for solving a multivariate system
+by computing the Gröbner basis. Algebraic structures of AOCs allow us to
+build multivariate equations for key and intermediate values. For
+example, let’s consider three rounds of MiMC. Let I 1 I_1 I 1  and I 2 I_2 I 2  be the
+outputs of the first and second S-boxes, respectively. Then, given plaintext-ciphertext pair ( x , y ) (x, y) ( x , y ) , we have a multivariate
+system: ( x + k ) 3 − I 1 = 0 ( I 1 + k + c 1 ) 3 − I 2 = 0 ( I 2 + k + c 2 ) 3 − k − y = 0 \begin{aligned} (x+k)^3 - I_1 = 0\\ (I_1 + k + c_1)^3 - I_2 = 0\\
+(I_2 + k + c_2)^3 - k - y = 0\\ \end{aligned} ( x + k ) 3 − I 1  = 0 ( I 1  + k + c 1  ) 3 − I 2  = 0 ( I 2  + k + c 2  ) 3 − k − y = 0  The benefits of this multivariate system compared to the univariate
+system y = ( ( ( x + k ) 3 + k + c 1 ) 3 + k + c 2 ) 3 + k y = (((x+k)^3 + k + c_1)^3 + k + c_2)^3 + k y = ((( x + k ) 3 + k + c 1  ) 3 + k + c 2  ) 3 + k is that the degree
+of the equations are much lower. If we can solve this multivariate
+system for k , I 1 , I 2 k, I_1, I_2 k , I 1  , I 2  , then the key is recovered. However, while
+univariate equations are easily solvable using well-studied algorithms
+like the Kaltofen-Shoup algorithm if the degree is not that high, there
+is no efficient algorithm for a multivariate system. Instead of solving a multivariate system directly, the Gröbner basis of
+multivariate equations always contains a univariate equation. Once we
+find the Gröbner basis of the given equations, we obtain a univariate
+equation that we can solve. So, what is the Gröbner basis? Understanding the Gröbner basis requires
+a very high level of mathematical proficiency; therefore, we would like
+to provide only a brief sketch and omit the details. For a deeper
+understanding of the technical knowledge, we recommend referring to this paper ↗ . Let’s consider the following multivariate system: f 1 : x 2 ��− y 3 − y − 1 = 0 f 2 : − x y + x − y = 0 \begin{aligned} f_1 &: x^2 - y^3 - y - 1 = 0\\ f_2 &: -xy + x - y = 0
+\end{aligned} f 1  f 2   : x 2 − y 3 − y − 1 = 0 : − x y + x − y = 0  We can find another multivariate equation that has the same solutions as
+the above multivariate system by calculating f ′ = m 1 ⋅ f 1 + m 2 ⋅ f 2 f' = m_1 \cdot f_1 + m_2
+\cdot f_2 f ′ = m 1  ⋅ f 1  + m 2  ⋅ f 2  , where m 1 m_1 m 1  and m 2 m_2 m 2  are monomials. For example, we choose m 1 = y m_1 = y m 1  = y and m 2 = x m_2 = x m 2  = x . Then f 3 = m 1 ⋅ f 1 + m 2 ⋅ f 2 = y ( x 2 − y 3 − y − 1 ) + x ( − x y + x − y ) = − y 4 − y 2 − y + x 2 − x y f_3 = m_1 \cdot f_1 + m_2 \cdot f_2 =
+y(x^2 - y^3 - y - 1) + x(-xy + x - y) = -y^4 - y^2 - y + x^2 - xy f 3  = m 1  ⋅ f 1  + m 2  ⋅ f 2  = y ( x 2 − y 3 − y − 1 ) + x ( − x y + x − y ) = − y 4 − y 2 − y + x 2 − x y . It
+is clear that the solution of the system f 1 , f 2 {f_1, f_2} f 1  , f 2  is also the
+solution of f 3 f_3 f 3  . The Gröbner basis of the given multivariate system is earned by
+repeating the above calculations appropriately. The Gröbner basis has
+important characteristics: The solutions of the system derived from the Gröbner basis are the
+same as the original multivariate system, and The Gröbner basis has a univariate equation. For example, the Gröbner basis of f 1 , f 2 {f_1, f_2} f 1  , f 2  is g 1 = x + y 4 − y 3 + y 2 − y − 1 , g 2 = y 5 − 2 y 4 + 2 y 3 − 2 y 2 − y + 1 {g_1 = x + y^4 -
+y^3 + y^2 - y - 1, g_2 = y^5 - 2y^4 + 2y^3 - 2y^2 - y + 1 } g 1  = x + y 4 − y 3 + y 2 − y − 1 , g 2  = y 5 − 2 y 4 + 2 y 3 − 2 y 2 − y + 1 . Since g 2 g_2 g 2  is the univariate equation for y y y , y y y is recovered from g 2 g_2 g 2  .
+After that, x x x is recovered by substituting y y y into the obtained
+solution. The ( x , y ) (x, y) ( x , y ) recovered from the Gröbner basis are also
+solutions of the original system. The red (resp. blue) line denotes the zeroes of g 1 g_1 g 1  (resp. g 2 g_2 g 2  ).
+Images created from WolframAlpha. To summarize, the Gröbner basis attack follows the following steps. Calculate a Gröbner basis. Identify a univariate polynomial in the given basis and solve for
+its roots. Substitute this solution into the Gröbner basis and repeat Step 2. Let’s consider the time complexity of a Gröbner basis attack. For L L L equations with degrees d 1 , ... , d L d_1, \dots, d_L d 1  , ... , d L  over n n n variables, we define P ( x ) = ∏ i ( 1 − x d i ) ( 1 − x ) n . P(x) = \frac{\prod_i(1-x^{d_i})}{(1-x)^n}. P ( x ) = ( 1 − x ) n ∏ i  ( 1 − x d i  )  . The degree of regularity D r D_r D r  is defined as the degree of the term with
+the first nonpositive coefficient in P ( x ) P(x) P ( x ) . The time complexity of
+calculating a Gröbner basis is estimated as ( n + D r D r ) ω , \binom{n +
+D_r}{D_r}^\omega, ( D r  n + D r   ) ω , where n n n is the number of variables and D r D_r D r  is
+the degree of regularity. This value may not be intuitive, but it can be understood that as the
+number of variables n n n decrease, the number of equations L L L increase,
+and the degree of equations d i d_i d i  decrease, the system becomes easier to
+attack. Attack Examples  Generally, designers consider all of the above attacks in their
+primitives and choose their round numbers. However, there might be
+variants for each of these structures, and attackers try to find them to
+break the primitives. We will introduce several attacks for the ZK-friendly hash functions.
+These attacks result in specification changes or design withdrawals. Interpolation Attacks on MiMC  The first attack is an interpolation attack on MiMC, which was proposed
+by Chaoyun Li and Bart Preneel (in this
+paper ↗ ). We have discussed that for r r r rounds of MiMC, the degree d d d of the interpolation polynomial is d = 3 r d
+= 3^r d = 3 r . An attacker would need at least 3 r + 1 3^r+1 3 r + 1 pairs to construct this
+polynomial, with a time complexity of d log ⁡ d d\log d d lo g d . Furthermore, the memory
+complexity ( 3 r + 1 ) ⋅ ∥ F ∥ (3^r + 1) \cdot \|\mathbb F\| ( 3 r + 1 ) ⋅ ∥ F ∥ represents the total memory
+required to store each coefficient. MiMC designers claim that if memory
+complexity is limited, then the number of rounds can be reduced. For
+example, the author suggests that 38 rounds are sufficient for
+MiMC-129/129 when the available bytes are limited to 2 64 2^{64} 2 64 bytes. However, Li and Preneel found novel attacks that construct partial
+polynomials. This attack uses only a negligible amount of memory.
+Although an attacker may have access to 3 r + 1 3^r+1 3 r + 1 data points, it is
+impossible to recover the exact polynomial due to memory limitations.
+However, it is possible to recover only the second-highest term of the
+interpolated polynomial. (Please refer to section 3.3 in the paper for
+more information.) Once the second-highest term is recovered from the
+interpolation, the value of key k k k can be determined as the second
+highest-term, 3 r ⋅ k 3^r \cdot k 3 r ⋅ k . This attack indicates that for MiMC-129/129, the full 82 rounds are
+necessary, even with restrictions on the memory available to the
+attacker. However, these results do not affect the security claims of
+the full round MiMC. There is an another attack against MiMC that aims the full round MiMC
+using higher-order differential cryptanalysis (read more here ↗ ). However, this attack is
+faster than a brute-force attack but requires 2 n − 1 2^{n-1} 2 n − 1 chosen data for
+binary field F _ 2 n \mathbb F\_{2^n} F _ 2 n . Therefore, it is not considered as a
+realistic threat. Gröbner Basis Attack on Jarvis and Friday  Jarvis and Friday are a ZK-friendly block cipher and a hash function,
+respectively (read more here ↗ ).
+Since Friday is the Merkle-Damgård
+construction ↗ of Jarvis, it is enough to discuss the structures of Jarvis only.
+Similar to the S-box used in AES, Jarvis employs an inverse S-box as a
+nonlinear layer. The inverse S-box in the field F _ 2 n \mathbb F\_{2^n} F _ 2 n is
+defined as i n v ( x ) = x 2 n − 2 inv(x) = x^{2^n-2} in v ( x ) = x 2 n − 2 . If x = 0 x = 0 x = 0 , then i n v ( x ) = 0 inv(x) = 0 in v ( x ) = 0 , and x × i n v ( x ) = 1 x
+\times inv(x) = 1 x × in v ( x ) = 1 otherwise. The structure of Jarvis is relatively simple. The round function is
+composed of the inverse S-box, degree 4 4 4 polynomials B B B and C C C . B ( x ) B(x) B ( x ) and C ( x ) C(x) C ( x ) are formed as follows: B ( x ) = b 4 ⋅ x 4 + b 2 ⋅ x 2 + b 1 ⋅ x 1 + b 0 ⋅ x 0 B(x) = b_4 \cdot x^4 + b_2
+\cdot x^2 + b_1 \cdot x^1 + b_0 \cdot x^0 B ( x ) = b 4  ⋅ x 4 + b 2  ⋅ x 2 + b 1  ⋅ x 1 + b 0  ⋅ x 0 and C ( x ) = c 4 ⋅ x 4 + c 2 ⋅ x 2 + c 1 ⋅ x 1 + c 0 ⋅ x 0 C(x) = c_4 \cdot x^4 +
+c_2 \cdot x^2 + c_1 \cdot x^1 + c_0 \cdot x^0 C ( x ) = c 4  ⋅ x 4 + c 2  ⋅ x 2 + c 1  ⋅ x 1 + c 0  ⋅ x 0 . These equations are the
+same as those used in Vision. Finally, one round of Jarvis can be
+represented as Jarvis _ i ( s ) = C ( B − 1 ( i n v ( s ) ) ) + K r \textsf{Jarvis}\_i(s) = C(B^{-1}(inv(s))) + K_r Jarvis _ i ( s ) = C ( B − 1 ( in v ( s ))) + K r  , where i i i represents the round number index. The inverse S-box is also utilized in their key schedule, as shown
+below. Even with just one or two inverse S-boxes, it is possible to achieve
+maximum degrees. Moreover, the cost for SNARK/STARK is relatively low
+because only verifying x ( 1 − x y ) = 0 x(1-xy) = 0 x ( 1 − x y ) = 0 and y ( 1 − x y ) = 0 y(1-xy) = 0 y ( 1 − x y ) = 0 is sufficient to
+check for y = i n v ( x ) y = inv(x) y = in v ( x ) . The authors considered several attacks and
+suggested using 10, 11, 12, and 14 rounds for n = 128 , 160 , 192 , 256 n = 128, 160, 192, 256 n = 128 , 160 , 192 , 256 ,
+respectively. However, they did not consider Gröbner basis attacks, and according to
+this paper ↗ , Jarvis is vulnerable to
+such attacks. If only the key is treated as a variable, then the equation is
+univariate. However, the degree is high, making it difficult to recover
+the key. However, if we add every intermediate value as variables, the
+system becomes multivariate. With these intermediate values, the degree
+becomes dramatically lower and allows to mount Gröbner basis attacks. For each round, x i = B − 1 ( i n v ( s ) ) x_i = B^{-1}(inv(s)) x i  = B − 1 ( in v ( s )) is considered as a variable. The following equations are given: ( C ( x i ) + k i ) ⋅ B ( x _ i + 1 ) = 1 (C(x_i) + k_i) \cdot B(x\_{i+1}) = 1 ( C ( x i  ) + k i  ) ⋅ B ( x _ i + 1 ) = 1 : r − 1 r-1 r − 1 equations of degree 8 8 8 . B ( x 1 ) ⋅ ( p + k 0 ) = 1 B(x_1) \cdot (p + k_0) = 1 B ( x 1  ) ⋅ ( p + k 0  ) = 1 : One equation of degree 5 5 5 . C ( x r ) = c + k r C(x_r) = c + k_r C ( x r  ) = c + k r  : One equation of degree 4 4 4 . ( k _ i + 1 + c i ) ⋅ k i = 1 (k\_{i+1}+c_i) \cdot k_i = 1 ( k _ i + 1 + c i  ) ⋅ k i  = 1 : r r r equations of degree 2 2 2 . There are 2 ⋅ r + 1 2\cdot r+1 2 ⋅ r + 1 variables x 1 , ... , x r x_1, \dots, x_r x 1  , ... , x r  and k 0 , ... , k r k_0, \dots, k_r k 0  , ... , k r  with 2 ⋅ r + 1 2\cdot r+1 2 ⋅ r + 1 equations. Unfortunately this breaks only a reduced
+round of Jarvis, but with the optimizations suggested in the paper, the
+number of variables are decreased and succeed in attacking the full
+round of Jarvis (see section 4.2 of the paper). From this attack, we realized that with intermediate variables, the
+expression could be represented in a different form to make the attack
+possible. In particular, ZK-friendly hash functions often allow
+expressions to be represented in low degrees if they are
+well-transformed for efficiency, but care must be taken not to make them
+vulnerable to a Gröbner basis attack. Invariant Subspace Attacks on Starkad  Starkad is a ZK-friendly hash function that has the same structure as
+Poseidon, with the only difference being that Starkad uses binary fields
+while Poseidon uses prime fields. The authors of Poseidon initially
+proposed both Starkad and Poseidon, but they have since withdrawn
+Starkad. Let’s review the structures of Starkad. The S-box layer in the middle is
+made of partial S-box layers. This would reduce the R1CS or AET cost. The purpose of the linear layer is to spread local changes onto the
+entire state. In Starkad, the linear layer is a Cauchy
+matrix ↗ ,
+which is defined by M [ i , j ] = 1 x i + y j M[i,j] = \frac{1}{x_i + y_j} M [ i , j ] = x i  + y j  1  for the entries
+of x i _ 1 ≤ i ≤ m {x_i}\_{1 \leq i \leq m} x i  _ 1 ≤ i ≤ m and y i _ 1 ≤ i ≤ m {y_i}\_{1 \leq i \leq m} y i  _ 1 ≤ i ≤ m , which are
+pairwise distinct, and x i + y j ≠ 0 x_i + y_j \neq 0 x i  + y j   = 0 , where i ∈ 1 , ... , m i \in {1, \dots, m} i ∈ 1 , ... , m and j ∈ 1 , ... , m j \in {1, \dots, m} j ∈ 1 , ... , m . To generate the sequences x i _ 1 ≤ i ≤ m {x_i}\_{1 \leq i
+\leq m} x i  _ 1 ≤ i ≤ m and y i _ 1 ≤ i ≤ m {y_i}\_{1 \leq i \leq m} y i  _ 1 ≤ i ≤ m , a constant r r r and a starting
+point x 0 x_0 x 0  are first chosen. The variables x i x_i x i  and y i y_i y i  are defined
+as follows: x i = x 0 + i − 1 x_i = x_0 + i - 1 x i  = x 0  + i − 1 and y i = x i + r y_i = x_i + r y i  = x i  + r . The matrix is
+generated and fixed once, and the designers choose x 0 = 0 x_0 = 0 x 0  = 0 and r = m r =
+m r = m , where m m m represents the number of words in each layer. However, this MDS matrix allows for large invariant subspaces that pass
+through the entire middle partial S-box rounds without activating any
+S-boxes. This renders the middle R P R_P R P  rounds linear, as noted in the attack paper ↗ . More precisely, for a
+certain invariant subspace V V V , if Δ ∈ V \Delta \in V Δ ∈ V and x ⊕ y = Δ x \oplus y =
+\Delta x ⊕ y = Δ , then F ( x ) ⊕ F ( y ) = L ( Δ ) F(x) \oplus F(y) = L(\Delta) F ( x ) ⊕ F ( y ) = L ( Δ ) , where F F F represents the
+middle layer and L L L represents a linear transformation. This affects
+security in terms of both statistical and algebraic cryptanalysis. Although this attack can be mitigated by selecting a value for m m m that
+is not divisible by 4 or by choosing another secure MDS matrix,
+designers decided to dismiss Starkad and let only Poseidon remain. Conclusion  In this post, we’ve discussed several algebraic attacks and their usages
+in the primitives. When designing new AOCs, be sure to consider whether
+they are secure against attacks like the ones mentioned in this post.
+This is an active area of research, so it is recommended to periodically
+check places like the Cryptology ePrint
+Archive ↗ for new attacks. About us  Zellic specializes in securing emerging technologies. Our security researchers have uncovered vulnerabilities in the most valuable targets, from Fortune 500s to DeFi giants. Developers, founders, and investors trust our security assessments to ship quickly, confidently, and without critical vulnerabilities. With our background in real-world offensive security research, we find what others miss. ‍ Contact us ↗ for an audit that’s better than the rest. Real audits, not rubber stamps.

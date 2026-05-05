@@ -1,0 +1,147 @@
+{
+  "company_url": "https://dronefund.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ja",
+  "languages_available": {
+    "ja": "https://dronefund.vc/",
+    "en": "https://dronefund.vc/en/"
+  },
+  "translated": 0,
+  "total_word_count": 2667,
+  "env_word_count": 18,
+  "env_orientation_raw": "0.67%",
+  "env_hits_breakdown": {
+    "air": 15,
+    "water": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://dronefund.vc/",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 63,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dronefund.vc/about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dronefund.vc/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1352,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "air": 11,
+        "water": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dronefund.vc/en/../about",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dronefund.vc/feature/drone-airmobility-2050",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dronefund.vc/feature/aviation-rulemaking-committees-final-report-brings-full-scale-uas-closer-to-lift-off",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dronefund.vc/feature",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dronefund.vc/news",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 46,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dronefund.vc/portfolio",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 150,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dronefund.vc/team",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dronefund.vc/presskit",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dronefund.vc/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 262,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 4
+      }
+    },
+    {
+      "url": "https://dronefund.vc/chiba-dojo-pitch-session",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dronefund.vc/utec-pitch-session",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dronefund.vc/metcom-follow-on-investment",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 36,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

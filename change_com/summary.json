@@ -1,0 +1,150 @@
+{
+  "company_url": "https://change-com.no",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "nb": "https://change-com.no/"
+  },
+  "translated": 0,
+  "total_word_count": 10892,
+  "env_word_count": 15,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "energy": 9,
+    "sustainable": 3,
+    "solar": 3
+  },
+  "pages": [
+    {
+      "url": "https://change-com.no/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://change-com.no/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 272,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://change-com.no/kapittel-6-smarttelefonen",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 2419,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://change-com.no/news",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 1528,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "solar": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://change-com.no/kina-i-endring-et-nytt-blikk",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 835,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://change-com.no/kapittel-7-artificial-intelligence",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 3002,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://change-com.no/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://change-com.no/change-com-has-invested-in-eferio-communications-a-company-preparing-the-african-markets-for-mvno-and-iot-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 185,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://change-com.no/change-com-invests-in-roadside-assistance-and-rescue-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://change-com.no/ny-investering-i-solenergi",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 337,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://change-com.no/solenergi-i-afrika",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 335,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://change-com.no/nabobil-og-delingsokonomien",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://change-com.no/kina-tar-posisjon-i-det-digitale-samfunnet",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 279,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://change-com.no/optimisme-i-etiopia",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://change-com.no/digitalisering-henger-norge-med",
+      "lang": "no",
+      "dict_used": "en",
+      "tokens": 524,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

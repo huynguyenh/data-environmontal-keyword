@@ -1,0 +1,167 @@
+{
+  "company_url": "https://imminvestment.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "ko": "https://imminvestment.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9456,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.21%",
+  "env_hits_breakdown": {
+    "environments": 2,
+    "energy": 3,
+    "sustainable": 8,
+    "preserving": 1,
+    "environmental": 2,
+    "water": 1,
+    "waste": 1,
+    "recycling": 1,
+    "solarconnect": 1
+  },
+  "pages": [
+    {
+      "url": "https://imminvestment.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://imminvestment.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1353,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://imminvestment.com/value",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1483,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "preserving": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://imminvestment.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1661,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 2,
+        "water": 1,
+        "waste": 1,
+        "recycling": 1,
+        "solarconnect": 1
+      }
+    },
+    {
+      "url": "https://imminvestment.com/kor",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imminvestment.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1407,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://imminvestment.com/jpn",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 37,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imminvestment.com/kor/company",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 585,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imminvestment.com/jpn/company",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 602,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imminvestment.com/value-bak250731",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://imminvestment.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imminvestment.com/recruit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imminvestment.com/recruit/view",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imminvestment.com/kor/value",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://imminvestment.com/kor/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1377,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

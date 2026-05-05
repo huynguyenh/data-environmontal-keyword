@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.chrisyeh.com",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://chrisyeh.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5452,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.18%",
+  "env_hits_breakdown": {
+    "wasting": 4,
+    "energy": 4,
+    "environment": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://chrisyeh.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chrisyeh.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chrisyeh.com/2009/09/if-startup-success-is-all-about-luck.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 471,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://chrisyeh.com/2025/08/what-ai-covers-of-kpop-demon-hunters-songs-teach-us-about-ai.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chrisyeh.com/2009/09/if-startup-success-is-all-about-luck.html?replytocom=1861",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://chrisyeh.com/2009/09/if-startup-success-is-all-about-luck.html?replytocom=1869",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://chrisyeh.com/2009/09/if-startup-success-is-all-about-luck.html?replytocom=11461",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://chrisyeh.com/books",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 318,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://chrisyeh.com/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chrisyeh.com/speaking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 711,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chrisyeh.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 658,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://chrisyeh.com/2026/04/use-ai-for-productivity-not-for-feeling-productive.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 865,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chrisyeh.com/sitemap-1.xml",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chrisyeh.com/sitemap-2.xml",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://chrisyeh.com/sitemap-3.xml",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

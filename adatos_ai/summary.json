@@ -1,0 +1,212 @@
+{
+  "company_url": "https://www.adatos.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://adatos.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5748,
+  "env_word_count": 99,
+  "env_orientation_raw": "1.72%",
+  "env_hits_breakdown": {
+    "carbon": 21,
+    "sustainable": 19,
+    "conservation": 1,
+    "environmental": 7,
+    "water": 22,
+    "sustainability": 6,
+    "waste": 1,
+    "water-related": 1,
+    "environments": 1,
+    "toxic": 1,
+    "waterbodies": 1,
+    "ecological": 1,
+    "environment": 1,
+    "climate": 9,
+    "fertiliser": 2,
+    "polluting": 1,
+    "wastage": 1,
+    "fertilisers": 1,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://adatos.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "sustainable": 3,
+        "conservation": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://adatos.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://adatos.com/post/the-peak-s-inaugural-great-minds-at-the-great-room-discussed-ethical-dilemmas-of-artificial-intell",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 960,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://adatos.com/post/expanding-water-monitoring-techniques-harnessing-remote-sensing-and-ai-for-sustainable-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 654,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "water": 17,
+        "sustainable": 4,
+        "sustainability": 2,
+        "waste": 1,
+        "water-related": 1,
+        "environments": 1,
+        "toxic": 1,
+        "waterbodies": 1,
+        "ecological": 1,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://adatos.com/post/explainer-can-satellite-mapping-really-make-agriculture-more-sustainable",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1192,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "sustainability": 4,
+        "climate": 1,
+        "water": 2,
+        "fertiliser": 1,
+        "polluting": 1,
+        "wastage": 1,
+        "carbon": 5
+      }
+    },
+    {
+      "url": "https://adatos.com/post/how-can-ai-and-remote-sensing-promote-sustainable-palm-oil-production",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://adatos.com/post/turning-the-tide-on-an-uncertain-future-a-novel-approach-to-sea-level-rise-risk-analysis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 595,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "water": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://adatos.com/industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "water": 1,
+        "fertilisers": 1,
+        "environmental": 3,
+        "climate": 2,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://adatos.com/post/from-controversy-to-clarity-tech-s-role-in-improving-the-carbon-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "carbon": 5,
+        "environmental": 1,
+        "natural": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://adatos.com/blank-6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://adatos.com/post/stay-one-step-ahead-adatos-cpo-daily-forecast-model",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 410,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://adatos.com/agriculture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "fertiliser": 1
+      }
+    },
+    {
+      "url": "https://adatos.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 226,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "water": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://adatos.com/nature-based",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 111,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 4,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://adatos.com/post/the-state-of-ai-technology-today",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

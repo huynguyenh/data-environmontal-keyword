@@ -1,0 +1,209 @@
+{
+  "company_url": "https://www.vertexholdings.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vertexholdings.com/",
+    "ja": "https://vertexholdings.com/vertexholdings.com/jp//",
+    "ko": "https://vertexholdings.com/vertexholdings.com/kr//"
+  },
+  "translated": 0,
+  "total_word_count": 4966,
+  "env_word_count": 95,
+  "env_orientation_raw": "1.91%",
+  "env_hits_breakdown": {
+    "sustainability": 21,
+    "environmental": 12,
+    "emissions": 6,
+    "sustainable": 11,
+    "energy": 16,
+    "waste": 6,
+    "carbon": 6,
+    "environment": 4,
+    "pollution": 3,
+    "climate": 3,
+    "natural": 3,
+    "preservation": 3,
+    "polluting": 1
+  },
+  "pages": [
+    {
+      "url": "https://vertexholdings.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1092,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vertexholdings.com/our-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vertexholdings.com/esg-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "environmental": 3,
+        "emissions": 2,
+        "sustainable": 3,
+        "energy": 4,
+        "waste": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://vertexholdings.com/esg-general-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environment": 1,
+        "energy": 1,
+        "pollution": 1,
+        "climate": 1,
+        "waste": 1,
+        "natural": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://vertexholdings.com/jp/our-values",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vertexholdings.com/jp/esg-general-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environment": 1,
+        "energy": 1,
+        "pollution": 1,
+        "climate": 1,
+        "waste": 1,
+        "natural": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://vertexholdings.com/jp/esg-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "environmental": 3,
+        "emissions": 2,
+        "sustainable": 3,
+        "energy": 4,
+        "waste": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://vertexholdings.com/kr/our-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vertexholdings.com/kr/esg-general-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 285,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environment": 1,
+        "energy": 1,
+        "pollution": 1,
+        "climate": 1,
+        "waste": 1,
+        "natural": 1,
+        "preservation": 1
+      }
+    },
+    {
+      "url": "https://vertexholdings.com/kr/esg-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "sustainability": 7,
+        "environmental": 3,
+        "emissions": 2,
+        "sustainable": 3,
+        "energy": 4,
+        "waste": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://vertexholdings.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vertexholdings.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 152,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vertexholdings.com/message-from-ceo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vertexholdings.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vertexholdings.com/exploratory-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 284,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "carbon": 3,
+        "polluting": 1,
+        "environment": 1,
+        "sustainable": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "company_url": "https://lingotalk.org",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://lingotalk.org/"
+  },
+  "translated": 0,
+  "total_word_count": 2711,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://lingotalk.org/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 925,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotalk.org/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotalk.org/program/hospitality-english-excellence",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 526,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://lingotalk.org/assessment",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotalk.org/program/ielts-success-program",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotalk.org/program/toefl-itp-mastery",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotalk.org/program/business-english",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 481,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingotalk.org/password/forgot",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

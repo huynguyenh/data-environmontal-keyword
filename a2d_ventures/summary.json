@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.a2dventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.a2dventures.com/",
+    "id": "https://www.a2dventures.com/id",
+    "th": "https://www.a2dventures.com/th"
+  },
+  "translated": 0,
+  "total_word_count": 10342,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "sustainable": 6,
+    "sustainability": 2,
+    "waterfront": 3,
+    "environmental": 1,
+    "toxic": 1,
+    "waste": 1,
+    "eco-friendly": 1
+  },
+  "pages": [
+    {
+      "url": "https://a2dventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 751,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://a2dventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 718,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://a2dventures.com/submit-a-pitch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a2dventures.com/welcome",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 727,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://a2dventures.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a2dventures.com/risk-factors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2824,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a2dventures.com/general-disclaimer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 783,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a2dventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 522,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "waterfront": 1,
+        "environmental": 1,
+        "toxic": 1,
+        "waste": 1,
+        "eco-friendly": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://a2dventures.com/dashboard",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a2dventures.com/press-and-media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 365,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "waterfront": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://a2dventures.com/internet-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a2dventures.com/post/achieving-product-market-fit-key-steps-for-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 519,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://a2dventures.com/post/6-essential-tips-for-achieving-product-market-fit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a2dventures.com/post/proof-of-concept-and-minumum-viable-product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 856,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://a2dventures.com/post/how-to-calculate-company-valuation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 591,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

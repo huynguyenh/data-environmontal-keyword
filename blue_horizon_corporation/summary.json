@@ -1,0 +1,188 @@
+{
+  "company_url": "https://www.bluehorizon.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bluehorizon.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2894,
+  "env_word_count": 70,
+  "env_orientation_raw": "2.42%",
+  "env_hits_breakdown": {
+    "sustainable": 14,
+    "sustainability": 9,
+    "environment": 3,
+    "environmental": 21,
+    "climate": 3,
+    "carbon": 2,
+    "emissions": 6,
+    "preserving": 1,
+    "waste": 2,
+    "energy": 1,
+    "water": 5,
+    "air": 1,
+    "pollutants": 2
+  },
+  "pages": [
+    {
+      "url": "https://bluehorizon.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 350,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 6
+      }
+    },
+    {
+      "url": "https://bluehorizon.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://bluehorizon.com/impact-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 455,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 5,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bluehorizon.com/news-content/why-los-angeles-is-the-silicon-valley-of-social-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluehorizon.com/news-content/wake-up-world-and-embrace-the-impact-revolution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 25,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluehorizon.com/news-content/report-the-meat-industry-is-unsustainable",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://bluehorizon.com/news-content/how-is-coronavirus-impacting-plant-based-meat-impossible-foods-and-others-weigh-in",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluehorizon.com/news-content/usda-unveils-program-to-reduce-environmental-impact-of-farms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environmental": 3,
+        "climate": 3,
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://bluehorizon.com/news-content/survey-77-of-canadians-understand-harmful-impact-of-eating-red-meat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://bluehorizon.com/news-content/michelin-gives-new-green-clover-symbol-to-sustainable-restaurants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "preserving": 1,
+        "waste": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://bluehorizon.com/news-content/fast-growing-fungal-proteins-could-slash-agricultural-emissions-ten-fold",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 79,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "emissions": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://bluehorizon.com/news-content/tyson-launches-global-coalition-to-improve-sustainability-of-protein-from-all-sources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://bluehorizon.com/news-content/uk-court-rules-ethical-veganism-beliefs-must-be-protected-in-law",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bluehorizon.com/news-content/exciting-new-partnership-creates-a-blueprint-for-sustainable-meat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://bluehorizon.com/news-content/up-to-15-times-lower-environmental-impact-study-quantifies-game-changing-environmental-effect-if-animal-food-is-replaced-by-plant-based-alternatives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 900,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "environmental": 15,
+        "environment": 2,
+        "emissions": 3,
+        "water": 5,
+        "sustainable": 1,
+        "air": 1,
+        "pollutants": 2,
+        "waste": 1
+      }
+    }
+  ]
+}

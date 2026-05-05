@@ -1,0 +1,174 @@
+{
+  "company_url": "https://www.logivan.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://logivan.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2985,
+  "env_word_count": 40,
+  "env_orientation_raw": "1.34%",
+  "env_hits_breakdown": {
+    "sustainability": 9,
+    "emissions": 21,
+    "carbon": 2,
+    "water": 5,
+    "preservation": 1,
+    "waterproofing": 1,
+    "emit": 1
+  },
+  "pages": [
+    {
+      "url": "https://logivan.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "emissions": 3
+      }
+    },
+    {
+      "url": "https://logivan.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "emissions": 6,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://logivan.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 734,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 2,
+        "water": 1,
+        "preservation": 1,
+        "waterproofing": 1
+      }
+    },
+    {
+      "url": "https://logivan.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 376,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://logivan.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://logivan.com/request-demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 14,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://logivan.com/logivanelectrictruck",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 76,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://logivan.com/home-23",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "emissions": 3
+      }
+    },
+    {
+      "url": "https://logivan.com/truckers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://logivan.com/new-page-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://logivan.com/ho-tro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://logivan.com/home-24",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 344,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "emissions": 5,
+        "emit": 1
+      }
+    },
+    {
+      "url": "https://logivan.com/logivan-logistics-for-fmcg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://logivan.com/news?offset=1666255680512",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 34,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://logivan.com/news?offset=1592513732477&reversePaginate=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 247,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water": 2,
+        "sustainability": 1
+      }
+    }
+  ]
+}

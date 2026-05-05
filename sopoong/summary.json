@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.sopoong.net",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "ko",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 835,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.72%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "climate": 2,
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://sopoong.net/?lang=ko-KR",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sopoong.net/about",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sopoong.net/about?lang=ko-KR",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sopoong.net/contents/19",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sopoong.net/portfolio",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sopoong.net/program",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sopoong.net/contents/81?lang=ko-KR",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sopoong.net/",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 67,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sopoong.net/contents",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sopoong.net/team",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sopoong.net/team?lang=ko-KR",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sopoong.net/portfolio?lang=ko-KR",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 95,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sopoong.net/program?lang=ko-KR",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sopoong.net/contents?lang=ko-KR",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sopoong.net/contents/19?lang=ko-KR",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

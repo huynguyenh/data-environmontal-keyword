@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.sobanhang.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://sobanhang.com/",
+    "en": "https://sobanhang.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 12145,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "lãng phí": 2,
+    "bảo vệ": 7,
+    "nước": 4
+  },
+  "pages": [
+    {
+      "url": "https://sobanhang.com/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 694,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "lãng phí": 2
+      }
+    },
+    {
+      "url": "https://sobanhang.com/ban-hang-da-kenh",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 410,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sobanhang.com/dieu-khoan-dich-vu",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 5333,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "bảo vệ": 7,
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://sobanhang.com/noi-dung/thue-hddt",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 603,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sobanhang.com/xuat-hoa-don-dien-tu-tu-may-tinh-tien",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 567,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sobanhang.com/quan-ly-kinh-doanh-toan-dien",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 273,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sobanhang.com/giai-phap-tim-nguon-hang-si-gia-re",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 286,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://sobanhang.com/cua-hang-an-uong",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sobanhang.com/noi-dung/quan-ly-ban-hang",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 731,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sobanhang.com/vay-von-kinh-doanh",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 472,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sobanhang.com/bat-dau-su-dung",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sobanhang.com/ban-le-hien-dai",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 423,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sobanhang.com/cham-soc-khach-hang",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 372,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sobanhang.com/web-ban-hang",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 489,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sobanhang.com/noi-dung/kinh-nghiem-kinh-doanh",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 603,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

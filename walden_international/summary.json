@@ -1,0 +1,94 @@
+{
+  "company_url": "https://www.waldenintl.com.sg",
+  "crawl_status": "success",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 2564,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "preserved": 1
+  },
+  "pages": [
+    {
+      "url": "https://waldenintl.com.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldenintl.com.sg/sitemap.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldenintl.com.sg/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldenintl.com.sg/portfolio.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldenintl.com.sg/news.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldenintl.com.sg/team.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldenintl.com.sg/news-04_Nov_2024.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 542,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waldenintl.com.sg/news-17_Jun_2024.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 797,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://waldenintl.com.sg/news-01_Nov_2023.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 717,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserved": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

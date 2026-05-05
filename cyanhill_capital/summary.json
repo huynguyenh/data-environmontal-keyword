@@ -1,0 +1,38 @@
+{
+  "company_url": "https://www.cyanhillcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "mixed",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 1864,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://cyanhillcapital.com/",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyanhillcapital.com/en.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cyanhillcapital.com/index.html",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

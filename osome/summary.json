@@ -1,0 +1,142 @@
+{
+  "company_url": "https://www.osome.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://osome.com/sg/"
+  },
+  "translated": 0,
+  "total_word_count": 17634,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://osome.com/sg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 326,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://osome.com/sg/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 792,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://osome.com/hk/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 826,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://osome.com/uk/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 819,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://osome.com/sg/accounting-services-singapore/price",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 546,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://osome.com/sg/product-releases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 618,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://osome.com/sg/ecommerce-accounting-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2024,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://osome.com/sg/company-secretary-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1641,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://osome.com/sg/company-secretary-singapore/price",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 516,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://osome.com/sg/accounting-services-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2569,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://osome.com/sg/company-name-search-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://osome.com/sg/aspire",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2767,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://osome.com/ae",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 570,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://osome.com/sg/ai-governance-data-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1615,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://osome.com/sg/referrals-terms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 830,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

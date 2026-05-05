@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.accel.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://accel.com/"
+  },
+  "translated": 0,
+  "total_word_count": 30789,
+  "env_word_count": 27,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "air": 9,
+    "environmental": 2,
+    "natural": 6,
+    "waters": 1,
+    "energy": 2,
+    "environments": 2,
+    "environment": 2,
+    "preserving": 3
+  },
+  "pages": [
+    {
+      "url": "https://accel.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accel.com/podcast-episodes/true-anomalys-even-rogers-on-failing-forward-to-achieve-mission-success",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7589,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "air": 8,
+        "environmental": 2,
+        "natural": 2,
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://accel.com/podcast-episodes/what-vscos-joel-flory-has-learned-about-leadership-scaling-and-building-generational-companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9168,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "air": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://accel.com/noteworthies/a-company-is-all-about-its-people-including-its-investors-you-should-have-really-high-ambitions-regarding-who-you-bring-on-board-krys-johannes-schildt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2875,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://accel.com/noteworthies/accel-2021-euroscape-submissions-are-open-apply-now",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 703,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accel.com/noteworthies/artifact-the-founder-of-laravel-on-centering-mission-and-users-during-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 297,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accel.com/noteworthies/artifact-the-values-worksheet-the-graphite-founders-swear-by",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accel.com/noteworthies/dont-try-to-do-something-or-think-about-doing-it-just-do-it-shifts-jeremy-jawish",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3051,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://accel.com/noteworthies/how-executives-think-about-talent-development",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1102,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://accel.com/noteworthies/it-was-all-about-being-practical-and-preserving-culture-blablacarsnicolas-brusson-discusses",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2846,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserving": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://accel.com/noteworthies/millennial-money-myths-the-truth-about-homes-cars-and-ownership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accel.com/noteworthies/our-investment-in-captivateiq-automating-sales-commissions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 573,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accel.com/noteworthies/pay-transparency-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accel.com/noteworthies/responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://accel.com/noteworthies/slack-its-always-been-about-the-people",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

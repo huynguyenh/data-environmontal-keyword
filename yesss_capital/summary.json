@@ -1,0 +1,184 @@
+{
+  "company_url": "https://www.yesss-capital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "de": "https://yesss-capital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9218,
+  "env_word_count": 30,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "energy": 8,
+    "sustainable": 7,
+    "air": 1,
+    "pollution": 1,
+    "sustainability": 1,
+    "environments": 3,
+    "environment": 4,
+    "climate": 2,
+    "emissions": 1,
+    "environmentally": 1,
+    "solar": 1
+  },
+  "pages": [
+    {
+      "url": "https://yesss-capital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://yesss-capital.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 507,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1,
+        "air": 1,
+        "pollution": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://yesss-capital.com/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yesss-capital.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1464,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://yesss-capital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://yesss-capital.com/willkommen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://yesss-capital.com/neue-seite",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yesss-capital.com/home-title-heights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 13,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://yesss-capital.com/news?author=5b4c9d84a4f0023cddea5d2d",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1464,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://yesss-capital.com/news?offset=1542294539803",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://yesss-capital.com/news?offset=1542294539803&author=5b4c9d84a4f0023cddea5d2d",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "environment": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://yesss-capital.com/news?offset=1542108775221&reversePaginate=true",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1464,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://yesss-capital.com/news?offset=1542108775221&reversePaginate=true&author=5b4c9d84a4f0023cddea5d2d",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1464,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://yesss-capital.com/news/admix",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 354,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://yesss-capital.com/news/bestmile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 340,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "emissions": 1,
+        "environmentally": 1,
+        "energy": 1,
+        "solar": 1
+      }
+    }
+  ]
+}

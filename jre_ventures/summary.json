@@ -1,0 +1,90 @@
+{
+  "company_url": "https://www.jreventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://jreventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3049,
+  "env_word_count": 10,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "sustainable": 6,
+    "sustainability": 2,
+    "environment": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://jreventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jreventures.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jreventures.com/h3-zoom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1207,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 6,
+        "sustainability": 2,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://jreventures.com/cc1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 322,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jreventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 181,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jreventures.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 244,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jreventures.com/portfolio-company/moving-walls-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 177,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jreventures.com/portfolio-company/h3-zoom-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

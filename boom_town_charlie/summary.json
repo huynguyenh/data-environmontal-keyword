@@ -1,0 +1,142 @@
+{
+  "company_url": "https://carblicity.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 63601,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "air": 3,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://carblicity.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2130,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carblicity.com/user/activation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carblicity.com/page/advertisers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3505,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carblicity.com/user/password/forgot",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carblicity.com/page/drivers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1060,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://carblicity.com/page/learn-more",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4173,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://carblicity.com/pages/business-solutions",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carblicity.com/pages/service-provider",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carblicity.com/request-for-quote",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carblicity.com/advertiser/job/f0ec7690-61ca-4935-a0b0-1ff949f461a6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7664,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carblicity.com/advertiser/job/017ece9f-8d6b-4f5b-b7fc-88d96ceb44fe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7698,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carblicity.com/advertiser/job/0324c88a-da99-4294-b2ab-7bd0962d0867",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7815,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carblicity.com/advertiser/job/1ed31b87-b64f-40ea-9a1a-a5daa850cabf",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7811,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carblicity.com/advertiser/job/0809c594-0a82-4ff3-b5f4-e77f6ceecea1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7714,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://carblicity.com/advertiser/job/69ae436b-1bd9-43bf-b837-ffc34a56b216",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7663,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

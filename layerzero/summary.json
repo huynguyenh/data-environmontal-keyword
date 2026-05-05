@@ -1,0 +1,165 @@
+{
+  "company_url": "https://www.layerzero.network",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://layerzero.network/"
+  },
+  "translated": 0,
+  "total_word_count": 18389,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "environment": 5,
+    "environments": 6,
+    "preserving": 3,
+    "carbon": 1,
+    "preserve": 1,
+    "wasting": 2,
+    "waste": 1
+  },
+  "pages": [
+    {
+      "url": "https://layerzero.network/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://layerzero.network/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 153,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://layerzero.network/interop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://layerzero.network/zero",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2621,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://layerzero.network/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 424,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://layerzero.network/subscribe",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://layerzero.network/blog/kelpdao-incident-statement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1105,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://layerzero.network/blog/korda-tokenizes-gold-with-layerzero",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 698,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://layerzero.network/blog/worldpay-payments-dvn-now-live",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 442,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://layerzero.network/blog/canton-network-goes-live",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 504,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://layerzero.network/blog/layerzero-centrifuge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://layerzero.network/blog/better-money-technology-for-fx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1928,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "carbon": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://layerzero.network/blog/thetradfidebate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1076,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://layerzero.network/blog/zero-technical-positioning-paper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2555,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserving": 2,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://layerzero.network/blog/zero-the-decentralized-multi-core-world-computer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3568,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "wasting": 2,
+        "waste": 1
+      }
+    }
+  ]
+}

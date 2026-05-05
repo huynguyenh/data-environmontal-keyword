@@ -1,0 +1,147 @@
+{
+  "company_url": "https://www.redpill.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://redpill.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 5940,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.07%",
+  "env_hits_breakdown": {
+    "preserving": 3,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://redpill.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1451,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://redpill.ai/models",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://redpill.ai/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 682,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://redpill.ai/models/qwen/qwen3.5-27b",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://redpill.ai/models/z-ai/glm-4.7-flash",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://redpill.ai/models/qwen/qwen3-embedding-8b",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://redpill.ai/models/phala/uncensored-24b",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 243,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://redpill.ai/models/sentence-transformers/all-minilm-l6-v2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://redpill.ai/models/qwen/qwen3-vl-30b-a3b-instruct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://redpill.ai/dashboard",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://redpill.ai/why-private-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 566,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://redpill.ai/developer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 973,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://redpill.ai/models/anthropic/claude-sonnet-4.5",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://redpill.ai/models/anthropic/claude-opus-4.1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://redpill.ai/models/anthropic/claude-opus-4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 240,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

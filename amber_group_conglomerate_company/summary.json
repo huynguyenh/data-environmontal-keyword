@@ -1,0 +1,122 @@
+{
+  "company_url": "https://www.myambergroup.com",
+  "crawl_status": "success",
+  "pages_crawled": 11,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://myambergroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 19131,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "sustainability": 2,
+    "preserves": 1,
+    "energy": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://myambergroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1220,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://myambergroup.com/about-amber-group.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 980,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myambergroup.com/our-companies.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3128,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://myambergroup.com/journey.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1098,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myambergroup.com/security-standards.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 301,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myambergroup.com/amber-launchpad.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1546,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserves": 1
+      }
+    },
+    {
+      "url": "https://myambergroup.com/media.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 544,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myambergroup.com/csr.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 547,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myambergroup.com/ExecTeam.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6612,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://myambergroup.com/our-business.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3128,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://myambergroup.com/amber-launchpad-application.php",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

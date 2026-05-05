@@ -1,0 +1,58 @@
+{
+  "company_url": "https://www.rootopia.vn",
+  "crawl_status": "partial",
+  "pages_crawled": 3,
+  "language_detected": "vi",
+  "languages_available": {
+    "en": "https://rootopia.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 7649,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "nước": 12,
+    "môi trường": 1,
+    "bảo vệ": 7
+  },
+  "pages": [
+    {
+      "url": "https://rootopia.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rootopia.vn/form-request",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://rootopia.vn/dieu-khoan",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 4395,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "nước": 6
+      }
+    },
+    {
+      "url": "https://rootopia.vn/chinh-sach-quyen-rieng-tu",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3153,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "bảo vệ": 7,
+        "nước": 6
+      }
+    }
+  ]
+}

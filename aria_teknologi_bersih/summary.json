@@ -1,0 +1,221 @@
+{
+  "company_url": "https://nafas.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nafas.com/"
+  },
+  "translated": 0,
+  "total_word_count": 13995,
+  "env_word_count": 591,
+  "env_orientation_raw": "4.22%",
+  "env_hits_breakdown": {
+    "air": 422,
+    "polluted": 19,
+    "purification": 6,
+    "environment": 20,
+    "pollutants": 8,
+    "pollution": 48,
+    "pollutant": 12,
+    "environments": 18,
+    "sustainability": 5,
+    "purifiers": 9,
+    "purifier": 4,
+    "energy": 4,
+    "sustainable": 4,
+    "waste": 4,
+    "carbon": 4,
+    "emissions": 4
+  },
+  "pages": [
+    {
+      "url": "https://nafas.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1235,
+      "env_hits_count": 52,
+      "env_hits_breakdown": {
+        "air": 34,
+        "polluted": 6,
+        "purification": 3,
+        "environment": 6,
+        "pollutants": 3
+      }
+    },
+    {
+      "url": "https://nafas.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 509,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "air": 2,
+        "pollution": 3,
+        "pollutant": 3,
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://nafas.com/qa-ar/about-us",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 201,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://nafas.com/ae-ar/about-us",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://nafas.com/id-en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "air": 1,
+        "pollution": 3,
+        "pollutant": 3,
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://nafas.com/id-id/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://nafas.com/qa-en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 483,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "air": 1,
+        "pollution": 3,
+        "pollutant": 3,
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://nafas.com/ae-en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 485,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "air": 1,
+        "pollution": 3,
+        "pollutant": 3,
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://nafas.com/business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1659,
+      "env_hits_count": 101,
+      "env_hits_breakdown": {
+        "air": 86,
+        "pollution": 11,
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://nafas.com/foundation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2653,
+      "env_hits_count": 137,
+      "env_hits_breakdown": {
+        "air": 115,
+        "environments": 3,
+        "pollution": 10,
+        "polluted": 4,
+        "sustainability": 5
+      }
+    },
+    {
+      "url": "https://nafas.com/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 362,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "air": 7,
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://nafas.com/residential",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2768,
+      "env_hits_count": 177,
+      "env_hits_breakdown": {
+        "air": 120,
+        "purifiers": 9,
+        "pollution": 15,
+        "environment": 4,
+        "purifier": 4,
+        "pollutants": 2,
+        "energy": 4,
+        "sustainable": 4,
+        "waste": 4,
+        "carbon": 4,
+        "emissions": 4,
+        "polluted": 3
+      }
+    },
+    {
+      "url": "https://nafas.com/qa-ar",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 610,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "air": 9
+      }
+    },
+    {
+      "url": "https://nafas.com/ae-ar",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 577,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "air": 9
+      }
+    },
+    {
+      "url": "https://nafas.com/id-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1240,
+      "env_hits_count": 52,
+      "env_hits_breakdown": {
+        "air": 34,
+        "polluted": 6,
+        "purification": 3,
+        "environment": 6,
+        "pollutants": 3
+      }
+    }
+  ]
+}

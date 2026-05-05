@@ -1,0 +1,203 @@
+{
+  "company_url": "https://www.limestone-capital.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://limestone-capital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 16350,
+  "env_word_count": 59,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "sustainable": 9,
+    "sustainability": 7,
+    "water": 4,
+    "natural": 7,
+    "energy": 7,
+    "preserving": 3,
+    "pollution": 2,
+    "environmental": 2,
+    "solar": 3,
+    "carbon": 2,
+    "emissions": 5,
+    "unspoiled": 3,
+    "eco-friendly": 2,
+    "environment": 3
+  },
+  "pages": [
+    {
+      "url": "https://limestone-capital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 484,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://limestone-capital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://limestone-capital.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3869,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "water": 1,
+        "natural": 2,
+        "energy": 2,
+        "preserving": 1,
+        "sustainability": 2,
+        "sustainable": 2,
+        "pollution": 1,
+        "environmental": 1,
+        "solar": 1,
+        "carbon": 1,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://limestone-capital.com/brands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 776,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "unspoiled": 1,
+        "sustainable": 2,
+        "eco-friendly": 1,
+        "solar": 1,
+        "energy": 1,
+        "emissions": 1,
+        "preserving": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://limestone-capital.com/hospitality",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://limestone-capital.com/realestate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 801,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "unspoiled": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://limestone-capital.com/ericeira",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://limestone-capital.com/monsaraz",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://limestone-capital.com/lisbon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://limestone-capital.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 484,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://limestone-capital.com/emerald",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 176,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://limestone-capital.com/original",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://limestone-capital.com/volunteer-project",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 38,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://limestone-capital.com/news?author=69f1d7381322156e8e59885b",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1655,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "water": 2,
+        "natural": 4,
+        "energy": 2,
+        "eco-friendly": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://limestone-capital.com/news?author=5addab867d062d55edfc4901",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6648,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "preserving": 1,
+        "sustainability": 2,
+        "sustainable": 2,
+        "natural": 1,
+        "pollution": 1,
+        "environmental": 1,
+        "solar": 1,
+        "carbon": 1,
+        "emissions": 2,
+        "energy": 2,
+        "environment": 1,
+        "unspoiled": 1,
+        "water": 1
+      }
+    }
+  ]
+}

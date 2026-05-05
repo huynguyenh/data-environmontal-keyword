@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.ludus.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ludus.vc/",
+    "tr": "https://ludus.vc/tr/"
+  },
+  "translated": 0,
+  "total_word_count": 7926,
+  "env_word_count": 50,
+  "env_orientation_raw": "0.63%",
+  "env_hits_breakdown": {
+    "sustainability": 28,
+    "environmental": 16,
+    "climate": 6
+  },
+  "pages": [
+    {
+      "url": "https://ludus.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 839,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/acknowledgent-letter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 794,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/sfdr-disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 829,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainability": 14,
+        "environmental": 8,
+        "climate": 3
+      }
+    },
+    {
+      "url": "https://ludus.vc/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/tr",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 912,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/employee-candidate-acknowledgment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 599,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/potensus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/taslak-ezgi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/tr/sss",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 522,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/tr/gizlilik-politikasi",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 572,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/tr/aydinlatma-metni",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 849,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/tr/calisan-adayi-aydinlatma-metni",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 653,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/tr/pazarlama-cozumleri",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/tr/basvur",
+      "lang": "tr",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ludus.vc/tr/ludus-gp-s-a-r-l",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 828,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainability": 14,
+        "environmental": 8,
+        "climate": 3
+      }
+    }
+  ]
+}

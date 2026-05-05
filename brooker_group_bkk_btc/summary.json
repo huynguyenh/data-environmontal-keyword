@@ -1,0 +1,186 @@
+{
+  "company_url": "https://www.brookergroup.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.brookergroup.com/",
+    "th": "https://www.brookergroup.com/th/"
+  },
+  "translated": 0,
+  "total_word_count": 22239,
+  "env_word_count": 55,
+  "env_orientation_raw": "0.25%",
+  "env_hits_breakdown": {
+    "environmental": 6,
+    "environment": 9,
+    "sustainable": 2,
+    "environmentally": 2,
+    "water": 13,
+    "conservation": 2,
+    "natural": 2,
+    "energy": 2,
+    "solar": 1,
+    "sustainability": 3,
+    "carbon": 9,
+    "climate": 2,
+    "environments": 1,
+    "preserved": 1
+  },
+  "pages": [
+    {
+      "url": "https://brookergroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1064,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://brookergroup.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2724,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1,
+        "environmentally": 2,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://brookergroup.com/corporate-social-responsiblities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2737,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "conservation": 2,
+        "natural": 2,
+        "energy": 2,
+        "environmental": 2,
+        "solar": 1,
+        "sustainability": 3,
+        "water": 11
+      }
+    },
+    {
+      "url": "https://brookergroup.com/brook-esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 607,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "sustainable": 1,
+        "carbon": 5,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://brookergroup.com/th/about-us-th",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 632,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brookergroup.com/th/brook-esg-th",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 520,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "carbon": 4,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://brookergroup.com/our_services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1064,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://brookergroup.com/our-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1213,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://brookergroup.com/brook-digital-asset/medai-coverage-en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1685,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://brookergroup.com/shareholder-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brookergroup.com/investor-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 804,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://brookergroup.com/brookai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1328,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brookergroup.com/financial-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 954,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brookergroup.com/th",
+      "lang": "th",
+      "dict_used": "en",
+      "tokens": 615,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://brookergroup.com/intellectual-property",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 977,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserved": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "company_url": "https://crypto.com/en/about",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://crypto.com/en-ae/about",
+    "es": "https://crypto.com/es-es/about",
+    "fr": "https://crypto.com/fr-ca/about",
+    "id": "https://crypto.com/id/about",
+    "ru": "https://crypto.com/ru/about",
+    "vi": "https://crypto.com/vi/about",
+    "zh": "https://crypto.com/zh/about",
+    "da": "https://crypto.com/da/about",
+    "it": "https://crypto.com/it/about",
+    "pl": "https://crypto.com/pl/about",
+    "pt": "https://crypto.com/pt-br/about",
+    "ro": "https://crypto.com/ro/about",
+    "de": "https://crypto.com/at/about",
+    "hr": "https://crypto.com/hr/about",
+    "nl": "https://crypto.com/nl/about",
+    "el": "https://crypto.com/el/about",
+    "no": "https://crypto.com/no/about",
+    "sv": "https://crypto.com/se/about",
+    "ko": "https://crypto.com/kr/about",
+    "ar": "https://crypto.com/ae/about"
+  },
+  "translated": 0,
+  "total_word_count": 7750,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.26%",
+  "env_hits_breakdown": {
+    "recharge": 2,
+    "climate": 4,
+    "carbon": 11,
+    "energy": 1,
+    "emission-free": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://crypto.com/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 628,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://crypto.com/en/about/roadmap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crypto.com/en/company-news/crypto-coms-climate-commitment-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "climate": 4,
+        "carbon": 11,
+        "energy": 1,
+        "emission-free": 1
+      }
+    },
+    {
+      "url": "https://crypto.com/en/product-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crypto.com/en/company-news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 453,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crypto.com/en/custody",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 985,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://crypto.com/exchange-pro/vip",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 541,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crypto.com/en/capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crypto.com/en/cards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2447,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crypto.com/en/listing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crypto.com/en/prime",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crypto.com/exchange-pro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crypto.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 628,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "recharge": 1
+      }
+    },
+    {
+      "url": "https://crypto.com/en/trending",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://crypto.com/en/verify",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 78,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

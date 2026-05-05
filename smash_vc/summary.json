@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.smash.vc",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://smash.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 24038,
+  "env_word_count": 28,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "preserve": 1,
+    "sustainable": 4,
+    "energy": 13,
+    "environment": 2,
+    "water": 1,
+    "natural": 1,
+    "air": 1,
+    "wasted": 2,
+    "waste": 3
+  },
+  "pages": [
+    {
+      "url": "https://smash.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smash.vc/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 155,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smash.vc/ftc-disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://smash.vc/sitemap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smash.vc/search-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4123,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://smash.vc/private-lending",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 744,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://smash.vc/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 693,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smash.vc/apply",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smash.vc/startup-newsletter",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3658,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://smash.vc/productivity-hacks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3948,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "water": 1,
+        "energy": 12,
+        "natural": 1,
+        "air": 1,
+        "wasted": 1
+      }
+    },
+    {
+      "url": "https://smash.vc/saas-product-validation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1649,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://smash.vc/productivity-apps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2150,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://smash.vc/productivity-tips-for-startups",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1331,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://smash.vc/best-saas-link-building-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3213,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://smash.vc/due-diligence-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1658,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

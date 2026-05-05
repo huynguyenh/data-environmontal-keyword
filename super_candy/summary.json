@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.supercandy.asia",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 3107,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.45%",
+  "env_hits_breakdown": {
+    "environment": 5,
+    "sustainable": 9
+  },
+  "pages": [
+    {
+      "url": "https://supercandy.asia/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://supercandy.asia/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 682,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://supercandy.asia/cn/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://supercandy.asia/cn/about-us",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supercandy.asia/en/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supercandy.asia/cn/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supercandy.asia/cn/portfolio?type=%E6%88%BF%E5%9C%B0%E4%BA%A7%E7%A7%81%E5%8B%9F%E8%82%A1%E6%9D%83%E6%8A%95%E8%B5%84",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supercandy.asia/cn/portfolio?type=%E9%A3%8E%E9%99%A9%E6%8A%95%E8%B5%84",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 49,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supercandy.asia/portfolio-en/the-pod-beach-road",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supercandy.asia/site/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 682,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://supercandy.asia/portfolio-en/landed-development-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 271,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supercandy.asia/portfolio-cn/bo-de-hai-tan-lu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supercandy.asia/portfolio-cn/tu-di-kai-fa-ji-jin",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 54,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supercandy.asia/site/portfolio?type=Real+Estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://supercandy.asia/site/portfolio?type=Venture+Capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

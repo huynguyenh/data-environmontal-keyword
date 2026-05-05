@@ -1,0 +1,151 @@
+{
+  "company_url": "https://www.nas.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nas.com/",
+    "es": "https://nas.com/es-mx/",
+    "pt": "https://nas.com/pt-br/",
+    "ja": "https://nas.com/ja/"
+  },
+  "translated": 0,
+  "total_word_count": 6698,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "sustainable": 3,
+    "conserve": 1,
+    "water": 1,
+    "climate": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://nas.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1598,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1783,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/directors/digital-files/tanzania-permaculture-blueprint-sustainable-farmin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "conserve": 1,
+        "water": 1,
+        "climate": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://nas.com/thehumanists/challenges/5-day-writing-for-impact-challenge",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/comunidad-avisos-innova/courses/masterclass-vip-de-la-productividad-al-impacto-gra",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 65,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/familinguacenter/forms/questions-about-raising-bilingual-kids",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/universidad/challenges/empleo-impacto",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 1691,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/proyecta-ciencia/events/taller-de-liderazgo-cientifico-con-impacto",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 738,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/proyecta-ciencia/events/tecnolog-a-ada-ptativa-con-impacto-social",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 135,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/impact-cv-premium",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 44,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/impact-cv-premium/digital-files/keon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/impact-cv-premium/digital-files/ybtl",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/impact-cv-premium/digital-files/utje",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/impact-cv-premium/digital-files/elhj",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nas.com/impact-cv-premium/digital-files/bxte",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

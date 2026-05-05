@@ -1,0 +1,199 @@
+{
+  "company_url": "https://www.sofinagroup.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sofinagroup.com/",
+    "fr": "https://sofinagroup.com/fr/",
+    "nl": "https://sofinagroup.com/nl/"
+  },
+  "translated": 0,
+  "total_word_count": 14238,
+  "env_word_count": 92,
+  "env_orientation_raw": "0.65%",
+  "env_hits_breakdown": {
+    "sustainable": 15,
+    "environments": 1,
+    "recycling": 2,
+    "preserving": 1,
+    "energy": 1,
+    "sustainability": 20,
+    "environmental": 11,
+    "environment": 5,
+    "emissions": 8,
+    "waste": 2,
+    "climate": 4,
+    "contaminations": 1,
+    "ecology": 1,
+    "externalities": 1,
+    "emission": 2,
+    "natural": 16,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://sofinagroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sofinagroup.com/about-sofina/our-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://sofinagroup.com/sustainability/societal-commitment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "recycling": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://sofinagroup.com/about-sofina",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sofinagroup.com/about-sofina/our-history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sofinagroup.com/sustainability/our-operations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 846,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environmental": 7,
+        "sustainable": 3,
+        "environment": 3,
+        "emissions": 6,
+        "waste": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://sofinagroup.com/sustainability/responsible-investor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 900,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "sustainability": 14,
+        "emissions": 2,
+        "climate": 2,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://sofinagroup.com/about-sofina/highlights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 188,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sofinagroup.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 16,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://sofinagroup.com/fr/a-propos-de-sofina/notre-mission",
+      "lang": "fr",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sofinagroup.com/about-sofina/sofina-covid-solidarity-fund",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2444,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "contaminations": 1,
+        "ecology": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sofinagroup.com/about-sofina/responsible-investment-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2793,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "sustainable": 6,
+        "environment": 2,
+        "sustainability": 1,
+        "externalities": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://sofinagroup.com/fr/emission-dobligations-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 30,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "emission": 2
+      }
+    },
+    {
+      "url": "https://sofinagroup.com/investor-relations/investor-presentations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sofinagroup.com/general-privacy-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5496,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "natural": 16,
+        "preserve": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "company_url": "https://www.msacap.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 1513,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.40%",
+  "env_hits_breakdown": {
+    "water": 1,
+    "conservation": 1,
+    "environmental": 3,
+    "pollution": 1
+  },
+  "pages": [
+    {
+      "url": "https://msacap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1513,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "water": 1,
+        "conservation": 1,
+        "environmental": 3,
+        "pollution": 1
+      }
+    }
+  ]
+}

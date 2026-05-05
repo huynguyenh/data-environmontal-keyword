@@ -1,0 +1,168 @@
+{
+  "company_url": "https://www.mckinley-alaska.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mckinley-alaska.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2578,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.66%",
+  "env_hits_breakdown": {
+    "sustainability": 5,
+    "sustainable": 1,
+    "climate": 2,
+    "environment": 1,
+    "energy": 3,
+    "natural": 3,
+    "water": 1,
+    "solar": 1
+  },
+  "pages": [
+    {
+      "url": "https://mckinley-alaska.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mckinley-alaska.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 200,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "sustainable": 1,
+        "climate": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://mckinley-alaska.com/our-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://mckinley-alaska.com/board-staff",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mckinley-alaska.com/our-investment-philosophy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 189,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 1,
+        "solar": 1,
+        "energy": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://mckinley-alaska.com/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mckinley-alaska.com/our-story",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mckinley-alaska.com/education",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 213,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://mckinley-alaska.com/community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://mckinley-alaska.com/dt_team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 375,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://mckinley-alaska.com/dt_team/jared-carney",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 207,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://mckinley-alaska.com/dt_team/robert-a-gillam-cfa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 396,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mckinley-alaska.com/dt_team/alex-murray",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 74,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mckinley-alaska.com/dt_team/yuliya-jordan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mckinley-alaska.com/dt_team/operating-partner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 178,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

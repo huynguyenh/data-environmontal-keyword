@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.avax.network",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://avax.network/"
+  },
+  "translated": 0,
+  "total_word_count": 21148,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "environment": 8,
+    "energy": 5,
+    "environments": 1,
+    "preserving": 1,
+    "energy-efficient": 1,
+    "carbon": 3,
+    "ecological": 1,
+    "eco-friendly": 1
+  },
+  "pages": [
+    {
+      "url": "https://avax.network/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1564,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avax.network/about/press",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avax.network/about/foundation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 217,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://avax.network/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 940,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avax.network/about/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avax.network/about/avalanche-avax",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1907,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "energy": 1,
+        "environments": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://avax.network/about/blockchain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2241,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy-efficient": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://avax.network/about/consensus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 963,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avax.network/about/dapps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2005,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://avax.network/about/gas-fees",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 849,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avax.network/about/nfts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3080,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "carbon": 3,
+        "ecological": 1,
+        "energy": 3,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://avax.network/about/smart-contracts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3717,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://avax.network/about/staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 817,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avax.network/about/tokens",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1300,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://avax.network/about/virtual-machines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 760,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

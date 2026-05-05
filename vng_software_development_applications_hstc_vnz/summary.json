@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.vng.com.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://vng.com.vn/"
+  },
+  "translated": 0,
+  "total_word_count": 6690,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.34%",
+  "env_hits_breakdown": {
+    "hệ sinh thái": 5,
+    "môi trường": 1,
+    "giữ gìn": 2,
+    "phát triển bền vững": 2,
+    "nước": 11,
+    "bảo vệ": 1,
+    "bền vững": 1
+  },
+  "pages": [
+    {
+      "url": "https://vng.com.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.com.vn/aboutvng.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1715,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "môi trường": 1,
+        "giữ gìn": 2
+      }
+    },
+    {
+      "url": "https://vng.com.vn/impact/social-innovation.1.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.com.vn/impact/list.1.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 350,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1,
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://vng.com.vn/aboutvng/management-team/le-hong-minh.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 326,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "nước": 4
+      }
+    },
+    {
+      "url": "https://vng.com.vn/aboutvng/management-team/vuong-quang-khai-681.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 175,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.com.vn/aboutvng/management-team/kelly-wong.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 282,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1
+      }
+    },
+    {
+      "url": "https://vng.com.vn/aboutvng/management-team/nguyen-le-thanh.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 269,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://vng.com.vn/aboutvng/management-team/raymond-tan.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 241,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.com.vn/aboutvng/management-team/truong-cam-thanh.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 299,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1
+      }
+    },
+    {
+      "url": "https://vng.com.vn/impact/social-responsibility/triathlon-community.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 715,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "hệ sinh thái": 1,
+        "bền vững": 1,
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://vng.com.vn/impact/tech-community/invest-in-start-up-community.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 431,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://vng.com.vn/impact/social-responsibility/cuu-tro-dong-bao-mien-trung-sau-bao-lu.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 381,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.com.vn/impact/tech-community/uprace-2329.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 815,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vng.com.vn/impact/tech-community/code-tour.html",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 356,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

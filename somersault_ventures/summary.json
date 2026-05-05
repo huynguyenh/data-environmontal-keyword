@@ -1,0 +1,32 @@
+{
+  "company_url": "https://somersault.vc",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "ru": "https://somersault.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 742,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.40%",
+  "env_hits_breakdown": {
+    "waste": 1,
+    "recycling": 1,
+    "salvage": 1
+  },
+  "pages": [
+    {
+      "url": "https://somersault.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 742,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waste": 1,
+        "recycling": 1,
+        "salvage": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "company_url": "https://www.histellar.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://histellar.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12276,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "erode": 1,
+    "preserving": 1,
+    "water": 1
+  },
+  "pages": [
+    {
+      "url": "https://histellar.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://histellar.com/company/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 318,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://histellar.com/post/6-reasons-why-you-need-a-data-protection-officer-its-not-just-about-satisfying-regulation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1031,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://histellar.com/post/boi-reporting-blocked-what-businesses-need-to-know-about-the-nationwide-cta-injunction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 886,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erode": 1,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://histellar.com/post/data-protection-officer-role-responsibilities",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1154,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://histellar.com/post/everything-you-need-to-know-about-data-protection-for-singapore-companies-in-one-year",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 588,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://histellar.com/post/whats-the-new-acra-2024-bill-about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://histellar.com/us/services/incorporation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://histellar.com/us/services/incorporation/start-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 24,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://histellar.com/us/services/accounting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1045,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://histellar.com/us/services/compliance-and-registered-agent",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1038,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://histellar.com/us/services/tax-preparation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1026,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://histellar.com/us/services/bank-account",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 894,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://histellar.com/us/services/payroll",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 874,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://histellar.com/us/services/virtual-business-address-and-digital-mailroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1001,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

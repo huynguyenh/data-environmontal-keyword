@@ -1,0 +1,275 @@
+{
+  "company_url": "https://www.aprisium.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aprisium.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6064,
+  "env_word_count": 289,
+  "env_orientation_raw": "4.77%",
+  "env_hits_breakdown": {
+    "contamination": 22,
+    "environmental": 62,
+    "environment": 7,
+    "water": 91,
+    "wastewater": 21,
+    "waste": 8,
+    "sustainability": 19,
+    "environmentally": 3,
+    "carbon": 4,
+    "sustainable": 9,
+    "energy": 7,
+    "recycling": 5,
+    "pollution": 9,
+    "pollutants": 5,
+    "ecological": 1,
+    "toxic": 1,
+    "contaminating": 1,
+    "contaminated": 2,
+    "waterborne": 1,
+    "conservation": 1,
+    "conserving": 2,
+    "conserves": 1,
+    "natural": 2,
+    "eco-friendly": 1,
+    "air": 1,
+    "fertilization": 1,
+    "toxicological": 1,
+    "conserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://aprisium.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 654,
+      "env_hits_count": 33,
+      "env_hits_breakdown": {
+        "contamination": 8,
+        "environmental": 2,
+        "environment": 2,
+        "water": 7,
+        "wastewater": 1,
+        "waste": 2,
+        "sustainability": 3,
+        "environmentally": 2,
+        "carbon": 2,
+        "sustainable": 2,
+        "energy": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://aprisium.com/about-us-2-4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "water": 2,
+        "environmental": 2,
+        "pollution": 1,
+        "environment": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://aprisium.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "water": 2,
+        "environmental": 2,
+        "pollution": 1,
+        "environment": 1,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://aprisium.com/understanding-the-environmental-impact-of-industrial-wastewater",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 657,
+      "env_hits_count": 54,
+      "env_hits_breakdown": {
+        "environmental": 12,
+        "wastewater": 9,
+        "pollutants": 3,
+        "water": 13,
+        "environment": 1,
+        "sustainability": 1,
+        "ecological": 1,
+        "contamination": 5,
+        "pollution": 2,
+        "toxic": 1,
+        "contaminating": 1,
+        "contaminated": 2,
+        "waterborne": 1,
+        "conservation": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://aprisium.com/ensuring-sustained-environmental-safety-and-public-health-with-proactive-monitoring",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 888,
+      "env_hits_count": 42,
+      "env_hits_breakdown": {
+        "environmental": 9,
+        "contamination": 4,
+        "pollution": 1,
+        "water": 12,
+        "energy": 5,
+        "waste": 2,
+        "conserving": 1,
+        "recycling": 2,
+        "wastewater": 1,
+        "sustainability": 2,
+        "conserves": 1,
+        "natural": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://aprisium.com/mediasections/making-a-huge-impact-in-industries-like-manufacturing-data-centers-and-aquaculture",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 94,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 2,
+        "pollution": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://aprisium.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 623,
+      "env_hits_count": 42,
+      "env_hits_breakdown": {
+        "water": 13,
+        "wastewater": 5,
+        "environmental": 9,
+        "waste": 1,
+        "environment": 1,
+        "sustainability": 5,
+        "pollutants": 1,
+        "recycling": 2,
+        "contamination": 2,
+        "carbon": 1,
+        "eco-friendly": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://aprisium.com/products-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 558,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "water": 1,
+        "sustainable": 1,
+        "environmentally": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://aprisium.com/services-water-quality-monitoring",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 568,
+      "env_hits_count": 45,
+      "env_hits_breakdown": {
+        "water": 29,
+        "contamination": 1,
+        "environmental": 5,
+        "sustainable": 2,
+        "sustainability": 2,
+        "pollution": 1,
+        "pollutants": 1,
+        "wastewater": 3,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://aprisium.com/services-soil-testing-and-heavy-metal-testing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "environmental": 7,
+        "fertilization": 1,
+        "contamination": 2,
+        "toxicological": 1
+      }
+    },
+    {
+      "url": "https://aprisium.com/research-papers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 20,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aprisium.com/aprisium-university",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 15,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aprisium.com/resources-legal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aprisium.com/media-interviews",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 143,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "water": 5,
+        "pollution": 1,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://aprisium.com/resources-faqs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 462,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "environmental": 12,
+        "wastewater": 2,
+        "water": 5,
+        "waste": 2,
+        "conserve": 1,
+        "sustainability": 1,
+        "pollution": 1,
+        "conserving": 1,
+        "natural": 1,
+        "sustainable": 1,
+        "energy": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

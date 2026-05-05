@@ -1,0 +1,156 @@
+{
+  "company_url": "https://www.nrf.gov.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nrf.gov.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 6184,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "sustainability": 4,
+    "environment": 2,
+    "energy": 2,
+    "carbon": 1,
+    "climate": 2,
+    "sustainable": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://nrf.gov.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 522,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nrf.gov.sg/about/governance/nrfb",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 534,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 2,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://nrf.gov.sg/about/about-nrf-singapore/nrf-singapore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 236,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nrf.gov.sg/about/governance/sab",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 415,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nrf.gov.sg/resources/press-releases/file-Singapore-to-host-international-commission-on-healthy-longevity.html",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nrf.gov.sg/resources/rie-magazine/link-Issue-18-Talking-about-communications.html",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nrf.gov.sg/resources/speeches/link-DPM-Heng-Swee-Keat-at-the-SUTD-Design-Innovation-Forum-Design-For-a-Sustainable-World.html",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nrf.gov.sg/resources/speeches/link-DPM-Heng-Swee-Keat-at-the-CREATE-Symposium-on-Science-of-Sustainable-Cities.html",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nrf.gov.sg/resources/speeches/link-DPM-Heng-Swee-Keat-at-the-Launch-of-the-Sustainability-Innovation-Lab.html",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nrf.gov.sg/programmes/translational-platforms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 795,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nrf.gov.sg/grants/igms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 420,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://nrf.gov.sg/quantum-research-coordination-between-astar-and-nus-and-combined-annual-funding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 378,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nrf.gov.sg/grants/crp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nrf.gov.sg/flagship-events/psta",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nrf.gov.sg/Resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2438,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "climate": 2,
+        "sustainability": 1,
+        "sustainable": 2,
+        "natural": 1
+      }
+    }
+  ]
+}

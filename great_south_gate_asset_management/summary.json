@@ -1,0 +1,64 @@
+{
+  "company_url": "https://www.gsgasset.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gsgasset.com/"
+  },
+  "translated": 0,
+  "total_word_count": 14341,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://gsgasset.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4088,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsgasset.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4088,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsgasset.com/hello-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1538,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsgasset.com/sample-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1634,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsgasset.com/category/uncategorized",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1496,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gsgasset.com/author/weqollabdev",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1497,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

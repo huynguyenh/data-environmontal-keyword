@@ -1,0 +1,164 @@
+{
+  "company_url": "https://mirai.sparx.co.jp/en",
+  "crawl_status": "partial",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mirai.sparx.co.jp/en"
+  },
+  "translated": 0,
+  "total_word_count": 6375,
+  "env_word_count": 23,
+  "env_orientation_raw": "0.36%",
+  "env_hits_breakdown": {
+    "carbon": 9,
+    "climate": 2,
+    "emissions": 5,
+    "energy": 2,
+    "solar": 2,
+    "sustainable": 2,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://mirai.sparx.co.jp/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 614,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "climate": 1,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 592,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/en/investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1035,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "carbon": 4,
+        "energy": 2,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/en/business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/en/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 602,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "emissions": 1,
+        "carbon": 1,
+        "solar": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/business",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/investment",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 938,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/news",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 700,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/en/detail/2454.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/en/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 614,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "climate": 1,
+        "emissions": 2
+      }
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/en/index_2.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/en/index_3.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/en/index_5.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/detail/2451.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mirai.sparx.co.jp/index.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 592,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

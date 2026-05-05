@@ -1,0 +1,49 @@
+{
+  "company_url": "https://www.level3.ai",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://level3.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 3278,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.15%",
+  "env_hits_breakdown": {
+    "natural": 2,
+    "sustainable": 2,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://level3.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1941,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://level3.ai/case-studies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://level3.ai/case-studies/how-getgo-scaled-customer-experience-with-level3ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1098,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "preserving": 1
+      }
+    }
+  ]
+}

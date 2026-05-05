@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.4sv.io",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://4sv.io/",
+    "da": "https://4sv.io/da/",
+    "cs": "https://4sv.io/cs/",
+    "pl": "https://4sv.io/pl/",
+    "hr": "https://4sv.io/hr/",
+    "pt": "https://4sv.io/pt/",
+    "sv": "https://4sv.io/sv/",
+    "it": "https://4sv.io/it/",
+    "fr": "https://4sv.io/fr/",
+    "nl": "https://4sv.io/nl/",
+    "de": "https://4sv.io/de/",
+    "es": "https://4sv.io/es/"
+  },
+  "translated": 0,
+  "total_word_count": 27770,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.01%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://4sv.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2018,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://4sv.io/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 270,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://4sv.io/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 543,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://4sv.io/pt",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 2610,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://4sv.io/sv",
+      "lang": "sv",
+      "dict_used": "en",
+      "tokens": 2281,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://4sv.io/hr",
+      "lang": "hr",
+      "dict_used": "en",
+      "tokens": 2348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://4sv.io/de",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 2197,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://4sv.io/pl",
+      "lang": "pl",
+      "dict_used": "en",
+      "tokens": 2409,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://4sv.io/abuse-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 602,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://4sv.io/nl",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 2102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://4sv.io/es",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 2631,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://4sv.io/testimonials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 227,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://4sv.io/cs",
+      "lang": "cs",
+      "dict_used": "en",
+      "tokens": 2888,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://4sv.io/it",
+      "lang": "it",
+      "dict_used": "en",
+      "tokens": 2410,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://4sv.io/da",
+      "lang": "da",
+      "dict_used": "en",
+      "tokens": 2234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

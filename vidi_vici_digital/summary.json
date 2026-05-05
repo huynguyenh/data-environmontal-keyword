@@ -1,0 +1,166 @@
+{
+  "company_url": "https://www.jendela360.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "en": "https://jendela360.com/en",
+    "id": "https://jendela360.com"
+  },
+  "translated": 0,
+  "total_word_count": 31470,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "energy": 2,
+    "waste": 1,
+    "air": 20,
+    "waterpark": 1
+  },
+  "pages": [
+    {
+      "url": "https://jendela360.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1843,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jendela360.com/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jendela360.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 361,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://jendela360.com/sewa-apartemen-serpong-garden-apartment",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1261,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jendela360.com/sewa-apartemen-istana-sahid-apartment",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2317,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 3
+      }
+    },
+    {
+      "url": "https://jendela360.com/sewa-apartemen-kempinski-grand-indonesia-apartment",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1781,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://jendela360.com/sewa-apartemen-callia-apartment",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2948,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://jendela360.com/sewa-apartemen-four-winds",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2883,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 3
+      }
+    },
+    {
+      "url": "https://jendela360.com/sewa-apartemen-urban-heights-residence",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2191,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://jendela360.com/sewa-apartemen-the-mansion-kemang",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2823,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://jendela360.com/sewa-apartemen-sudirman-hill-residence",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2262,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://jendela360.com/sewa-apartemen-lucky-tower-residence",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2328,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://jendela360.com/sewa-apartemen-somerset-permata-berlian-residence",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2716,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://jendela360.com/sewa-apartemen-gardenia-boulevard-apartment",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 3060,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://jendela360.com/sewa-apartemen-paradise-mansion-apartment",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2348,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterpark": 1,
+        "air": 1
+      }
+    }
+  ]
+}

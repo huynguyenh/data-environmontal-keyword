@@ -1,0 +1,183 @@
+{
+  "company_url": "https://www.cocooncap.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cocooncap.com/"
+  },
+  "translated": 0,
+  "total_word_count": 8037,
+  "env_word_count": 37,
+  "env_orientation_raw": "0.46%",
+  "env_hits_breakdown": {
+    "contamination": 5,
+    "environmental": 6,
+    "sustainability": 4,
+    "sustainable": 4,
+    "environment": 2,
+    "water": 4,
+    "air": 1,
+    "energy": 6,
+    "carbon": 1,
+    "emissions": 1,
+    "natural": 1,
+    "environments": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://cocooncap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1040,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "contamination": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://cocooncap.com/aprisium-raises-us7-million-to-deliver-real-time-contaminant-detection-to-drive-a-sustainable-future",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 812,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "environment": 1,
+        "contamination": 1,
+        "environmental": 5,
+        "water": 4,
+        "air": 1,
+        "sustainability": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cocooncap.com/adravision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 433,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cocooncap.com/apply_to_us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cocooncap.com/augmentus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cocooncap.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 219,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cocooncap.com/team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cocooncap.com/aleph",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 441,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://cocooncap.com/arrowbiome",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 363,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://cocooncap.com/aprisium",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 317,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "contamination": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://cocooncap.com/brandassets",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 162,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cocooncap.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "contamination": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://cocooncap.com/bioactivx-raises-us1-425m-seed-round-to-redefine-wound-healing-with-synthetic-regenerative-implants",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 616,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environments": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://cocooncap.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1853,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://cocooncap.com/investment-thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 846,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

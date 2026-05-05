@@ -1,0 +1,62 @@
+{
+  "company_url": "https://www.bavarian-cap.de",
+  "crawl_status": "partial",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bavarian-cap.de/"
+  },
+  "translated": 0,
+  "total_word_count": 2028,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://bavarian-cap.de/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 923,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://bavarian-cap.de/impressumdatenschutz.html",
+      "lang": "de",
+      "dict_used": "en",
+      "tokens": 182,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bavarian-cap.de/index.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 923,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://bavarian-cap.de/assets/refined.min.js",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bavarian-cap.de/assets/refined.min.css",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

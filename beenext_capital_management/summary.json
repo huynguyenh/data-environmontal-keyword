@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.beenext.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://beenext.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10040,
+  "env_word_count": 45,
+  "env_orientation_raw": "0.45%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "environmental": 1,
+    "climate": 35,
+    "sustainability": 1,
+    "sustainable": 3,
+    "energy": 1,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://beenext.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 684,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environmental": 1,
+        "climate": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://beenext.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1501,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "climate": 10,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://beenext.com/on-a-mission-to-deliver-tomorrows-education-today",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 741,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenext.com/jp",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenext.com/fleetx",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 330,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenext.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenext.com/a-lesson-on-resilience",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenext.com/beliefs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1763,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "natural": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://beenext.com/nobroker",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 412,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenext.com/our-founders-enduring-journey-in-the-fight-against-covid-19",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 477,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenext.com/trusting-social",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 367,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenext.com/public-information",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 33,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://beenext.com/phi-commerce-redefining-payments-in-india-through-innovative-omnichannel-payment-solution",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 984,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://beenext.com/combating-climate-change-through-innovative-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 609,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "climate": 23
+      }
+    },
+    {
+      "url": "https://beenext.com/digitising-the-worlds-second-largest-gold-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

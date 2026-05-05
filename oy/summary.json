@@ -1,0 +1,151 @@
+{
+  "company_url": "https://www.oyindonesia.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.oyindonesia.com/en",
+    "id": "https://www.oyindonesia.com/id"
+  },
+  "translated": 0,
+  "total_word_count": 27961,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "water": 5,
+    "environment": 1,
+    "air": 2
+  },
+  "pages": [
+    {
+      "url": "https://oyindonesia.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2541,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://oyindonesia.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1073,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://oyindonesia.com/id/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1042,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oyindonesia.com/en/other-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 620,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oyindonesia.com/en/use-case-logistics",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oyindonesia.com/en/use-case-transportation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1203,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oyindonesia.com/en/use-case-retail",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1127,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oyindonesia.com/en/product-demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://oyindonesia.com/en/syarat-dan-ketentuan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 6085,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oyindonesia.com/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 2414,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://oyindonesia.com/en/business-app",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oyindonesia.com/en/pricing",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oyindonesia.com/blog",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1105,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oyindonesia.com/en/frequently-asked-questions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7061,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://oyindonesia.com/en/send-money",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2039,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    }
+  ]
+}

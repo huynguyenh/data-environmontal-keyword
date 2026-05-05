@@ -1,0 +1,214 @@
+{
+  "company_url": "https://www.standardlifeplc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://standardlifeplc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 11636,
+  "env_word_count": 116,
+  "env_orientation_raw": "1.00%",
+  "env_hits_breakdown": {
+    "sustainable": 12,
+    "sustainability": 29,
+    "environment": 11,
+    "climate": 17,
+    "emissions": 13,
+    "carbon": 10,
+    "water": 1,
+    "emitters": 1,
+    "energy": 3,
+    "environmental": 11,
+    "waste": 2,
+    "recycling": 2,
+    "conservation": 2,
+    "emit": 1,
+    "emitting": 1
+  },
+  "pages": [
+    {
+      "url": "https://standardlifeplc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 692,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://standardlifeplc.com/sustainability/embedding-responsibility",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://standardlifeplc.com/about/our-locations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 601,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://standardlifeplc.com/sustainability/planet-better-futures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "climate": 4,
+        "emissions": 4,
+        "carbon": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://standardlifeplc.com/about/brands",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 351,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://standardlifeplc.com/sustainability/memberships-accreditations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1610,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "carbon": 3,
+        "emissions": 2,
+        "sustainable": 3,
+        "environment": 1,
+        "climate": 8,
+        "water": 1,
+        "emitters": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://standardlifeplc.com/about/brands/sun-life-brand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://standardlifeplc.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 464,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://standardlifeplc.com/sustainability/people-better-journeys",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 937,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://standardlifeplc.com/sustainability/operations-and-suppliers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 582,
+      "env_hits_count": 28,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "environmental": 9,
+        "environment": 3,
+        "carbon": 2,
+        "emissions": 3,
+        "waste": 2,
+        "recycling": 2,
+        "conservation": 2,
+        "energy": 1,
+        "emit": 1
+      }
+    },
+    {
+      "url": "https://standardlifeplc.com/about/brands/phoenix-life-brand",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://standardlifeplc.com/sustainability/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2669,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "sustainable": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://standardlifeplc.com/sustainability/responsible-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1183,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environmental": 2,
+        "climate": 2,
+        "carbon": 2,
+        "sustainable": 4,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://standardlifeplc.com/about/our-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://standardlifeplc.com/sustainability/net-zero-journey",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 854,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "emissions": 4,
+        "emitting": 1,
+        "climate": 3,
+        "carbon": 2,
+        "sustainable": 1
+      }
+    }
+  ]
+}

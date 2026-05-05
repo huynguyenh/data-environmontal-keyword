@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.sprim.net",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sprim.net/"
+  },
+  "translated": 0,
+  "total_word_count": 10634,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "environments": 1,
+    "natural": 2,
+    "toxic": 3,
+    "preserve": 1,
+    "sustainability": 1,
+    "water": 1,
+    "preserving": 2
+  },
+  "pages": [
+    {
+      "url": "https://sprim.net/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 646,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprim.net/about-sgi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprim.net/sprim-partners-with-health-catalyst-to-analyze-covid-19-impact-on-nash-and-nafld",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 564,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprim.net/about-sgi/ivan-jarry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprim.net/about-sgi/al-hummel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sprim.net/about-sgi/thomas-fratacci",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 165,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://sprim.net/about-sgi/michael-shleifer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprim.net/vaxxas-secures-a90-million-in-funding-to-commercialise-needle-free-vaccination-delivery-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1310,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprim.net/pulsesight-pst611-phase1-dosing-complete-dry-amd-ga",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 865,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "toxic": 1,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://sprim.net/kahr-bio-announces-strong-topline-phase-2-results-for-dsp107-in-combination-with-anti-pd-l1-therapy-in-colorectal-cancer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1154,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprim.net/news-all",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 641,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprim.net/doron-therapeutics-announces-positive-end-of-phase-2-and-initial-rmat-meeting-with-fda-for-motys-ptp-001-in-the-treatment-of-knee-osteoarthritis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 682,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sprim.net/ervimmune-series-a-funding-cancer-vaccine-clinical-trials",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1498,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://sprim.net/hope-for-dry-amd-novel-gene-therapy-completes-first-human-safety-trial",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1193,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "toxic": 2,
+        "preserving": 2
+      }
+    },
+    {
+      "url": "https://sprim.net/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 847,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    }
+  ]
+}

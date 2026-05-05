@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.waresix.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://waresix.com",
+    "en": "https://waresix.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 8201,
+  "env_word_count": 5,
+  "env_orientation_raw": "0.06%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "carbon": 1,
+    "air": 2
+  },
+  "pages": [
+    {
+      "url": "https://waresix.com/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1447,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waresix.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://waresix.com/layanan-kami/saas-solution",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waresix.com/layanan-kami/layanan-pengangkutan-domestik",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1106,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waresix.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1478,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waresix.com/full-truck-load-adalah",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 729,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waresix.com/isms-policy",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 190,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waresix.com/karir",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://waresix.com/layanan-kami/pengiriman-alat-berat",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 58,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waresix.com/layanan-kami/jadi-mitra-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waresix.com/tentang-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 388,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waresix.com/hubungi-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 234,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waresix.com/jadi-mitra-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waresix.com/cold-chain-logistik-adalah",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 750,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://waresix.com/berita",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 475,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

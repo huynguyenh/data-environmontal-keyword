@@ -1,0 +1,69 @@
+{
+  "company_url": "https://www.sustainablefoodventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sustainablefoodventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1493,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.94%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "sustainable": 11
+  },
+  "pages": [
+    {
+      "url": "https://sustainablefoodventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sustainablefoodventures.com/companies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 683,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "sustainable": 9
+      }
+    },
+    {
+      "url": "https://sustainablefoodventures.com/our-mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://sustainablefoodventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sustainablefoodventures.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    }
+  ]
+}

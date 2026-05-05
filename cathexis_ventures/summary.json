@@ -1,0 +1,92 @@
+{
+  "company_url": "https://www.cathexisventures.com",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://cathexis.ventures/"
+  },
+  "translated": 0,
+  "total_word_count": 917,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.76%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "sustainable": 2,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://cathexis.ventures/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cathexis.ventures/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 84,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cathexis.ventures/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://cathexis.ventures/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 232,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://cathexis.ventures/home-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 134,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cathexis.ventures/https:/www.clinikally.com",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cathexis.ventures/get-started",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://cathexis.ventures/you",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

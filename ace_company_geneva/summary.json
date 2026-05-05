@@ -1,0 +1,181 @@
+{
+  "company_url": "https://www.aceandcompany.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aceandcompany.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12985,
+  "env_word_count": 46,
+  "env_orientation_raw": "0.35%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "carbon": 3,
+    "air": 5,
+    "water": 5,
+    "energy": 8,
+    "waste": 5,
+    "energy-efficient": 1,
+    "environmental": 1,
+    "water-plasma": 1,
+    "recycled": 1,
+    "natural": 5,
+    "climate": 3,
+    "emissions": 1,
+    "solar": 1,
+    "watertown": 1,
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://aceandcompany.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 516,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://aceandcompany.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aceandcompany.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1868,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://aceandcompany.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5952,
+      "env_hits_count": 34,
+      "env_hits_breakdown": {
+        "carbon": 2,
+        "air": 3,
+        "water": 5,
+        "energy": 7,
+        "waste": 5,
+        "energy-efficient": 1,
+        "environmental": 1,
+        "water-plasma": 1,
+        "recycled": 1,
+        "natural": 2,
+        "climate": 3,
+        "emissions": 1,
+        "solar": 1,
+        "watertown": 1
+      }
+    },
+    {
+      "url": "https://aceandcompany.com/sfdr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aceandcompany.com/news/annual-private-market-review-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 169,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aceandcompany.com/news/ace-ventures-featured-in-swiss-venture-capital-report-2026",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 121,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aceandcompany.com/news/ace-company-surpasses-1-billion-in-gains",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 461,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 3
+      }
+    },
+    {
+      "url": "https://aceandcompany.com/news/schole-ai-closes-3m-funding-round",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aceandcompany.com/news/2026-a-record-year-for-ace-",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 248,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://aceandcompany.com/news/deep-tech-nation-switzerland-vc-in-residence-",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 540,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://aceandcompany.com/news/ace-year-in-review-2026-investment-outlook",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aceandcompany.com/news/veezoo-raises-6-million-series-a-led-by-ace-ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 703,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://aceandcompany.com/news/ace-buyout-joins-trimountain-partners-in-backing-abca",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aceandcompany.com/news/ace-company-in-the-financial-times",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

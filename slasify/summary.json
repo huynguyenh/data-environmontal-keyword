@@ -1,0 +1,170 @@
+{
+  "company_url": "https://www.slasify.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://slasify.com",
+    "zh": "https://slasify.com/zh-tw/"
+  },
+  "translated": 0,
+  "total_word_count": 10429,
+  "env_word_count": 39,
+  "env_orientation_raw": "0.37%",
+  "env_hits_breakdown": {
+    "carbon": 7,
+    "emissions": 8,
+    "sustainability": 8,
+    "environment": 3,
+    "water": 2,
+    "energy": 1,
+    "environmental": 3,
+    "waste": 2,
+    "emits": 1,
+    "conserved": 1,
+    "wasting": 1,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://slasify.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 785,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://slasify.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 703,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slasify.com/zh-cn/about-us",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 239,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slasify.com/zh-tw/about-us",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 352,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slasify.com/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slasify.com/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1028,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slasify.com/hs/cta/wi/redirect?encryptedPayload=AVxigLKediQ3sNKWA%2BpFBWgNKqpTxhYXnvlV%2FPeMrkgkKnMfwTiKm%2FFP9B9%2FzHKdNniIjS4CS1ibmuOSzJho9SQW6ikF%2BWOCCm%2FTUWIVezDUfpJLeqksQtQgjsMkRH8bvoEnIj4pdBb7cxkJCEckuItNeUyzVM%2B3AiIJaZzn4ZK8QZMGdrXz5f7r%2F%2FmFfZBWqEnV9ByhmLhepqrDvXhVq3wkL2eFfJd7H0qT3O9%2F9NU9bLt2X6%2F9KmOnteapv7HOuof%2FzwB6V9%2Fd47jdCbcEIfs%3D&webInteractiveContentId=191288730680&portalId=39603349",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 978,
+      "env_hits_count": 35,
+      "env_hits_breakdown": {
+        "carbon": 6,
+        "sustainability": 8,
+        "environment": 1,
+        "emissions": 7,
+        "water": 2,
+        "energy": 1,
+        "environmental": 3,
+        "waste": 2,
+        "emits": 1,
+        "conserved": 1,
+        "wasting": 1,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://slasify.com/global-payroll",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slasify.com/en/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 903,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slasify.com/pricing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slasify.com/request-demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 110,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slasify.com/zh-tw",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 55,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://slasify.com/employer-of-record",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1322,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://slasify.com/global-contractor",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1000,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://slasify.com/zh-cn",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 50,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

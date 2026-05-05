@@ -1,0 +1,189 @@
+{
+  "company_url": "https://www.roseallday.co",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://roseallday.co/"
+  },
+  "translated": 0,
+  "total_word_count": 8619,
+  "env_word_count": 33,
+  "env_orientation_raw": "0.38%",
+  "env_hits_breakdown": {
+    "natural": 10,
+    "eco-friendly": 2,
+    "pollutant": 2,
+    "water-resistant": 4,
+    "pollution": 1,
+    "polluted": 1,
+    "environment": 1,
+    "water": 8,
+    "waterproof": 2,
+    "recyclable": 1,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://roseallday.co/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 987,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://roseallday.co/pages/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 303,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/rose-all-day-the-realest-lightweight-skin-tint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 739,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "pollutant": 2,
+        "water-resistant": 1,
+        "pollution": 1,
+        "polluted": 1,
+        "environment": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/copy-of-rose-all-day-lip-mousse-records",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 524,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/wose-all-day",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 342,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/thunder-lash-mascara",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "waterproof": 2
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/new-launch-rose-all-day-hot-shot-lip-gloss",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 539,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/rose-all-day-tripeptide-lip-care",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 625,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 2
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/rose-all-day-the-realest-lightweight-essence-cushion",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 767,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water-resistant": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/new-launch-rose-all-day-the-realest-airyfit-concealer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 759,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/new-launch-rose-all-day-seamless-touch-contour-stick",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/the-realest-lightweight-concealer-in-light",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 757,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water-resistant": 1
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/little-bean-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 292,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "eco-friendly": 1,
+        "recyclable": 1,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/rose-all-day-the-realest-lightweight-loose-powder-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "water": 1
+      }
+    },
+    {
+      "url": "https://roseallday.co/products/brow-fix-eyebrow-gel-in-clear",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "water-resistant": 1,
+        "natural": 1,
+        "water": 1
+      }
+    }
+  ]
+}

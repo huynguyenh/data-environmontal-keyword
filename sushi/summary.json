@@ -1,0 +1,143 @@
+{
+  "company_url": "https://www.sushi.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sushi.com/ethereum/swap"
+  },
+  "translated": 0,
+  "total_word_count": 10302,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://sushi.com/ethereum/swap",
+      "lang": "sw",
+      "dict_used": "en",
+      "tokens": 2,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushi.com/academy/impacts-of-behavioral-biases",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 621,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushi.com/academy/what-is-slippage-price-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 532,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushi.com/academy/miso-v2-permissionless-multi-chain-launchpad",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1211,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushi.com/academy/trident-pool-1-constant-product-pool",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 937,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://sushi.com/academy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 261,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushi.com/academy/explore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 43,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushi.com/academy/removing-from-the-block-explorer-trident",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1304,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushi.com/academy/tutorial-limit-order-dca",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 604,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushi.com/academy/tutorial-smart-pools-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushi.com/academy/skale-tutorial",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 979,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushi.com/academy/understanding-route-processors-in-dexs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 598,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushi.com/academy/what-are-honeypots",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 616,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sushi.com/academy/how-to-v3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1588,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sushi.com/academy/tutorial-swap-lp-frax-assets-on-scroll",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 692,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

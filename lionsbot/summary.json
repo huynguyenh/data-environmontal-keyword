@@ -1,0 +1,203 @@
+{
+  "company_url": "https://www.lionsbot.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lionsbot.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10494,
+  "env_word_count": 89,
+  "env_orientation_raw": "0.85%",
+  "env_hits_breakdown": {
+    "water": 19,
+    "sustainability": 48,
+    "wasted": 1,
+    "energy": 6,
+    "carbon": 2,
+    "sustainable": 2,
+    "pollution": 1,
+    "wastage": 1,
+    "recyclable": 1,
+    "environments": 1,
+    "environmental": 1,
+    "environment": 2,
+    "recharges": 2,
+    "waste": 2
+  },
+  "pages": [
+    {
+      "url": "https://lionsbot.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 645,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://lionsbot.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1117,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "water": 1,
+        "wasted": 1,
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://lionsbot.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 582,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "energy": 2,
+        "water": 6,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://lionsbot.com/sustainable-and-efficient",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 403,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://lionsbot.com/technology-old",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1074,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainability": 4,
+        "water": 4,
+        "pollution": 1,
+        "wastage": 1,
+        "recyclable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://lionsbot.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 956,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "water": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://lionsbot.com/r5-professional-cleaning-robot",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1134,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainability": 6,
+        "environmental": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://lionsbot.com/the-r12-rex",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 751,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "water": 3,
+        "recharges": 1,
+        "waste": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://lionsbot.com/support-warranty",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 593,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://lionsbot.com/r5-scrub-profess…l-cleaning-robot",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lionsbot.com/why-lionsbot",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 787,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "water": 3,
+        "environment": 1,
+        "waste": 1,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://lionsbot.com/success-plan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 608,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://lionsbot.com/our-bots",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://lionsbot.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 788,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://lionsbot.com/r3-vac",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 684,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "recharges": 1,
+        "sustainability": 3
+      }
+    }
+  ]
+}

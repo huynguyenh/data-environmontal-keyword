@@ -1,0 +1,175 @@
+{
+  "company_url": "https://www.kr-asia.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kr-asia.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12799,
+  "env_word_count": 34,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "energy": 6,
+    "environments": 14,
+    "sustainable": 2,
+    "water": 1,
+    "energy-efficient": 1,
+    "environment": 5,
+    "natural": 2,
+    "environmental": 2,
+    "preserves": 1
+  },
+  "pages": [
+    {
+      "url": "https://kr-asia.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2568,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://kr-asia.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kr-asia.com/deals-in-brief-wavemaker-impact-backs-virdalis-metacomp-and-dtcpay-raise-funding-pixverse-reaches-unicorn-status-and-more",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1520,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environments": 1,
+        "water": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kr-asia.com/tencent-opens-international-beta-for-ai-agent-product-qclaw",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 341,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kr-asia.com/middle-east-weekly-aito-secures-first-uae-order-qatar-launches-36-digital-services-dubai-tests-autonomous-taxis-and-more",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1695,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "environments": 2,
+        "energy-efficient": 1,
+        "sustainable": 1,
+        "environment": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://kr-asia.com/topic/features",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kr-asia.com/willand-reaches-one-million-units-expands-production-in-china-and-malaysia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 729,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://kr-asia.com/after-mass-production-agibot-shifts-focus-to-architecture-and-ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1298,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "preserves": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://kr-asia.com/topic/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 338,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kr-asia.com/pulses/161640",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 120,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kr-asia.com/pulses/161632",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 109,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kr-asia.com/huawei-revenues-nearly-back-to-pre-us-clampdown-level-amid-ai-boom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 617,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kr-asia.com/honor-launches-yoyo-claw-to-position-pcs-as-ai-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 580,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kr-asia.com/tencents-hy-world-2-0-moves-ai-beyond-video-into-editable-3d-worlds",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 654,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "environments": 8,
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://kr-asia.com/metis-techbio-clears-key-listing-hurdle-with-ai-nanodelivery-focus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1666,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

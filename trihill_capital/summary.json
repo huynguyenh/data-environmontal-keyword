@@ -1,0 +1,170 @@
+{
+  "company_url": "https://www.trihillcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://trihillcapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 15480,
+  "env_word_count": 31,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "climate": 10,
+    "natural": 1,
+    "sustainability": 7,
+    "environmentally": 2,
+    "sustainable": 8,
+    "environments": 1,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://trihillcapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 493,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trihillcapital.com/approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trihillcapital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1607,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trihillcapital.com/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1329,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://trihillcapital.com/insight/cnbc-h2-2024-vc-investment-outlook-investing-in-innovation-growth-across-industries",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trihillcapital.com/insight/investment-outlook-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trihillcapital.com/insight/in-conversation-alvin-arief-of-uena",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1772,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "sustainability": 2,
+        "environmentally": 2,
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://trihillcapital.com/insight/trihill-capital-fosters-innovation-at-indigospace-malang-leaders-talk-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 785,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trihillcapital.com/insight/anthony-tjajadi-on-murzroom-podcast-by-ecommurz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trihillcapital.com/insight/in-conversation-andrew-soeherman-of-eratani",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1592,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "climate": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://trihillcapital.com/insight/in-conversation-kevin-hausburg-of-wagely",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1157,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://trihillcapital.com/insight/in-conversation-with-andree-wijaya",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1317,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://trihillcapital.com/insight/in-conversation-with-larry-ridwan",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1763,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "climate": 2,
+        "environment": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://trihillcapital.com/insight/trihill-capital-skystar-capital-and-intudo-ventures-share-projections-for-indonesias-startup-funding-climate-in-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2064,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "sustainability": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://trihillcapital.com/insight/perspectives-vol-01-unlocking-indonesias-startup-potential-in-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 446,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

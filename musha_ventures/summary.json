@@ -1,0 +1,146 @@
+{
+  "company_url": "https://www.mushaventures.com",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://mushaventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2216,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "solar": 2,
+    "fertilizer": 1,
+    "energy": 2,
+    "natural": 1
+  },
+  "pages": [
+    {
+      "url": "https://mushaventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2008,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "solar": 2,
+        "fertilizer": 1,
+        "energy": 2,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://mushaventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/new-gallery-2",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/lipa-later",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/yoco",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/twiga-foods-1",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/sukhiba",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/carry-1st",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/earnipay",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/mkopa",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/garaage",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/stitch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/capi-money",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/hustlesasa",
+      "lang": "et",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://mushaventures.com/oval",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

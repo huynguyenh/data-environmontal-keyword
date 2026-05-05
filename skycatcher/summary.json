@@ -1,0 +1,50 @@
+{
+  "company_url": "https://www.skycatcher.xyz",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 891,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://skycatcher.xyz/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 103,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skycatcher.xyz/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://skycatcher.xyz/ethos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://skycatcher.xyz/disclosures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

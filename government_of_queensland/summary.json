@@ -1,0 +1,235 @@
+{
+  "company_url": "https://www.qld.gov.au",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://qld.gov.au/"
+  },
+  "translated": 0,
+  "total_word_count": 9169,
+  "env_word_count": 170,
+  "env_orientation_raw": "1.85%",
+  "env_hits_breakdown": {
+    "environment": 28,
+    "water": 40,
+    "waterways": 8,
+    "natural": 5,
+    "contaminated": 3,
+    "waste": 26,
+    "recycling": 9,
+    "climate": 4,
+    "sustainable": 7,
+    "pollution": 9,
+    "environment-related": 1,
+    "energy": 10,
+    "preserve": 2,
+    "environmental": 7,
+    "preservation": 1,
+    "carbon": 1,
+    "environments": 1,
+    "air": 3,
+    "conservation": 3,
+    "recyclable": 1,
+    "recycled": 1
+  },
+  "pages": [
+    {
+      "url": "https://qld.gov.au/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://qld.gov.au/environment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "water": 5,
+        "waterways": 2,
+        "natural": 1,
+        "contaminated": 1,
+        "waste": 5,
+        "recycling": 1,
+        "climate": 3,
+        "sustainable": 1,
+        "pollution": 2,
+        "environment-related": 1
+      }
+    },
+    {
+      "url": "https://qld.gov.au/about/newsroom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 752,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://qld.gov.au/about/events-awards-honours/awards/reconciliation-awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3382,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "preserve": 1,
+        "environment": 1,
+        "environmental": 2,
+        "sustainable": 1,
+        "water": 2,
+        "preservation": 1,
+        "energy": 3,
+        "carbon": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://qld.gov.au/about/rights-accountability/right-to-information",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 679,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qld.gov.au/about/newsroom/forget-the-bet-enjoy-the-game",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 305,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qld.gov.au/about/newsroom/my-housing-options-website-and-toolkit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 159,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://qld.gov.au/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://qld.gov.au/about/how-government-works/government-structure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1239,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "environment": 5,
+        "environmental": 1,
+        "pollution": 1,
+        "waste": 1,
+        "water": 6,
+        "environments": 1,
+        "natural": 3,
+        "sustainable": 1,
+        "air": 1,
+        "energy": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://qld.gov.au/environment/coasts-waterways",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 268,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "waterways": 5,
+        "environment": 2,
+        "water": 2,
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://qld.gov.au/environment/land",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 221,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "water": 1,
+        "sustainable": 2,
+        "contaminated": 1
+      }
+    },
+    {
+      "url": "https://qld.gov.au/environment/plants-animals",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "water": 1,
+        "conservation": 3
+      }
+    },
+    {
+      "url": "https://qld.gov.au/environment/waste-reduction-recycling",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 280,
+      "env_hits_count": 32,
+      "env_hits_breakdown": {
+        "waste": 19,
+        "recycling": 8,
+        "environment": 1,
+        "water": 1,
+        "pollution": 2,
+        "recyclable": 1
+      }
+    },
+    {
+      "url": "https://qld.gov.au/environment/management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "environment": 7,
+        "water": 3,
+        "environmental": 4,
+        "sustainable": 1,
+        "air": 2,
+        "pollution": 4,
+        "waste": 1,
+        "contaminated": 1
+      }
+    },
+    {
+      "url": "https://qld.gov.au/environment/water",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 183,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "water": 18,
+        "environment": 1,
+        "waterways": 1,
+        "recycled": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.flexos.work",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://flexos.work/"
+  },
+  "translated": 0,
+  "total_word_count": 21188,
+  "env_word_count": 17,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "environments": 4,
+    "wasted": 1,
+    "environment": 1,
+    "energy": 1,
+    "sustainability": 1,
+    "natural": 5,
+    "wasting": 2,
+    "climate": 2
+  },
+  "pages": [
+    {
+      "url": "https://flexos.work/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 691,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexos.work/about-flexos-meet-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexos.work/learn/1-hour-webinar-everything-leaders-must-know-about-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexos.work/learn/above-the-line-when-altitude-limits-innovation-and-what-to-do-about-it",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 980,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "wasted": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://flexos.work/learn/ai-and-increasing-our-impact-per-hour-as-a-guiding-metric",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1218,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://flexos.work/learn/ai-creates-100k-wfh-jobs-but-what-about-women-and-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2322,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://flexos.work/learn/ai-in-hr-challenges-few-insights-generic-strategies-no-impact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexos.work/learn/ai-in-hr-navigating-the-ethical-tightrope",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexos.work/learn/ai-job-recruiters-and-their-impacts",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1435,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexos.work/learn/all-about-manus---the-most-discussed-ai-agent-now",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2050,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexos.work/learn/all-you-need-to-know-about-canvas-in-chatgpt-prompts-to-start-exploring",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 953,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://flexos.work/learn/all-you-need-to-know-about-gpt-4-5-the-most-expensive-ai-model",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2521,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 4,
+        "wasting": 2
+      }
+    },
+    {
+      "url": "https://flexos.work/learn/all-you-need-to-know-about-le-chat---the-free-chatgpt-to-work-more-efficiently-10-most-popular-custom-gpts-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3050,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://flexos.work/learn/all-you-need-to-know-about-nvidias-upcoming-ai-supercomputers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2596,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://flexos.work/learn/all-you-need-to-know-about-openai-shipmas-to-boost-your-workflow",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2892,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

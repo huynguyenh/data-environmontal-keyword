@@ -1,0 +1,176 @@
+{
+  "company_url": "https://www.digitalbridge.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://digitalbridge.com/"
+  },
+  "translated": 0,
+  "total_word_count": 45108,
+  "env_word_count": 58,
+  "env_orientation_raw": "0.13%",
+  "env_hits_breakdown": {
+    "energy": 28,
+    "climate": 6,
+    "sustainability": 4,
+    "solar": 2,
+    "waterloo": 2,
+    "environments": 6,
+    "sustainable": 5,
+    "natural": 2,
+    "environment": 3
+  },
+  "pages": [
+    {
+      "url": "https://digitalbridge.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 513,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://digitalbridge.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 18185,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "energy": 14,
+        "climate": 3,
+        "sustainability": 2,
+        "solar": 1,
+        "waterloo": 1,
+        "environments": 2,
+        "sustainable": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://digitalbridge.com/about/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 17826,
+      "env_hits_count": 25,
+      "env_hits_breakdown": {
+        "energy": 14,
+        "climate": 3,
+        "sustainability": 2,
+        "waterloo": 1,
+        "environments": 2,
+        "sustainable": 1,
+        "natural": 1,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://digitalbridge.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 531,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://digitalbridge.com/business/index",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://digitalbridge.com/business/digital-equity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1864,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://digitalbridge.com/public-shareholders/index",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://digitalbridge.com/business/digital-credit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1659,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://digitalbridge.com/private-investors",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://digitalbridge.com/business/ventures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 699,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://digitalbridge.com/business/liquid-strategies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 148,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://digitalbridge.com/business/core-plus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 600,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://digitalbridge.com/business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 482,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://digitalbridge.com/investor-day",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 512,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://digitalbridge.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1604,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

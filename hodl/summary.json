@@ -1,0 +1,149 @@
+{
+  "company_url": "https://www.hodl.nl",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "nl",
+  "languages_available": {
+    "nl": "https://www.hodl.nl/",
+    "en": "https://www.hodlgroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 20636,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.02%",
+  "env_hits_breakdown": {
+    "watermark": 2,
+    "waterkrachtenergie": 1,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://hodl.nl/",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 1108,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hodl.nl/fondsen/consensus-fund",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 1517,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watermark": 1
+      }
+    },
+    {
+      "url": "https://hodl.nl/funds/crypto-fonds-of-traditoneel-beleggingsfonds",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 1824,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hodl.nl/kennisbank/artikelen/zk-series",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 768,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hodl.nl/nieuws/weekly/weekly-update-24-april-2026",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 1353,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hodl.nl/funds",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 1058,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hodl.nl/nieuws/weekly/weekly-update-17-april-2026",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 1629,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterkrachtenergie": 1
+      }
+    },
+    {
+      "url": "https://hodl.nl/fondsen/oracle-fund",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 1521,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "watermark": 1
+      }
+    },
+    {
+      "url": "https://hodl.nl/funds/investeren-in-crypto-welke-cryptomunten-kies-je",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 2224,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hodl.nl/funds/over-ons",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 1426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hodl.nl/kennisbank/artikelen",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 1187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hodl.nl/kennisbank/artikelen/artikelen/de-impact-van-de-komende-vermogensoverdracht-op-crypto",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 1795,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hodl.nl/fondsen",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 894,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hodl.nl/ventures",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 914,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://hodl.nl/nieuws/weekly/weekly-update-1-mei-2026",
+      "lang": "nl",
+      "dict_used": "en",
+      "tokens": 1418,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

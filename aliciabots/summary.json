@@ -1,0 +1,93 @@
+{
+  "company_url": "https://www.aliciabots.com",
+  "crawl_status": "success",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://aliciabots.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1616,
+  "env_word_count": 27,
+  "env_orientation_raw": "1.67%",
+  "env_hits_breakdown": {
+    "emissions": 6,
+    "wastage": 1,
+    "wasted": 1,
+    "sustainable": 1,
+    "environmental": 4,
+    "energy": 4,
+    "waste": 3,
+    "sustainability": 1,
+    "carbon": 1,
+    "climate": 1,
+    "pollution": 1,
+    "water": 1,
+    "energy-efficient": 1,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://aliciabots.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 430,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "emissions": 2,
+        "wastage": 1,
+        "wasted": 1,
+        "sustainable": 1,
+        "environmental": 2,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://aliciabots.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 707,
+      "env_hits_count": 16,
+      "env_hits_breakdown": {
+        "waste": 3,
+        "emissions": 4,
+        "sustainability": 1,
+        "carbon": 1,
+        "energy": 2,
+        "climate": 1,
+        "pollution": 1,
+        "environmental": 1,
+        "water": 1,
+        "energy-efficient": 1
+      }
+    },
+    {
+      "url": "https://aliciabots.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 391,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "energy": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://aliciabots.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://aliciabots.com/coming-soon",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

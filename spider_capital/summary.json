@@ -1,0 +1,191 @@
+{
+  "company_url": "https://www.spidercapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://spidercapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 21435,
+  "env_word_count": 48,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "energy": 23,
+    "water": 13,
+    "air": 11,
+    "waterloo-based": 1
+  },
+  "pages": [
+    {
+      "url": "https://spidercapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 632,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://spidercapital.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 615,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spidercapital.com/portfolio?industry=Financial Services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1790,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://spidercapital.com/portfolio?industry=Transportation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1790,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://spidercapital.com/portfolio?industry=Government",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1790,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://spidercapital.com/portfolio?industry=Healthcare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1790,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://spidercapital.com/portfolio?status=Current",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1790,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://spidercapital.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 258,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "water": 1,
+        "waterloo-based": 1
+      }
+    },
+    {
+      "url": "https://spidercapital.com/portfolio?industry=Supply Chain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1790,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://spidercapital.com/portfolio?industry=Mining",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1790,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://spidercapital.com/portfolio?industry=Insurance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1790,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://spidercapital.com/portfolio?industry=Manufacturing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1790,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://spidercapital.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 240,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spidercapital.com/portfolio?industry=Construction",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1790,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 2,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://spidercapital.com/portfolio?industry=Energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1790,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 1,
+        "energy": 2,
+        "water": 1
+      }
+    }
+  ]
+}

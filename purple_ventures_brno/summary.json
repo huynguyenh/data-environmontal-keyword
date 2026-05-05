@@ -1,0 +1,75 @@
+{
+  "company_url": "https://purple-ventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "cs": "https://purple-ventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 10400,
+  "env_word_count": 29,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "solar": 2,
+    "carbon": 4,
+    "emissions": 2,
+    "energy": 1,
+    "sustainability": 3,
+    "environments": 1,
+    "natural": 3,
+    "sustainable": 7,
+    "climate": 2,
+    "environmental": 3,
+    "environmentally": 1
+  },
+  "pages": [
+    {
+      "url": "https://purple-ventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3739,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "solar": 2,
+        "carbon": 4,
+        "emissions": 2,
+        "energy": 1,
+        "sustainability": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://purple-ventures.com/whistleblowing_policy_en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2917,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://purple-ventures.com/sfdr-disclaimer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "climate": 2,
+        "environmental": 3,
+        "sustainability": 2,
+        "environmentally": 1
+      }
+    },
+    {
+      "url": "https://purple-ventures.com/whistleblowing_policy_cz",
+      "lang": "cs",
+      "dict_used": "en",
+      "tokens": 3299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

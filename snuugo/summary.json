@@ -1,0 +1,158 @@
+{
+  "company_url": "https://www.snuugo.com",
+  "crawl_status": "partial",
+  "pages_crawled": 9,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://snuugo.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7331,
+  "env_word_count": 33,
+  "env_orientation_raw": "0.45%",
+  "env_hits_breakdown": {
+    "rechargeable": 12,
+    "natural": 7,
+    "wastage": 3,
+    "water": 11
+  },
+  "pages": [
+    {
+      "url": "https://snuugo.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 784,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "rechargeable": 2
+      }
+    },
+    {
+      "url": "https://snuugo.com/pages/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 468,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://snuugo.com/products/snuugo-wearable-breast-pump",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2158,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "rechargeable": 4,
+        "natural": 2,
+        "wastage": 1
+      }
+    },
+    {
+      "url": "https://snuugo.com/products/snuugo-duocare-uv-steriliser-water-dispenser",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1774,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "water": 11,
+        "natural": 2,
+        "rechargeable": 3,
+        "wastage": 1
+      }
+    },
+    {
+      "url": "https://snuugo.com/products/snuugo-steam-multi-function-steam-steriliser",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1643,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "natural": 2,
+        "rechargeable": 3,
+        "wastage": 1
+      }
+    },
+    {
+      "url": "https://snuugo.com/t4s_pr_url",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://snuugo.com/pages/accessories-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://snuugo.com/search",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 61,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://snuugo.com/pages/find-your-fit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 62,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://snuugo.com/account",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://snuugo.com/sitemap_products_1.xml?from=7759802466543&amp;to=8927260639471",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://snuugo.com/products/t4s_pr_url",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://snuugo.com/sitemap_pages_1.xml?from=99134144751&amp;to=102544867567",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://snuugo.com/sitemap_collections_1.xml?from=398725218543&amp;to=405730164975",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://snuugo.com/blogs/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 57,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

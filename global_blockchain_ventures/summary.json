@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.gbv.fund",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://gbv.fund/"
+  },
+  "translated": 0,
+  "total_word_count": 3227,
+  "env_word_count": 6,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "climate": 1,
+    "energy": 3,
+    "sustainability": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://gbv.fund/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 862,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://gbv.fund/post/democratizing-investment-how-nuvei-and-koreconx-are-opening-doors-to-private-company-investments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 168,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbv.fund/focus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://gbv.fund/post/introducing-trendmax-revolutionizing-crypto-investment-with-hyperion-decimus-and-coindesk-s-cutting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 141,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://gbv.fund/post/exploring-the-future-together-unveiling-the-ai-quantum-village-at-emerge-americas-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 172,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbv.fund/partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 473,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbv.fund/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbv.fund/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbv.fund/post/inveniam-announces-board-of-directors-and-assets-on-platform-milestone",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 204,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbv.fund/post/revolutionizing-healthcare-how-equideum-health-s-granby-lake-is-setting-new-standards-with-blockcha",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbv.fund/post/beyond-fundraising-unlocking-the-multidimensional-value-of-stos-in-tradfi-and-defi-convergence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbv.fund/post/revolutionizing-gold-ownership-origyn-s-blockchain-certificates-for-metalor-bars",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 101,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbv.fund/post/alphabet-quantum-spin-out-sandbox-aq-acquires-good-chemistry",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 157,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbv.fund/post/kaleido-enables-swift-s-new-cbdc-sandbox-with-broad-industry-participation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 225,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://gbv.fund/post/securing-the-cloud-s-future-the-rise-of-fully-homomorphic-encryption",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 112,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

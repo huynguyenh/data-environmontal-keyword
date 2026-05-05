@@ -1,0 +1,171 @@
+{
+  "company_url": "https://www.nektar.ai",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://nektar.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 26550,
+  "env_word_count": 22,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "natural": 5,
+    "environment": 4,
+    "waters": 1,
+    "environments": 1,
+    "eroded": 1,
+    "wasted": 2,
+    "sustainable": 1,
+    "waste": 1,
+    "sustainability": 3,
+    "eco-friendly": 1,
+    "carbon": 1,
+    "watershed": 1
+  },
+  "pages": [
+    {
+      "url": "https://nektar.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 993,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://nektar.ai/top-5-trends-that-will-impact-sales-operations-in-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1514,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://nektar.ai/top-5-trends-that-will-impact-sales-operations-in-2025-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2839,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waters": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://nektar.ai/everything-you-need-to-know-about-sales-commission-structures",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2784,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nektar.ai/everything-you-need-to-know-about-gross-revenue-retention",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1703,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "eroded": 1
+      }
+    },
+    {
+      "url": "https://nektar.ai/everything-you-need-to-know-about-revenue-forecasting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2783,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nektar.ai/5-crm-data-challenges-that-impact-sales-productivity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2299,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "wasted": 2,
+        "environment": 3,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://nektar.ai/everything-you-need-to-know-about-sales-territory-mapping",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2890,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://nektar.ai/9-sales-commission-software-for-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2532,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainability": 3,
+        "eco-friendly": 1,
+        "carbon": 1,
+        "watershed": 1
+      }
+    },
+    {
+      "url": "https://nektar.ai/book-a-demo?utm_source=sales-commission-software-blog&utm_medium=sales-commission-software-blog-cta&utm_campaign=sales-commission-software-blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nektar.ai/ai-product-page",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1803,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nektar.ai/sales",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nektar.ai/marops",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 251,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nektar.ai/revops",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://nektar.ai/data-processing-agreement",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3540,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 4
+      }
+    }
+  ]
+}

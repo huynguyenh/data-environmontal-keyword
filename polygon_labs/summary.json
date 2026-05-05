@@ -1,0 +1,155 @@
+{
+  "company_url": "https://www.polygon.technology",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://polygon.technology/"
+  },
+  "translated": 0,
+  "total_word_count": 13795,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.08%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environment": 5,
+    "environments": 2,
+    "preserve": 1,
+    "erode": 1,
+    "carbon": 1
+  },
+  "pages": [
+    {
+      "url": "https://polygon.technology/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1097,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polygon.technology/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 586,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polygon.technology/open-money-stack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 957,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polygon.technology/agent-cli",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1394,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polygon.technology/defi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1003,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://polygon.technology/brand-guidelines",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 461,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polygon.technology/ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1458,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polygon.technology/stablecoins",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 761,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://polygon.technology/chain-development-kit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1947,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://polygon.technology/polygon-pos",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polygon.technology/trails",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1029,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://polygon.technology/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 386,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polygon.technology/tokenization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 755,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "erode": 1,
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://polygon.technology/vision-open-money-stack",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1533,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://polygon.technology/papers/pol-whitepaper",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 6,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

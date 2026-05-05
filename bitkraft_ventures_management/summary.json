@@ -1,0 +1,86 @@
+{
+  "company_url": "https://www.bitkraft.vc",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://bitkraft.vc/"
+  },
+  "translated": 0,
+  "total_word_count": 675,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.44%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://bitkraft.vc/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 675,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://bitkraft.vc/portfolio",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitkraft.vc/portfolio/yield-guild",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitkraft.vc/portfolio/karate-combat",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitkraft.vc/portfolio/voicemod",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitkraft.vc/portfolio/wagr",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitkraft.vc/portfolio/vermut",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitkraft.vc/portfolio/volley",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

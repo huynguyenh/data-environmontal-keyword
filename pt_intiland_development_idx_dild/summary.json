@@ -1,0 +1,187 @@
+{
+  "company_url": "https://www.intiland.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "id",
+  "languages_available": {
+    "id": "https://www.intiland.com/id/",
+    "en": "https://www.intiland.com/en/"
+  },
+  "translated": 0,
+  "total_word_count": 8267,
+  "env_word_count": 65,
+  "env_orientation_raw": "0.79%",
+  "env_hits_breakdown": {
+    "sustainability": 13,
+    "air": 8,
+    "sustainable": 17,
+    "environmental": 3,
+    "waste": 7,
+    "recycle": 1,
+    "water": 4,
+    "conservation": 1,
+    "energy": 3,
+    "recycled": 2,
+    "carbon": 1,
+    "emissions": 1,
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://intiland.com/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 598,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intiland.com/id/sustainability-report",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 549,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "air": 4
+      }
+    },
+    {
+      "url": "https://intiland.com/id/intiland-raih-penghargaan-best-sustainable-developer-indonesia",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 402,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://intiland.com/id/intiland-raih-penghargaan-trenasia-esg-excellence-awards-2022",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 382,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://intiland.com/id/sustainability-report/pendekatan-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 345,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intiland.com/id/sustainability-report/konsumen-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 374,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intiland.com/id/sustainability-report/sdm-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intiland.com/id/sustainability-report/lingkungan-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 954,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "waste": 5,
+        "recycle": 1,
+        "water": 1,
+        "conservation": 1,
+        "air": 4
+      }
+    },
+    {
+      "url": "https://intiland.com/id/sustainability-report/komunitas-kami",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 559,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intiland.com/id/sustainability-report/perkenalan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 467,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intiland.com/id/sustainability-report/komunitas-kami/aktivitas-komunitas",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1475,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://intiland.com/en/sustainability-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 538,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "sustainability": 8,
+        "energy": 3,
+        "recycled": 2,
+        "water": 3,
+        "waste": 2,
+        "carbon": 1,
+        "emissions": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://intiland.com/en/intiland-raih-penghargaan-best-sustainable-developer-indonesia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 414,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 7,
+        "environmental": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://intiland.com/en/sustainability-report/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 364,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://intiland.com/en/sustainability-report/our-customers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 442,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "sustainability": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

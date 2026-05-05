@@ -1,0 +1,50 @@
+{
+  "company_url": "https://www.finku.id",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "id",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 7524,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "environmental": 2
+  },
+  "pages": [
+    {
+      "url": "https://finku.id/",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1219,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finku.id/finexpert",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 914,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finku.id/keamanan",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 998,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://finku.id/faq",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 4393,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "company_url": "https://www.sdta.org.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sdta.org.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 3254,
+  "env_word_count": 88,
+  "env_orientation_raw": "2.70%",
+  "env_hits_breakdown": {
+    "sustainable": 26,
+    "emissions": 5,
+    "sustainability": 8,
+    "environment": 1,
+    "waste": 13,
+    "recycling": 21,
+    "recycled": 3,
+    "environmentalinitiatives": 1,
+    "climate": 1,
+    "water": 2,
+    "recycle": 3,
+    "recyclables": 1,
+    "eco-friendly": 1,
+    "energy": 2
+  },
+  "pages": [
+    {
+      "url": "https://sdta.org.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/member-events/sustainable-innovation-asia-2025",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 92,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/member-events/impact-investing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/aboutus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/international-relations-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 32,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sdta.org.sg/sia",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 39,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 115,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/sgecoloop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1036,
+      "env_hits_count": 53,
+      "env_hits_breakdown": {
+        "recycling": 19,
+        "emissions": 3,
+        "waste": 12,
+        "recycled": 3,
+        "sustainability": 4,
+        "environmentalinitiatives": 1,
+        "sustainable": 3,
+        "climate": 1,
+        "water": 2,
+        "recycle": 3,
+        "recyclables": 1,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/our-approach",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/our-vision",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 406,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 146,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/articles",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/member-events",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sdta.org.sg/member-events/sg-eco-loop",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 104,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "recycling": 2,
+        "sustainable": 1
+      }
+    }
+  ]
+}

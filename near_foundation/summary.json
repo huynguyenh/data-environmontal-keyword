@@ -1,0 +1,195 @@
+{
+  "company_url": "https://near.foundation",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://near.foundation/"
+  },
+  "translated": 0,
+  "total_word_count": 43509,
+  "env_word_count": 137,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "carbon": 40,
+    "environment": 9,
+    "sustainability": 8,
+    "sustainable": 12,
+    "climate": 24,
+    "emissions": 18,
+    "energy": 14,
+    "wasted": 1,
+    "emitting": 2,
+    "preserve": 1,
+    "air": 1,
+    "emission": 2,
+    "waste": 1,
+    "water": 4
+  },
+  "pages": [
+    {
+      "url": "https://near.foundation/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 352,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://near.foundation/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.foundation/fork-that-official-rules",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 659,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.foundation/cdn-cgi/l/email-protection",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.foundation/blog/introducing-the-near-foundation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3212,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://near.foundation/?tag=partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4563,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainability": 3,
+        "sustainable": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://near.foundation/?tag=web3-gaming",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3379,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://near.foundation/blog/how-the-near-foundation-is-supporting-network-decentralization",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1923,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.foundation/blog/the-near-blockchain-is-climate-neutral",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1394,
+      "env_hits_count": 40,
+      "env_hits_breakdown": {
+        "climate": 10,
+        "carbon": 14,
+        "emissions": 3,
+        "energy": 11,
+        "wasted": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://near.foundation/blog/near-climate-neutral-product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1344,
+      "env_hits_count": 60,
+      "env_hits_breakdown": {
+        "climate": 13,
+        "carbon": 21,
+        "energy": 3,
+        "emitting": 2,
+        "emissions": 15,
+        "preserve": 1,
+        "environment": 1,
+        "air": 1,
+        "emission": 2,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://near.foundation/blog/what-the-near-foundation-does",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2917,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://near.foundation/blog/near-launches-1-million-marketing-competition-and-virtual-conference",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 486,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.foundation/blog/near-announces-800-million-in-funding-initiatives-to-support-ecosystem-growth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 704,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://near.foundation/?tag=ecosystem",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10430,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environment": 1,
+        "sustainability": 1,
+        "carbon": 2,
+        "water": 2
+      }
+    },
+    {
+      "url": "https://near.foundation/?tag=community",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11543,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environment": 1,
+        "sustainability": 1,
+        "carbon": 2,
+        "water": 2
+      }
+    }
+  ]
+}

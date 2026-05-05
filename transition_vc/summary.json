@@ -1,0 +1,78 @@
+{
+  "company_url": "https://transitionventurecapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://transitionventurecapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2527,
+  "env_word_count": 40,
+  "env_orientation_raw": "1.58%",
+  "env_hits_breakdown": {
+    "energy": 20,
+    "natural": 1,
+    "emissions": 4,
+    "carbon": 3,
+    "waste": 1,
+    "sustainability": 1,
+    "erodes": 1,
+    "solar": 3,
+    "wasted": 1,
+    "waste-heat": 1,
+    "climate": 3,
+    "environments": 1
+  },
+  "pages": [
+    {
+      "url": "https://transitionventurecapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 264,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://transitionventurecapital.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://transitionventurecapital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1777,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "emissions": 4,
+        "carbon": 3,
+        "waste": 1,
+        "sustainability": 1,
+        "erodes": 1,
+        "solar": 3,
+        "wasted": 1,
+        "waste-heat": 1,
+        "climate": 3,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://transitionventurecapital.com/perspectives",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 5
+      }
+    }
+  ]
+}

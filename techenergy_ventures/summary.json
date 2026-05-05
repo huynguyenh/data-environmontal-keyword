@@ -1,0 +1,208 @@
+{
+  "company_url": "https://www.techenergyventures.com/en",
+  "crawl_status": "partial",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://techenergyventures.com/en"
+  },
+  "translated": 0,
+  "total_word_count": 4165,
+  "env_word_count": 128,
+  "env_orientation_raw": "3.07%",
+  "env_hits_breakdown": {
+    "energy": 76,
+    "carbon": 13,
+    "sustainable": 17,
+    "natural": 2,
+    "solar": 2,
+    "recycling": 2,
+    "waste": 3,
+    "sustainability": 2,
+    "climate": 5,
+    "emissions-free": 3,
+    "emitters": 1,
+    "emissions": 1,
+    "environmental": 1
+  },
+  "pages": [
+    {
+      "url": "https://techenergyventures.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 508,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "energy": 13,
+        "carbon": 4,
+        "sustainable": 3,
+        "natural": 1,
+        "solar": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://techenergyventures.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 212,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://techenergyventures.com/en/what-we-do",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 427,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://techenergyventures.com/en/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "energy": 7,
+        "carbon": 2,
+        "natural": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://techenergyventures.com/{localLink:umb://document/100ea77e19984606915afc8dd9fe2736}",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techenergyventures.com/en/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 360,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 6
+      }
+    },
+    {
+      "url": "https://techenergyventures.com/en/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "sustainable": 2,
+        "waste": 1,
+        "carbon": 1,
+        "sustainability": 1,
+        "climate": 1,
+        "emissions-free": 1
+      }
+    },
+    {
+      "url": "https://techenergyventures.com/en/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 130,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "climate": 1,
+        "emissions-free": 1
+      }
+    },
+    {
+      "url": "https://techenergyventures.com/en/partnerships",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 158,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://techenergyventures.com/en/index",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techenergyventures.com/en/404",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 87,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techenergyventures.com/en/news?page=0",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://techenergyventures.com/en/news?page=2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 563,
+      "env_hits_count": 31,
+      "env_hits_breakdown": {
+        "energy": 19,
+        "sustainable": 3,
+        "waste": 1,
+        "carbon": 4,
+        "emitters": 1,
+        "solar": 1,
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://techenergyventures.com/en/news?page=1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 469,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "sustainable": 2,
+        "waste": 1,
+        "carbon": 1,
+        "sustainability": 1,
+        "climate": 1,
+        "emissions-free": 1
+      }
+    },
+    {
+      "url": "https://techenergyventures.com/en/news?page=3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 488,
+      "env_hits_count": 13,
+      "env_hits_breakdown": {
+        "energy": 9,
+        "sustainable": 1,
+        "emissions": 1,
+        "carbon": 1,
+        "environmental": 1
+      }
+    }
+  ]
+}

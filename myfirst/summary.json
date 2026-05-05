@@ -1,0 +1,181 @@
+{
+  "company_url": "https://www.myfirst.tech",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://eu.myfirst.tech/",
+    "ja": "https://jp.myfirst.tech/",
+    "zh": "https://hk.myfirst.tech/",
+    "th": "https://th.myfirst.tech/",
+    "vi": "https://vn.myfirst.tech/",
+    "ar": "https://ae.myfirst.tech/",
+    "ms": "https://my.myfirst.tech/ms",
+    "fr": "https://eu.myfirst.tech/fr",
+    "es": "https://eu.myfirst.tech/es",
+    "de": "https://eu.myfirst.tech/de",
+    "pl": "https://eu.myfirst.tech/pl"
+  },
+  "translated": 0,
+  "total_word_count": 8258,
+  "env_word_count": 20,
+  "env_orientation_raw": "0.24%",
+  "env_hits_breakdown": {
+    "rechargeability": 1,
+    "environment": 3,
+    "pollution": 1,
+    "environmental": 3,
+    "sustainable": 1,
+    "environments": 1,
+    "waterproof": 1,
+    "preserved": 1,
+    "rechargeable": 2,
+    "waterway": 3,
+    "eco-friendly": 1,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://myfirst.tech/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 737,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "rechargeability": 1
+      }
+    },
+    {
+      "url": "https://myfirst.tech/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1194,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myfirst.tech/product-launch-2024",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myfirst.tech/myfirst-camera-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 370,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myfirst.tech/circle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myfirst.tech/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 653,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "pollution": 1,
+        "environmental": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://myfirst.tech/myfirst-fone-s4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 944,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://myfirst.tech/camera",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterproof": 1,
+        "preserved": 1
+      }
+    },
+    {
+      "url": "https://myfirst.tech/myfirst-camera-insta-wi",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 610,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "rechargeable": 1
+      }
+    },
+    {
+      "url": "https://myfirst.tech/locate-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "waterway": 3
+      }
+    },
+    {
+      "url": "https://myfirst.tech/myfirst-3dpen-make",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 287,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "rechargeable": 1
+      }
+    },
+    {
+      "url": "https://myfirst.tech/myfirst-sketch-book",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 674,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myfirst.tech/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 215,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myfirst.tech/myfirst-camera-10",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://myfirst.tech/myfirst-frame-doodle",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 627,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "eco-friendly": 1,
+        "natural": 2
+      }
+    }
+  ]
+}

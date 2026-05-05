@@ -1,0 +1,182 @@
+{
+  "company_url": "https://www.metlife.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://metlife.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9743,
+  "env_word_count": 122,
+  "env_orientation_raw": "1.25%",
+  "env_hits_breakdown": {
+    "sustainability": 74,
+    "environmental": 20,
+    "environment": 7,
+    "climate": 5,
+    "energy": 2,
+    "water": 2,
+    "conservation": 1,
+    "waste": 2,
+    "emissions": 1,
+    "sustainable": 5,
+    "natural": 2,
+    "air": 1
+  },
+  "pages": [
+    {
+      "url": "https://metlife.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 557,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metlife.com/sustainability/resource-center/frameworks",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 197,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "sustainability": 16,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://metlife.com/about-us/our-purpose/our-customers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 531,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://metlife.com/sustainability/MetLife-Foundation/volunteer",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 273,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://metlife.com/about-us/corporate-governance/ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metlife.com/about-us/corporate-governance/corporate-conduct",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 864,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metlife.com/about-us/corporate-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 249,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metlife.com/about-us/corporate-profile/global-procurement",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metlife.com/sustainability/resource-center",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 736,
+      "env_hits_count": 47,
+      "env_hits_breakdown": {
+        "sustainability": 19,
+        "environment": 3,
+        "environmental": 11,
+        "climate": 3,
+        "energy": 2,
+        "water": 2,
+        "conservation": 1,
+        "waste": 2,
+        "emissions": 1,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://metlife.com/sustainability/resource-center/social",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3929,
+      "env_hits_count": 45,
+      "env_hits_breakdown": {
+        "sustainability": 27,
+        "environment": 3,
+        "environmental": 8,
+        "natural": 2,
+        "climate": 2,
+        "sustainable": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://metlife.com/sustainability/MetLife-Foundation/resources",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 4
+      }
+    },
+    {
+      "url": "https://metlife.com/sustainability/MetLife-Foundation/news-and-media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 230,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://metlife.com/about-us/corporate-profile/affiliates",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 358,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://metlife.com/about-us/real-people-making-real-impact-series",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://metlife.com/about-us/corporate-profile/ratings",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 754,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

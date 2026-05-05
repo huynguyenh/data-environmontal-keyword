@@ -1,0 +1,44 @@
+{
+  "company_url": "https://adways-ventures.net/en",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "ja": "https://adways-ventures.net/en"
+  },
+  "translated": 0,
+  "total_word_count": 2783,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://adways-ventures.net/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 687,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://adways-ventures.net/ja",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1048,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://adways-ventures.net/index.html",
+      "lang": "pt",
+      "dict_used": "en",
+      "tokens": 1048,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

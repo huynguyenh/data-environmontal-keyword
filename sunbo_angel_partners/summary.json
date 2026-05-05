@@ -1,0 +1,132 @@
+{
+  "company_url": "https://www.sunbonpartners.com",
+  "crawl_status": "success",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {
+    "ko": "https://sunbonpartners.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3108,
+  "env_word_count": 7,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "carbon": 1,
+    "environment": 5,
+    "energy": 1
+  },
+  "pages": [
+    {
+      "url": "https://sunbonpartners.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 51,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "carbon": 1
+      }
+    },
+    {
+      "url": "https://sunbonpartners.com/who-we-are",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 355,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sunbonpartners.com/news-2",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 179,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunbonpartners.com/portfolios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 59,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://sunbonpartners.com/blog",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunbonpartners.com/post/lifestyle-platform-arkive-corporation-utilizing-and-adding-value-to-real-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 891,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunbonpartners.com/post/finding-innovative-solutions-for-manufacturing-businiesses-on-campus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 369,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunbonpartners.com/post/액체생검을-위한-고순도엑소좀-분리기기-개발-기술-랩스피너",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunbonpartners.com/post/다른-vc와는-달라보여-궁금했던-선보엔젤파트너스",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunbonpartners.com/post/위기를-기회로-글로벌-스타트업-video-ir",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 27,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunbonpartners.com/post/the-beginning-and-end-of-connection-round-table-soaring-to-the-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunbonpartners.com/post/선보엔젤파트너스의-퀀텀-점프를-기획하다",
+      "lang": "ko",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sunbonpartners.com/post/sunbo-angel-partners-made-me-a-citizen-of-the-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 634,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 4
+      }
+    }
+  ]
+}

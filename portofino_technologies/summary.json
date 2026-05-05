@@ -1,0 +1,154 @@
+{
+  "company_url": "https://www.portofino.tech",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://portofino.tech/"
+  },
+  "translated": 0,
+  "total_word_count": 8717,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.09%",
+  "env_hits_breakdown": {
+    "environments": 1,
+    "energy": 4,
+    "preserve": 2,
+    "preserving": 1
+  },
+  "pages": [
+    {
+      "url": "https://portofino.tech/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 443,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portofino.tech/disclosure",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 459,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portofino.tech/crypto-otc-trading",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portofino.tech/crypto-market-making",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://portofino.tech/insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2320,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://portofino.tech/liquidity-assessment-request",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 56,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portofino.tech/crypto-treasury-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserve": 2,
+        "preserving": 1
+      }
+    },
+    {
+      "url": "https://portofino.tech/authors/dilan-bastin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 35,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portofino.tech/insights/portofino-mint-20apr2026-crypto-liquidity-concentration-btc-eth",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 724,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://portofino.tech/authors/adrien-bertholom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 529,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://portofino.tech/insights/portofino-mint-4may2026-selective-liquidity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 510,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portofino.tech/authors/carole-laizet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 782,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portofino.tech/insights/portofino-mint-27apr2026-liquidity-shock-absorption",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 560,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://portofino.tech/team/adrien-bertholom",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 490,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://portofino.tech/team/dipak-shah",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 964,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "company_url": "https://www.hiddenhillcap.com",
+  "crawl_status": "success",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 2571,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.82%",
+  "env_hits_breakdown": {
+    "energy": 7,
+    "air": 5,
+    "carbon": 7,
+    "emission": 1,
+    "recycling": 1
+  },
+  "pages": [
+    {
+      "url": "https://hiddenhillcap.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2571,
+      "env_hits_count": 21,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "air": 5,
+        "carbon": 7,
+        "emission": 1,
+        "recycling": 1
+      }
+    }
+  ]
+}

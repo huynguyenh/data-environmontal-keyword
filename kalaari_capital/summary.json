@@ -1,0 +1,172 @@
+{
+  "company_url": "https://www.kalaari.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://kalaari.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12455,
+  "env_word_count": 66,
+  "env_orientation_raw": "0.53%",
+  "env_hits_breakdown": {
+    "environments": 6,
+    "environment": 7,
+    "erodes": 1,
+    "climate": 37,
+    "water": 1,
+    "wasted": 2,
+    "energy": 1,
+    "natural": 1,
+    "sustainability": 6,
+    "sustainable": 3,
+    "ecological": 1
+  },
+  "pages": [
+    {
+      "url": "https://kalaari.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 926,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://kalaari.com/the-imperative-of-security-in-iot-environments",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2393,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "environments": 4,
+        "environment": 4
+      }
+    },
+    {
+      "url": "https://kalaari.com/reports/wired-for-impact-women-in-indai-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kalaari.com/myths-about-success-do-we-really-know-it-all",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1486,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "erodes": 1
+      }
+    },
+    {
+      "url": "https://kalaari.com/from-working-with-social-impact-startups-to-venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 644,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://kalaari.com/wired-for-impact-women-in-indai-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kalaari.com/company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 738,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kalaari.com/why-we-invested-in-nudgebee",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1720,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "wasted": 2,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://kalaari.com/reports/india-alpha-the-techade-of-opportunity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://kalaari.com/investor-relations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kalaari.com/why-we-invested-in-hirebound",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1425,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://kalaari.com/reports/saas-from-scratch-founder-playbook-2026-edition",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 124,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kalaari.com/deconstruct-raises-8-million-series-a",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 580,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kalaari.com/pitch",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 315,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://kalaari.com/why-we-invested-in-resilience-ai",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1093,
+      "env_hits_count": 48,
+      "env_hits_breakdown": {
+        "climate": 36,
+        "sustainability": 6,
+        "sustainable": 3,
+        "environment": 2,
+        "ecological": 1
+      }
+    }
+  ]
+}

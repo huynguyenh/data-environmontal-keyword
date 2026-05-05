@@ -1,0 +1,218 @@
+{
+  "company_url": "https://www.spacecapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://spacecapital.com/"
+  },
+  "translated": 0,
+  "total_word_count": 41982,
+  "env_word_count": 197,
+  "env_orientation_raw": "0.47%",
+  "env_hits_breakdown": {
+    "climate": 51,
+    "emissions": 38,
+    "energy": 15,
+    "environment": 9,
+    "environments": 5,
+    "carbon": 24,
+    "natural": 2,
+    "environmental": 14,
+    "air": 9,
+    "water": 9,
+    "solar": 6,
+    "waste": 2,
+    "fertilization": 2,
+    "fertilizer": 1,
+    "conserve": 1,
+    "water-intensive": 1,
+    "emitted": 3,
+    "emission": 4,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://spacecapital.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 288,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spacecapital.com/podcasts/climate-mission-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8692,
+      "env_hits_count": 51,
+      "env_hits_breakdown": {
+        "climate": 27,
+        "emissions": 2,
+        "energy": 1,
+        "environment": 3,
+        "environments": 2,
+        "carbon": 13,
+        "natural": 1,
+        "environmental": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://spacecapital.com/podcasts/mission-critical-iot",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5666,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environments": 1,
+        "energy": 4,
+        "water": 1,
+        "environment": 1,
+        "environmental": 3
+      }
+    },
+    {
+      "url": "https://spacecapital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://spacecapital.com/summit",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1037,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "climate": 2,
+        "air": 2
+      }
+    },
+    {
+      "url": "https://spacecapital.com/investors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 10,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spacecapital.com/research",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spacecapital.com/blogs/gps-satellite-enabled-technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1495,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "emissions": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://spacecapital.com/blogs/invisible-trans-global-industries-part-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1881,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "environmental": 5,
+        "environments": 1,
+        "waste": 2,
+        "fertilization": 2,
+        "water": 3,
+        "fertilizer": 1,
+        "conserve": 1,
+        "emissions": 3,
+        "climate": 1,
+        "carbon": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://spacecapital.com/blogs/spacex-the-most-important-company-in-the-world",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5651,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "carbon": 3,
+        "solar": 5,
+        "water": 5,
+        "air": 1,
+        "environment": 3,
+        "energy": 8,
+        "water-intensive": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://spacecapital.com/podcasts/ghgsat-delivering-climate-solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 7401,
+      "env_hits_count": 73,
+      "env_hits_breakdown": {
+        "climate": 19,
+        "emissions": 32,
+        "environmental": 2,
+        "carbon": 7,
+        "emitted": 3,
+        "air": 4,
+        "emission": 4,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://spacecapital.com/podcasts/vision-pro-spatial-computing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 8180,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://spacecapital.com/space-economy-book",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 590,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spacecapital.com/space-iq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 129,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://spacecapital.com/blogs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 479,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    }
+  ]
+}

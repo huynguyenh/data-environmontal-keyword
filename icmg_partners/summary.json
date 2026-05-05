@@ -1,0 +1,194 @@
+{
+  "company_url": "https://www.icmggroup.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://icmggroup.com/en"
+  },
+  "translated": 0,
+  "total_word_count": 23147,
+  "env_word_count": 62,
+  "env_orientation_raw": "0.27%",
+  "env_hits_breakdown": {
+    "air": 4,
+    "energy": 20,
+    "sustainable": 20,
+    "environments": 1,
+    "eroding": 3,
+    "environment": 7,
+    "climate": 1,
+    "environmental": 2,
+    "sustainability": 1,
+    "preserved": 2,
+    "emission": 1
+  },
+  "pages": [
+    {
+      "url": "https://icmggroup.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 556,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://icmggroup.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2032,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://icmggroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 556,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://icmggroup.com/post/n-20260407",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 544,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://icmggroup.com/post/n-20260422",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2164,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environments": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://icmggroup.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 5898,
+      "env_hits_count": 17,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "sustainable": 3,
+        "eroding": 1,
+        "environment": 2,
+        "air": 1,
+        "climate": 1,
+        "environmental": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://icmggroup.com/site-policy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 457,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://icmggroup.com/capability/strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1931,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "sustainable": 5,
+        "preserved": 2,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://icmggroup.com/capability/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3227,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1,
+        "sustainable": 1,
+        "eroding": 1
+      }
+    },
+    {
+      "url": "https://icmggroup.com/media",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://icmggroup.com/capability/all",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 75,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://icmggroup.com/capability/venture-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3573,
+      "env_hits_count": 10,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "sustainable": 2,
+        "energy": 4,
+        "environmental": 1,
+        "eroding": 1
+      }
+    },
+    {
+      "url": "https://icmggroup.com/intellectual-capital",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 985,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainable": 4,
+        "environment": 1,
+        "air": 1,
+        "emission": 1
+      }
+    },
+    {
+      "url": "https://icmggroup.com/post/n-20250306",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 501,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://icmggroup.com/post/i-202208091400",
+      "lang": "ja",
+      "dict_used": "en",
+      "tokens": 394,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "company_url": "https://www.evergladesgroup.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://evergladesgroup.com/"
+  },
+  "translated": 0,
+  "total_word_count": 928,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.11%",
+  "env_hits_breakdown": {
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://evergladesgroup.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 278,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://evergladesgroup.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 184,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://evergladesgroup.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 277,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://evergladesgroup.com/faqs",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 189,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

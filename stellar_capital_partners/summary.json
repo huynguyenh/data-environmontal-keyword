@@ -1,0 +1,76 @@
+{
+  "company_url": "https://www.stellarcapitalpartners.co.za",
+  "crawl_status": "partial",
+  "pages_crawled": 5,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://stellarcapitalpartners.co.za/"
+  },
+  "translated": 0,
+  "total_word_count": 965,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.10%",
+  "env_hits_breakdown": {
+    "conservation": 1
+  },
+  "pages": [
+    {
+      "url": "https://stellarcapitalpartners.co.za/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stellarcapitalpartners.co.za/investment-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 283,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stellarcapitalpartners.co.za/leadership",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 440,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://stellarcapitalpartners.co.za/sitemap.html",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 119,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stellarcapitalpartners.co.za/stellar-capital-partners",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stellarcapitalpartners.co.za/sitemap-misc.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://stellarcapitalpartners.co.za/page-sitemap.html",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

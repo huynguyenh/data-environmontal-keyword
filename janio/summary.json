@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.janio.asia",
+  "crawl_status": "partial",
+  "pages_crawled": 13,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 8624,
+  "env_word_count": 24,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "air": 14,
+    "sustainable": 3,
+    "eco-friendly": 1,
+    "waterfront": 2,
+    "environment": 4
+  },
+  "pages": [
+    {
+      "url": "https://janio.asia/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 983,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "air": 2,
+        "sustainable": 1,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://janio.asia/about-us/about-janio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://janio.asia/about-us/news-room",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2561,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "waterfront": 2,
+        "sustainable": 2,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://janio.asia/about-us/life-at-janio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janio.asia/about-us/locations",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1081,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "environment": 4,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://janio.asia/about-us/our-team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://janio.asia/solutions/supply-chain-management/supply-chain-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://janio.asia/solutions/performance-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 703,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://janio.asia/solutions/performance-management/control-tower",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 397,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "air": 2
+      }
+    },
+    {
+      "url": "https://janio.asia/solutions/exceptions-management/failed-delivery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 395,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://janio.asia/solutions/supply-chain-management/partner-onboarding-integration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 422,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://janio.asia/solutions/supply-chain-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 692,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://janio.asia/solutions/exceptions-management/aging-parcel",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 313,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://janio.asia/solutions/exceptions-management/claims-billing-management",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "air": 1
+      }
+    },
+    {
+      "url": "https://janio.asia/capabilities/value-added-services/cash-on-delivery",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "company_url": "https://www.blueashventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 6,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://blueashventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2115,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.19%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "environment": 1,
+    "natural": 2
+  },
+  "pages": [
+    {
+      "url": "https://blueashventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blueashventures.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 289,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blueashventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://blueashventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://blueashventures.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://blueashventures.com/founding-pilot-application",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 207,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

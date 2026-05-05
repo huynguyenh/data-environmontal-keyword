@@ -1,0 +1,114 @@
+{
+  "company_url": "https://www.preangelfund.com",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://preangelfund.com/"
+  },
+  "translated": 0,
+  "total_word_count": 2007,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.65%",
+  "env_hits_breakdown": {
+    "air": 4,
+    "sustainable": 5,
+    "energy": 1,
+    "environmental": 2,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://preangelfund.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 304,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "air": 3
+      }
+    },
+    {
+      "url": "https://preangelfund.com/mission",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 242,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://preangelfund.com/lp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://preangelfund.com/portfolios",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 371,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://preangelfund.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 392,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://preangelfund.com/lp/dayang",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 96,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://preangelfund.com/lp/mike",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 117,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://preangelfund.com/lp/zhu",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://preangelfund.com/lp/wei",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 114,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "sustainable": 3,
+        "environmental": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://preangelfund.com/lp/bin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 100,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "company_url": "https://www.luganodes.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://luganodes.com/"
+  },
+  "translated": 0,
+  "total_word_count": 9817,
+  "env_word_count": 14,
+  "env_orientation_raw": "0.14%",
+  "env_hits_breakdown": {
+    "environments": 6,
+    "environmental": 1,
+    "sustainable": 1,
+    "natural": 3,
+    "energy": 1,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://luganodes.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1459,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://luganodes.com/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 423,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://luganodes.com/product/managed-nodes",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 553,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://luganodes.com/product/rpc",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 593,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://luganodes.com/product/staking-api",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environments": 2
+      }
+    },
+    {
+      "url": "https://luganodes.com/product/staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 806,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://luganodes.com/product/cesr",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 511,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://luganodes.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 428,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://luganodes.com/blog?tag=View+All&page=1&q=Staking",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 438,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://luganodes.com/dpa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3012,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "natural": 3
+      }
+    },
+    {
+      "url": "https://luganodes.com/docs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 252,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://luganodes.com/network",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 463,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://luganodes.com/client",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 445,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environments": 2,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://luganodes.com/product",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://luganodes.com/native-eth-staking/features",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

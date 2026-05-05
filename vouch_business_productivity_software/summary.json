@@ -1,0 +1,167 @@
+{
+  "company_url": "https://www.vouch-technologies.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.vouch-technologies.com/en/",
+    "ko": "https://www.vouch-technologies.com/ko/"
+  },
+  "translated": 0,
+  "total_word_count": 17407,
+  "env_word_count": 35,
+  "env_orientation_raw": "0.20%",
+  "env_hits_breakdown": {
+    "sustainability": 15,
+    "sustainable": 4,
+    "energy": 4,
+    "carbon": 4,
+    "eco-friendly": 2,
+    "environment": 2,
+    "ecological": 2,
+    "preserved": 2
+  },
+  "pages": [
+    {
+      "url": "https://vouch-technologies.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1362,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://vouch-technologies.com/en/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 664,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vouch-technologies.com/ko/about-us",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 102,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vouch-technologies.com/en/guest-experience-platform",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 872,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 2
+      }
+    },
+    {
+      "url": "https://vouch-technologies.com/en/success-stories",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1011,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vouch-technologies.com/en/room-item-request",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 676,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vouch-technologies.com/en/rooms-operations-managers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1416,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "sustainability": 7
+      }
+    },
+    {
+      "url": "https://vouch-technologies.com/en/user-sitemap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 53,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vouch-technologies.com/en/request-for-demo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 713,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vouch-technologies.com/en/everything-you-need-to-know-about-data-analytics-for-hotels",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3625,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://vouch-technologies.com/en/digital-experiences",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1312,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vouch-technologies.com/en/double-revenue-save-cost-hyatt-regency-phnom-penh",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1866,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "sustainability": 2,
+        "carbon": 2
+      }
+    },
+    {
+      "url": "https://vouch-technologies.com/en/fnb-managers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 867,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://vouch-technologies.com/en/amara-sanctuary-digital-transformation-for-ops-efficiency",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2420,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "eco-friendly": 2,
+        "environment": 2,
+        "carbon": 2,
+        "sustainability": 2,
+        "ecological": 2
+      }
+    },
+    {
+      "url": "https://vouch-technologies.com/en/cybersecurity",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 448,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "preserved": 2
+      }
+    }
+  ]
+}

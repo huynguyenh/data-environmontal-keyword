@@ -1,0 +1,172 @@
+{
+  "company_url": "https://www.zedra.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://zedra.com/"
+  },
+  "translated": 0,
+  "total_word_count": 12857,
+  "env_word_count": 21,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "environment": 5,
+    "sustainable": 3,
+    "sustainability": 5,
+    "eco-friendly": 4,
+    "preserving": 2,
+    "environments": 1,
+    "preserve": 1
+  },
+  "pages": [
+    {
+      "url": "https://zedra.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 564,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zedra.com/about/the-zedra-story",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1602,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zedra.com/about/vision-mission-values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 514,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zedra.com/about/leadership-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 235,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://zedra.com/corporate-services/esg-administration",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 562,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "sustainable": 2,
+        "sustainability": 2,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://zedra.com/about/anti-bribery-corruption",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 333,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zedra.com/about/modern-slavery",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 470,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://zedra.com/services/private-client-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 833,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "preserving": 2,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://zedra.com/fund-services/pre-launch-consulting-onboarding",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2568,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://zedra.com/private-client-services/marine-aviation/accounting-vat-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 202,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://zedra.com/corporate-services/entity-management/audit-assurance-advisory",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 634,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://zedra.com/private-client-services/marine-aviation/eu-importation",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 233,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://zedra.com/fund-services/fund-compliance-regulatory-monitoring",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2850,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1,
+        "sustainability": 1,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://zedra.com/private-client-services/private-wealth-protection/trust-foundation-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 497,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "preserve": 1
+      }
+    },
+    {
+      "url": "https://zedra.com/services/corporate-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 760,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environment": 1
+      }
+    }
+  ]
+}

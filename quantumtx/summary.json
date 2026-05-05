@@ -1,0 +1,134 @@
+{
+  "company_url": "https://www.quantumtx.com",
+  "crawl_status": "success",
+  "pages_crawled": 12,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://quantumtx.com/"
+  },
+  "translated": 0,
+  "total_word_count": 3993,
+  "env_word_count": 13,
+  "env_orientation_raw": "0.33%",
+  "env_hits_breakdown": {
+    "recharger": 1,
+    "energy": 9,
+    "environment": 1,
+    "natural": 1,
+    "toxic": 1
+  },
+  "pages": [
+    {
+      "url": "https://quantumtx.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 761,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "recharger": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://quantumtx.com/technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 353,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://quantumtx.com/cosmetic-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quantumtx.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quantumtx.com/how-it-works",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 156,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://quantumtx.com/qmt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 310,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quantumtx.com/bixeps-pro",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://quantumtx.com/distributors",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 502,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quantumtx.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quantumtx.com/bixeps",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 218,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://quantumtx.com/clinical-papers",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "toxic": 1
+      }
+    },
+    {
+      "url": "https://quantumtx.com/faq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1083,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    }
+  ]
+}

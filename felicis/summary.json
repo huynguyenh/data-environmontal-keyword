@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.felicis.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://felicis.com/"
+  },
+  "translated": 0,
+  "total_word_count": 24254,
+  "env_word_count": 29,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "energy": 17,
+    "sustainable": 2,
+    "climate": 10
+  },
+  "pages": [
+    {
+      "url": "https://felicis.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 957,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://felicis.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2112,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://felicis.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 688,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://felicis.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 28,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://felicis.com/fellows",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 819,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://felicis.com/focus-areas/artificial-intelligence",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1412,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://felicis.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3265,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://felicis.com/focus-areas/resilience-and-energy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 446,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 12
+      }
+    },
+    {
+      "url": "https://felicis.com/focus-areas/security-and-defense",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 791,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://felicis.com/focus-areas/health-and-bio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 676,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://felicis.com/companies/Disco Technology",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3265,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://felicis.com/companies/Producteev",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3265,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://felicis.com/focus-areas",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://felicis.com/companies/Aardvark",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3265,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    },
+    {
+      "url": "https://felicis.com/companies/Aaru",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 3265,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "climate": 2
+      }
+    }
+  ]
+}

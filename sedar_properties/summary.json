@@ -1,0 +1,182 @@
+{
+  "company_url": "https://www.sedarproperties.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://sedarproperties.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4858,
+  "env_word_count": 91,
+  "env_orientation_raw": "1.87%",
+  "env_hits_breakdown": {
+    "environment": 11,
+    "natural": 7,
+    "sustainability": 9,
+    "sustainable": 3,
+    "environmental": 5,
+    "climate": 4,
+    "emissions": 10,
+    "energy": 15,
+    "carbon": 18,
+    "wastage": 1,
+    "waste": 3,
+    "conservation": 3,
+    "landscaping": 2
+  },
+  "pages": [
+    {
+      "url": "https://sedarproperties.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://sedarproperties.com/sustainability",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1064,
+      "env_hits_count": 73,
+      "env_hits_breakdown": {
+        "sustainability": 9,
+        "environment": 3,
+        "sustainable": 2,
+        "environmental": 4,
+        "climate": 4,
+        "emissions": 10,
+        "energy": 15,
+        "carbon": 18,
+        "wastage": 1,
+        "natural": 1,
+        "waste": 3,
+        "conservation": 3
+      }
+    },
+    {
+      "url": "https://sedarproperties.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1091,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://sedarproperties.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 2,
+        "natural": 2
+      }
+    },
+    {
+      "url": "https://sedarproperties.com/projects",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sedarproperties.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sedarproperties.com/projects/remarkables-residences",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 349,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 2,
+        "landscaping": 1
+      }
+    },
+    {
+      "url": "https://sedarproperties.com/projects/bellfield-estate",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 478,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "landscaping": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://sedarproperties.com/projects/pakuranga-plaza",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 478,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://sedarproperties.com/projects?author=64e4412c95f90f4e03c6bfc6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sedarproperties.com/news/blog-post-title-one-xsm3f",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sedarproperties.com/news?author=64e4412c95f90f4e03c6bfc6",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 93,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sedarproperties.com/news/blog-post-title-two-hd8ca",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sedarproperties.com/news/blog-post-title-three-n6pjz",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 192,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://sedarproperties.com/news/blog-post-title-four-zpdat",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 186,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "company_url": "https://www.docca.io",
+  "crawl_status": "success",
+  "pages_crawled": 10,
+  "language_detected": "id",
+  "languages_available": {
+    "en": "https://docca.io/"
+  },
+  "translated": 0,
+  "total_word_count": 8474,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://docca.io/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1145,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docca.io/?locale=en_US",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1147,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docca.io/?locale=es_US",
+      "lang": "es",
+      "dict_used": "en",
+      "tokens": 1444,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docca.io/?locale=ms_MY",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1187,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docca.io/?locale=ms_BN",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1196,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docca.io/auth/sign-in",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 19,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docca.io/?locale=en_AU",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1145,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docca.io/?locale=id_ID",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1171,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docca.io/auth/sign-in/passwordless",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 9,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://docca.io/auth/reset-password",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 11,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

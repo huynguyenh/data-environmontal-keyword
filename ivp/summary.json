@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.ivp.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://ivp.com/"
+  },
+  "translated": 0,
+  "total_word_count": 6938,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "environment": 1,
+    "environments": 1,
+    "wasting": 1,
+    "natural": 2,
+    "carbon": 1,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://ivp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 42,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ivp.com/content",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 139,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ivp.com/sitemap",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 465,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ivp.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 45,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ivp.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 286,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ivp.com/content/magical-moments-in-ai-products",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1522,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://ivp.com/content/langchain-the-platform-for-the-enterprise-ai-agent-era",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 472,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ivp.com/content/cape-security-at-the-mobile-core",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 605,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://ivp.com/content/privileged-access-is-broken-venice-fixes-it",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 389,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ivp.com/content/solace-health-adds-a-healthy-dose-of-humanity-to-healthcare",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 607,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ivp.com/content/gamma-business-storytelling-made-beautifully-simple",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 329,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "wasting": 1,
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ivp.com/content/genlogs-seeing-the-road-clearly",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 603,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://ivp.com/content/kalshi-the-everything-exchange",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 639,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "carbon": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://ivp.com/content/wonderful-agents-for-the-international-enterprise",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 387,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "natural": 1
+      }
+    },
+    {
+      "url": "https://ivp.com/content/from-stockholm-to-the-stock-market-klarnas-remarkable-journey-to-ipo",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 408,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

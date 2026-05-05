@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.soulparking.co.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://soulparking.co.id/",
+    "id": "https://soulparking.co.id/id/"
+  },
+  "translated": 0,
+  "total_word_count": 5403,
+  "env_word_count": 12,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "environmental": 4,
+    "environments": 1,
+    "environment": 3,
+    "emissions": 1,
+    "air": 1,
+    "pollution": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://soulparking.co.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 401,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environments": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://soulparking.co.id/about-us",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 450,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://soulparking.co.id/id/about-us",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 434,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soulparking.co.id/product-cms",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soulparking.co.id/product-access-control",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 291,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soulparking.co.id/product-operating-system",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 319,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soulparking.co.id/product-handheld-mobile",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 296,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soulparking.co.id/valet",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 348,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soulparking.co.id/id",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 406,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environmental": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://soulparking.co.id/article",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 324,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "emissions": 1,
+        "air": 1,
+        "pollution": 1
+      }
+    },
+    {
+      "url": "https://soulparking.co.id/indonesian-parking-solutions-provider-soul-parking-sees-revenue-soar-100-times-in-past-three-years",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 765,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://soulparking.co.id/id/product-cms",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 259,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soulparking.co.id/id/product-operating-system",
+      "lang": "mixed",
+      "dict_used": "en+vi",
+      "tokens": 261,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soulparking.co.id/id/product-access-control",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 293,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://soulparking.co.id/id/product-handheld-mobile",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 297,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

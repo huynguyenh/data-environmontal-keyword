@@ -1,0 +1,36 @@
+{
+  "company_url": "https://www.vesltradefinance.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://vesltradefinance.com/"
+  },
+  "translated": 0,
+  "total_word_count": 436,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.23%",
+  "env_hits_breakdown": {
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://vesltradefinance.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 436,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://vesltradefinance.com/go",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

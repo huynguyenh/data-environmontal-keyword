@@ -1,0 +1,161 @@
+{
+  "company_url": "https://www.atmcapital.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "zh-cn",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 6165,
+  "env_word_count": 31,
+  "env_orientation_raw": "0.50%",
+  "env_hits_breakdown": {
+    "waterdrop": 4,
+    "environmental": 5,
+    "sustainable": 9,
+    "sustainability": 1,
+    "energy": 3,
+    "environmentally": 1,
+    "carbon": 3,
+    "climate": 2,
+    "emission": 1,
+    "environment": 2
+  },
+  "pages": [
+    {
+      "url": "https://atmcapital.com/",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atmcapital.com/esg",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atmcapital.com/about",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atmcapital.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 40,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atmcapital.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 398,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterdrop": 1
+      }
+    },
+    {
+      "url": "https://atmcapital.com/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waterdrop": 1
+      }
+    },
+    {
+      "url": "https://atmcapital.com/en/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1282,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "environmental": 5,
+        "sustainable": 9,
+        "sustainability": 1,
+        "energy": 3,
+        "environmentally": 1,
+        "carbon": 3,
+        "climate": 2,
+        "emission": 1,
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://atmcapital.com/statement",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 73,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atmcapital.com/founder",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 198,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atmcapital.com/m",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 118,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atmcapital.com/blog",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 160,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atmcapital.com/en/m",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 339,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atmcapital.com/en/founder",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2132,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "waterdrop": 2
+      }
+    },
+    {
+      "url": "https://atmcapital.com/en/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 69,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://atmcapital.com/en/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 753,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "company_url": "https://eonlabs.ai",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://eonlabs.ai/"
+  },
+  "translated": 0,
+  "total_word_count": 1284,
+  "env_word_count": 2,
+  "env_orientation_raw": "0.16%",
+  "env_hits_breakdown": {
+    "energy": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://eonlabs.ai/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 458,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://eonlabs.ai/quinne-excel-ai-insights",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 826,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "company_url": "https://www.wongpartnership.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wongpartnership.com/"
+  },
+  "translated": 0,
+  "total_word_count": 7765,
+  "env_word_count": 133,
+  "env_orientation_raw": "1.71%",
+  "env_hits_breakdown": {
+    "environment": 4,
+    "energy": 22,
+    "sustainability": 39,
+    "sustainable": 16,
+    "carbon": 24,
+    "energy-efficient": 1,
+    "environmental": 14,
+    "solar": 4,
+    "waste": 4,
+    "pollution": 1,
+    "emissions": 2,
+    "climate": 1,
+    "emission": 1
+  },
+  "pages": [
+    {
+      "url": "https://wongpartnership.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 583,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wongpartnership.com/about-us/firm-write-up",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 475,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://wongpartnership.com/about-us/our-history",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1504,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wongpartnership.com/about-us/year-in-review",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wongpartnership.com/about-us/awards-accolades",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 426,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wongpartnership.com/about-us/year-in-review/detail/year-in-review-2022",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 144,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wongpartnership.com/about-us/year-in-review/detail/year-in-review-2023",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 144,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wongpartnership.com/about-us/year-in-review/detail/year-in-review-2024",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 144,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wongpartnership.com/practices/corporate-and-financial-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 421,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://wongpartnership.com/practices/sustainability-amp-responsible-business",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 499,
+      "env_hits_count": 24,
+      "env_hits_breakdown": {
+        "sustainability": 14,
+        "energy": 2,
+        "sustainable": 4,
+        "carbon": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://wongpartnership.com/practices/esg-finance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 560,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 4,
+        "sustainable": 3,
+        "energy-efficient": 1,
+        "environmental": 2
+      }
+    },
+    {
+      "url": "https://wongpartnership.com/practices/responsible-investment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 692,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "sustainability": 1,
+        "sustainable": 2,
+        "solar": 3,
+        "waste": 2,
+        "environment": 1,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://wongpartnership.com/practices/responsible-business-amp-governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 789,
+      "env_hits_count": 23,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "sustainability": 4,
+        "sustainable": 1,
+        "environmental": 3,
+        "pollution": 1,
+        "carbon": 6,
+        "emissions": 1,
+        "waste": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://wongpartnership.com/practices/responsible-investment-4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 372,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 1,
+        "sustainability": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://wongpartnership.com/sustainability-legal-catalyst-programme",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 872,
+      "env_hits_count": 54,
+      "env_hits_breakdown": {
+        "sustainability": 14,
+        "sustainable": 6,
+        "energy": 7,
+        "waste": 1,
+        "carbon": 15,
+        "emissions": 1,
+        "emission": 1,
+        "environmental": 8,
+        "solar": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "company_url": "https://www.evehr.vn",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://www.evehr.vn/",
+    "en": "https://www.evehr.vn/en"
+  },
+  "translated": 0,
+  "total_word_count": 17773,
+  "env_word_count": 49,
+  "env_orientation_raw": "0.28%",
+  "env_hits_breakdown": {
+    "phát triển bền vững": 15,
+    "môi trường": 14,
+    "năng lượng": 4,
+    "không khí": 6,
+    "gìn giữ": 1,
+    "giữ gìn": 1,
+    "nước": 5,
+    "bảo vệ": 3
+  },
+  "pages": [
+    {
+      "url": "https://evehr.vn/",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 802,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1,
+        "môi trường": 1
+      }
+    },
+    {
+      "url": "https://evehr.vn/kien-thuc/tags/phúc-lợi-nhân-viên",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 535,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 2
+      }
+    },
+    {
+      "url": "https://evehr.vn/post/loi-cam-on-dong-nghiep-hay-nhat",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2925,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 2,
+        "năng lượng": 2,
+        "môi trường": 5,
+        "không khí": 4,
+        "gìn giữ": 1,
+        "giữ gìn": 1
+      }
+    },
+    {
+      "url": "https://evehr.vn/ve-chung-toi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 445,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "nước": 3
+      }
+    },
+    {
+      "url": "https://evehr.vn/dang-ky-tu-van",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 499,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://evehr.vn/post/su-nghiep-dang-luoi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1588,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 2,
+        "môi trường": 1
+      }
+    },
+    {
+      "url": "https://evehr.vn/truyen-thong-noi-bo",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 589,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://evehr.vn/post/bi-quyet-nhan-vien-cho-mua-le-hoi",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1007,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 2,
+        "năng lượng": 2,
+        "môi trường": 6,
+        "không khí": 2
+      }
+    },
+    {
+      "url": "https://evehr.vn/quan-tri-nhan-su",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 686,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://evehr.vn/post/lo-trinh-thang-tien-nhan-vien",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1245,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 3
+      }
+    },
+    {
+      "url": "https://evehr.vn/dieu-khoan-su-dung-dich-vu",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 3514,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "bảo vệ": 3,
+        "nước": 2
+      }
+    },
+    {
+      "url": "https://evehr.vn/tinh-nang",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 425,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://evehr.vn/post/talent-pool-vs-talent-pipeline",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2119,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 2
+      }
+    },
+    {
+      "url": "https://evehr.vn/tich-hop",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 592,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://evehr.vn/search",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 802,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "phát triển bền vững": 1,
+        "môi trường": 1
+      }
+    }
+  ]
+}

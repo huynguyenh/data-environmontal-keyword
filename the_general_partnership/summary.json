@@ -1,0 +1,148 @@
+{
+  "company_url": "https://www.thegp.com",
+  "crawl_status": "partial",
+  "pages_crawled": 14,
+  "language_detected": "en",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 8886,
+  "env_word_count": 11,
+  "env_orientation_raw": "0.12%",
+  "env_hits_breakdown": {
+    "waters": 1,
+    "environments": 1,
+    "energy": 7,
+    "solar": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://thegp.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 626,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegp.com/builders",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 12,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegp.com/news",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1334,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegp.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1140,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegp.com/portfolio/dandy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 721,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegp.com/builders/david-watson",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 325,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegp.com/builders/tina-tian",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegp.com/builders/mikey-wakerly",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 455,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "waters": 1
+      }
+    },
+    {
+      "url": "https://thegp.com/builders/stas-baranov",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegp.com/builders/marcus-gosling",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 404,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegp.com/builders/ted-mao",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 393,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegp.com/builders/justin-rosenthal",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 307,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegp.com/builders/alec-flett",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 427,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://thegp.com/portfolio/stainless",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 496,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://thegp.com/news/where-the-sweetest-margins-live-in-jensens-5-layer-cake",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1947,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 7,
+        "solar": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

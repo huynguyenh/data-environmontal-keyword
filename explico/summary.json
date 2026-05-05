@@ -1,0 +1,182 @@
+{
+  "company_url": "https://www.explico.sg",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://explico.sg/"
+  },
+  "translated": 0,
+  "total_word_count": 15168,
+  "env_word_count": 47,
+  "env_orientation_raw": "0.31%",
+  "env_hits_breakdown": {
+    "environments": 6,
+    "environment": 11,
+    "water": 6,
+    "energy": 15,
+    "conservation": 3,
+    "wasted": 1,
+    "environmental": 1,
+    "natural": 1,
+    "ecology": 1,
+    "sustainable": 1,
+    "sustainability": 1
+  },
+  "pages": [
+    {
+      "url": "https://explico.sg/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 381,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "environments": 3
+      }
+    },
+    {
+      "url": "https://explico.sg/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 439,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://explico.sg/products/smartclass",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 453,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://explico.sg/psle-exam/primary/primary-3",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 917,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://explico.sg/primary-psle-exam/primary-4/maths",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1027,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://explico.sg/primary-psle-exam/primary-5/science",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1286,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "water": 6,
+        "energy": 4,
+        "conservation": 1
+      }
+    },
+    {
+      "url": "https://explico.sg/primary-psle-exam/primary-2/maths",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 974,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://explico.sg/primary-psle-exam/primary-3/maths",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1047,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "environment": 3,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://explico.sg/our-team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 2070,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "wasted": 1,
+        "environmental": 1,
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://explico.sg/psle-exam-preparation/tips",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1156,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 3,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://explico.sg/primary-psle-exam/primary-2/english",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1320,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 2
+      }
+    },
+    {
+      "url": "https://explico.sg/primary-psle-exam/primary-6/english",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1058,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://explico.sg/primary-psle-exam/primary-3/english",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 966,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environments": 1
+      }
+    },
+    {
+      "url": "https://explico.sg/psle-exam/primary/primary-4",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 859,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "natural": 1,
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://explico.sg/psle-exam-preparation/syllabus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1215,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "energy": 8,
+        "ecology": 1,
+        "conservation": 2,
+        "environment": 2,
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "company_url": "https://www.dtc-ventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 4,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://dtc-ventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4458,
+  "env_word_count": 19,
+  "env_orientation_raw": "0.43%",
+  "env_hits_breakdown": {
+    "wasteful": 2,
+    "ecologically": 2,
+    "water": 4,
+    "eco-friendly": 4,
+    "sustainable": 6,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://dtc-ventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1559,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "wasteful": 1,
+        "ecologically": 1,
+        "water": 2,
+        "eco-friendly": 2,
+        "sustainable": 3
+      }
+    },
+    {
+      "url": "https://dtc-ventures.com/consulting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 800,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://dtc-ventures.com/imprint",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 540,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://dtc-ventures.com/?contact",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1559,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "wasteful": 1,
+        "ecologically": 1,
+        "water": 2,
+        "eco-friendly": 2,
+        "sustainable": 3
+      }
+    }
+  ]
+}

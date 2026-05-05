@@ -1,0 +1,47 @@
+{
+  "company_url": "https://wellnessholding.com",
+  "crawl_status": "success",
+  "pages_crawled": 3,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://wellnessholding.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1259,
+  "env_word_count": 3,
+  "env_orientation_raw": "0.24%",
+  "env_hits_breakdown": {
+    "sustainable": 2,
+    "climate": 1
+  },
+  "pages": [
+    {
+      "url": "https://wellnessholding.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 294,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://wellnessholding.com/heritage",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 666,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://wellnessholding.com/investment-strategy",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 299,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "climate": 1
+      }
+    }
+  ]
+}

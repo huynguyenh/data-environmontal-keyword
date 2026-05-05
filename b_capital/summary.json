@@ -1,0 +1,115 @@
+{
+  "company_url": "https://www.b.is",
+  "crawl_status": "success",
+  "pages_crawled": 8,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://b.is/"
+  },
+  "translated": 0,
+  "total_word_count": 732,
+  "env_word_count": 19,
+  "env_orientation_raw": "2.60%",
+  "env_hits_breakdown": {
+    "environment": 3,
+    "sustainable": 7,
+    "sustainability": 2,
+    "energy": 1,
+    "water": 3,
+    "climate": 1,
+    "eco-friendly": 1,
+    "energy-efficient": 1
+  },
+  "pages": [
+    {
+      "url": "https://b.is/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://b.is/portfolio-1/vaxa",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 113,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1,
+        "sustainability": 1,
+        "energy": 1,
+        "water": 1,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://b.is/portfolio-1/jurt",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 91,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "water": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://b.is/portfolio-1/overtune",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 107,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://b.is/portfolio-1/hallgruppen",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 88,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "eco-friendly": 1
+      }
+    },
+    {
+      "url": "https://b.is/portfolio-1/spp",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 89,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://b.is/portfolio-1/adara",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 72,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy-efficient": 1
+      }
+    },
+    {
+      "url": "https://b.is/portfolio-1",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 86,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "company_url": "https://www.saicvc.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://saicvc.com/"
+  },
+  "translated": 0,
+  "total_word_count": 4883,
+  "env_word_count": 28,
+  "env_orientation_raw": "0.57%",
+  "env_hits_breakdown": {
+    "sustainable": 1,
+    "energy": 24,
+    "rechargeable": 2,
+    "environment": 1
+  },
+  "pages": [
+    {
+      "url": "https://saicvc.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 122,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://saicvc.com/about-2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 818,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://saicvc.com/team-use-this",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 29,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://saicvc.com/news-page-test",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 758,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "rechargeable": 1
+      }
+    },
+    {
+      "url": "https://saicvc.com/portfolio-use-this",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 210,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    },
+    {
+      "url": "https://saicvc.com/2025/06/05/saic-portfolio-company-circle-successfully-goes-public",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 346,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://saicvc.com/services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 570,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://saicvc.com/2022/03/25/kura-technologies-won-two-ces-innovation-awards",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 316,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://saicvc.com/2022/03/25/grubmarket-gobbles-up-120m-at-a-1b-pre-money-valuation-to-take-on-the-food-supply-chain",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 314,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://saicvc.com/2022/03/25/battery-startup-ses-debuts-on-nyse",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 313,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "rechargeable": 1,
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://saicvc.com/2022/07/31/893",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 193,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://saicvc.com/2022/10/31/897",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 182,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://saicvc.com/2023/05/31/enervenue",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 194,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://saicvc.com/2023/05/31/h2u-technologies",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "energy": 2
+      }
+    },
+    {
+      "url": "https://saicvc.com/2025/01/08/googe-successfully-listed-on-the-shenzhen-stock-exchange-chinext",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 331,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "energy": 3
+      }
+    }
+  ]
+}

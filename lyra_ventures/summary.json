@@ -1,0 +1,44 @@
+{
+  "company_url": "https://www.lyra-ventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 2,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://lyra-ventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 1910,
+  "env_word_count": 8,
+  "env_orientation_raw": "0.42%",
+  "env_hits_breakdown": {
+    "energy": 4,
+    "sustainability": 2,
+    "recycling": 2
+  },
+  "pages": [
+    {
+      "url": "https://lyra-ventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 955,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainability": 1,
+        "recycling": 1
+      }
+    },
+    {
+      "url": "https://lyra-ventures.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 955,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainability": 1,
+        "recycling": 1
+      }
+    }
+  ]
+}

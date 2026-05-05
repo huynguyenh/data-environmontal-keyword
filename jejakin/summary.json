@@ -1,0 +1,258 @@
+{
+  "company_url": "https://www.jejakin.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.jejakin.com/en",
+    "id": "https://www.jejakin.com/id"
+  },
+  "translated": 0,
+  "total_word_count": 10348,
+  "env_word_count": 330,
+  "env_orientation_raw": "3.19%",
+  "env_hits_breakdown": {
+    "climate": 60,
+    "carbon": 64,
+    "emissions": 29,
+    "sustainable": 25,
+    "emission": 55,
+    "sustainability": 61,
+    "environmental": 14,
+    "water": 4,
+    "energy": 8,
+    "conservation": 4,
+    "ecological": 1,
+    "air": 1,
+    "emissions-related": 1,
+    "natural": 3
+  },
+  "pages": [
+    {
+      "url": "https://jejakin.com/en",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1170,
+      "env_hits_count": 69,
+      "env_hits_breakdown": {
+        "climate": 17,
+        "carbon": 15,
+        "emissions": 5,
+        "sustainable": 5,
+        "emission": 8,
+        "sustainability": 11,
+        "environmental": 3,
+        "water": 1,
+        "energy": 1,
+        "conservation": 2,
+        "ecological": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/en/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 419,
+      "env_hits_count": 30,
+      "env_hits_breakdown": {
+        "climate": 9,
+        "sustainable": 8,
+        "sustainability": 4,
+        "carbon": 4,
+        "environmental": 2,
+        "water": 1,
+        "conservation": 1,
+        "emissions": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/en/pdp/impact-assessment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "carbon": 3,
+        "water": 1,
+        "sustainability": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/en/pdp/emission-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 255,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "emission": 9,
+        "emissions": 2,
+        "sustainability": 5,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/en/pdp/emission-accounting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 238,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "emission": 7,
+        "carbon": 3,
+        "emissions": 3,
+        "sustainability": 3,
+        "energy": 1,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/id/about",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 425,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "climate": 3,
+        "carbon": 3,
+        "air": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/id/pdp/emission-accounting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 237,
+      "env_hits_count": 19,
+      "env_hits_breakdown": {
+        "emission": 7,
+        "carbon": 3,
+        "emissions": 3,
+        "sustainability": 3,
+        "energy": 1,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/id/pdp/emission-reporting",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 254,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "emission": 9,
+        "emissions": 2,
+        "sustainability": 5,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/id/pdp/impact-assessment",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 253,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "climate": 1,
+        "carbon": 3,
+        "water": 1,
+        "sustainability": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/en/product/carbon-iq",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 390,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "emission": 11,
+        "emissions": 8,
+        "sustainability": 3,
+        "climate": 2,
+        "carbon": 1,
+        "emissions-related": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/en/term-of-service",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 4975,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "natural": 3,
+        "emissions": 1,
+        "environmental": 1,
+        "emission": 2,
+        "carbon": 13
+      }
+    },
+    {
+      "url": "https://jejakin.com/en/product/carbon-atlas",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 321,
+      "env_hits_count": 14,
+      "env_hits_breakdown": {
+        "climate": 8,
+        "environmental": 1,
+        "carbon": 2,
+        "sustainability": 2,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/en/solutions",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 416,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "sustainability": 13,
+        "carbon": 3,
+        "environmental": 2,
+        "emissions": 4,
+        "sustainable": 2,
+        "emission": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/en/product/carbon-api",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "climate": 11,
+        "sustainability": 5,
+        "environmental": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://jejakin.com/en/product/carbon-space",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 27,
+      "env_hits_breakdown": {
+        "carbon": 11,
+        "climate": 7,
+        "energy": 5,
+        "sustainability": 2,
+        "conservation": 1,
+        "sustainable": 1
+      }
+    }
+  ]
+}

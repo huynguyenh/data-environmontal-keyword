@@ -1,0 +1,138 @@
+{
+  "company_url": "https://www.imotorbike.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {},
+  "translated": 0,
+  "total_word_count": 3204,
+  "env_word_count": 1,
+  "env_orientation_raw": "0.03%",
+  "env_hits_breakdown": {
+    "bảo vệ": 1
+  },
+  "pages": [
+    {
+      "url": "https://imotorbike.com/my/en",
+      "lang": "unknown",
+      "dict_used": "en",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2017-honda-vision-25250",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2023-honda-vision-25150",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 323,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "bảo vệ": 1
+      }
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2019-honda-vision-24883",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2021-honda-vision-24881",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2023-honda-vision-24874",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2016-honda-vision-24871",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2019-honda-vision-24866",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2023-honda-vision-24857",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2020-honda-vision-24850",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 228,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2023-honda-vision-24849",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2022-honda-vision-24847",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 221,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2018-honda-vision-24845",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2025-honda-vision-24772",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 216,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://imotorbike.com/vn/vi/mua-xe-may/2024-honda-vision-24767",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 222,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

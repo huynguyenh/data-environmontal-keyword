@@ -1,0 +1,235 @@
+{
+  "company_url": "https://www.indikaenergy.co.id",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.indikaenergy.co.id",
+    "id": "https://www.indikaenergy.co.id/id/"
+  },
+  "translated": 0,
+  "total_word_count": 9484,
+  "env_word_count": 328,
+  "env_orientation_raw": "3.46%",
+  "env_hits_breakdown": {
+    "energy": 136,
+    "sustainability": 45,
+    "sustainable": 28,
+    "environmental": 23,
+    "climate": 8,
+    "water": 25,
+    "emissions": 26,
+    "waste": 15,
+    "carbon": 5,
+    "emission": 1,
+    "solar": 2,
+    "environment": 3,
+    "environments": 1,
+    "water-related": 1,
+    "recycled": 2,
+    "air": 7
+  },
+  "pages": [
+    {
+      "url": "https://indikaenergy.co.id/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 658,
+      "env_hits_count": 29,
+      "env_hits_breakdown": {
+        "energy": 15,
+        "sustainability": 3,
+        "sustainable": 5,
+        "environmental": 4,
+        "climate": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1983,
+      "env_hits_count": 100,
+      "env_hits_breakdown": {
+        "energy": 30,
+        "environmental": 5,
+        "sustainable": 12,
+        "emissions": 23,
+        "sustainability": 5,
+        "water": 8,
+        "waste": 7,
+        "carbon": 5,
+        "emission": 1,
+        "solar": 1,
+        "environment": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/investors/sustainability-report",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 137,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "sustainability": 14,
+        "energy": 4
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/esg/social",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 989,
+      "env_hits_count": 18,
+      "env_hits_breakdown": {
+        "energy": 12,
+        "environments": 1,
+        "water": 2,
+        "sustainability": 2,
+        "climate": 1
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/gallery-photo-tag/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 81,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "environmental": 1
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/esg/governance",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 735,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "energy": 12,
+        "sustainability": 5,
+        "sustainable": 1,
+        "climate": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/gallery-photo-category/esg",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 108,
+      "env_hits_count": 11,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "environment": 1,
+        "environmental": 6
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/esg/environmental",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 759,
+      "env_hits_count": 54,
+      "env_hits_breakdown": {
+        "environmental": 2,
+        "energy": 17,
+        "sustainable": 3,
+        "emissions": 3,
+        "water": 12,
+        "waste": 7,
+        "climate": 3,
+        "solar": 1,
+        "water-related": 1,
+        "recycled": 2,
+        "sustainability": 3
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/national-cultural-values-for-a-global-growth-company",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 187,
+      "env_hits_count": 7,
+      "env_hits_breakdown": {
+        "energy": 7
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/id/esg",
+      "lang": "id",
+      "dict_used": "en",
+      "tokens": 1859,
+      "env_hits_count": 20,
+      "env_hits_breakdown": {
+        "energy": 11,
+        "air": 7,
+        "climate": 1,
+        "water": 1
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/esg/social/program/impact-grant-program-empowering-youth-to-build-positive-peace",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 495,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/esg/social/program/destana-ulusalu-building-resilience-from-risk-to-readiness",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 429,
+      "env_hits_count": 9,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "environmental": 3,
+        "sustainable": 1,
+        "sustainability": 1
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/esg/social/program/nurturing-healthy-beginnings-preventing-stunting-through-early-action",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 368,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/esg/social/program/indika-nature-from-patchouli-to-prosperity-strengthening-livelihoods-within-the-community-in-purbalingga",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 573,
+      "env_hits_count": 12,
+      "env_hits_breakdown": {
+        "energy": 4,
+        "environmental": 2,
+        "sustainability": 1,
+        "sustainable": 4,
+        "waste": 1
+      }
+    },
+    {
+      "url": "https://indikaenergy.co.id/investors/sustainability-report/page/2",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 123,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "sustainability": 11,
+        "energy": 4
+      }
+    }
+  ]
+}

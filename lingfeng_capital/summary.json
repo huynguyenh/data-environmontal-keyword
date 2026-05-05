@@ -1,0 +1,56 @@
+{
+  "company_url": "https://www.lingfengcap.com",
+  "crawl_status": "partial",
+  "pages_crawled": 1,
+  "language_detected": "zh-cn",
+  "languages_available": {
+    "zh": "https://lingfengcap.com/index"
+  },
+  "translated": 0,
+  "total_word_count": 70,
+  "env_word_count": 0,
+  "env_orientation_raw": "0.00%",
+  "env_hits_breakdown": {},
+  "pages": [
+    {
+      "url": "https://lingfengcap.com/index",
+      "lang": "zh-cn",
+      "dict_used": "en",
+      "tokens": 70,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingfengcap.com/about",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingfengcap.com/cast-enterprises",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingfengcap.com/dynamic",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lingfengcap.com/team",
+      "lang": "?",
+      "dict_used": "?",
+      "tokens": 0,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

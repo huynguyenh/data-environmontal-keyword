@@ -1,0 +1,181 @@
+{
+  "company_url": "https://www.lg.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "vi",
+  "languages_available": {
+    "vi": "https://lg.com/vn"
+  },
+  "translated": 0,
+  "total_word_count": 19236,
+  "env_word_count": 43,
+  "env_orientation_raw": "0.22%",
+  "env_hits_breakdown": {
+    "môi trường": 12,
+    "không khí": 13,
+    "tái chế": 2,
+    "năng lượng": 6,
+    "làm sạch": 1,
+    "nước": 2,
+    "tiết kiệm năng lượng": 5,
+    "độc hại": 1,
+    "lãng phí": 1
+  },
+  "pages": [
+    {
+      "url": "https://lg.com/vn",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1687,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "không khí": 5,
+        "tái chế": 2
+      }
+    },
+    {
+      "url": "https://lg.com/vn/lifesgood",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1002,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "môi trường": 1
+      }
+    },
+    {
+      "url": "https://lg.com/vn/lifesgood/ai-home",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1649,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "năng lượng": 1,
+        "môi trường": 2,
+        "không khí": 1,
+        "làm sạch": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://lg.com/vn/lifesgood/ai-office",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2080,
+      "env_hits_count": 15,
+      "env_hits_breakdown": {
+        "tiết kiệm năng lượng": 2,
+        "môi trường": 7,
+        "không khí": 6
+      }
+    },
+    {
+      "url": "https://lg.com/vn/lifesgood/ai-mobility",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 970,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "môi trường": 1,
+        "không khí": 1
+      }
+    },
+    {
+      "url": "https://lg.com/vn/lifesgood/optimism-your-feed",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1088,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "năng lượng": 1
+      }
+    },
+    {
+      "url": "https://lg.com/vn/lifesgood/product-story-washtower",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1003,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "tiết kiệm năng lượng": 1
+      }
+    },
+    {
+      "url": "https://lg.com/vn/lifesgood/2023-campaign",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lg.com/vn/lifesgood/optimism-your-feed/interview",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 2036,
+      "env_hits_count": 3,
+      "env_hits_breakdown": {
+        "năng lượng": 1,
+        "độc hại": 1,
+        "nước": 1
+      }
+    },
+    {
+      "url": "https://lg.com/content/lge/vn/vi/lifesgood/2023-campaign",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1205,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lg.com/content/lge/vn/vi/lifesgood/product-story-washtower",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1003,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "tiết kiệm năng lượng": 1
+      }
+    },
+    {
+      "url": "https://lg.com/content/lge/vn/vi/lifesgood/product-story-gram",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1079,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lg.com/content/lge/vn/vi/lifesgood/product-story-instaview",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1080,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "tiết kiệm năng lượng": 1,
+        "năng lượng": 2,
+        "lãng phí": 1
+      }
+    },
+    {
+      "url": "https://lg.com/content/lge/vn/vi/lifesgood/product-story-oled-t",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1061,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://lg.com/content/lge/vn/vi/lifesgood/optimism-your-feed",
+      "lang": "vi",
+      "dict_used": "vi",
+      "tokens": 1088,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "năng lượng": 1
+      }
+    }
+  ]
+}

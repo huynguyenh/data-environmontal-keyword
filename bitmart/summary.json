@@ -1,0 +1,157 @@
+{
+  "company_url": "https://www.bitmart.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://www.bitmart.com",
+    "pt": "https://www.bitmart.com/pt-BR",
+    "ko": "https://www.bitmart.com/ko-KR",
+    "ru": "https://www.bitmart.com/ru-RU",
+    "es": "https://www.bitmart.com/es-ES",
+    "zh": "https://www.bitmart.com/zh-TW",
+    "ja": "https://www.bitmart.com/ja-JP",
+    "vi": "https://www.bitmart.com/vi-VN",
+    "de": "https://www.bitmart.com/de-DE",
+    "fr": "https://www.bitmart.com/fr-FR",
+    "uk": "https://www.bitmart.com/uk-UA",
+    "ar": "https://www.bitmart.com/ar",
+    "fa": "https://www.bitmart.com/fa-IR"
+  },
+  "translated": 0,
+  "total_word_count": 11413,
+  "env_word_count": 4,
+  "env_orientation_raw": "0.04%",
+  "env_hits_breakdown": {
+    "environment": 2,
+    "sustainable": 2
+  },
+  "pages": [
+    {
+      "url": "https://bitmart.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 868,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitmart.com/about",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 302,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bitmart.com/earn-overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 830,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitmart.com/futures/overview",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 449,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitmart.com/institutional-services",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 666,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitmart.com/internship",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 744,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitmart.com/partner",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 432,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitmart.com/ai/beacon/landing",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 855,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitmart.com/price/ethereum",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1138,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitmart.com/launchpad",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 846,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "environment": 1
+      }
+    },
+    {
+      "url": "https://bitmart.com/bmusd",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 921,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "sustainable": 2
+      }
+    },
+    {
+      "url": "https://bitmart.com/ai/xinsight",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1015,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitmart.com/futures/BTCUSDT",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitmart.com/price/bitcoin",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1202,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://bitmart.com/pre-market",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 1077,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    }
+  ]
+}

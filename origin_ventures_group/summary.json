@@ -1,0 +1,173 @@
+{
+  "company_url": "https://www.originventures.com",
+  "crawl_status": "success",
+  "pages_crawled": 15,
+  "language_detected": "en",
+  "languages_available": {
+    "en": "https://originventures.com/"
+  },
+  "translated": 0,
+  "total_word_count": 5453,
+  "env_word_count": 30,
+  "env_orientation_raw": "0.55%",
+  "env_hits_breakdown": {
+    "energy": 22,
+    "solar": 1,
+    "environments": 1,
+    "environmental": 1,
+    "toxic": 1,
+    "environment": 1,
+    "air": 1,
+    "sustainability": 1,
+    "sustainable": 1
+  },
+  "pages": [
+    {
+      "url": "https://originventures.com/",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 322,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://originventures.com/values",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 266,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://originventures.com/team",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 68,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://originventures.com/thesis",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 206,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://originventures.com/blog",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 361,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://originventures.com/portfolio",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 801,
+      "env_hits_count": 6,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "solar": 1
+      }
+    },
+    {
+      "url": "https://originventures.com/home",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 322,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://originventures.com/javascript-files",
+      "lang": "ca",
+      "dict_used": "en",
+      "tokens": 7,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://originventures.com/blog?offset=1673998885360",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 552,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://originventures.com/blog/why-we-invested-in-intalus",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 711,
+      "env_hits_count": 8,
+      "env_hits_breakdown": {
+        "energy": 5,
+        "environments": 1,
+        "environmental": 1,
+        "toxic": 1
+      }
+    },
+    {
+      "url": "https://originventures.com/blog?author=6320f6970bce1755024004cb",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 320,
+      "env_hits_count": 1,
+      "env_hits_breakdown": {
+        "energy": 1
+      }
+    },
+    {
+      "url": "https://originventures.com/blog/the-invisible-battlefield-rf-sensing-and-the-new-frontier-of-security",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 444,
+      "env_hits_count": 2,
+      "env_hits_breakdown": {
+        "environment": 1,
+        "air": 1
+      }
+    },
+    {
+      "url": "https://originventures.com/blog/ending-ais-hardware-lock-in-the-key-to-our-investment-in-lemurian-labs",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 373,
+      "env_hits_count": 4,
+      "env_hits_breakdown": {
+        "energy": 2,
+        "sustainability": 1,
+        "sustainable": 1
+      }
+    },
+    {
+      "url": "https://originventures.com/blog?author=631b74480f51ff432ada866d",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 323,
+      "env_hits_count": 0,
+      "env_hits_breakdown": {}
+    },
+    {
+      "url": "https://originventures.com/blog/lighting-up-ai-why-we-invested-in-opticore",
+      "lang": "en",
+      "dict_used": "en",
+      "tokens": 377,
+      "env_hits_count": 5,
+      "env_hits_breakdown": {
+        "energy": 5
+      }
+    }
+  ]
+}
